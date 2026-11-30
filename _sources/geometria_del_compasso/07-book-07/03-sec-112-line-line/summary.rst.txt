@@ -4,6 +4,7 @@
 :nav_title: § 112: Line–Line & Inversion
 :breadcrumb_title: § 112: Line–Line & Inversion
 :folio: 0086
+:folios: 0086
 :page: 61
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 =======================================================================
 § 112: Intersection of Two Virtual Lines & Circular Inversion — Summary
 =======================================================================
-
-.. folio:: 0086
-   :page: 61
 
 Compass-only intersection of two virtual lines (§ 112, Figs. 49–50), completing the Mohr–Mascheroni theorem, paired with Adler's 1890 circular inversion unification (:math:`5 C_1 + 3 C_3`, ``geometor.mascheroni.mascheroni_inversion``).

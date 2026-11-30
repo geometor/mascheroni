@@ -6,6 +6,7 @@
 :nav_title: Book VI: Square Roots
 :breadcrumb_title: Book VI: Square Roots
 :folio: 0076
+:folios: 0076
 :page: 51
 
 .. _mascheroni-libro-6-en:
@@ -18,9 +19,6 @@ Book VI: Square Roots
 =====================
 
 .. rubric:: *Libro Sesto: Delle radici (§§ 100–109)*
-
-.. folio:: 0076
-   :page: 51
 
 .. collection::
    :sort: order

@@ -4,6 +4,7 @@
 :nav_title: Fazzari on Geometrography (II)
 :breadcrumb_title: Fazzari on Geometrography (II)
 :folio: 0023
+:folios: 0023, 0024, 0025, 0026, 0027, 0028, 0029
 :page: X
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 ==============================================
 Fazzari on Geometrography & Legacy (pp. X–XVI)
 ==============================================
-
-.. folio:: 0023
-   :page: X
 
 Cardano (6), Tartaglia (7), and Benedetti (8), sixteenth-century Italian geometers, proposed and succeeded in constructing all Euclidean problems—that is, those of the first and second degree—by means of the straightedge and the compass of constant opening, a geometry moreover not unknown to the Greeks, as appears from a passage of Pappus of Alexandria in his *Mathematical Collection*,
 and which had already aroused the interest of the Arabs, as appears from a *Book of Geometric Constructions* by Abū al-Wafā' (9); Poncelet (10) and Steiner (11) then proved that these problems can likewise be constructed with the straightedge and a fixed circle of known center on the drawing sheet. Brianchon (12), instead, at the beginning of the nineteenth century cultivated another branch of Geometry, proposing the solution of certain problems by the use of the straightedge alone.
@@ -25,9 +23,6 @@ Coatpont also, in an article published in 1877 in the *Nouvelle correspondance m
 
 He says: "I define a *rule* as a *blade* presenting two rectilinear and parallel edges, enabling one to draw equidistant parallels," thus founding a new branch of Geometry, the *Geometry of the flat ruler* (17). We cannot here, given the limits we have set ourselves, give fuller information about these branches of Geometry,
 yet considering the usefulness that the teaching of elementary mathematics in secondary schools in particular would derive from such studies, we express the hope that some able cultivator of the geometric disciplines may write a work for our young students, from which they may learn the constructions of Euclidean problems with the various instruments that can be used.
-
-.. folio:: 0024
-   :page: XI
 
 In this work—admired even by that by no means easy admirer, Steiner—Mascheroni solves, by using the compass alone, all Euclidean problems with ingenious constructions, and further solves with the greatest approximation various problems of an order higher than elementary Geometry properly so called, which require the use of curves other than the circumference.
 
@@ -41,9 +36,6 @@ to Laplace and Lagrange, as we read in the *Moniteur* of 20 Ventôse, Year VI (M
 Bonaparte made it known about two months ago to Laplace and Lagrange, who formed the most favorable opinion of this new kind of geometry." In the same journal is noted the wonder aroused on December 11, 1797, at the Institute by Bonaparte, who proposed to those mathematicians certain problems from the *Geometry of the Compass*,
 and we read that Laplace could give no other answer than: "We expected everything from you, General, except lessons in mathematics."
 
-.. folio:: 0025
-   :page: XII
-
 The celebrated mathematician and astronomer Delambre, perpetual secretary of the French Institute for the exact sciences, in his general report to the Emperor Napoleon on the progress of mathematics from 1789 to 1808, though sparing in praise of foreigners, referring to Mascheroni's work expresses himself thus:
 "Ancient Geometry admitted in its demonstrations only what can be executed by means of the straightedge and the compass. Mascheroni, stricter still, chose to exclude the straightedge. One must certainly marvel greatly at the large number of new and very acute propositions that he knew how to find in an apparently exhausted subject.
 His principal theorems had been brought to France with the Treaty of Campoformio by the conqueror and pacifier of Italy. A desire arose among French scholars to know Mascheroni's work in full, and the translation was soon published."
@@ -55,9 +47,6 @@ Besides the two editions of the French translation and the edition of the German
 We then have a brief study by Adler (21), who proves the same by means of the principle of transformation by reciprocal radius vectors. A noteworthy application of Mascheroni's method is the division of the circumference into 17 equal parts recently obtained by Gérard (22) with the compass alone, a division that Klein already declared *certainly possible* (23).
 One cannot therefore say that "the researches carried out by the author of the *Geometry of the Compass* have given geometers much occasion to press on to further studies on the subject. This is a pity, because this kind of research could not only lead to interesting results as a scientific curiosity,
 but could also render good service in the field of instruction" (24). Perhaps the rarity of the edition of Mascheroni's work contributed to this, and it is for this reason that we were moved to republish it.
-
-.. folio:: 0026
-   :page: XIII
 
 12. Let us continue the enumeration of Mascheroni's works. *General Notices of the New System of Weights and Measures Deduced from the Magnitude of the Earth* (Milan, 1798, in-8vo).
 
@@ -75,9 +64,6 @@ Of this study Reullier wrote thus to Serbelloni: "This work appeared to me infin
 After Mascheroni's death, his numerous manuscripts existing in Paris were consigned to his brother Giuseppe and sold by him in 1819 to the learned bibliophile, the advocate Aloisio Fantoni of Rovetta, who with venerable affection arranged them, binding them into volumes. Upon Fantoni's death in 1874, his heirs offered them for sale, and Dr. Vincenzo Barca made the purchase;
 on the latter's death the precious volumes passed to his heir, Signora Chiarina Barca-Albani.
 
-.. folio:: 0027
-   :page: XIV
-
 These manuscripts were, at the invitation of Pancaldi, Minister of Foreign Affairs of the Cisalpine Republic, first examined by the celebrated astronomer of the Milan Observatory, Abbé Barnaba Oriani, who expressed the hope that the two studies containing
 a *Treatise on the Measurement of Triangular Pyramids* and a *Memoir on the Integration of Certain Formulas by Means of Convergent Series* might be published, since "these works would serve ever more to shed luster on the name of a man who honored his Homeland and Italy with his talents" (25).
 
@@ -93,9 +79,6 @@ Before concluding these notes on the mathematical works of Mascheroni, we feel i
 This photograph is taken from the portrait of the Author found at the front of his eulogy written by Marquis Ferdinando Landi in 1804, reproduced again in the volume that Prof. Fiammazzo published on the occasion of the first centenary of the death of Lorenzo Mascheroni.
 
 **Prof. Gaetano Fazzari.**
-
-.. folio:: 0028
-   :page: XV
 
 Notes
 -----
@@ -122,9 +105,6 @@ and I know that to use an old electrical machine... the lecturer had, every time
 (10) In his *Traité des propriétés projectives des figures* [Paris, 1822].
 
 (11) In his celebrated little volume published for the first time in 1833, *Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und eines festen Kreises* (Gesammelte Werke, Berlin, 1881).
-
-.. folio:: 0029
-   :page: XVI
 
 (12) *Géométrie de la règle* (Correspondance sur l'École polytechnique, t. II, p. 383), and also *Mémoire sur l'application de la théorie des transversales* (Paris, 1822).
 

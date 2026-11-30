@@ -4,6 +4,7 @@
 :nav_title: Fazzari Biography (I)
 :breadcrumb_title: Fazzari Biography (I)
 :folio: 0016
+:folios: 0016
 :page: III
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,8 +14,5 @@
 =====================================================
 Fazzari's Biographical Preface (pp. III–IX) — Summary
 =====================================================
-
-.. folio:: 0016
-   :page: III
 
 Biographical sketch of Lorenzo Mascheroni (1750–1800) by Gaetano Fazzari (pp. III–IX): Bergamo origins, Pavia professorship, *Adnotationes* on Euler's integral calculus, and the road to the 1797 compass-only treatise.

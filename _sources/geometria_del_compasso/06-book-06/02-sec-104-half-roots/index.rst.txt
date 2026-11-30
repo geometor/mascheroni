@@ -4,6 +4,7 @@
 :nav_title: §§ 104–107: Half-Roots
 :breadcrumb_title: §§ 104–107: Half-Roots
 :folio: 0078
+:folios: 0078, 0079, 0080, 0081, 0082, 0083, 0084
 :page: 53
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,9 +14,6 @@
 §§ 104–107: Half-Roots ½√1 through ½√25
 =======================================
 
-.. folio:: 0078
-   :page: 53
-
 **104. Problem.** To find (Fig. 45) easily the halves of the roots of the whole numbers from one to twenty-five.
 
 *Solution.* Taking the radius :math:`AB` equal to one, with center :math:`A` describe the circle :math:`BDd`, and along its circumference make :math:`AB = BC = CD = DE = Ed`.
@@ -23,12 +21,6 @@ With center :math:`B` and radius :math:`BD`, describe an arc passing through the
 
 .. picture:: 0078.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VI § 104 (Fig. 45): Half-Roots and Derived Radical Loci
-
-.. picture:: 0078.g1.png
-   :alt: Archival Fig. 45 (folio 0078, p. 53): Compact compass lattice producing all 25 half-roots ½√1–½√25
-
-.. folio:: 0079
-   :page: 54
 
 With the same radius and center :math:`E`, describe an arc passing through the points :math:`N, F, P, p, n`.
 
@@ -63,12 +55,7 @@ With the same radius and center :math:`\alpha`, cut the circumference with an ar
 *Demonstration.* If we compare the points :math:`P, B, p, R, E` of this figure with the points :math:`A, p, B, P, Q` of Fig. 3 by means of the equation of § 18, :math:`(AQ)^2 = (Ap)^2 + pQ \cdot PQ`, we shall obtain the equation for this figure :math:`(PE)^2 = (PB)^2 + BE \cdot RE`;
 that is, :math:`(Aa)^2 = (AB)^2 + 2AB \cdot RE`; or (§ 27) :math:`2 = 1 + 2RE`. Hence :math:`RE = \frac{1}{2}AE`, and since :math:`R` lies on the same straight line :math:`BAE` (§ 13), we shall also have :math:`RA = \frac{1}{2}AE = \frac{1}{2} = \frac{1}{2}\sqrt{1}`.
 
-Since point :math:`T` is at the midpoint of :math:`AB` for the same
-
-.. folio:: 0080
-   :page: 55
-
-reason
+Since point :math:`T` is at the midpoint of :math:`AB` for the same reason
 by which point :math:`R` was proved to be at the midpoint of :math:`AE`, it will be :math:`AT = RE`; hence comparing the points :math:`Q, T, q, E, R` of this Fig. 45 with the points :math:`A, q, B, Q, P` of Fig. 3, point :math:`A` of Fig. 45 will be point :math:`p` of Fig. 3.
 Therefore from the equation of § 16, :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + Pp \cdot PQ`, we shall obtain for this Fig. 45 the equation :math:`(QE)^2 = (RQ)^2 + (RE)^2 + AR \cdot RE`; that is, substituting the numerical values, :math:`1 = (RQ)^2 + \frac{1}{4} + \frac{1}{4}`. Hence :math:`(RQ)^2 = \frac{1}{4} \cdot 2`; :math:`RQ = \frac{1}{2}\sqrt{2}`.
 
@@ -86,12 +73,7 @@ Having compared above the points :math:`Q, T, q, E, R, A` of this Fig. 45 with t
 Therefore, since the two isosceles triangles :math:`PTA, QAR` have all their sides equal to each other, the angle :math:`PAT = QRA` (I.8), and since :math:`TAR` is a straight line, :math:`PA` will be parallel to :math:`QR` (I.29). Hence :math:`PQ` is also equal and parallel to :math:`AR` (I.33).
 
 But :math:`Qq` is perpendicular to :math:`AR` (§ 14). Therefore also to :math:`PQ` (I.27).
-Next, in the two triangles :math:`PAT, RAq`, the two angles :math:`PAT, RAq` are equal (I.8), and :math:`TAR` is a straight line. Therefore, since the two angles :math:`PAT, PAR` are equal to two right angles (I.13),
-
-.. folio:: 0081
-   :page: 56
-
-so also will be the two :math:`PAR, RAq`.
+Next, in the two triangles :math:`PAT, RAq`, the two angles :math:`PAT, RAq` are equal (I.8), and :math:`TAR` is a straight line. Therefore, since the two angles :math:`PAT, PAR` are equal to two right angles (I.13), so also will be the two :math:`PAR, RAq`.
 Hence :math:`PAq` will also be a straight line (I.14). Therefore :math:`(Pq)^2 = (2RQ)^2 = (PQ)^2 + (Qq)^2` (I.47); that is, :math:`2 = \frac{1}{4} + (Qq)^2`; hence :math:`\frac{7}{4} = (Qq)^2`, and :math:`Qq = \frac{1}{2}\sqrt{7}`.
 
 Next we have :math:`(Aa)^2 = 2` (§ 27) :math:`= \frac{8}{4}`. Hence :math:`Aa = \frac{\sqrt{8}}{\sqrt{4}} = \frac{1}{2}\sqrt{8}`.
@@ -111,12 +93,7 @@ For the same reason, on the other side :math:`oT, oB` will be equal to :math:`pA
 
 If we compare the points :math:`E, O, H, o, A` with the points :math:`Q, A, p, B, P` of Fig. 3, from the equation :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + Pp \cdot PQ` of § 16 we shall obtain for this Figure :math:`(EO)^2 = (OA)^2 + (AE)^2 + HA \cdot AE = 1 + 1 + \frac{3}{2} = \frac{7}{2} = \frac{14}{4}`. Hence :math:`EO = \frac{1}{2}\sqrt{14}`.
 
-Next, if we compare the points :math:`A, R, L, Q, q, l` of this Fig. 45 with the points :math:`A, B, Q, P, p, q` of Fig. 3,
-
-.. folio:: 0082
-   :page: 57
-
-having (§ 15) the equation for Fig. 3, :math:`(QM)^2 = (AQ)^2 - (AM)^2`,
+Next, if we compare the points :math:`A, R, L, Q, q, l` of this Fig. 45 with the points :math:`A, B, Q, P, p, q` of Fig. 3, having (§ 15) the equation for Fig. 3, :math:`(QM)^2 = (AQ)^2 - (AM)^2`,
 and multiplying by 4, :math:`4(QM)^2 = 4(AQ)^2 - 4(AM)^2`, or :math:`(Qq)^2 = 4(AQ)^2 - (AB)^2`, we shall obtain for this Fig. 45, :math:`(Ll)^2 = 4(AL)^2 - (AR)^2 = 4 - \frac{1}{4} = \frac{15}{4}`; hence :math:`Ll = \frac{1}{2}\sqrt{15}`.
 
 Next we have :math:`BE = 2 = \frac{1}{2} \cdot 4 = \frac{1}{2}\sqrt{16}`.
@@ -134,12 +111,7 @@ Since the two triangles :math:`HTV, AED` have their sides equal to each other, t
 But :math:`Dd` is perpendicular to :math:`AE`, that is, to :math:`TE`; therefore also to :math:`VD` (I.27). Hence :math:`(dV)^2 = (VD)^2 + (Dd)^2 = (TE)^2 + (BD)^2 = (\frac{3}{2})^2 + 3` (§ 2) :math:`= \frac{9}{4} + \frac{12}{4} = \frac{21}{4}`; hence :math:`dV = \frac{1}{2}\sqrt{21}`.
 
 Having proved :math:`PS` equal and parallel to :math:`AE`, and :math:`ps` for the same reason, :math:`SE` will also be equal and parallel to :math:`AP` (I.33), and likewise :math:`sE` to :math:`Ap`. By the equality and parallelism of the three :math:`PS, TR, ps`, the equality of :math:`RS, Rs` to :math:`PT, pT`, both proved equal to :math:`AP = RQ`, will be proved in the same way.
-Comparing now the points :math:`H, S, E, s, R` of this Figure with the points :math:`Q, A, p, B, P` of Fig. 3,
-
-.. folio:: 0083
-   :page: 58
-
-from the equation :math:`(AQ)^2 = (Ap)^2 + pQ \cdot PQ` (§ 18) we shall obtain for this Fig. 45, :math:`(HS)^2 = (SE)^2 + EH \cdot RH = (RQ)^2 + EH \cdot RH = \frac{2}{4} + \frac{5}{2} \cdot 2 = \frac{22}{4}`. Hence :math:`HS = \frac{1}{2}\sqrt{22}`.
+Comparing now the points :math:`H, S, E, s, R` of this Figure with the points :math:`Q, A, p, B, P` of Fig. 3, from the equation :math:`(AQ)^2 = (Ap)^2 + pQ \cdot PQ` (§ 18) we shall obtain for this Fig. 45, :math:`(HS)^2 = (SE)^2 + EH \cdot RH = (RQ)^2 + EH \cdot RH = \frac{2}{4} + \frac{5}{2} \cdot 2 = \frac{22}{4}`. Hence :math:`HS = \frac{1}{2}\sqrt{22}`.
 
 Since the base :math:`AE` of the triangle :math:`AME` is bisected by :math:`MR`, we shall have (§ 26) :math:`(AM)^2 + (EM)^2 = 2(RA)^2 + 2(RM)^2`; that is, :math:`\frac{6}{4} + 3 = \frac{2}{4} + 2(RM)^2`. Hence reducing we obtain :math:`(RM)^2 = 2 = (BM)^2 = (Bm)^2`; of which value :math:`(Rm)^2` is proved to be in the same way. Hence :math:`BM = MR = Rm = mB`.
 Now if we compare the four points :math:`B, M, R, m` of this Figure with the four points :math:`A, Q, B, q` of Fig. 3, since from § 15 we have :math:`(QM)^2 = (AQ)^2 - (AM)^2`, and hence :math:`4(QM)^2 = 4(AQ)^2 - 4(AM)^2`, that is, :math:`(Qq)^2 = 4(AQ)^2 - (AB)^2`, we shall have for this Fig. 45, :math:`(Mm)^2 = 4(BM)^2 - (BR)^2 = 8 - (\frac{3}{2})^2 = \frac{32}{4} - \frac{9}{4} = \frac{23}{4}`; hence :math:`Mm = \frac{1}{2}\sqrt{23}`.
@@ -157,13 +129,7 @@ we shall easily have from this Problem the roots of all fourths from one fourth 
 hence we would have had the whole-number roots of the numbers from one to twenty-five. However, we could easily double any of those half-roots that we wished, in order to obtain the whole root (§ 64).
 
 **107.** The ease of this construction, which is executed with only the three compasses of the three openings
-already noted (§ 35)—the first :math:`= \sqrt{1}`, the third :math:`= \sqrt{2}`, the second :math:`= \sqrt{3}`—with which the circle was already divided into 24 equal parts, and now 25
-
-.. folio:: 0084
-   :page: 59
-
-successive roots of the first numbers have been found, shows the excellence of the Geometry of the Compass, and how much it can serve the perfection of the Arts.
-
+already noted (§ 35)—the first :math:`= \sqrt{1}`, the third :math:`= \sqrt{2}`, the second :math:`= \sqrt{3}`—with which the circle was already divided into 24 equal parts, and now 25 successive roots of the first numbers have been found, shows the excellence of the Geometry of the Compass, and how much it can serve the perfection of the Arts.
 
 .. toctree::
    :hidden:

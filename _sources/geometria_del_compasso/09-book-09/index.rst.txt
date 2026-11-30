@@ -6,6 +6,7 @@
 :nav_title: Book IX: Regular Polygons
 :breadcrumb_title: Book IX: Regular Polygons
 :folio: 0093
+:folios: 0093
 :page: 68
 
 .. _mascheroni-libro-9-en:
@@ -18,9 +19,6 @@ Book IX: Similar Figures & Regular Polygons
 ===========================================
 
 .. rubric:: *Libro Nono: Delle figure simili e dei poligoni regolari (§§ 124–142)*
-
-.. folio:: 0093
-   :page: 68
 
 .. collection::
    :sort: order

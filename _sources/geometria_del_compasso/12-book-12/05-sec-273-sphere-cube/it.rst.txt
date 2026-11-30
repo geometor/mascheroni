@@ -2,6 +2,7 @@
 :layout: book
 :order: 5
 :folio: 0171
+:folios: 0171, 0172, 0173, 0174, 0175, 0176
 :title: §§ 273–280: Cubatura della sfera e duplicazione fino all'ottuplicazione del cubo (Fig. 105–108)
 :nav_title: §§ 273–280: Sphere & Cube ∛2–∛8
 :breadcrumb_title: §§ 273–280: Sphere & Cube ∛2–∛8
@@ -13,21 +14,12 @@
 §§ 273–280: Cubatura della sfera e duplicazione fino all'ottuplicazione del cubo (Fig. 105–108)
 ===============================================================================================
 
-.. folio:: 0171
-   :page: p. 146
-
 **273.** *Prob.* Dato (fig. 105) il raggio :math:`AB` d'una sfera, trovare il lato di un cubo eguale prossimamente in solidità alla medesima.
-
-.. folio:: 0172
-   :page: p. 147
 
 *Sol.* Col raggio :math:`AB`, centro :math:`A` descritta la circonferenza :math:`BGCDPEd`; si faccia ad :math:`AB = BC = CD = DE = Ed`. Col centro :math:`B`, raggio :math:`BD` si segni l'arco :math:`aDNd`. Collo stesso raggio, e col centro :math:`E` si tagli quest'arco in :math:`a`. Si faccia ad :math:`AB = aG = dN`. Quindi a :math:`CN = CP`. Sarà :math:`PG` il lato cercato.
 
 .. picture:: 0172.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0172, 0172.g1)
-
-.. picture:: 0172.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0172, 0172.g1)
 
 *Dim.* Poichè sarà (§ 272) :math:`CN` corda di :math:`9^\circ\,26'\,\frac{804}{2013}`. Sarà poi :math:`GC = 15^\circ` (§ 32). Quindi :math:`PG = 107^\circ\,26'\,\frac{804}{2013}`, del quale arco la corda si trova essere eguale a :math:`1{,}6122696`, supponendo :math:`AB = 1`. Ora nella stessa supposizione, e supposto il rapporto della circonferenza al diametro :math:`= \pi`; si ha la solidità della sfera :math:`= \frac{4}{3}\pi`, e il suo :math:`\text{logaritmo} = \log 4 + \log\pi - \log 3 = 0{,}6220886`, il di cui terzo :math:`0{,}2073628` si trova essere logaritmo di :math:`1{,}611991`. Laonde l'errore che si commette, non arriva a :math:`0{,}0003`.
 
@@ -38,13 +30,7 @@
 .. picture:: 0172.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0172, 0172.g2)
 
-.. picture:: 0172.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0172, 0172.g2)
-
 *Dim.* Sarà l'arco :math:`FL = 60^\circ` (15, lib. IV). Si ha poi (posto :math:`AB = 1`) :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0{,}4142136`, che si trova essere corda di :math:`23^\circ\,54'\,\frac{976}{2846}`. Sarà dunque l'arco :math:`LM = 36^\circ\,5'\,\frac{1870}{2846}`, il quale ha per corda :math:`0{,}6195986`. Ora essendo, come è noto, la solidità d'una sfera di raggio :math:`R` espressa dalla formola :math:`\frac{4}{3}\pi R^3`, fatto :math:`\frac{4}{3}\pi R^3 = 1`, che è la solidità del dato cubo, si avrà :math:`\log R = \frac{\log 3 - \log 4 - \log\pi}{3} = -1 + 0{,}7926371 = \log 0{,}6203504`. L'errore dunque, che si commette per difetto, non arriva a :math:`0{,}0008`.
-
-.. folio:: 0173
-   :page: p. 148
 
 **275.** Tutte queste approssimazioni nella rettificazione, quadratura e cubatura della circonferenza, del cerchio e della sfera, e nei Problemi inversi, non lasciando errori di una millesima di raggio, si stimano essere sufficienti per la pratica. Chi ne volesse di più avanzate, non avrà a far altro, che trovare col calcolo di quale arco in gradi e minuti sia corda quella quantità lineare, che cerca; quindi ricavare questa corda dal cerchio dopo d'averlo diviso in quei gradi e minuti, che occorrono, adoperando i metodi dimostrati qui sopra (§§ 236 e 244).
 
@@ -55,13 +41,7 @@
 .. picture:: 0173.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0173, 0173.g1)
 
-.. picture:: 0173.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0173, 0173.g1)
-
 *Dim.* Sarà l'arco :math:`BN` una duodecima della circonferenza (§ 31) :math:`= 30^\circ`. Se s'introduce quest'arco :math:`BN = A` nell'equazione (1); l'arco :math:`A'`, del quale è corda la :math:`aN`, risulterà :math:`= 78^\circ\,2'\,\frac{2358}{2846}`. Si ha dunque (posto :math:`AB = 1`) :math:`aN = 2\,\mathrm{sen}\,39^\circ\,1'\,\frac{1179}{2846} = 1{,}2592800`. Si ha poi :math:`\sqrt[3]{2} = 1{,}2599209`. Non commette dunque un difetto di :math:`0{,}0007`.
-
-.. folio:: 0174
-   :page: p. 149
 
 *Sol. II.* Se si volesse un'esattezza maggio; fatta la costruzione della Soluzione I, e fatto inoltre ad :math:`AB = Ed = dc`; quindi ad :math:`Aa = BF = Db = db`; quindi ad :math:`aN = cM = MP`; quindi ad :math:`Fb = FQ`; sarà :math:`PQ` il lato cercato con molto maggiore approssimazione.
 
@@ -84,12 +64,6 @@
 .. picture:: 0174.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0174, 0174.g1)
 
-.. picture:: 0174.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0174, 0174.g1)
-
-.. folio:: 0175
-   :page: p. 150
-
 *Dim.* Posto :math:`AB = 1`; si avrà (§ 272) :math:`C\delta = \sqrt{4 - \frac{1}{3}\sqrt{33}} = 1{,}4440033`. Si ha poi :math:`\sqrt[3]{3} = 1{,}4422493`. L'eccesso dunque non arriva a :math:`0{,}002`.
 
 Essendo l'arco :math:`OFG = 105^\circ` (§ 29, 30), sarà la sua corda :math:`OG = 2\,\mathrm{sen}\,52^\circ\,30' = 1{,}5867066`. Si ha poi :math:`\sqrt[3]{4} = 1{,}5874007`. Il difetto dunque è di :math:`0{,}0007` circa.
@@ -101,9 +75,6 @@ Essendo :math:`BD = B\tau = D\pi = \sqrt{3}` e :math:`D\tau = B\pi = 1`; sarà (
 Si ha poi :math:`\sqrt[3]{6} = 1{,}8171204`. Si commette dunque un difetto minore di :math:`0{,}0007`.
 
 I due triangoli :math:`C\delta p`, :math:`Bp\delta`, avendo i lati rispettivamente eguali, saranno eguali (8, 26 lib. I); ed essendo sulla stessa base :math:`p\delta`, saranno tra le stesse parallele :math:`p\delta`, :math:`BC` (39, lib. I). Sarà dunque l'angolo :math:`BC\delta = B\delta p` (27, lib. I). Dunque :math:`\cos CB\delta = \frac{1}{6}\sqrt{11}` (§ 272) :math:`= \cos B\delta p`. Si ha poi dalla Trigonometria :math:`(Bp)^2 = (B\delta)^2 + (p\delta)^2 - 2B\delta \cdot p\delta\,\cos B\delta p`; ed essendo :math:`Bp = C\delta`, poichè si determina colla stessa costruzione; si avrà :math:`4 - \frac{1}{3}\sqrt{33} = 3 + (p\delta)^2 - 2p\delta \cdot \sqrt{3} \cdot \frac{1}{6}\sqrt{11}`; quindi :math:`1 - \frac{1}{3}\sqrt{33} = (p\delta)^2 - p\delta \cdot \frac{1}{3}\sqrt{33}`. Aggiungendo da una parte, e dall'altra dell'equazione il quadrato di :math:`\frac{1}{6}\sqrt{33}`; risulterà :math:`(1 - \frac{1}{6}\sqrt{33})^2 = (p\delta - \frac{1}{6}\sqrt{33})^2`; quindi :math:`p\delta - \frac{1}{6}\sqrt{33} = \pm(1 - \frac{1}{6}\sqrt{33})`. Si ha poi (§ 23) :math:`p\delta \cdot dE = (dE)^2 - (pd)^2`; cioè :math:`p\delta = 1 - (pd)^2`; e quindi minore dell'unità; quindi si determinerà :math:`p\delta = \frac{1}{3}\sqrt{33} - 1 = 0{,}9148541`, che si trova essere corda di :math:`54^\circ\,26'\,\frac{1408}{2586}`. Si ha poi :math:`q\tau = LM` della Fig. 103 :math:`=` alla corda dell'arco :math:`31^\circ\,28'\,\frac{2518}{2799}` (§ 270). Dunque l'arco :math:`cB\mu\nu = 60^\circ + 54^\circ\,26'\,\frac{1408}{2588} + 31^\circ\,28'\,\frac{2518}{2799} = 145^\circ\,55'\,\frac{1607}{1022}`; del quale arco si trova essere la corda :math:`c\nu = 1{,}9122214`. Si ha poi :math:`\sqrt[3]{7} = 1{,}9129309`. Si commette dunque un difetto minore di :math:`0{,}000702`.
-
-.. folio:: 0176
-   :page: p. 151
 
 Si ha poi :math:`BE = 2 = \sqrt[3]{8}`. Dunque ecc.
 

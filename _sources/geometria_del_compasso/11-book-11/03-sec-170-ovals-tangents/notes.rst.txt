@@ -4,6 +4,7 @@
 :nav_title: §§ 170–179: Ovals & Arches
 :breadcrumb_title: §§ 170–179: Ovals & Arches
 :folio: 0124
+:folios: 0124, 0125, 0126, 0127, 0128, 0129, 0130
 :page: 99
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,30 +27,6 @@ Paired Visual Assets
 
 * ``0126.g1.png`` — Archival Fig. 86 (folio 0126, p. 101): Four-center basket-handle oval constructed on prescribed axes (§ 172)
 * ``0128.g1.png`` — Archival Fig. 88 (folio 0128, p. 103): Tangent-arc curve and curvature transition
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0124
-   :page: 99
-
-.. folio:: 0125
-   :page: 100
-
-.. folio:: 0126
-   :page: 101
-
-.. folio:: 0127
-   :page: 102
-
-.. folio:: 0128
-   :page: 103
-
-.. folio:: 0129
-   :page: 104
-
-.. folio:: 0130
-   :page: 105
 
 ----
 

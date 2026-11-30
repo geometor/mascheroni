@@ -4,6 +4,7 @@
 :nav_title: §§ 80–81: Parallels
 :breadcrumb_title: §§ 80–81: Parallels
 :folio: 0068
+:folios: 0068, 0069
 :page: 43
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -27,15 +28,6 @@ Paired Visual Assets
 * ``0068.g3.svg`` — Calibrated 5-layer vector diagram of Book IV § 80 (Fig. 29): parallel (C, D) || (A, B) in 2 circles (6C₁ + 2C₃)
 * ``0068.g3.png`` — Archival Fig. 29 (folio 0068, p. 43): Two-circle parallelogram parallel construction
 * ``0069.g1.png`` — Archival Fig. 30 (folio 0069, p. 44): Parallel at a prescribed length
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0068
-   :page: 43
-
-.. folio:: 0069
-   :page: 44
 
 ----
 

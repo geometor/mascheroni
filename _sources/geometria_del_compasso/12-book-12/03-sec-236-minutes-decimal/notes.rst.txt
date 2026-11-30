@@ -4,6 +4,7 @@
 :nav_title: §§ 236–266: Minutes & 400-Grad
 :breadcrumb_title: §§ 236–266: Minutes & 400-Grad
 :folio: 0159
+:folios: 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167
 :page: 134
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -20,36 +21,6 @@ Witness & Folio Provenance
 * **Folio Span:** ``0159``–``0167`` (printed pp. ``134``–``142``)
 
 Folios ``0159``–``0167`` correspond to printed pages ``134``–``142`` (:cite:`fazzari-1901`). Historically links *La Geometria del Compasso* directly to Mascheroni's 1798–1800 Paris appointment to the International Commission on Weights and Measures.
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0159
-   :page: 134
-
-.. folio:: 0160
-   :page: 135
-
-.. folio:: 0161
-   :page: 136
-
-.. folio:: 0162
-   :page: 137
-
-.. folio:: 0163
-   :page: 138
-
-.. folio:: 0164
-   :page: 139
-
-.. folio:: 0165
-   :page: 140
-
-.. folio:: 0166
-   :page: 141
-
-.. folio:: 0167
-   :page: 142
 
 ----
 

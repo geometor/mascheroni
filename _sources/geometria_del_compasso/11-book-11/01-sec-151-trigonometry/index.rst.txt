@@ -4,6 +4,7 @@
 :nav_title: §§ 151–160: Trig Identities
 :breadcrumb_title: §§ 151–160: Trig Identities
 :folio: 0111
+:folios: 0111, 0112, 0113, 0114, 0115
 :page: 86
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 ======================================================
 §§ 151–160: Compass Proofs of Trigonometric Identities
 ======================================================
-
-.. folio:: 0111
-   :page: 86
 
 **BOOK ELEVENTH** — *VARIOUS PROBLEMS*
 
@@ -25,12 +23,6 @@ and suppose them to be, for example, :math:`Aa = 7`, :math:`BD = 8`. Multiply th
 
 .. picture:: 0111.g2.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XI § 152 (Fig. 76): Trigonometric Scale & Triangle Solution
-
-.. picture:: 0111.g2.png
-   :alt: Archival Fig. 76 (folio 0111, p. 86): Opening trigonometric circle figure of Book XI (§ 151)
-
-.. folio:: 0112
-   :page: 87
 
 If the area of the quadrilateral field :math:`ABCD` is desired, having found point :math:`a` as above, make :math:`BC = Bc`, :math:`DC = Dc`. Find on the scale the two distances :math:`Aa`, :math:`Cc`, and let them be, for example, :math:`Aa = 7`, :math:`Cc = 5`. By their sum :math:`= 12` multiply :math:`BD`, found on the scale, for example :math:`= 8`. Of the product :math:`96` take the fourth part :math:`24`. This number will express the area of quadrilateral :math:`ABCD`.
 
@@ -45,12 +37,6 @@ Likewise the area of triangle :math:`BCD` equals one-fourth the product of :math
 
 .. picture:: 0112.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XI § 155 (Fig. 77): Dihedral & Spherical Angle Construction
-
-.. picture:: 0112.g1.png
-   :alt: Archival Fig. 77 (folio 0112, p. 87): Sine and cosine sum/difference diagram (§§ 154–155)
-
-.. folio:: 0113
-   :page: 88
 
 With center :math:`C` and radius :math:`CD = CE`, describe an arc passing through :math:`e` and :math:`d`. With center :math:`B` and radius :math:`BD`, describe an arc cutting the first at :math:`d`. With center :math:`A` and radius :math:`AE`, mark an arc cutting the first at :math:`e`.
 
@@ -68,13 +54,7 @@ For (Fig. 78) :math:`(CS)^2 - (CP)^2 = (PS)^2` (47, Book I). Equally (Fig. 77) :
 .. picture:: 0113.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XI § 158 (Fig. 78): Tetrahedral Altitude & Spherical Triangle
 
-.. picture:: 0113.g1.png
-   :alt: Archival Fig. 78 (folio 0113, p. 88): Half-angle and chord conversion lemmas (§§ 156–160)
-
 **154.** Thus far in the Demonstrations we have not departed from the Elements of Euclid.
-
-.. folio:: 0114
-   :page: 89
 
 But since hereafter this could not be done every time without excessive prolixity, we shall set down here as aids certain equations which are found demonstrated in all treatises on Plane Trigonometry.
 
@@ -125,9 +105,6 @@ and hence :math:`\cos p + \cos q = 2\cos\frac{p + q}{2}\cos\frac{p - q}{2}`.
 
 and hence :math:`\cos q - \cos p = 2\sin\frac{p + q}{2}\sin\frac{p - q}{2}`.
 
-.. folio:: 0115
-   :page: 90
-
 **160.** Since :math:`2\sin x = \mathrm{chord}\,2x`, we shall have (§ 156) :math:`\mathrm{chord}\,2x = 2\sqrt{\frac{1 - \cos 2x}{2}}`; and putting :math:`x` in place of :math:`2x`, we shall have
 
 .. math::
@@ -141,7 +118,6 @@ If :math:`k` be called the chord, :math:`c` the cosine, :math:`s` the sine, :mat
    k^2 = 2 - 2c, \quad h^2 = 2 - 2s.
 
 From the first of these two equations we shall have :math:`c = 1 - \frac{1}{2}k^2`, and since :math:`s = \sqrt{1 - c^2} = \sqrt{k^2 - \frac{1}{4}k^4} = k\sqrt{1 - \frac{1}{4}k^2}`, we shall have :math:`h^2 = 2 - 2k\sqrt{1 - \frac{1}{4}k^2}`.
-
 
 .. toctree::
    :hidden:

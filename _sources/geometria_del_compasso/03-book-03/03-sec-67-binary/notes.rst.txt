@@ -4,6 +4,7 @@
 :nav_title: § 67: Binary Subdivision
 :breadcrumb_title: § 67: Binary Subdivision
 :folio: 0059
+:folios: 0059, 0060
 :page: 34
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,15 +27,6 @@ Paired Visual Assets
 --------------------
 
 * ``0060.g1.png`` — Archival Fig. 19 (folio 0060, p. 35): Repeated binary subdivision into 2^k equal parts
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0059
-   :page: 34
-
-.. folio:: 0060
-   :page: 35
 
 ----
 

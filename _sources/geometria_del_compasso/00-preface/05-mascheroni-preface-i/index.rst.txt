@@ -4,6 +4,7 @@
 :nav_title: Mascheroni Preface (I)
 :breadcrumb_title: Mascheroni Preface (I)
 :folio: 0032
+:folios: 0032, 0033, 0034, 0035
 :page: 3
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,9 +14,6 @@
 =========================================
 Mascheroni's Preface: Purpose & Precision
 =========================================
-
-.. folio:: 0032
-   :page: 3
 
 **PREFACE**
 
@@ -28,12 +26,7 @@ Or could not the mathematical element be resolved into its fundamental elements,
 At this point I perceived that, whereas one cannot make use of the straightedge alone except to draw a straight line, one could perhaps make use of the compass alone not merely to describe a circle or an arc thereof,
 but by describing several with several centers and various openings, to find by means of their mutual intersections several points that might be useful, and precisely those sought in position in some problem.
 
-So far I recognized that this was a branch hitherto utterly uncultivated by mathematicians, and that solutions of this kind obtained by
-
-.. folio:: 0033
-   :page: 4
-
-chance
+So far I recognized that this was a branch hitherto utterly uncultivated by mathematicians, and that solutions of this kind obtained by chance
 with the compass alone would be by their construction more elementary than any other. Yet two things held me back for a little while from setting out to attempt anything along this path.
 The first was the thought: what profit will come if you succeed in finding with the compass alone those points which others have already hitherto found with it and with the straightedge?
 The second was the fear, which at first seemed to me very reasonable, that rather than gaining advantage from my attempts, even were they crowned with success, I should suffer loss. Constructions with the compass alone for finding the points of elementary geometry would have been many times more complicated than those already known, in which the straightedge intervenes.
@@ -47,12 +40,8 @@ that, especially in the case of a somewhat long straightedge, it is almost impos
 Practical men know that having to slide along it with the scribing point brings with it an uncertainty of parallelism in the motion of the axis of that point, or of perfect fitting to the edge, which often renders its utmost perfection useless.
 To these two difficulties the compass is not subject. Whenever it is firm in its opening and exceedingly fine at its points, once one point is centered immovably—which is not difficult—the other, sweeping around, marks of itself an arc so precise and exact that nothing could be more so.
 
-.. folio:: 0034
-   :page: 5
-
 In reading that description I noticed that Graham met with four inconveniences. The first was that he had to work by trial. Setting aside the arc of sixty degrees, which was determined by him with the radius of the circle, all his subdivisions were executed by trial.
 The ancients furnished no means of dividing the circumference of a circle with the compass alone, other than into six; this is set forth and demonstrated in the fifteenth proposition of the fourth book of Euclid. Graham could not therefore obtain geometric precision except at a single point.
-
 
 The second inconvenience was the loss of time, which is necessarily consumed even by the most skillful in trials.
 
@@ -64,25 +53,17 @@ and the trials of these subdivisions turned out imperfect through excessive accu
 Having therefore divided the arc of sixty degrees into two parts, and obtained the arc of thirty, and thus the quadrant divided into three parts; by subdivisions by two he next had the sixth, then the twelfth part, etc., until the whole quadrant remained divided into ninety-six parts.
 Since this was the division that deserved greater confidence, the other division into ninety degrees, which was moreover the one that had immediately to serve astronomers, was compared and corrected against it by means of a table computed for the purpose.
 
-
 All these inconveniences were perhaps the reason for which Bird resorted to another method for dividing his quadrants. He determined the arcs by means of their chords, which he took from a scale of equal parts. Yet not even this second manner is free from imperfections;
 for in the first place it lacks geometric precision, and in the second place it transfers onto the quadrant the inaccuracies that might be found in the scale.
 
-The consideration of the importance of astronomical instruments recalled my mind to look upon my project of the
-
-.. folio:: 0035
-   :page: 6
-
-*Geometry of the Compass* from a more favorable point of view.
+The consideration of the importance of astronomical instruments recalled my mind to look upon my project of the *Geometry of the Compass* from a more favorable point of view.
 I began to believe that I would have done much if I could have divided the circumference with the compass alone into more parts than six. The further I could have pushed the subdivision, and the more it agreed with the division of the quadrant into ninety degrees, the greater service I would have rendered to the artificers of astronomy.
 I would have procured for them geometric precision; I would have spared them the time of trials, the twofold kind of divisions, the necessity of two planes, and the not altogether reliable and non-geometric use of scales.
-
 
 There remained for me only the fear that even if this new method should by chance be found, it might prove so complicated and long as to be no longer sufficiently convenient for use. I set myself to the task.
 Seeing that the application of algebra to geometry did not greatly assist me in this sort of inquiry, I wandered along other paths almost purely geometric, which I would indicate here if it were helpful;
 but since I scarcely kept a constant track in my course, and owe much to chance, which after various wanderings among diverse expedients presented to me, and not always so promptly, the result I desired, I shall say nothing of them.
 Perhaps someone else will be able to discern a thread in this doctrine that leads in order from one problem to another, and which, had it been discovered from the beginning, would have facilitated and shortened the invention.
-
 
 The first specimen of my success I addressed two years ago in a letter inserted in the *Giornale Brugnatelli* to the excellent artist Citizen Annibale Beccaria, then a Milanese patrician, and now a municipal magistrate and fellow of public instruction,
 who to being brother of the most celebrated author of *On Crimes and Punishments* adds the true and proper glory of crafting, whenever he pleases, the finest mathematical instruments. That specimen of mine consisted in the method of dividing the circumference into twenty-four parts with the aid of a single point taken outside it.

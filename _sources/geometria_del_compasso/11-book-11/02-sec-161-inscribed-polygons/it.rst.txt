@@ -2,6 +2,7 @@
 :layout: book
 :order: 2
 :folio: 0115
+:folios: 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124
 :title: §§ 161–169: Quadrato nel triangolo equilatero e ottagoni di area doppia o tripla (Fig. 79–83)
 :nav_title: §§ 161–169: Inscribed Polygons
 :breadcrumb_title: §§ 161–169: Inscribed Polygons
@@ -13,9 +14,6 @@
 §§ 161–169: Quadrato nel triangolo equilatero e ottagoni di area doppia o tripla (Fig. 79–83)
 =============================================================================================
 
-.. folio:: 0115
-   :page: p. 90
-
 **161.** *Prob.* In un dato triangolo equilatero :math:`ABC` (fig. 79) inscrivere un quadrato :math:`becd` (§ 124).
 
 *Sol. I.* Se vorremo servirci dei lati dati del triangolo, col centro :math:`A` e col raggio :math:`AB` si descriva il semicerchio :math:`BCDE` (§ 64).
@@ -25,15 +23,9 @@ Col centro :math:`E`, col raggio :math:`EC` si descriva un arco, che tagli il da
 .. picture:: 0115.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0115, 0115.g1)
 
-.. picture:: 0115.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0115, 0115.g1)
-
 *Dim.* Posto per brevità :math:`AB = 1`, sarà :math:`Ee = EC = BD = \sqrt{3}` (§ 2); quindi :math:`Be = BE - Ee = 2 - \sqrt{3} = Ab`; quindi :math:`be = AB - 2Ab = 2\sqrt{3} - 3 = (2 - \sqrt{3})\sqrt{3} = ec`. Sarà dunque :math:`Be : ec :: (2 - \sqrt{3}) : (2 - \sqrt{3})\sqrt{3} :: 1 : \sqrt{3}`.
 
 Ma se si suppone che la :math:`AB` sia tagliata per metà in :math:`T` dalla perpendicolare :math:`CT`; sarà pure :math:`BT : TC :: \frac{1}{2} : \frac{1}{2}\sqrt{3}` (§ 104); cioè :math:`BT : TC :: 1 : \sqrt{3}`. Dunque la :math:`ec` è parallela alla :math:`TC` (2, lib. VI), e quindi perpendicolare alla :math:`AB` (27, lib. I). Lo stesso si dimostrerà della :math:`db`. Dunque :math:`becd` è il quadrato inscritto.
-
-.. folio:: 0116
-   :page: p. 91
 
 *Sol. II.* Se poi non ci volessimo servire della intersezione dei lati dati del triangolo :math:`ABC`; ma solamente dati i tre punti estremi :math:`A`, :math:`B` e :math:`C` del triangolo si dovessero trovare i quattro punti :math:`b`, :math:`e`, :math:`c`, :math:`d` del quadrato da inscriversi;
 
@@ -49,15 +41,9 @@ Ovvero compito il cerchio :math:`BCDE\delta`, e fatto ad :math:`AB = E\delta`; c
 
 *Dim.* Il punto :math:`K` si sarà qui determinato come nella figura 9 (§ 32) per via del medesimo punto :math:`a`, sicchè l'arco :math:`BK` sarà una ventiquattresima parte della circonferenza. Ora nella figura 9 essendo :math:`BK = Bk = EM`; se si confrontino i punti :math:`a`, :math:`K`, :math:`B`, :math:`k`, :math:`A`, :math:`M` coi punti :math:`Q`, :math:`A`, :math:`R`, :math:`S`, :math:`p`, :math:`B` della figura 4; dall'equazione :math:`(AQ)^2 = (RQ)^2 - AS \cdot pQ` (§ 20) risulterà per la figura 9 l'equazione :math:`(aK)^2 = (Ba)^2 - Kk \cdot Aa`. Ora :math:`Kk` è corda d'una dodicesima parte della circonferenza. Per trovare il suo valore, supponendo per brevità :math:`AB = 1`, si ha il seno di :math:`BN = Kk = AX` (fig. 12) :math:`= \frac{1}{2}`, e il doppio del suo coseno, cioè :math:`2NX = NO = BD = \sqrt{3}`: quindi se nell'equazione (§ 160) :math:`\mathrm{corda}\,x = \sqrt{2 - 2\cos x}` in luogo di :math:`x` si costituisce l'arco :math:`Kk`, e in luogo di :math:`2\cos x`, :math:`\sqrt{3}`, si avrà la retta :math:`Kk = \sqrt{2 - \sqrt{3}} = \sqrt{\frac{3}{2}} - \sqrt{\frac{1}{2}}`. Quindi :math:`(aK)^2 = 3 - \left(\sqrt{\frac{3}{2}} - \sqrt{\frac{1}{2}}\right) \cdot \sqrt{2}` (§ 27) :math:`= 3 - (\sqrt{3} - 1) = 4 - \sqrt{3}`. Ora se coi centri :math:`D` e :math:`\delta`, e col raggio :math:`aK` si segnino due archi, che si taglino in :math:`e`, sarà il punto :math:`e` sulla retta :math:`BE` (§ 13), che dividerà in due egualmente la :math:`D\delta` al punto :math:`R` ad angoli retti (§ 14), facendo :math:`RD = \frac{1}{2}\sqrt{3}` (§ 104). Essendo dunque :math:`(De)^2 = (DR)^2 + (eB)^2` (47, lib. I); sarà :math:`(eR)^2 = (De)^2 - (DR)^2 = 4 - \sqrt{3} - \frac{3}{4} = \frac{13 - 4\sqrt{3}}{4}` e quindi :math:`eR = \sqrt{3} - \frac{1}{2}` e :math:`eE = \sqrt{3}`. Dunque per la dimostrazione della Soluzione I il punto :math:`e` è uno degli estremi del quadrato. Sarà poi lo stesso, se si trovi coi centri :math:`D` ed :math:`E`, e coi due raggi :math:`aK` e :math:`BD`, come nella prima parte di questa Soluzione II. Avendo poi eguali i lati tra loro i due triangoli :math:`CAb`, :math:`CBe`, sarà l'angolo :math:`CBe = CAb` (8, lib. I) :math:`= CBA`. Quindi il punto :math:`b` sarà sulla :math:`BA`, e sarà un altro estremo del quadrato. Finalmente essendo in questa Soluzione le rette :math:`Cb`, :math:`Ce` le stesse di posizione e di grandezza, che nella Soluzione prima, ed essendo anche nella prima Soluzione :math:`Cd = bd`, :math:`Cc = ec` a cagione del triangolo equilatero :math:`Ccd` pel parallelismo della :math:`cd` alla :math:`BA` (2, lib. VI); saranno anche i punti :math:`d` e :math:`c` determinati in questa Soluzione come nella prima.
 
-.. folio:: 0117
-   :page: p. 92
-
 **162.** *Prob.* Nel quadrato :math:`ABLF` inscrivere un triangolo equilatero (fig. 80), che ha un angolo :math:`B` ad un angolo del quadrato.
 
 *Sol. I.* Col centro :math:`A` e col raggio :math:`AB` si descriva la semicirconferenza :math:`BFE`, facendo ad :math:`FB = FE`; si faccia pure a :math:`BE = BQ = EQ`. Se ci vogliamo servire delle sezioni dei lati dati del quadrato; col centro :math:`F` e col raggio :math:`FQ` si descriva un arco, che tagli due lati del quadrato nei punti :math:`M` ed :math:`N`, saranno i punti :math:`B`, :math:`M`, :math:`N` gli estremi del triangolo cercato.
-
-.. folio:: 0118
-   :page: p. 93
 
 *Dim.* Essendo retto l'angolo :math:`QAB` (§ 83); sarà :math:`(BQ)^2 = (AB)^2 + (AQ)^2` (47, lib. I), e preso per brevità :math:`AB = 1`; si avrà :math:`4 = 1 + (AQ)^2`; quindi :math:`AQ = \sqrt{3}`; :math:`FQ = AQ - AF = \sqrt{3} - 1 = FM = FN`. Quindi :math:`(FM)^2 = (FN)^2 = 4 - 2\sqrt{3}`, e però :math:`(MN)^2 = (FM)^2 + (FN)^2 = 8 - 4\sqrt{3}`. Essendo poi :math:`LM = LF - FM = 1 - (\sqrt{3} - 1) = 2 - \sqrt{3}`; sarà :math:`(LM)^2 = 7 - 4\sqrt{3}`. Quindi :math:`(BM)^2 = (BL)^2 + (LM)^2 = 8 - 4\sqrt{3} = (MN)^2`. Istessamente si dimostra essere :math:`(BN)^2 = (MN)^2`. Dunque :math:`BM = MN = BN`.
 
@@ -71,9 +57,6 @@ Ovvero compito il cerchio :math:`BCDE\delta`, e fatto ad :math:`AB = E\delta`; c
 
 *Dim.* Il triangolo :math:`BcQ` ha i lati :math:`Bc`, :math:`Qc` eguali ai lati :math:`Ad`, :math:`cd` del triangolo :math:`Adc`, e l'angolo compreso eguale pel parallelismo delle due :math:`Bc`, :math:`Ad` (27, lib. I). Dunque gli è eguale in tutto (4, lib. I), e l'angolo :math:`cQB = dcA = cQP`. Dunque il punto :math:`B` è sulla :math:`PQ`. Istessamente si dimostra, che gli altri punti :math:`C`, :math:`D`, :math:`E` sono sui lati del triangolo proposto. Dunque ecc.
 
-.. folio:: 0119
-   :page: p. 94
-
 **164.** *Prob.* In un dato quadrato (fig. 82) :math:`ABLF` inscrivere un ottagono regolare.
 
 *Sol. I.* Se ci vogliamo servire dell'intersezione dei lati dati del quadrato, col centro :math:`A`, e col raggio :math:`AB` si descriva la semicirconferenza :math:`BCDE`, facendo ad :math:`AB = BC = CD = DE`. Si faccia a :math:`BF = BQ`, ad :math:`EA = EQ`. Col raggio :math:`AQ` e col centro :math:`A` si taglino due lati in :math:`b` e :math:`g`. Collo stesso raggio, e coi centri :math:`B`, :math:`L` ed :math:`F` si taglino in seguito i lati nei punti :math:`a`, :math:`d`, :math:`c`, :math:`f`, :math:`e`, :math:`h`. Saranno questi i vertici dell'ottagono :math:`abcdefgh`.
@@ -84,9 +67,6 @@ Ovvero compito il cerchio :math:`BCDE\delta`, e fatto ad :math:`AB = E\delta`; c
 
 *Dim.* Supposto per brevità, che sia :math:`AB = 1`; sarà :math:`AM = \frac{1}{2}\sqrt{6}` (§ 104); :math:`AQ = \frac{1}{2}\sqrt{2}`. Sarà dunque :math:`(Ad)^2 = (AM)^2 = \frac{6}{4} = 1 + \frac{1}{2} = (AB)^2 + (Bd)^2`, per essere :math:`(Bd)^2 = (AQ)^2 = \frac{1}{2}`. Sarà dunque retto l'angolo :math:`ABd` (48. lib. I), e però il punto :math:`d` sarà nella :math:`BL`.
 
-.. folio:: 0120
-   :page: p. 95
-
 Istessamente si dimostrerà, che tutti gli altri punti sono nei lati del quadrato proposto. Si avrà poi :math:`Ld = BL - Bd = 1 - \frac{1}{2}\sqrt{2} = Le`, e :math:`(de)^2 = (Ld)^2 + (Le)^2` (47, lib. I) :math:`= 2(Ld)^2`, e quindi :math:`de = Ld \times \sqrt{2} = \sqrt{2} - 1`. Ma si ha :math:`cd = BL - Ld - Bc = BL - 2Ld = 1 - 2 + \sqrt{2} = \sqrt{2} - 1`.
 
 Dunque :math:`cd = de`. Istessamente si dimostrerà, che sono eguali tra loro tutti i lati dell'ottagono. Essendo poi eguali tra loro in tutto i triangoli :math:`Lde`, :math:`Bbc`, :math:`Aah`, :math:`Ffg` (4, lib. I); saranno eguali i loro angoli ai punti :math:`a`, :math:`b`, :math:`c`, :math:`d`, :math:`e`, :math:`f`, :math:`g`, :math:`h`; quindi saranno eguali anche i loro supplementi ai due retti, cioè gli angoli dell'ottagono (13, lib. I).
@@ -94,15 +74,9 @@ Dunque :math:`cd = de`. Istessamente si dimostrerà, che sono eguali tra loro tu
 .. picture:: 0120.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0120, 0120.g1)
 
-.. picture:: 0120.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0120, 0120.g1)
-
 **165.** *Prob.* Dato un ottagono regolare (fig. 66) :math:`ABhgfEGH`, trovare facilmente: 1° il lato d'un ottagono regolare doppio di area; 2° il lato d'un ottagono triplo.
 
 *Sol.* Col lato :math:`AB` dell'ottagono dato preso per raggio fatto centro in :math:`F` ed :math:`H` si descrivano due archi, che si taglino in :math:`a`.
-
-.. folio:: 0121
-   :page: p. 96
 
 Sarà: 1° :math:`af`, ovvero :math:`aA` il lato dell'ottagono doppio: 2° :math:`AB`, ovvero :math:`ag` il lato dell'ottagono triplo.
 
@@ -114,22 +88,13 @@ Sarà: 1° :math:`af`, ovvero :math:`aA` il lato dell'ottagono doppio: 2° :math
 
 *Dim.* Essendo la :math:`IL` corda d'una duodecima parte della circonferenza (§ 32), sarà :math:`IL = \sqrt{2 - \sqrt{3}}` (§ 160). Ed essendo il quadrato del diametro :math:`(Li)^2 = (IL)^2 + (Ii)^2` (47, lib. I, 31 lib. III); si avrà :math:`4 = 2 - \sqrt{3} + (Ii)^2`: quindi :math:`(Ii)^2 = 2 + \sqrt{3}`, ed :math:`Ii = \sqrt{2 + \sqrt{3}}`. Si avrà poi (§ 20) :math:`(aI)^2 = (aB)^2 - Ii \cdot Aa = 3 - \sqrt{4 + 2\sqrt{3}} = 3 - (1 + \sqrt{3}) = 2 - \sqrt{3}`. Quindi :math:`aI = IL = \sqrt{2 - \sqrt{3}}`. Per le stesse ragioni sarà :math:`aL = LI`; quindi sarà :math:`aIYL` un rombo, e si avrà :math:`(aY)^2 = 4(aI)^2 - (IL)^2 = 3(IL)^2` (§ 139). Quindi :math:`aY = IL \cdot \sqrt{3}`. Ma essendo i punti :math:`I` ed :math:`L` egualmente lontani da :math:`A`; saranno i tre punti :math:`a`, :math:`Y`, :math:`A` nella stessa retta (§ 13). Quindi :math:`AY = Aa - aY = \sqrt{2} - \sqrt{6 - 3\sqrt{3}} = \sqrt{2} - \left(3\sqrt{\frac{1}{2}} - \sqrt{\frac{3}{2}}\right) = \sqrt{\frac{3}{2}} - \sqrt{\frac{1}{2}} = IL`. Lo stesso si dimostrerà della :math:`Ay`. Essendo poi il punto :math:`y` nella :math:`a\alpha` cioè nella :math:`aA` (§ 13); sarà :math:`Yy = 2AY`. Ora i punti :math:`V`, :math:`B`, :math:`A`, :math:`E`, :math:`v` sono nella stessa retta (§ 13). Se si supponga per un momento, che nella stessa retta sieno i punti :math:`m`, :math:`n`; sarà :math:`Am = AV - Vm = 2 - \sqrt{3}`. Poichè se si confrontino i punti :math:`C`, :math:`c`, :math:`V`, :math:`B`, :math:`A`, :math:`E` punti :math:`A`, :math:`B`, :math:`Q`, :math:`P`, :math:`p`; :math:`q` della Fig. 3, si avrà in questa Figura 83, :math:`VB = AE` (§ 14), e quindi :math:`AV = 2`. È poi :math:`Vm = \sqrt{3}`. Istessamente si dimostrerà essere :math:`An = 2 - \sqrt{3}`. Quindi sarà :math:`(Fm)^2 = (Am)^2 + (AF)^2` (47, lib. I) :math:`= 7 - 4\sqrt{3} + 1 = 4(2 - \sqrt{3})`. Quindi :math:`Fm = 2\sqrt{2 - \sqrt{3}} = 2AY`. Si è poi preso nella costruzione della Figura :math:`Fm = 2\sqrt{2 - \sqrt{3}}`. Dunque il punto :math:`m` sarà nella retta :math:`VA`. Lo stesso si dimostra del punto :math:`n`. Dunque essendo perciò :math:`Am = 2 - \sqrt{3}`; sarà :math:`mn = 4 - 2\sqrt{3}`. Avendo poi i triangoli :math:`BpD`, :math:`vnD` i lati eguali tra loro; sarà l'angolo :math:`Dvn = DBp` (8, lib. I). Ma l'angolo :math:`Dvn`, che è lo stesso coll'angolo :math:`DvB`, essendo eguale all'angolo :math:`DBV` (5, lib. I), si avrà l'angolo :math:`DBp = DBv`. Dunque il punto :math:`p` è nella retta :math:`AE`. Si ha poi :math:`Dn = Dp`, e istessamente si dimostra :math:`dn = dp`. Dunque confrontando i punti :math:`D`, :math:`d`, :math:`A`, :math:`n`, :math:`p`, :math:`E` di questa Figura coi punti :math:`A`, :math:`B`, :math:`Q`, :math:`P`, :math:`p`, :math:`q` della Figura 3, si troverà in questa Fig. 83 essere :math:`pE = An = 2 - \sqrt{3}`. Quindi :math:`pn = AE - 2An = 1 - 4 + 2\sqrt{3} = 2\sqrt{3} - 3`. Essendo poi il triangolo equilatero :math:`PQR` simile al triangolo equilatero :math:`BDd`, e quindi anche il triangolo :math:`ABD` simile al triangolo :math:`APR` (20, lib. VI); sarà :math:`AB : BD :: AP : PR`. Cioè :math:`1 : \sqrt{3} :: 4 - 2\sqrt{3} : PR`. Quindi :math:`PR = 4\sqrt{3} - 6 = 2pn`. Tagliata dunque per metà la :math:`PR` in :math:`p`, sarà il punto :math:`p` egualmente nelle due circonferenze dei cerchi descritti coi centri :math:`P` ed :math:`R`, e sarà :math:`p` il punto di contatto (12, lib. III). Si aggiunga ora alla retta :math:`AR = mn = 4 - 2\sqrt{3}` il raggio del cerchio descritto col centro :math:`R`, ossia la retta :math:`Rr = np = 2\sqrt{3} - 3`; si avrà :math:`Ar = 4 - 3 = 1 = AB`. Dunque il punto :math:`r` sarà egualmente nelle due circonferenze, e il cerchio descritto col centro :math:`R` toccherà internamente il cerchio dato (11, libro III). Lo stesso si dimostrerà degli altri. Dunque ecc.
 
-.. folio:: 0122
-   :page: p. 97
-
 **167.** Questo Problema viene sciolto elegantemente da Tommaso Simpson *Select. Exercises Ecc. Geometrical Problems, Prob. 13*, col cerchio e colla riga. Dalla nostra costruzione apparisce potersi sciogliere ancora più brevemente colla riga e col compasso, di quello che fa il Simpson, se condotta la retta :math:`Vav`, e fatto in essa ad :math:`AB = BV = Ev`, si faccia a :math:`BD = Vm = Bv = vm`, col centro :math:`A`, e col raggio :math:`mn` si descriva il cerchio :math:`PQR`, e si faccia il restante come nella Soluzione antecedente.
-
-.. folio:: 0123
-   :page: p. 98
 
 **168.** *Prob.* Col centro :math:`A` (fig. 83) descrivere un cerchio, che tocchi esteriormente i tre cerchi inscritti per il Problema antecedente (§ 166) ad un cerchio dato.
 
 *Sol.* Si cerchi una terza proporzionale alle due :math:`AB`, :math:`Am` (§ 86). Con essa presa per raggio, e col centro :math:`A` si descriva un cerchio. Sarà esso il cercato.
 
 *Dim.* Essendo :math:`AB = 1`; :math:`Am = 2 - \sqrt{3}`, sarà la terza proporzionale :math:`= 7 - 4\sqrt{3}`. Pra se dal raggio :math:`Ar = 1` si sottragga il diametro :math:`qr` del cerchio descritto col centro :math:`R`, cioè se si sottragga :math:`2np = 4\sqrt{3} - 6`; si avrà appunto :math:`7 - 4\sqrt{3}`. Dunque un cerchio descritto col centro :math:`A`, e con quella terza proporzionale toccherà questo cerchio inscritto nel punto :math:`q` (12, lib. III), e toccherà ancora gli altri due cerchj.
-
-.. folio:: 0124
-   :page: p. 99
 
 **169.** *Prob.* In un cerchio di raggio dato :math:`AB` (fig. 84) inscrivere quattro cerchj, che siano tangenti di esso e tra loro.
 

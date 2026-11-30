@@ -4,6 +4,7 @@
 :nav_title: § 150: Circumcenter & Duality
 :breadcrumb_title: § 150: Circumcenter & Duality
 :folio: 0111
+:folios: 0111
 :page: 86
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 ====================================================================
 § 150: Circumcenter Through Three Points & Steiner Duality — Summary
 ====================================================================
-
-.. folio:: 0111
-   :page: 86
 
 General 3-point circumcenter (§ 150, Fig. 75) and the historic minimal-instrument duality between Mascheroni (1797) and Steiner (1833).

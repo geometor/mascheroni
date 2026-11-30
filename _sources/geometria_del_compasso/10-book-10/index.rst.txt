@@ -6,6 +6,7 @@
 :nav_title: Book X: Centers
 :breadcrumb_title: Book X: Centers
 :folio: 0107
+:folios: 0107
 :page: 82
 
 .. _mascheroni-libro-10-en:
@@ -18,9 +19,6 @@ Book X: Determination of Centers & Napoleon's Problem
 =====================================================
 
 .. rubric:: *Libro Decimo: Dei centri (§§ 143–150)*
-
-.. folio:: 0107
-   :page: 82
 
 .. collection::
    :sort: order

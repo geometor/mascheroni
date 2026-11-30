@@ -3,7 +3,8 @@
 :title: Portrait & Centenary Title Page — Critical Notes
 :nav_title: Portrait & Title Page
 :breadcrumb_title: Portrait & Title Page
-:folio: 0013
+:folio: 0001
+:folios: 0001, 0002, 0003, 0004, 0005, 0006, 0007, 0008, 0009, 0010, 0011, 0012, 0013, 0014, 0015
 :page: frontispiece
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -25,54 +26,6 @@ Paired Visual Assets
 --------------------
 
 * ``0013.g1.png`` — Medallion portrait of Lorenzo Mascheroni (1750–1800), frontispiece of the 1901 Palermo centenary edition
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0001
-   :page: cover
-
-.. folio:: 0002
-   :page: inside-cover
-
-.. folio:: 0003
-   :page: bookplate
-
-.. folio:: 0004
-   :page: flyleaf-1
-
-.. folio:: 0005
-   :page: flyleaf-2
-
-.. folio:: 0006
-   :page: flyleaf-3
-
-.. folio:: 0007
-   :page: flyleaf-4
-
-.. folio:: 0008
-   :page: flyleaf-5
-
-.. folio:: 0009
-   :page: flyleaf-6
-
-.. folio:: 0010
-   :page: flyleaf-7
-
-.. folio:: 0011
-   :page: flyleaf-8
-
-.. folio:: 0012
-   :page: flyleaf-9
-
-.. folio:: 0013
-   :page: frontispiece
-
-.. folio:: 0014
-   :page: title
-
-.. folio:: 0015
-   :page: title-verso
 
 ----
 

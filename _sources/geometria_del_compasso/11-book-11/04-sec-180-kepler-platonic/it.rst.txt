@@ -2,6 +2,7 @@
 :layout: book
 :order: 4
 :folio: 0131
+:folios: 0131, 0132, 0133, 0134, 0135, 0136, 0137, 0138
 :title: §§ 180–185: Triangolo rettangolo aureo (Keplero) e raggi dei cinque poliedri regolari (Fig. 91–93)
 :nav_title: §§ 180–185: Kepler & Platonic Solids
 :breadcrumb_title: §§ 180–185: Kepler & Platonic Solids
@@ -13,15 +14,9 @@
 §§ 180–185: Triangolo rettangolo aureo (Keplero) e raggi dei cinque poliedri regolari (Fig. 91–93)
 ==================================================================================================
 
-.. folio:: 0131
-   :page: p. 106
-
 **180.** *Prob.* Descrivere (fig. 90) un triangolo rettangolo i di cui lati siano in proporzione aritmetica.
 
 *Sol.* Fatta la costruzione della soluzione precedente (§ 178), col centro :math:`E`, e col raggio :math:`EQ` si tagli la circonferenza in :math:`N`. Sarà il triangolo :math:`BNE` il cercato.
-
-.. folio:: 0132
-   :page: p. 107
 
 *Dim.* Esso sarà rettangolo (31, lib. III). Posto poi :math:`AB = 1`, sarà :math:`EQ = EA + AQ = \frac{6}{5} = EN`. Ed avendosi :math:`(BE)^2 = (EN)^2 + (BN)^2` (47, lib. I), cioè :math:`4 = \frac{36}{25} + (BN)^2`, sarà :math:`(BN)^2 = \frac{64}{25}`, quindi :math:`BN = \frac{8}{5}`, :math:`BE = \frac{10}{5}` in proporzione aritmetica.
 
@@ -31,9 +26,6 @@
 
 .. picture:: 0132.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0132, 0132.g1)
-
-.. picture:: 0132.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0132, 0132.g1)
 
 *Dim.* La :math:`AB` resta divisa in :math:`\beta` in estrema e media ragione (§ 46). Quindi se si faccia :math:`AB = 1`; :math:`A\beta = x`, si avrà :math:`B\beta = 1 - x`; :math:`x^2 = 1 - x`; e quindi :math:`x = A\beta = \frac{1}{2}(\sqrt{5} - 1)`, donde risulta :math:`b\beta = 2A\beta = \sqrt{5} - 1 = EN`. Si ha poi :math:`(BE)^2 = (EN)^2 + (BN)^2` (31, lib. III; 47, lib. I), cioè :math:`4 = 6 - 2\sqrt{5} + (BN)^2`. Quindi :math:`(BN)^2 = 2(\sqrt{5} - 1) = BE \cdot NE`. Si ha dunque :math:`BE : BN :: BN : NE` (17, lib. VI). Dunque ecc.
 
@@ -45,9 +37,6 @@
 | il dodecaedro :math:`= \frac{1}{4}\sqrt{3} \cdot (\sqrt{5} + 1),`
 | l'icosaedro :math:`= \frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}}.`
 
-.. folio:: 0133
-   :page: p. 108
-
 *Dim.* Per la 13, lib. XIII il diametro della sfera, che contiene la piramide compresa da quattro triangoli equilateri, è per potenza sesquialtero del lato della piramide, cioè posto il lato :math:`= 1`, è il diametro :math:`= \sqrt{\frac{3}{2}}`; quindi il raggio :math:`= \frac{1}{2}\sqrt{\frac{3}{2}}`.
 
 Per la 15, lib. XIII il diametro della sfera, che contiene il cubo, è per potenza triplo del lato, cioè :math:`= \sqrt{3}`; quindi il raggio :math:`= \frac{1}{2}\sqrt{3}`.
@@ -57,9 +46,6 @@ Per la 14, lib. XIII il diametro della sfera, che comprende l'ottaedro, cioè qu
 Per la 17, lib. XIII. la sfera, che comprende il dodecaedro, cioè quel corpo regolare, che ha dodici faccie tutte pentagoni regolari, comprende anche un cubo, che ha per lato una diagonale di quei pentagoni. Ma la diagonale :math:`BN` (fig. 64) d'un pentagono :math:`ABLMN`, posto il lato :math:`AB = 1`, dico che è :math:`= \frac{1}{2}(\sqrt{5} + 1)`. Poichè è (§ 137) :math:`BN = bE = Ab + AE = \frac{1}{2}(\sqrt{5} - 1) + 1` (§ 182) :math:`= \frac{1}{2}(\sqrt{5} + 1)`. Dunque la :math:`BN`, ossia la diagonale d'un pentagono, che ha il lato :math:`= 1`, è :math:`= \frac{1}{2}(\sqrt{5} + 1)`. Se sopra questa si forma un cubo, il diametro della sfera, che lo comprende, sarà di potenza triplo di questa, cioè :math:`= \frac{1}{2}(\sqrt{5} + 1)\sqrt{3}`. Dunque il raggio di questa sfera, che comprende il dodecaedro, è :math:`= \frac{1}{4}\sqrt{3} \cdot (\sqrt{5} + 1)`.
 
 Per la 16, lib. XIII se sia :math:`AB` il diametro della sfera, che comprende l'icosaedro, e presa (fig. 92) in esso la :math:`AC` quadrupla di :math:`CB`, e alzata la perpendicolare :math:`CD`, che incontra in :math:`D` la semicirconferenza :math:`ADB`, se col raggio :math:`DB` si descrive un cerchio, e in questo cerchio un pentagono regolare, il lato di questo pentagono sarà il lato dell'icosaedro, cioè di quel corpo regolare, che ha venti faccie tutte triangoli equilateri. Ora il lato del pentagono ha quel rapporto al raggio del cerchio circoscritto, che ha la retta :math:`Bb` alla :math:`BA` (fig. 12) (§ 40). Ma posto :math:`AB = 1`, si ha :math:`Ab = \frac{1}{2}(\sqrt{5} - 1)`; :math:`(Ab)^2 = \frac{1}{4}(6 - 2\sqrt{5}) = \frac{1}{2}(3 - \sqrt{5})`; :math:`(Bb)^2 = (AB)^2 + (Ab)^2` (47, lib. I) :math:`= \frac{5 - \sqrt{5}}{2}`. Quindi si avrà :math:`Bb : AB :: \sqrt{\frac{5 - \sqrt{5}}{2}} : 1`; ma si ha
-
-.. folio:: 0134
-   :page: p. 109
 
 .. math::
 
@@ -73,12 +59,6 @@ Dunque posto il lato dell'icosaedro :math:`= 1`, sarà :math:`BD` (Fig. 92) :mat
 
 .. picture:: 0134.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0134, 0134.g1)
-
-.. picture:: 0134.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0134, 0134.g1)
-
-.. folio:: 0135
-   :page: p. 110
 
 :math:`Aa = MR`, quindi ad :math:`Eb = MS`, quindi a :math:`BL = MT`. Si faccia poi ad :math:`aB = Pp`, quindi ad :math:`MB = Qq = Ss`, quindi ad :math:`Mg = Rr = Tt`. Sarà
 
@@ -103,9 +83,6 @@ Si ha finalmente :math:`\alpha M : \alpha g :: MT : gt`. Ma :math:`MT = BL`. È 
 Dunque le distanze :math:`Bp`, :math:`Bq`, :math:`gr`, :math:`Bs`, :math:`gt` saranno rispettivamente i raggi delle sfere, che comprendono i cinque corpi regolari piramide, cubo, ottaedro, dodecaedro, icosaedro.
 
 **184.** *Prob.* Dato il raggio :math:`AB` (Fig. 94) della sfera, che comprende i cinque corpi regolari, trovare i lati di essi.
-
-.. folio:: 0136
-   :page: p. 111
 
 *Sol.* Sia col raggio :math:`AB`, centro :math:`A`, descritto il cerchio massimo della sfera :math:`BDd`, e sia fatto nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed`. Quindi a :math:`BD = Ba = Ea`; quindi ad :math:`Aa = Db = db`.
 
@@ -136,9 +113,6 @@ Si avrà pure (§ 93) :math:`aE : aL :: Eq : Lq`, cioè :math:`\sqrt{3} : 2 :: 1
 
 Si avrà parimente :math:`Aa = \sqrt{2}` lato dell'ottaedro. Poichè il rapporto del raggio della sfera al lato dell'ottaedro contenuto è :math:`\frac{1}{2}\sqrt{2} : 1` (§ 182) :math:`:: 1 : \sqrt{2}`. Dunque ecc.
 
-.. folio:: 0137
-   :page: p. 112
-
 Egualmente si avrà :math:`aE : aL :: ES : Ls`, cioè :math:`\sqrt{3} : 2 :: \frac{1}{2}(\sqrt{5} - 1) : Ls`; quindi :math:`Ls = \frac{\sqrt{5} - 1}{\sqrt{3}}`. Ora il rapporto del raggio della sfera al lato del dodecaedro contenuto è :math:`= \frac{1}{4}\sqrt{3} \cdot (\sqrt{5} + 1) : 1` (§ 182) :math:`:: 1 : \frac{\sqrt{5} - 1}{\sqrt{3}}`. Dunque ecc.
 
 Finalmente si avrà :math:`ah : aL :: hT : Lr` (§ 93), cioè :math:`\sqrt{5} : 2 :: \sqrt{\frac{5 - \sqrt{5}}{2}} : Lt`. Quindi :math:`Lt = 2\sqrt{\frac{5 - \sqrt{5}}{10}}`. Ora il rapporto del raggio della sfera al lato dell'icosaedro contenuto è :math:`\frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}} :` (§ 182) :math:`:: 1 : 2\sqrt{\frac{5 - \sqrt{5}}{10}}`. Dunque ecc.
@@ -148,8 +122,5 @@ Finalmente si avrà :math:`ah : aL :: hT : Lr` (§ 93), cioè :math:`\sqrt{5} : 
 *Sol.* Si faccia al raggio del cerchio dato :math:`AB = BC = CD = DE = Ed` nella circonferenza di esso. Quindi si faccia a :math:`BD = Ba = Ea`. Col centro :math:`a`, e col raggio :math:`aA` si descriva un arco, che passi per :math:`\alpha`. Col centro :math:`E`, e col raggio :math:`EA` si descriva un arco, che lo tagli in :math:`\alpha`. Collo stesso raggio :math:`\alpha E`, e col centro :math:`\alpha` si tagli la circonferenza in :math:`P`. Ora col raggio :math:`EP`, e col centro :math:`E` si descriva un arco, che passi per :math:`L` ed :math:`M`. Col raggio :math:`aP`, e coi centri :math:`D` e :math:`d` si segnino due archi, che taglino il precedente in :math:`L` ed :math:`M`. Saranno :math:`L` ed :math:`M` i due punti cercati.
 
 *Dim.* Confrontando i punti :math:`a, A, E, \alpha, P` di questa figura 95 coi punti :math:`Q, A, p, B, P` della figura 3 dall'equazione :math:`(AQ)^2 = (Ap)^2 + (pQ)^2 - pP \cdot pQ` appartenente alla fig. 3 (§ 17) si ricaverà l'equazione per questa figura 95, :math:`(Aa)^2 = (AE)^2 + (Ea)^2 - EP \cdot Ea`. Quindi (§ 27) :math:`2 = 1 + 3 - EP \cdot \sqrt{3}`. Quindi :math:`2 = EP \cdot \sqrt{3}`; ed :math:`EP = \frac{2}{3}\sqrt{3}`. Essendo poi i tre punti :math:`E, P, a` nella stessa retta (§ 13), sarà :math:`Pa = Ea - EP = \frac{1}{3}\sqrt{3}`.
-
-.. folio:: 0138
-   :page: p. 113
 
 Si supponga guidata la :math:`BE`, che tagli in :math:`R` la :math:`Dd`; sarà (§ 104) :math:`BR = \frac{3}{2}`; :math:`RD = \frac{1}{2}\sqrt{3}`; :math:`BE = 2`; quindi la quarta proporzionale alle tre :math:`BR, RD, BE` sarà :math:`= \frac{2}{3}\sqrt{3} = EM`. Sarà pure (§ 104) :math:`RE = \frac{1}{2}`, :math:`BD = \sqrt{3}` (§ 2). Quindi la quarta proporzionale alla tre :math:`BR, BD, RE` sarà :math:`= \frac{1}{3}\sqrt{3} = DM`. Saranno dunque le :math:`EM, DM` della quantità richiesta, perchè il triangolo :math:`BEM` riesca simile al triangolo :math:`BRD` (2, lib. VI). Dunque saranno simili, poichè il punto :math:`M` non potrebbe cascare in altro luogo (8, lib. I). Si proverà nella stessa maniera, che il triangolo :math:`BRd` è simile al triangolo :math:`BEL`. Quindi il triangolo :math:`BDd` è simile al triangolo :math:`BML` (20, lib. VI). Dunque anche questo è equilatero. Sono inoltre retti gli angoli :math:`BEM, BEL` eguali agli angoli :math:`BRD, BRd`, e sono eguali le rette :math:`EM, EL`. Dunque il triangolo :math:`BLM` è il cercato.

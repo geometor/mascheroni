@@ -2,6 +2,7 @@
 :layout: book
 :order: 4
 :folio: 0168
+:folios: 0168, 0169, 0170, 0171
 :title: §§ 267–272: Rettificazione del quadrante, arco radiante e quadratura del cerchio (Fig. 101–104)
 :nav_title: §§ 267–272: Rectification & √π
 :breadcrumb_title: §§ 267–272: Rectification & √π
@@ -13,18 +14,12 @@
 §§ 267–272: Rettificazione del quadrante, arco radiante e quadratura del cerchio (Fig. 101–104)
 ===============================================================================================
 
-.. folio:: 0168
-   :page: p. 143
-
 **267.** *Prob.* In un cerchio (fig. 101) di dato raggio :math:`AB` trovare una corda :math:`Bb` eguale prossimamente ad un quarto della circonferenza.
 
 *Sol.* Si faccia nella circonferenza ad :math:`AB = BC = CD = DE`. Quindi a :math:`BD = Ba = Ea`. Col centro :math:`C`, e col raggio :math:`Ca` si segni un arco, che tagli la circonferenza in :math:`b`. Sarà la :math:`Bb` la corda cercata.
 
 .. picture:: 0168.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0168, 0168.g1)
-
-.. picture:: 0168.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0168, 0168.g1)
 
 *Dim.* Supposto :math:`AB = 1`, si ponga :math:`BC = A = 60^\circ` nell'equazione (1); risulterà :math:`A' = 43^\circ\,33'\,\frac{286}{2005} = Cb`. Sarà dunque l'arco :math:`BCb = 103^\circ\,33'\,\frac{286}{2005}`. La sua metà :math:`51^\circ\,46'\,\frac{1145}{1005}` ha per seno :math:`0{,}7855998`. Sarà dunque la corda :math:`Bb = 1{,}5711996`. Il quarto della circonferenza è poi :math:`= 1{,}5707963`. L'errore dunque è di :math:`0{,}0004` circa.
 
@@ -34,14 +29,8 @@
 
 *Sol.* Si faccia nella circonferenza :math:`BLCMFDOEd` ad :math:`AB = BC` :math:`= CD = DE = Ed`. Quindi a :math:`BD = Ba = Ea`. Quindi ad :math:`Aa = BF = Db = db = aL`. Quindi ad :math:`AB = FO`. Quindi finalmente a :math:`bF = OM`. Sarà l'arco :math:`LM` eguale prossimamente al raggio.
 
-.. folio:: 0169
-   :page: p. 144
-
 .. picture:: 0169.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0169, 0169.g1)
-
-.. picture:: 0169.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0169, 0169.g1)
 
 *Dim.* Se nell'equazione (4) s'introduce :math:`A' = 90^\circ`, del quale arco è corda la :math:`aL`; risulterà :math:`BL = A = 20^\circ\,42'\,\frac{786}{1721}`. Essendo poi :math:`OM = bF` corda della quinta parte della circonferenza (§ 40), cioè di :math:`72^\circ`, ed essendo l'arco :math:`FO = 60^\circ`; sarà l'arco :math:`FM = 12^\circ`. Quindi l'arco :math:`LM = BF - BL - FM = 57^\circ\,17'\,\frac{1035}{2721} = 57^\circ\,17'\,43''+`. Si ha poi l'arco eguale al raggio, come è noto :math:`= 57^\circ\,17'\,44''`. Dunque ecc.
 
@@ -52,13 +41,7 @@
 .. picture:: 0169.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0169, 0169.g2)
 
-.. picture:: 0169.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0169, 0169.g2)
-
 *Dim.* Se nel triangolo isoscele :math:`CND` si suppone la base :math:`CD = 1` divisa per metà in :math:`\mu`; si avrà :math:`(CN)^2 = (C\mu)^2 + (N\mu)^2`, cioè (§ 2) :math:`3 = \frac{1}{4} + (N\mu)^2`; quindi :math:`N\mu = \frac{1}{2}\sqrt{11}`. Si ha poi :math:`(CA)^2 = (C\mu)^2 + (A\mu)^2`, e quindi :math:`A\mu = \frac{1}{2}\sqrt{3}`. Sarà dunque :math:`AN = \frac{1}{2}(\sqrt{11} - \sqrt{3}) = 0{,}7922869`, che si trova essere corda di un :math:`\text{arco} = 46^\circ\,40'\,\frac{1272}{2071}` :math:`= BP = PQ`. Sarà dunque l'arco :math:`BQ = 93^\circ\,20'\,\frac{2544}{2671}`. Siano condotte le rette :math:`BL` divisa per metà in :math:`n`, :math:`BD`, :math:`Dn`, :math:`BE`, e le :math:`D\delta`, :math:`Ll`, :math:`Mm` perpendicolari alla stessa :math:`BE` in :math:`\delta`, :math:`l` ed :math:`m`.
-
-.. folio:: 0170
-   :page: p. 145
 
 Essendo l'angolo :math:`DBE = 30^\circ` (20, lib. III); sarà :math:`\mathrm{sen}\,DBE = \frac{1}{2}`; :math:`\cos DBE = \frac{1}{2}\sqrt{3}`. Sarà poi per la Trigonometria :math:`\cos DBn = \frac{Bn}{DB}`; :math:`\mathrm{sen}\,DBn = \frac{Dn}{BB}`; cioè :math:`\cos DBn = \frac{1}{6}\sqrt{3}`; e per essere :math:`Dn = \sqrt{(DB)^2 - (Bn)^2} = \frac{1}{2}\sqrt{11}`, :math:`\mathrm{sen}\,DBn = \frac{1}{6}\sqrt{33}`. Si ha poi (§ 154) :math:`\cos LBl = \cos(DBn - DBE) = \cos DBn \cdot \cos DBE + \mathrm{sen}\,DBn \cdot \mathrm{sen}\,DBE = \frac{1}{6}\sqrt{3} \times \frac{1}{2}\sqrt{3} + \frac{1}{6}\sqrt{33} \times \frac{1}{2} = \frac{1}{12}(3 + \sqrt{33}) = \frac{Bl}{BL} = Bl` (per essere :math:`BL = BA = 1`). Dunque :math:`Al = AB - Bl = \frac{1}{12}(9 - \sqrt{33})`, e quindi :math:`lm = LM = 2Al = \frac{1}{6}(9 - \sqrt{33}) = 0{,}5425729`, che si trova essere corda dell'arco :math:`= 31^\circ\,28'\,\frac{2518}{2799} = QR`. Sarà dunque l'arco :math:`BQR = 124^\circ\,49'\,\frac{6370}{7476}`. La sua metà :math:`62^\circ\,24'\,\frac{6923}{7476}` ha per seno :math:`0{,}8863283`, e però la corda di :math:`BQR` sarà :math:`= 1{,}7726566`. Ora posto il raggio :math:`= 1`; si ha l'area del cerchio :math:`= 3{,}1415926`, che ha per logaritmo :math:`0{,}4971499`. La metà di questo logaritmo cioè :math:`0{,}2485749 = \log\sqrt{3{,}1415926}` si trova essere :math:`\log 1{,}772453`. Si ha dunque l'errore di :math:`0{,}0002` circa, il che dà un'approssimazione sufficiente.
 
@@ -68,12 +51,6 @@ Essendo l'angolo :math:`DBE = 30^\circ` (20, lib. III); sarà :math:`\mathrm{sen
 
 .. picture:: 0170.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0170, 0170.g1)
-
-.. picture:: 0170.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0170, 0170.g1)
-
-.. folio:: 0171
-   :page: p. 146
 
 **272.** Dato (fig. 104) il lato :math:`AB` d'un quadrato, trovare il raggio di un cerchio, che gli sia prossimamente eguale in area.
 

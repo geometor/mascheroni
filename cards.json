@@ -54,7 +54,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/mascheroni/changelog.html",
       "kicker": "GEOMETOR • mascheroni",
-      "description": "added: Complete auditable archival folio layer in resources/geometria_del_compasso/ classifying all 181 300-DPI Palermo Centenary (1901) scans (162 content + 19 non-content) in structure_map.json, with page-by-page visually verified…",
+      "description": "changed: Adopted photon-platform/publish v0.9.0 + v0.10.0 Book Codex standards — retained the frontispiece medallion portrait 0013.g1.png in natural portrait polarity with transparent outer-corner matting (type: portrait, invert_png…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "changelog"
@@ -106,7 +106,7 @@
       "kicker": "GEOMETOR • mascheroni",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
-      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_c26c8b62.webp",
+      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_6c14b459.webp",
       "image_alt": "Medallion portrait of Lorenzo Mascheroni (1750–1800), frontispiece of the 1901 Palermo centenary edition",
       "facets": {
         "languages": [
@@ -127,7 +127,7 @@
       "kicker": "GEOMETOR • mascheroni",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
-      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_c26c8b62.webp",
+      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_6c14b459.webp",
       "image_alt": "Ritratto di Lorenzo Mascheroni (1750–1800), frontespizio dell'edizione centenaria (Palermo, 1901)",
       "facets": {
         "languages": [
@@ -149,7 +149,7 @@
       "description": "Archival Witness: fazzari-1901 (Palermo 1901 centenary reprint of mascheroni-1797)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
-      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_c26c8b62.webp",
+      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_6c14b459.webp",
       "image_alt": "Medallion portrait of Lorenzo Mascheroni (1750–1800), frontispiece of the 1901 Palermo centenary edition",
       "facets": {
         "languages": [
@@ -171,7 +171,7 @@
       "description": "Bibliographical frontmatter of the 1901 Palermo centenary witness (folios 0001–0015), including Harvard Library binding plates, the frontispiece medallion portrait of Mascheroni (0013.g1.png), and the centenary title page.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
-      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_c26c8b62.webp",
+      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_6c14b459.webp",
       "image_alt": "Medallion portrait of Lorenzo Mascheroni (1750–1800), frontispiece of the 1901 Palermo centenary edition",
       "facets": {
         "languages": [
@@ -538,7 +538,7 @@
       "title": "Mascheroni’s Preface: Architecture of the Twelve Books",
       "url": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/06-mascheroni-preface-ii/",
       "kicker": "GEOMETOR • mascheroni",
-      "description": "Now I have arrived, as will be seen from the book, at dividing",
+      "description": "Now I have arrived, as will be seen from the book, at dividing promptly the circumference into two hundred and forty parts with geometric exactness by means of the compass alone and employing nothing else than three points taken outside…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "Mascheroni’s Preface: Architecture of the Twelve Books",
@@ -625,7 +625,7 @@
       "description": "Frontispiece portrait, Palermo centenary title page (1901), Gaetano Fazzari’s biographical and geometrographic preface (pp. III–XVI), Lorenzo Mascheroni’s poetic dedication to General Napoléon Bonaparte (p. 1), and Mascheroni’s own…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
-      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_c26c8b62.webp",
+      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_6c14b459.webp",
       "image_alt": "Medallion portrait of Lorenzo Mascheroni (1750–1800), frontispiece of the 1901 Palermo centenary edition",
       "labels": [
         "mascheroni-prefazione-en",
@@ -749,7 +749,7 @@
       "title": "§§ 6–14: Compass Notation & Symmetry Lemmas",
       "url": "https://geometor.github.io/mascheroni/geometria_del_compasso/01-book-01/02-sec-06-notation/",
       "kicker": "GEOMETOR • mascheroni",
-      "description": "6. Thus then we shall reach the end of this treatise, so that no",
+      "description": "6. Thus then we shall reach the end of this treatise, so that no element may be lacking whereby, with the compass alone, all those points of any Problem whatsoever may be determined which until now were wont to be determined with the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/01-book-01/02-sec-06-notation/0043.g1.svg",
@@ -1224,7 +1224,7 @@
       "title": "§§ 36–39: Chord Lemmas & 48-Part Division",
       "url": "https://geometor.github.io/mascheroni/geometria_del_compasso/02-book-02/03-sec-36-chords-48/",
       "kicker": "GEOMETOR • mascheroni",
-      "description": "36. Lemma. If in the circle BGE the radius be AB = 1, and",
+      "description": "36. Lemma. If in the circle BGE the radius be AB = 1, and the arc BG be an eighth part of the circumference, the square of its chord BG will be (BG)^2 = 2 - \\sqrt{2} (fig. 10).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/02-book-02/03-sec-36-chords-48/0051.g1.svg",
@@ -1613,8 +1613,8 @@
       "description": "[The text resumes on p. 32 following the lacuna of pp. 28–31.]",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
-      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/03-book-03/02-sec-66-bisection/0058.g1_300w_f7220ebf.webp",
-      "image_alt": "Archival Fig. 17 (folio 0058, p. 33): Mascheroni's classic compass-only midpoint construction",
+      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/03-book-03/02-sec-66-bisection/0058.g1.svg",
+      "image_alt": "Calibrated 5-layer vector diagram of Book III § 66 (Sol. V): midpoint M of AB in 7 circles (10C₁ + 7C₃)",
       "facets": {
         "languages": [
           "English",
@@ -1659,8 +1659,8 @@
       "description": "Archival Witness: fazzari-1901 (Palermo 1901 centenary reprint of mascheroni-1797)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
-      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/03-book-03/02-sec-66-bisection/0058.g1_300w_f7220ebf.webp",
-      "image_alt": "Archival Fig. 17 (folio 0058, p. 33): Mascheroni's classic compass-only midpoint construction",
+      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/03-book-03/02-sec-66-bisection/0058.g1.svg",
+      "image_alt": "Calibrated 5-layer vector diagram of Book III § 66 (Sol. V): midpoint M of AB in 7 circles (10C₁ + 7C₃)",
       "facets": {
         "languages": [
           "English",
@@ -1682,8 +1682,8 @@
       "description": "Exact compass-only segment bisection (§ 66, Sol. V, Fig. 17): 7 circles total (10 C_1 + 7 C_3, S = 17, E = 10). Exact symbolic model in geometor.mascheroni.mascheroni_midpoint.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
-      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/03-book-03/02-sec-66-bisection/0058.g1_300w_f7220ebf.webp",
-      "image_alt": "Archival Fig. 17 (folio 0058, p. 33): Mascheroni's classic compass-only midpoint construction",
+      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/03-book-03/02-sec-66-bisection/0058.g1.svg",
+      "image_alt": "Calibrated 5-layer vector diagram of Book III § 66 (Sol. V): midpoint M of AB in 7 circles (10C₁ + 7C₃)",
       "facets": {
         "languages": [
           "English",
@@ -5173,7 +5173,7 @@
       "title": "§§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8)",
       "url": "https://geometor.github.io/mascheroni/geometria_del_compasso/12-book-12/05-sec-273-sphere-cube/",
       "kicker": "GEOMETOR • mascheroni",
-      "description": "273. Problem. Given (Fig. 105) the radius AB of a sphere, to find",
+      "description": "273. Problem. Given (Fig. 105) the radius AB of a sphere, to find the side of a cube approximately equal in volume to the same.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/12-book-12/05-sec-273-sphere-cube/0172.g1.svg",
@@ -5417,8 +5417,9 @@
       "description": "Complete 12-book codex proving constructively across §§ 1–280 that every Euclidean construction can be executed with the compass alone, paired with Fazzari’s 1901 chalkboard plates.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
-      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/05-book-05/02-sec-93-fourth-prop/0073.g1.png",
+      "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/05-book-05/02-sec-93-fourth-prop/0073.g1.svg",
       "image_alt": "The Geometry of the Compass",
+      "media_style": "vector",
       "facets": {
         "author": "Lorenzo Mascheroni",
         "year": "1797",
@@ -5553,6 +5554,21 @@
         "categories": [
           "curation"
         ]
+      }
+    },
+    "log/26.334-091500/index": {
+      "id": "log/26.334-091500/index",
+      "docname": "log/26.334-091500/index",
+      "type": "log",
+      "title": "Curated Portrait Matting, Vector-Only Constructions & Footer Folio Navigation (v0.2.1)",
+      "url": "https://geometor.github.io/mascheroni/log/26.334-091500/",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Upgraded the La Geometria del Compasso Book Codex to photon-platform/publish v0.9.0 + v0.10.0 standards:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "Curated Portrait Matting, Vector-Only Constructions & Footer Folio Navigation (v0.2.1)",
+      "facets": {
+        "date": "2026-11-30"
       }
     },
     "log/index": {

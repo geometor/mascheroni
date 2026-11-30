@@ -4,6 +4,7 @@
 :nav_title: §§ 93–95: Fourth Proportional
 :breadcrumb_title: §§ 93–95: Fourth Proportional
 :folio: 0073
+:folios: 0073, 0074
 :page: 48
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,15 +27,6 @@ Paired Visual Assets
 
 * ``0073.g1.svg`` — Calibrated 5-layer vector diagram of Book V § 93 (Fig. 39): concentric circles A(a), A(b) yielding DE = bc/a in 4 circles
 * ``0073.g1.png`` — Archival Fig. 39 (folio 0073, p. 48): Concentric-circle fourth proportional
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0073
-   :page: 48
-
-.. folio:: 0074
-   :page: 49
 
 ----
 

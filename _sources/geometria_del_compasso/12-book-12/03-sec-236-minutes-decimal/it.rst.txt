@@ -2,6 +2,7 @@
 :layout: book
 :order: 3
 :folio: 0158
+:folios: 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168
 :title: §§ 236–266: Minuti d'arco e divisione decimale francese in 400 gradi (pp. 134–142)
 :nav_title: §§ 236–266: Minutes & 400-Grad
 :breadcrumb_title: §§ 236–266: Minutes & 400-Grad
@@ -12,9 +13,6 @@
 
 §§ 236–266: Minuti d'arco e divisione decimale francese in 400 gradi (pp. 134–142)
 ==================================================================================
-
-.. folio:: 0158
-   :page: p. 133
 
 **236. Prob.** Trovare l'arco di un quarto di grado, ossia di :math:`15'`, senza l'errore di un minuto terzo.
 
@@ -37,9 +35,6 @@ Ora nelle tavole, che dànno i seni naturali con sette cifre, si trova :math:`0{
 .. math::
 
    \cos E' = 0{,}0479780622; \quad \cos 87^\circ 15' = 0{,}047978128520.
-
-.. folio:: 0159
-   :page: p. 134
 
 Impiegando sole otto cifre decimali si ha
 
@@ -65,9 +60,6 @@ Si ha dunque per :math:`1''` la differenza 584. Se 584 dà di differenza :math:`
 
 *Dim.* Se nell'equazione (5) si ponga :math:`B' = 45^\circ`; ne verrà :math:`\mathrm{sen}\,B = -0{,}6441228 = \mathrm{sen}\left(-40^\circ\,5'\,\frac{2217}{2225}\right)`. Sarà dunque l'arco :math:`B = Bz = -40^\circ\,6'` col difetto di :math:`12'''`.
 
-.. folio:: 0160
-   :page: p. 135
-
 **241.** Sottraendo dall'arco di :math:`6'` (§ 240) l'arco di :math:`5'` (§ 239), rimarrà l'arco di :math:`1'` coll'errore di pochi minuti terzi. Ma si può trovare quest'arco immediatamente col seguente
 
 **242.** *Prob.* Trovare immediatamente l'arco di :math:`1'` senza l'errore di 22 minuti terzi.
@@ -85,9 +77,6 @@ Si ha dunque per :math:`1''` la differenza 584. Se 584 dà di differenza :math:`
 Questo Problema servirà ancora alla nuova divisione del cerchio, come vedremo (§ 257).
 
 **244.** L'arco di :math:`15'` mancante meno di un minuto terzo (§ 236), quello di :math:`10'` crescente meno di :math:`10'''` (§ 238), quello di :math:`6'` mancante meno di :math:`13'''` (§ 240), quello di :math:`1'` mancante meno di :math:`22'''` (§ 242), quello di :math:`9'` mancante meno di :math:`7'''` (§ 243) si potranno combinare in modo per addizione o sottrazione senza accumulare molto gli errori, che in fine risulti tutta la circonferenza divisa in gradi e minuti primi senza l'errore che di pochissimi minuti terzi. Poichè raddoppiando per esempio l'arco di :math:`9'`, avremo un arco di :math:`18'` mancante meno di :math:`14'''`, dal quale sottraendo l'arco di :math:`6'` mancante meno di :math:`13'''` avremo l'arco di :math:`12'` mancante di circa un minuto terzo.
-
-.. folio:: 0161
-   :page: p. 136
 
 Sottraendo ora quest'arco dall'arco di :math:`15'` mancante meno di :math:`1'''` (§ 236), avremo l'arco di :math:`3'` coll'errore di un minuto terzo appena. Con questo si potrà dividere in cinque parti ogni arco di :math:`15'`, e resterà divisa tutta la circonferenza di tre in tre minuti primi coll'errore minore di sei minuti terzi per conto di quest'ultima divisione, il quale errore, se si porrà sul verso contrario all'errore di tre minuti terzi al più, che si commette sulla divisione di :math:`15'` in :math:`15'` (§ 236), diverrà anche minore. Quindi impiegando l'arco di :math:`1'` mancante meno di :math:`4'''` (§ 241) a dividere ogni arco di :math:`3'`, non si verrà mai a commettere un errore di :math:`10'''`, e si avrà divisa tutta la circonferenza in gradi, e minuti primi.
 
@@ -109,9 +98,6 @@ Si potrebbero anche combinare questi, o altri archi cavati dalle dodici equazion
    \text{Ora }\log 0{,}3528399 &= 9{,}5475777 \\
    \log\mathrm{sen}\,20^\circ\,39'\,40'' &= 9{,}5475776
    \end{aligned}
-
-.. folio:: 0162
-   :page: p. 137
 
 .. math::
 
@@ -142,9 +128,6 @@ Se si calcolasse con tavole più copiose, si rileverebbe più precisamente l'err
 
 *Dim.* Se nell'equazione (9) si ponga :math:`E = -24^\circ`, ne verrà per risultato :math:`\log\mathrm{sen}\,A = 9{,}4469652`. Questo si trova essere logaritmo del seno di :math:`16^\circ\,15'\,10''\,\frac{20}{722}`. L'eccesso dunque non arriva a due minuti terzi.
 
-.. folio:: 0163
-   :page: p. 138
-
 **249.** *Prob.* Trovare l'arco di :math:`5''`, ossia d'una duodecima di minuto primo, senza l'errore sensibile alle tavole comuni e minore di :math:`2'''`.
 
 *Sol. I.* Sia l'arco :math:`BZ = 4^\circ\,30'`. Si prenda sul compasso per raggio la distanza :math:`eZ`, e fatto centro in :math:`a` si segni un arco, che tagli la circonferenza in un altro punto :math:`Z'`. Sarà l'arco :math:`BZ' = 32^\circ\,51'\,5''` senza l'errore indicato.
@@ -162,9 +145,6 @@ Ma è tempo di passare a dimostrare qual uso si possa fare delle dodici equazion
 **250.** Secondo questa maniera la circonferenza vien divisa in 400 gradi, acciocchè il quadrante, che è fondamento di tutta la trigonometria, resti diviso in 100 gradi. Ogni grado vien diviso in 100 minuti primi, ogni minuto primo in 100 secondi, e così via via. La natura delle decimali dispensa, se un vuole, dal nominar gradi, minuti, o secondi, intendendosi abbastanza la natura del rotto dal posto delle decimali.
 
 **251.** Quindi ne viene, che nove gradi antichi vagliano 10 gradi moderni, ossia è :math:`9^\circ = 0{,}10`, che :math:`54' = 0{,}01`; che :math:`27' = 0{,}005`; che :math:`5'\,24'' = 0{,}001`; che :math:`32''\,24''' = 0{,}0001`; cioè che un grado moderno vale 54 minuti primi antichi, che un minuto moderno vale :math:`32''\,24'''` dell'antica divisione, ecc.
-
-.. folio:: 0164
-   :page: p. 139
 
 **252.** Le divisioni accurate ottenute per via dei tre punti :math:`a`, :math:`b` ed :math:`e` nel Secondo Libro dànno fino ad una :math:`240^{\mathrm{ma}}` della circonferenza (§ 59). L'arco, che la forma, è nella divisione antica di :math:`1^\circ\,30'` in punto. Esso non si esprime egualmente con un numero finito di cifre decimali nella divisione moderna. Il primo arco che si formi coll'aggregare delle :math:`240^{\mathrm{me}}`, e che si esprima con un numero finito di decimali del quadrante, è l'arco di :math:`\frac{3}{240}`, ossia di :math:`\frac{1}{80}` della circonferenza, il quale è di :math:`4^\circ\,30' = 0{,}05` del quadrante, cioè di 5 gradi della nuova divisione. Si può dunque coi metodi del Secondo Libro, e per via dei soli tre punti :math:`a`, :math:`b` ed :math:`e` presi fuori della circonferenza, dividerla in parti eguali di cinque gradi moderni ciascuna, e ciò con precisione geometrica, il che è già molto vantaggio di questa Geometria.
 
@@ -188,9 +168,6 @@ Si ha poi
    &\phantom{=} -0{,}3438587
    \end{array}
 
-.. folio:: 0165
-   :page: p. 140
-
 .. math::
 
    \begin{aligned}
@@ -210,9 +187,6 @@ Abbiamo dunque l'arco :math:`Bz = A = 9^\circ\,57'` col solo eccesso di :math:`\
 *Sol.* Si prenda sul compasso la distanza del punto :math:`b` dal punto :math:`K`, e con questo raggio :math:`bK` fatto centro in :math:`e` si segni un arco, che tagli la circonferenza in un punto :math:`z`. Sarà l'arco :math:`Bz = -4^\circ\,21'` coll'eccesso minore di :math:`7'''`. Si sottragga da esso un arco di :math:`3^\circ = Np` (§ 43). Si avrà di residuo :math:`1^\circ\,21'`, cioè un grado e mezzo della nuova divisione, colla corda del quale presa per raggio, e facendo centro in tutti i punti dei gradi (§ 256) si potranno dividere per metà tutti gli stessi gradi.
 
 *Dim.* Se nell'equazione (12) s'introduca :math:`B = BK = 15^\circ` (§ 32): risulterà :math:`E = -4^\circ\,21'\,\frac{5}{2901}`. Dunque ecc. (§ 243).
-
-.. folio:: 0166
-   :page: p. 141
 
 **258.** *Prob.* Trovare l'arco di un quinto di grado nuovo senza l'eccesso di un minuto secondo vecchio.
 
@@ -235,9 +209,6 @@ Abbiamo dunque l'arco :math:`Bz = A = 9^\circ\,57'` col solo eccesso di :math:`\
 **262.** *Prob.* Trovare l'arco d'un nuovo minuto senza l'errore di un vecchio minuto terzo.
 
 *Sol.* Sia un arco :math:`Bz = -1^\circ\,30'`. La distanza :math:`az` sarà corda di un arco di :math:`1{,}3609` senza l'errore indicato. Sottraendo quest'arco dall'arco di :math:`1{,}361` (§ 260), si avrà l'arco di :math:`0{,}0001`.
-
-.. folio:: 0167
-   :page: p. 142
 
 *Dim.* Se nell'equazione (1) si ponga :math:`A = -1^\circ\,30'`, risulta :math:`A' = 122^\circ\,28'\,\frac{2111}{2454} = 122^\circ\,28'\,51'\,36'' = 1{,}3609` (§ 251). Dunque ecc.
 
@@ -267,6 +238,3 @@ Si ha dunque :math:`A = -0{,}018700004`. L'errore si trova anche minore, se s'im
 **265.** La somma approssimazione nella posizione del punto in questi tre Problemi antecedenti, e specialmente nell'ultimo, è tale, che non si può desiderare di più. Per via degli archi trovati con essi Problemi si può in più maniere dividere una millesima di quadrante (§ 260) in dieci parti eguali, cioè in minuti primi della nuova divisione del cerchio.
 
 **266.** Nella stessa guisa si potrebbe passare a divisioni più minute. Ma bisognerebbe impiegare tavole più copiose di cifre di quelle, che io ho generalmente impiegate nel calcolare le dodici equazioni soprammentovate. Ciò si potrebbe fare, qualora l'uso richiedesse, che si spinga la divisione d'una circonferenza oltre i minuti primi del nuovo sistema Francese.
-
-.. folio:: 0168
-   :page: p. 143

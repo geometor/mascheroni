@@ -2,6 +2,7 @@
 :layout: book
 :order: 2
 :folio: 0152
+:folios: 0152, 0153, 0154, 0155, 0156, 0157, 0158
 :title: §§ 215–235: Le dodici equazioni logaritmiche per la graduazione del cerchio (pp. 127–133)
 :nav_title: §§ 215–235: Twelve Equations
 :breadcrumb_title: §§ 215–235: Twelve Equations
@@ -13,17 +14,11 @@
 §§ 215–235: Le dodici equazioni logaritmiche per la graduazione del cerchio (pp. 127–133)
 =========================================================================================
 
-.. folio:: 0152
-   :page: p. 127
-
 **215.** Più limitate sono le equazioni (5) e (6). Poichè nella (5) non si possono impiegare archi :math:`B'`, che abbiano la corda minore di :math:`bf`, nè maggiore di :math:`bF`; egualmente nella (6) sono esclusi tutti gli archi :math:`E'` di corda minore di :math:`eF` e maggiore di :math:`ef`.
 
 **216.** Vedremo in seguito i casi, nei quali riescano utili alcuni di questi valori per la divisione del cerchio, o per qualche altro Problema, che non si possa sciogliere se non per approssimazione, scegliendo quelli da tutta la lista calcolata, che dànno maggior avvicinamento al vero valore che si cerca, e nello stesso tempo si sciolgono con sezioni di archi meno lontane dall'angolo retto.
 
 **217.** Intanto per ottenere tutti i vantaggi possibili dai tre punti :math:`a, b` ed :math:`e` senza introdurre punti nuovi, ricaveremo dalle tre equazioni :math:`(A), (B)` ed :math:`(E)` altre sei equazioni per avere nuovi valori di archi e di corde.
-
-.. folio:: 0153
-   :page: p. 128
 
 **218.** Se sia l'arco :math:`BZ` un arco conosciuto, per esempio uno di quelli, che si ottengono coi Problemi del Secondo Libro, e si chiami :math:`B`; e si prenda la distanza :math:`bZ` sul compasso, e si porti da :math:`a` a qualche altro punto :math:`Z'`, che determini un altro arco :math:`BZ' = A`, si può ricavare dal confronto delle due equazioni :math:`(A)` e :math:`(B)` una nuova equazione, che lo faccia conoscere. Poichè se in quelle due equazioni si farà :math:`bZ = aZ'`; facendo nella :math:`(A)` :math:`Zz = 2\operatorname{sen} A`, e nella :math:`(B)` :math:`Zz = 2\operatorname{sen} B`, si avrà :math:`(aB)^2 - 2\operatorname{sen} A \cdot Aa = (bB)^2 + 2\operatorname{sen} B \cdot Ab`, ossia :math:`3 - 2\operatorname{sen} A \cdot \sqrt{2} = \frac{5 - \sqrt{5}}{2} + \operatorname{sen} B(\sqrt{5} - 1)` (§ 199), e liberando :math:`\operatorname{sen} A`, avremo :math:`\operatorname{sen} A = \frac{\sqrt{5} + 1}{4} \cdot \sqrt{\frac{1}{2}} - 2\operatorname{sen} B \cdot \frac{\sqrt{5} - 1}{4} \cdot \sqrt{\frac{1}{2}} = \operatorname{sen} 54^\circ \operatorname{sen} 45^\circ - 2\operatorname{sen} B \cdot \operatorname{sen} 18^\circ \cdot \operatorname{sen} 45^\circ` (§ 210) :math:`= \frac{1}{2}(\cos 9^\circ + \operatorname{sen} 9^\circ) - \operatorname{sen} B \cdot (\cos 27^\circ - \operatorname{sen} 27^\circ)` (§ 159); quindi (§ 156 e segg.)
 
@@ -40,9 +35,6 @@
 **219.** Anche qui per :math:`B` non si potranno prendere tutti gli archi, ma solamente quelli, che diano una distanza :math:`bZ`, ovvero :math:`bz` non minore di :math:`aF`.
 
 **220.** Ora se sia conosciuto un arco :math:`BZ`, che si chiami :math:`A`, e presa sul compasso la distanza :math:`aZ` si porti essa da :math:`b` a qualche punto :math:`Z'` della stessa circonferenza, che determini l'arco :math:`BZ' = B`; si conoscerà quest'arco :math:`B`, e la sua corda, se occorra, se nell'equazione :math:`\operatorname{sen} A = \frac{\sqrt{5} + 1}{4} \cdot \sqrt{\frac{1}{2}} - 2\operatorname{sen} B \cdot \frac{\sqrt{5} - 1}{4} \cdot \sqrt{\frac{1}{2}}` (§ 218) si libererà :math:`\operatorname{sen} B`. Si moltiplichi essa equazione pel fattore :math:`2(\sqrt{5} + 1)\sqrt{2}`, ed avremo :math:`2\operatorname{sen} A \cdot (\sqrt{5} + 1)\sqrt{2} = 3 + \sqrt{5} - 4\operatorname{sen} B`; onde avremo :math:`\operatorname{sen} B = \frac{3 + \sqrt{5}}{4} - 4\operatorname{sen} A \cdot \frac{\sqrt{5} + 1}{4} \cdot \sqrt{\frac{1}{2}} = 2\operatorname{sen}^2 54^\circ - 4\operatorname{sen} A \operatorname{sen} 54^\circ \cdot \operatorname{sen} 45^\circ` (§ 210), e adoperate come sopra le equazioni de' §§ 156 e seguenti, risulterà in fine
-
-.. folio:: 0154
-   :page: p. 129
 
 .. math::
 
@@ -83,9 +75,6 @@ La quale equazione sarà facile da calcolare per via de' logaritmi dei seni e de
 
 **224.** Se dunque prenderemo sul compasso una distanza del punto :math:`e` da qualche punto :math:`Z` estremo di un arco conosciuto :math:`BZ = E`, e la porteremo da :math:`a` a qualche altro punto :math:`Z'` della circonferenza; conosceremo il nuovo arco :math:`BZ' = A` per via dell'equazione (9), ovvero della [9]. Queste avranno i loro limiti, poichè l'arco :math:`BZ` dovrà essere tale, che non si abbia :math:`eZ` minore di :math:`aF`.
 
-.. folio:: 0155
-   :page: p. 130
-
 **225.** Avendosi dal § 222, :math:`2\operatorname{sen} A \sqrt{2} = \sqrt{2} + 2\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}}` : e si moltiplichi questa equazione per :math:`\sqrt{\frac{2 + \sqrt{2}}{2}}`, avremo
 
 .. math::
@@ -107,9 +96,6 @@ La quale equazione sarà facile da calcolare per via de' logaritmi dei seni e de
 **227.** È chiaro, che tutti i valori dell'arco :math:`BZ`, ovvero :math:`Bz = \pm A`, che daranno :math:`aZ` maggiore di :math:`ef`, non si potranno introdurre nell'equazione decima, che quindi riceverà i suoi limiti.
 
 **228.** Finalmente due altre equazioni si possono ottenere dal confronto dell'equazione :math:`(B)` colla :math:`(E)`. Poichè se si piglia una distanza da :math:`e` a qualche punto :math:`Z` della circonferenza, che sia l'estremo d'un arco conosciuto :math:`BZ = E`, e con questa distanza :math:`eZ` presa per raggio, e fatto centro in :math:`b` si segni un arco, che tagli la circonferenza in qualche altro punto :math:`Z'`, che determini l'arco :math:`BZ' = B`; si conoscerà quest'arco per via del suo seno nel modo seguente. Fatto nell'equazione :math:`(B)` (§ 197), :math:`Zz = 2\operatorname{sen} B` e nell'equazione :math:`(E)`, :math:`Zz = 2\operatorname{sen} E`, e fatto in esse :math:`bZ = eZ`, si avrà dopo la sostituzione dei valori (§ 199) :math:`\frac{5 - \sqrt{5}}{2} + \operatorname{sen} B \cdot (\sqrt{5} - 1) = 3 - \sqrt{2} - 2\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}}`; donde si ricava :math:`2\operatorname{sen} B \cdot (\sqrt{5} - 1) = \sqrt{5} + 1 - 2\sqrt{2} - 4\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}}`; e moltiplicando da tutte due le parti per :math:`\frac{\sqrt{5} + 1}{8}`, avremo
-
-.. folio:: 0156
-   :page: p. 131
 
 .. math::
 
@@ -172,9 +158,6 @@ La quale equazione non ha limiti.
 
 **231.** Se per accidente qualcuno dei valori, che si trovano con queste dodici equazioni, si trovi a prima giunta prossimo a qualche valore utile e cercato nella soluzione de' Problemi; avremo il vantaggio di arrivare all'intento per una via semplicissima. Poichè non si avranno ad impiegare altri punti presi fuori della circonferenza, che i soli tre già rimarcati tante volte :math:`a, b` ed :math:`e`, e nella circonferenza qualcuno di quelli, che servono alla divisione esatta della circonferenza per via delle soluzioni dei Problemi del lib. II. Passiamo dunque oramai a darne varj esempj.
 
-.. folio:: 0157
-   :page: p. 132
-
 **232.** E prima vedremo come si possa dividere il cerchio alla maniera antica in gradi e minuti, senza l'errore di secondi. Per far questo (fig. 12) supporremo, che la circonferenza del cerchio :math:`BDd` sia divisa in dugento quaranta parti (§§ 57, 58), ciascuna delle quali come la :math:`P\delta` contiene :math:`1^\circ 30'`, e che la numerazione positiva cominci da :math:`B` verso :math:`F`, e una simile numerazione negativa vada da :math:`B` verso :math:`f`, e sieno i punti :math:`Z` e :math:`Z'` punti vaghi, che non hanno per ora altra condizione, se non che si trovino tra :math:`B` ed :math:`F` sulla circonferenza; e istessamente i punti :math:`z` e :math:`z'` tra :math:`B` ed :math:`f`. Questo lo facciamo a scanso delle troppe figure, che bisognerebbero se se ne replicasse una ad ogni Problema. Inoltre la minutezza delle divisioni appena le lascerebbe scorgere anche in figure molto maggiori della fig. 12.
 
 **233. Prob.** Trovare l'arco d'un grado antico, ossia di :math:`1^\circ`, senza l'errore di mezzo secondo (fig. 12).
@@ -184,9 +167,6 @@ La quale equazione non ha limiti.
 *Dim.* Se nell'equazione (12) si faccia :math:`B = -55^\circ 30'`, risulta in fine del calcolo :math:`\operatorname{sen} E = 0{,}7986343 = \operatorname{sen} 52^\circ 59' \frac{1739}{1751}`.
 
 *Sol. II.* Sia l'arco :math:`BZ = 10^\circ 30'`. Colla distanza :math:`bZ` presa per raggio, e col centro :math:`a` si descriva un arco, che tagli la circonferenza in un altro punto :math:`Z'`. Sarà l'arco :math:`BZ' = 29^\circ 29'` :math:`\frac{2511}{2532}` cioè :math:`= 29^\circ 30'` senza l'errore di mezzo secondo. Si trova poi nelle divisioni del § 58 l'arco di :math:`28^\circ 30' = \frac{19}{240}` della circonferenza. Dunque si avrà la differenza de' due archi eguale a :math:`1^\circ` coll'approssimazione voluta.
-
-.. folio:: 0158
-   :page: p. 133
 
 *Dim.* Se nell'equazione (7) si ponga :math:`B = 10^\circ 30'`, risulterà in fine del calcolo :math:`\operatorname{sen} A = 0{,}4924215 = \operatorname{sen} 29^\circ 29' \frac{2511}{2532}`. Mancherà dunque la differenza degli archi dal valore di un grado di :math:`29'''`.
 

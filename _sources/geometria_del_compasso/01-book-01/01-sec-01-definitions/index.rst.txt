@@ -4,6 +4,7 @@
 :nav_title: §§ 1–5: Principles
 :breadcrumb_title: §§ 1–5: Principles
 :folio: 0040
+:folios: 0040, 0041
 :page: 11
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,9 +14,6 @@
 ===================================================
 §§ 1–5: Principles & Fundamental Compass Operations
 ===================================================
-
-.. folio:: 0040
-   :page: 11
 
 **BOOK ONE**
 
@@ -30,17 +28,9 @@ since it will be distant from points :g:`A` and :g:`E` by an interval equal to :
 .. picture:: 0040.g1.svg
    :alt: Calibrated 5-layer vector diagram of Book I § 1 (Fig. 1): circles (A, AE) and (E, EA) intersecting at D and d
 
-.. picture:: 0040.g1.png
-   :alt: Archival Fig. 1 (folio 0040, p. 11): Fundamental circle intersection and equilateral chords
-
 **2.** It may happen that the position of a point is found with the compass alone, yet to demonstrate the proposition there is need to construct the figure by means of the straightedge.
 
-If, for example, given two points :math:`A` and :math:`B` which are distant
-
-.. folio:: 0041
-   :page: 12
-
-from each other by a certain interval,
+If, for example, given two points :math:`A` and :math:`B` which are distant from each other by a certain interval,
 which is taken for unity, or set :math:`= 1`, let a point :math:`D` be sought which is distant from :math:`B` by the interval :math:`BD = \sqrt{3}`; the solution of the Problem will be as follows.
 
 With center :math:`A` (fig. 2), radius :math:`AB`, describe the circle :math:`BCD`. With the same radius, center :math:`B`,

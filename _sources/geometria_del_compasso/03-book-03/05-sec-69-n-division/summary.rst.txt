@@ -4,6 +4,7 @@
 :nav_title: §§ 69–70: n-Part Division
 :breadcrumb_title: §§ 69–70: n-Part Division
 :folio: 0062
+:folios: 0062
 :page: 37
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 ===========================================================
 §§ 69–70: Division into Any Number of Equal Parts — Summary
 ===========================================================
-
-.. folio:: 0062
-   :page: 37
 
 General compass-only :math:`n`-section of any segment (§§ 69–70, Figs. 21–23) completing linear rational arithmetic along virtual lines.

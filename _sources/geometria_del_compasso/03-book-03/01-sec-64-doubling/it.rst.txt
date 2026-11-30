@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0057
+:folios: 0057
 :title: §§ 64–65: Raddoppiamento e moltiplicazione d'una distanza in linea retta
 :nav_title: §§ 64–65: Collinear Doubling
 :breadcrumb_title: §§ 64–65: Collinear Doubling
@@ -13,9 +14,6 @@
 
 §§ 64–65: Raddoppiamento e moltiplicazione d'una distanza in linea retta
 ========================================================================
-
-.. folio:: 0057
-   :page: p. 32
 
 *[Lacuna nel testimone digitalizzato: l'apertura del Libro Terzo e i §§ 64–65, originariamente stampati a p. 31, mancano nella copia digitalizzata di Harvard tra i fogli 0056 e 0057; per la ricostruzione matematica si vedano le tracce Summary e Notes.]*
 

@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0071
+:folios: 0071, 0072, 0073
 :title: §§ 86–92: Terza proporzionale e casi di raddoppiamento iterativo
 :nav_title: §§ 86–92: Third Proportional
 :breadcrumb_title: §§ 86–92: Third Proportional
@@ -13,9 +14,6 @@
 §§ 86–92: Terza proporzionale e casi di raddoppiamento iterativo
 ================================================================
 
-.. folio:: 0071
-   :page: p. 46
-
 **LIBRO QUINTO**
 
 **DELLE DISTANZE PROPORZIONALI**
@@ -25,9 +23,6 @@
 .. picture:: 0071.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0071, 0071.g2)
 
-.. picture:: 0071.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0071, 0071.g2)
-
 *Sol.* Col centro :math:`Q`, e col raggio :math:`Qp` si descriva un arco indefinito :math:`ApB`. Col centro :math:`p`, e col raggio :math:`MN` si descriva la semicirconferenza :math:`BAS`. Sarà :math:`AS` la terza proporzionale.
 
 *Dim.* Pel Lemma del § 22 sarà :math:`AS \cdot pQ = (Ap)^2`. Dunque :math:`AS \cdot pQ = (MN)^2`. Quindi (17, lib. VI) :math:`pQ : MN :: MN : AS`.
@@ -36,18 +31,12 @@
 
 *Avv.* Ci accorgeremo, che la :math:`Qp` sia maggiore della metà della :math:`MN`, se i due circoli descritti coi centri :math:`Q` e :math:`p`, che sono gli estremi della prima distanza, e coi raggi :math:`Qp` ed :math:`MN`, che sono le due distanze date, si taglino tra loro come nella figura.
 
-.. folio:: 0072
-   :page: p. 47
-
 *Sol.* È la stessa, che la precedente applicata alla fig. 36.
 
 *Dim.* È la stessa, che la precedente.
 
 .. picture:: 0072.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0072, 0072.g1)
-
-.. picture:: 0072.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0072, 0072.g1)
 
 **88.** Se il circolo :math:`pbQ'` descritto col centro :math:`Q`, e col raggio :math:`Qp` non si tagliasse in alcun punto col circolo descritto col centro :math:`p`, e col raggio :math:`MN`, come nella fig. 37; servirà il problema seguente.
 
@@ -56,9 +45,6 @@
 .. picture:: 0072.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0072, 0072.g2)
 
-.. picture:: 0072.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0072, 0072.g2)
-
 *Sol.* Col centro :math:`p`, raggio :math:`MN` si descriva un arco indefinito :math:`BAS`. Col centro :math:`Q`, raggio :math:`Qp` si descriva la semicirconferenza :math:`pbQ'` (§ 64). Col centro :math:`Q'`, raggio :math:`Q'p` si descriva un arco indefinito. Se quest'arco taglia l'arco :math:`BAS` in due punti :math:`B` ed :math:`A`; si determini la semicirconferenza :math:`BAS'` (§ 64). Col metodo dello stesso § 64 alla :math:`AS'` si aggiunga in linea retta un'eguale :math:`S'S`. Sarà :math:`AS` la terza proporzionale cercata.
 
 *Dim.* Si ha (§ 22) :math:`AS' \cdot pQ' = (Ap)^2 = (MN)^2`. Ma :math:`pQ' = 2pQ`. Dunque :math:`2AS' \cdot pQ = (MN)^2`; ossia :math:`AS \cdot pQ = (MN)^2`. Quindi (17, lib. I) :math:`pQ : MN :: MN : AS`.
@@ -66,13 +52,7 @@
 .. picture:: 0072.g3.svg
    :alt: Diagramma vettoriale calibrato (Folio 0072, 0072.g3)
 
-.. picture:: 0072.g3.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0072, 0072.g3)
-
 **90.** Se nemmeno l'arco :math:`pcQ''` descritto col centro :math:`Q'`, e col raggio :math:`Q'p` tagliasse l'arco :math:`BAS` descritto col centro :math:`p`, e col raggio :math:`MN`; si determini la semicirconferenza :math:`pcQ''`; col centro :math:`Q''`, e col raggio :math:`Q''p` si descriva un arco indefinito. Se questo taglia l'arco :math:`BAS` in due punti :math:`A` e :math:`B`; si determini la semicirconferenza :math:`BAS'` (§ 64). Si quadruplichi :math:`AS'` (§ 65), e sia :math:`AS = 4\,AS'`. Sarà questa la terza proporzionale cercata.
-
-.. folio:: 0073
-   :page: p. 48
 
 *Dim.* Poichè si ha (§ 22) :math:`AS' \cdot pQ'' = (Ap)^2 = (MN)^2`. Quindi :math:`4\,AS' \cdot pQ = (MN)^2 = AS \cdot pQ`. Quindi (17, lib. VI) :math:`pQ : MN :: MN : AS`.
 

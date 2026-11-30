@@ -2,6 +2,7 @@
 :layout: book
 :order: 3
 :folio: 0023
+:folios: 0023, 0024, 0025, 0026, 0027, 0028, 0029
 :title: Fazzari sulla Geometrografia e la fortuna dell'opera (pp. X–XVI)
 :nav_title: Fazzari on Geometrography (II)
 :breadcrumb_title: Fazzari on Geometrography (II)
@@ -13,9 +14,6 @@
 Fazzari sulla Geometrografia e la fortuna dell'opera (pp. X–XVI)
 ================================================================
 
-.. folio:: 0023
-   :page: p. X
-
 liani del sec. XVI, si proposero e riuscirono nell'intento, di costruire tutti i problemi euclidei, cioè di 1° e di 2° grado, mediante la riga ed il compasso di apertura costante, geometria del resto non ignorata dai Greci come rilevasi da un passo di Pappo Alessandrino nella sua *Collezione matematica*, e che già avea destato l'interesse degli Arabi, come risulta da un *Libro di costruzioni geometriche* di Abû 'l Wafâ (9); il Poncelet (10) e lo Steiner (11) han poi dimostrato che i detti problemi possono altresì essere costruiti con la riga e con una circonferenza fissa di noto centro nel foglio di disegno. Il Brianchon (12) invece al principio del sec. XIX ha coltivato un altro ramo della Geometria, proponendosi la risoluzione di alcuni problemi mediante l'uso della sola riga. Pria del Brianchon si occuparono però della *Geometria della riga*, avendo specialmente di mira i problemi pratici che interessano gli agrimensori e gli artiglieri, quei problemi cioè che si propongono di eseguire sul terreno diverse operazioni geometriche, come *misurare distanze, tracciare parallele*, ecc., lo Schooten (13), il Lambert (14), il Servois (15), ed il nostro Mascheroni nell'opera qui precedentemente accennata (v. n. 9). Inoltre la *Geometria della riga*, la quale si collega alla *Geometria proiettiva* che pone fra tutte le linee in evidenza la *retta*, fu molto coltivata nel secolo or ora spirato da una schiera di valenti geometri di tutti i paesi (16).
 
 Ancora il Coatpont in un articolo publicato nel 1877 nella *Nouvelle correspondance mathématique* ha concepito la riga sotto un altro aspetto.
@@ -23,9 +21,6 @@ Ancora il Coatpont in un articolo publicato nel 1877 nella *Nouvelle corresponda
 Egli dice: « Je définis *règle* une *lame* offrant deux côtés rectilignes et paralléles, permettant de tracer des parallèles équidistantes », fondando così un nuovo ramo della Geometria, la *Geometria della riga piatta* (17). Non possiamo qui per i limiti prefissici dare più ampie notizie intorno a queste branche della Geometria, ma considerando l'utilità che di tali studî ne ricaverebbe specialmente l'insegnamento della matematica elementare nelle scuole medie, facciamo voti che qualche valente cultore delle discipline geometriche voglia scrivere un'opera per i nostri giovani studenti, dalla quale essi apprendano le costruzioni dei problemi euclidei coi diversi istrumenti di cui si possa fare uso.
 
 Il Mascheroni in quest'opera, ammirata anche dal non facile ammiratore Steiner, risolve, facendo uso del solo compasso, tutti i problemi euclidei con ingegnose costruzioni e risolve ancora con grandissima approssimazione diversi problemi di ordine superiore alla Geometria elementare propriamente detta, i quali esigono l'uso di altre curve oltre la circonferenza.
-
-.. folio:: 0024
-   :page: p. XI
 
 Se le sue dimostrazioni, con il continuo richiamo alle proposizioni di Euclide, del resto unico testo allora di Geometria elementare, riescano qualche volta pesanti e potrebbero essere oggidì semplificate, le sue costruzioni sono sempre elegantissime e spesso più semplici di quelle che ordinariamente si fanno adoperando e riga e compasso: di ciò il lettore può facilmente persuadersi adoperando p. es. il metodo della *Geomeotrografia del Lemoine* (18) per determinare la semplicità e l'esattezza di una costruzione geometrica. E « non vi è dotto geometra che anche oggigiorno, dopo quasi un secolo di avanzamenti in questa scienza, non possa studiare l'opera del Mascheroni senza ricavarne buon frutto (19) ».
 
@@ -35,15 +30,9 @@ Il giovine Generale, sollecito sempre di far stupire il pubblico sia nelle picco
 
 Il celebre matematico ed astronomo Delambre, segretario perpetuo dell'Istituto francese per la parte delle scienze esatte, nel rapporto generale che fa all'Imperatore Napoleone sui progressi della matematica dal 1789 al 1808, pur essendo parco lodatore degli stranieri, accennando l'opera del Mascheroni così si esprime: « La Geometria antica non ammetteva nelle sue dimostrazioni se non quello che può eseguirsi mediante la riga ed il compasso. Mascheroni più severo ancora volle escludere la riga. Vi è certamente da rimanere grandemente meravigliati del gran numero di nuove ed acutissime proposizioni ch'Egli ha saputo trovare in un argomento apparentemente esaurito. I suoi principali teoremi erano stati portati in Francia col Trattato di Campoformio dal vincitore e pacificatore dell'Italia. Nacque nei dotti francesi il desiderio di conoscere per intero l'opera di Mascheroni e ben tosto ne fu publicata la traduzione ».
 
-.. folio:: 0025
-   :page: p. XII
-
 La traduzione francese fu fatta, come abbiamo innanzi accennato, dal Carette e publicata a Parigi la prima volta nel 1798 ed una seconda volta nel 1825. Anche in Germania se ne fece una traduzione tedesca dal Güson, publicata a Berlino nel 1825.
 
 La bibliografia della *Geometria del compasso* non è punto ricca. Oltre le due edizioni della traduzione francese e l'edizione della traduzione tedesca dell'opera del Mascheroni, abbiamo alcuni rimaneggiamenti dell'opera medesima (20) e due note l'una del Dubouis nel *Journal de Math.* (t. XXII, 1892) e l'altra del professore G. Cesàro nelle *Mémoires de la société royale des sciences di Liège*, nelle quali si dimostra la possibilità di risolvere i problemi elementari col solo compasso, ignorando l'opera del Mascheroni. Abbiamo poi un breve studio dell'Adler (21), il quale dimostra lo stesso mediante il principio della trasformazione per raggi vettori reciproci. Un'applicazione degna di nota del metodo di Mascheroni è la divisione della circonferenza in 17 parti eguali ottenuta recentemente dal Gérard (22) col solo compasso, divisione che già il Klein diceva *certamente possibile* (23). Non si può quindi dire che « le ricerche compiute dall'autore della *Geometria del compasso*, abbiano gran che fornito ai geometri occasione di spingersi a studi ulteriori sull'argomento. È un male, perchè questo genere di ricerche non solo potrebbe condurre a risultati interessanti come curiosità scientifica, ma potrebbe anche rendere un buon servizio nel campo didattico » (24). Forse a ciò avrà contribuito la rarità dell'edizione dell'opera del Mascheroni, ed è perciò che siamo stati spinti a ripubblicarla.
-
-.. folio:: 0026
-   :page: p. XIII
 
 12\. Seguitiamo l'enumerazione delle opere del Mascheroni.
 
@@ -61,9 +50,6 @@ Di questo studio il Reullier così scrivea al Serbelloni: « Cet ouvrage m'a par
 
 Morto il Mascheroni, i numerosi suoi manoscritti esistenti a Parigi furono consegnati al fratello Giuseppe e da questi venduti nel 1819 al dotto bibliofilo avv. Aloisio Fantoni di Rovetta, il quale con venerabile affetto li ordinò, legandoli in volumi. Morto nel 1874 il Fantoni, gli eredi ne proposero la vendita ed il D.r Vincenzo Barca ne facea l'acquisto; morto questi i preziosi volumi passarono alla di lui erede la Signora Chiarina Barca-Albani.
 
-.. folio:: 0027
-   :page: p. XIV
-
 Questi manoscritti furono per invito del Pancaldi, Ministro degli affari esteri della Repubblica Cisalpina, la prima volta esaminati dal celebre astronomo dell'Osservatorio di Milano ab. Barnaba Oriani, il quale faceva voti che venissero publicati i due studi che contengono un *Trattato sulle misure delle Piramidi triangolari* e una *Memoria sulla integrazione di alcune formole per mezzo delle serie convergenti*, poichè « queste opere servirebbero ad illustrare semprepiù il nome d'un uomo che onorò la Patria e l'Italia co' suoi talenti » (25).
 
 Il Ravelli nella sua *Bibliografia* fa l'elenco degli scritti di questa grande raccolta, che comprende « ben 38 volumi autografi, parte in foglio, o in-4° od in-8°, » come pure l'elenco di altri autografi del Mascheroni. Più e più volte furono fatti voti che questi scritti venissero publicati, ma fin'oggi invano, non ostante che l'illustre prof. P. Riccardi nella nota innanzi accennata scrivesse fin dal 1886: « Fra le opere matematiche, ormai secolari, pubblicate da autori italiani, le quali conservano ancora un assoluto merito scientifico e letterario, ed un pregio bibliografico non comune, sono da noverarsi quelle del valentissimo geometra Lorenzo Mascheroni ». Ed anche a noi ci sia permesso ancora una volta di far voti che finalmente sia reso al Mascheroni il meritato tributo di riconoscenza all'opera sua publicando i suoi scritti inediti.
@@ -75,9 +61,6 @@ Parecchie delle opere di matematica del Mascheroni trovansi citate fra' testi di
 Pria di finire questi appunti sulle opere matematiche del Mascheroni sentiamo il dovere di rendere sentiti ringraziamenti all'illustre Dottore A. Monti, Professore dell'Ateneo di Pavia, il quale non solo ci fornì dei dati bibliografici, ma gentilmente ci mandò una fotografia del Mascheroni, dalla quale è presa l'effigie del matematico bergamasco che vedesi in questa ristampa. Questa fotografia è presa dal ritratto dell'Autore che trovasi in fronte all'elogio di Lui scritto dal march. Ferdinando Landi nel 1804 riprodotto ancora nel volume che il prof. Fiammazzo publicò in occasione del primo centenario della morte di Lorenzo Mascheroni.
 
 **Prof. Gaetano Fazzari.**
-
-.. folio:: 0028
-   :page: p. XV
 
 NOTE.
 -----
@@ -105,9 +88,6 @@ NOTE.
 \(11) Nel suo celebre volumetto publicato la prima volta nel 1833, *Die geometrischen Constructionem, ausgeführt mittelst der geraden Linie und eines festen Kreises* (Gesammelte Werke, Berlino, 1881).
 
 \(12) *Geométrie de la règle* (*Correspondance sur l'Ecole polytecnigne*, t. II, pag. 383), ed ancora *Memoire sur l'application de la theorie des transversales* (Parigi, 1822).
-
-.. folio:: 0029
-   :page: p. XVI
 
 \(13) *Exercitationum mathematicarum*, liber II. (Lugduno-Batavia, 1656).
 

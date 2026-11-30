@@ -6,6 +6,7 @@
 :nav_title: Book VII: Intersections
 :breadcrumb_title: Book VII: Intersections
 :folio: 0085
+:folios: 0085
 :page: 60
 
 .. _mascheroni-libro-7-en:
@@ -18,9 +19,6 @@ Book VII: Intersections of Lines & Circles
 ==========================================
 
 .. rubric:: *Libro Settimo: Della intersezione delle rette cogli archi di cerchio e tra loro (§§ 110–112)*
-
-.. folio:: 0085
-   :page: 60
 
 .. collection::
    :sort: order

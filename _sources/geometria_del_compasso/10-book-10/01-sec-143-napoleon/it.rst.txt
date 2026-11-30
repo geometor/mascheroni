@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0107
+:folios: 0107, 0108
 :title: §§ 143–145: Trovare il centro d'un cerchio dato — Problema di Napoleone (Fig. 71)
 :nav_title: §§ 143–145: Napoleon's Problem
 :breadcrumb_title: §§ 143–145: Napoleon's Problem
@@ -12,9 +13,6 @@
 
 §§ 143–145: Trovare il centro d'un cerchio dato — Problema di Napoleone (Fig. 71)
 =================================================================================
-
-.. folio:: 0107
-   :page: p. 82
 
 **LIBRO DECIMO**
 
@@ -27,13 +25,7 @@
 .. picture:: 0107.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0107, 0107.g1)
 
-.. picture:: 0107.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0107, 0107.g1)
-
 *Dim.* Essendo la :math:`BAE` una retta (15, lib. IV), l'angolo esterno :math:`LAB` è eguale ai due interni opposti :math:`ALE, AEL` presi insieme nel triangolo :math:`ALE` (32, lib. I). Ora i triangoli :math:`LAE, LAQ` hanno tutti i lati eguali fra loro; quindi hanno eguali gli angoli opposti ai lati eguali (8, lib. I). È dunque l'angolo :math:`AEL = QAL` ed :math:`ALE = ALQ`. Dunque l'angolo :math:`LAB` è eguale ai due presi insieme :math:`QAL` e :math:`QLA`. E tolto via da tutte due le parti l'angolo :math:`QAL`, resta l'angolo :math:`QAB = QLA`. Sarà dunque nel triangolo :math:`LAQ` la somma degli altri due angoli :math:`LAQ, LQA` eguale alla somma dei due angoli :math:`AQB, ABQ` nel triangolo :math:`ABQ` (32, lib. I). Ma questi due triangoli :math:`LAQ, ABQ` sono isosceli per costruzione; dunque gli angoli alla loro base saranno eguali alla semisomma (5, lib. I), e però eguali nell'uno e nell'altro triangolo tra loro. Saranno dunque i triangoli :math:`LAQ, ABQ` simili (4, lib. VI), e sarà :math:`LA` ad :math:`AQ`, come :math:`AQ` a :math:`QB`. E sostituendo valori eguali, sarà :math:`ME` ad :math:`EA`, come :math:`AB` ad :math:`OB`. Dunque i triangoli isosceli :math:`MAE, AOB`, avendo i lati proporzionali, sono equiangoli tra loro (5, lib. VI), ed è l'angolo :math:`OAB = AME = AEM`. Ma l'angolo :math:`MAB` esterno è eguale ai due interni, eguali tra loro, presi insieme :math:`AME, AEM` nel triangolo :math:`AEM` (32, lib. I). Dunque sarà eguale all'angolo :math:`OAB` preso due volte; ossia sarà :math:`OAB = OAM`. Ma sono ancora nei due triangoli :math:`OAB, OAM` eguali tra loro i lati :math:`AB, AM`, ed il lato :math:`OA` è comune; cioè i due triangoli hanno un angolo eguale compreso fra lati eguali; dunque (4, lib. I) sarà anche il terzo lato :math:`OB` d'un triangolo eguale al terzo lato :math:`OM` dell'altro. Dunque le tre :math:`OB, OA, OM` sono eguali, e però :math:`O` è il centro, che si cercava del circolo :math:`MAB` (9, lib. III).
-
-.. folio:: 0108
-   :page: p. 83
 
 **144.** Qualora s'è trovato il valore della :math:`QB` terza proporzionale alle due :math:`LA, AQ`, ossia alle due :math:`EM, EA`, che è il valore del raggio del cerchio, di cui si cerca il centro, basterà prendere due punti ad arbitrio nella circonferenza del cerchio, e fatto centro in essi, con questo raggio segnare due archi, che si taglino. La loro sezione sarà il centro del cerchio.
 

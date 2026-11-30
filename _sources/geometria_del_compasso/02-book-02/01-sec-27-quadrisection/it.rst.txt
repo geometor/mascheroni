@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0048
+:folios: 0048, 0049
 :title: §§ 27–29: Divisione della circonferenza in quattro parti eguali
 :nav_title: §§ 27–29: Circle Quadrisection
 :breadcrumb_title: §§ 27–29: Circle Quadrisection
@@ -13,9 +14,6 @@
 §§ 27–29: Divisione della circonferenza in quattro parti eguali
 ===============================================================
 
-.. folio:: 0048
-   :page: p. 19
-
 **LIBRO SECONDO**
 
 **DELLA DIVISIONE DELLA CIRCONFERENZA E DEGLI ARCHI DEL CERCHIO.**
@@ -25,13 +23,7 @@
 .. picture:: 0048.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0048, 0048.g1)
 
-.. picture:: 0048.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0048, 0048.g1)
-
 *Sol.* Nella stessa circonferenza di faccia al raggio :math:`AB = Bc = BC = CD = DE = Ed` col primo compasso (§ 10, 8). Sarà :math:`dc =` :math:`cB = BA` (15, lib. IV). Si faccia a :math:`BD = Ba = Ea` col 2° compasso; ad :math:`Aa = BF = Bf` col 3° compasso. Si avrà divisa la circonferenza in quattro parti eguali :math:`BF`, :math:`FE`, :math:`Ff`, :math:`fB`.
-
-.. folio:: 0049
-   :page: p. 20
 
 *Dim.* Essendo :math:`BAE` un diametro (15, lib. IV); e avendo i triangoli :math:`aAB`, :math:`aAE` tutti i lati eguali, e però eguali gli angoli :math:`aAB`, :math:`aAE` (8, lib. I); questi saranno retti (13, lib. I). Dunque :math:`(aB)^2 = (AB)^2 + (aA)^2` (47, lib. I); e sottraendo :math:`(AB)^2` da tutte due le parti, si ha :math:`(aB)^2 - (AB)^2 = (aA)^2`. Si faccia per brevità :math:`AB = 1`; sarà :math:`(aB)^2 = (BD)^2 = 3` (§ 2). Sarà dunque :math:`(aA)^2 = 3 - 1 = 2`, e quindi anche :math:`(BF)^2 = (aA)^2 = 2 = 1 + 1 = (AB)^2 + (AF^2)`. Dunque nel triangolo :math:`FAB` l'angolo :math:`FAB` sarà retto (48, lib. I), e però anche l'angolo :math:`FAE` (13, lib. I). Saranno dunque gli archi :math:`BF`, :math:`FE` eguali tra loro, e quarti di cerchio, come pure gli archi :math:`Bf`, :math:`fE`.
 

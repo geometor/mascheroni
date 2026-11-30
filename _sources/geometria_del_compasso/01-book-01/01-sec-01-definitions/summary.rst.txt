@@ -4,6 +4,7 @@
 :nav_title: §§ 1–5: Principles
 :breadcrumb_title: §§ 1–5: Principles
 :folio: 0040
+:folios: 0040
 :page: 11
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,8 +14,5 @@
 =============================================================
 §§ 1–5: Principles & Fundamental Compass Operations — Summary
 =============================================================
-
-.. folio:: 0040
-   :page: 11
 
 Foundational compass primitive (§§ 1–5, Fig. 1): two-circle equilateral intersection :math:`A(AE) \cap E(EA) = \{D, d\}`, hexagon stepping, and the :math:`\sqrt{3}` chord.

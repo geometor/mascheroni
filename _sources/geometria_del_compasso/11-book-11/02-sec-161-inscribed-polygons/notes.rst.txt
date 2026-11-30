@@ -4,6 +4,7 @@
 :nav_title: §§ 161–169: Inscribed Polygons
 :breadcrumb_title: §§ 161–169: Inscribed Polygons
 :folio: 0115
+:folios: 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123
 :page: 90
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,36 +27,6 @@ Paired Visual Assets
 
 * ``0115.g1.png`` — Archival Fig. 79 (folio 0115, p. 90): Inscribing a square inside an equilateral triangle (§ 161)
 * ``0120.g1.png`` — Archival Fig. 83 (folio 0120, p. 95): Master multi-circle figure for octagon doubling and tripling (§ 165)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0115
-   :page: 90
-
-.. folio:: 0116
-   :page: 91
-
-.. folio:: 0117
-   :page: 92
-
-.. folio:: 0118
-   :page: 93
-
-.. folio:: 0119
-   :page: 94
-
-.. folio:: 0120
-   :page: 95
-
-.. folio:: 0121
-   :page: 96
-
-.. folio:: 0122
-   :page: 97
-
-.. folio:: 0123
-   :page: 98
 
 ----
 

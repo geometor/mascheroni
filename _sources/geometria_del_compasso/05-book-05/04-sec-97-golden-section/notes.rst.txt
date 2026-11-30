@@ -4,6 +4,7 @@
 :nav_title: §§ 97–98: Golden Section
 :breadcrumb_title: §§ 97–98: Golden Section
 :folio: 0075
+:folios: 0075
 :page: 50
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,12 +27,6 @@ Paired Visual Assets
 
 * ``0075.g1.svg`` — Calibrated 5-layer vector diagram of Book V § 97 (Fig. 41): Golden Section Ab = φ⁻¹·AB
 * ``0075.g1.png`` — Archival Fig. 41 (folio 0075, p. 50): Compass-only division of AB in extreme and mean ratio
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0075
-   :page: 50
 
 ----
 

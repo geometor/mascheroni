@@ -4,6 +4,7 @@
 :nav_title: §§ 151–160: Trig Identities
 :breadcrumb_title: §§ 151–160: Trig Identities
 :folio: 0111
+:folios: 0111
 :page: 86
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 ================================================================
 §§ 151–160: Compass Proofs of Trigonometric Identities — Summary
 ================================================================
-
-.. folio:: 0111
-   :page: 86
 
 Synthetic compass-geometry toolkit of trigonometric sum, half-angle, and chord identities (§§ 151–160, Figs. 76–78).
