@@ -15,26 +15,9 @@ Lorenzo Mascheroni
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: geometria_del_compasso/05-book-05/02-sec-93-fourth-prop/0073.g1.png
-         :alt: Lorenzo Mascheroni Fig. 39 Fourth Proportional by Compass Alone (1901 chalkboard plate)
-         :target: geometria_del_compasso/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Pavia 1797 / Palermo 1901 · 12 Books · 55 Leaves · §§ 1–280
-
-      **The Geometry of the Compass** (*La Geometria del Compasso*) — Complete 12-book edition across **English · Italian · Summary · Notes** tracks, featuring **85 cropped chalkboard plates** from Fazzari's 1901 centenary edition, **16 calibrated interactive SVGs**, and full cross-references to Georg Mohr and Émile Lemoine.
-
-      .. container:: home-actions
-
-         * :doc:`Open La Geometria del Compasso → <geometria_del_compasso/index>`
-         * :doc:`Book V (Proportional Distances) → <geometria_del_compasso/05-book-05/index>`
-         * :doc:`Book X (Napoleon's Problem) → <geometria_del_compasso/10-book-10/index>`
-         * :doc:`Symbolic Demos → <demos/index>`
+.. card:: geometria_del_compasso/index
+   :layout: hero
+   :highlights: Book V (Proportional Distances) <geometria_del_compasso/05-book-05/index>, Book X (Napoleon's Problem) <geometria_del_compasso/10-book-10/index>, Symbolic Demos <demos/index>
 
 Key Features
 ------------
