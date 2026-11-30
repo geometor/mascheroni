@@ -1,0 +1,11 @@
+Folio 0144 (Page 119) — Diplomatic Notes
+========================================
+
+- **Unit**: ``11-book-11/05-sec-186-tessellations`` (§§ 191–192).
+- **Running Header**: ``119`` (top right); omitted from ``0144.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0143`` (``che`` → ``passerà per np.``).
+  - Note Pappus reference in ``§ 191``: ``*Pappo*, lib. VIII, Prob. 15, Prop. 19``.
+  - ``§ 192`` begins Mascheroni's general synthesis confirming completeness of compass-only constructions.
+- **Cross-Page Continuity**: Ends mid-sentence at ``nel Libro Terzo § 64``, continuing on Folio ``0145`` with ``e seguenti``.

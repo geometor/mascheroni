@@ -1,0 +1,26 @@
+Folio 0052 (Page 23) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0051.rst``): Printed page ``22``, ending mid-sentence in § 38 *Dim.* at ``essendo retto``.
+- **Current Folio** (``0052.rst``): Printed page ``23``, completing § 38 and § 39 (unit ``02-book-02/03-sec-36-chords-48``), and presenting the enunciation of § 40 after ``.. unit-break:: 02-book-02/04-sec-40-pentagon``.
+- **Following Folio** (``0053.rst``): Printed page ``24``, continuing § 40 with *Fig. 12* and *Sol.*.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``23`` (omitted from ``0052.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Orthography & Spacing**: Preserved ``ajuto`` (§ 39) and ``vigesimaquarta`` (§ 38 *Dim.*); normalized thin spaces in ``l' angolo`` → ``l'angolo`` and ``( a N )^2`` → ``(aN)^2``. Note ``sottraggono`` appears here with standard double ``gg`` (contrast ``sottragono`` on p. 21).
+- **Unit Boundary**: Inserted ``.. unit-break:: 02-book-02/04-sec-40-pentagon`` immediately before ``**40.**``.

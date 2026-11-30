@@ -1,0 +1,11 @@
+Folio 0140 (Page 115) — Diplomatic Notes
+========================================
+
+- **Unit**: ``11-book-11/05-sec-186-tessellations`` (§§ 186–188).
+- **Running Header**: ``115`` (top right); omitted from ``0140.rst``.
+- **Signature**: None printed.
+- **Printed Figures (Not Extracted as Plates)**: Two chalkboard figures appear in the right column: ``Fig. 97`` (pentagram/pentalfa with outer vertices ``A, B, C, D, E`` and inner intersections ``a, b, c, d, e``) beside ``§ 187``, and ``Fig. 98`` (six equal regular pentagons inscribed in a circle) beside ``§ 187 Dim.`` and ``§ 188``. Neither figure has registered ``0140.json`` / ``0140.g*`` files.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0139`` (``esterni al quadrilatero LMNQ,`` → ``dunque lo saranno anche gli interni``).
+  - Historical note in ``§ 187``: ``Questa figura è il pentalfa, ossia l'igia di Pitagora.``
+- **Cross-Page Continuity**: Ends mid-word/mid-sentence at ``Si``, continuing on Folio ``0141`` with ``faccia nella circonferenza``.

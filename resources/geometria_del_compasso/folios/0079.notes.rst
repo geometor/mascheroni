@@ -1,0 +1,27 @@
+Folio 0079 (p. 54) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0078.rst``): §§ 102–103 and opening of § 104 *Sol.*.
+- **Current Folio** (``0079.rst``): Continuation of § 104 *Sol.*, the full 25-entry table of half-roots (:math:`\frac{1}{2}\sqrt{1}` through :math:`\frac{1}{2}\sqrt{25}`), and opening of *Dim.*.
+- **Following Folio** (``0080.rst``): Continuation of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{2}` through :math:`\frac{1}{2}\sqrt{6}`).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``54`` (top left corner; omitted from ``0079.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None on this folio (all references refer back to Fig. 45 on folio ``0078``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Half-Roots Table Layout**: The 1901 print arranges :math:`\frac{1}{2}\sqrt{1}`–:math:`\frac{1}{2}\sqrt{24}` in two columns separated by a double vertical rule (``||``), with :math:`HE = \frac{1}{2}\sqrt{25}.` centered below; transcribed inside a ``.. math::`` ``\begin{aligned}`` block.
+- **Cross-Folio Hyphenation**: Ends mid-word with ``ra-``, continuing as ``gione`` on folio ``0080``.
+- **Scan Artifacts**: Soft grey scanning shadow in the lower-left blank margin.

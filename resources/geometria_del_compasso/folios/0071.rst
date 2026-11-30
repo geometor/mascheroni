@@ -1,0 +1,41 @@
+:folio: 0071
+:page: 46
+:book: La Geometria del Compasso (1901)
+:section: 04-book-04
+:unit: 04-book-04/05-sec-82-tests
+:title: Libro Quarto — § 85; Libro Quinto — §§ 86–87
+:language: it
+:kind: body
+:status: ok
+
+se ciò è; saranno parallele; se no; convergeranno dalla parte della minore.
+
+.. picture:: 0071.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0071, 0071.g1)
+
+.. picture:: 0071.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0071, 0071.g1)
+
+*Dim.* Le :math:`DE, CF` sono perpendicolari alla :math:`AB`, e sono tagliate per metà da essa in due punti :math:`M` ed :math:`N` (§ 14). Dunque sono duple rispettivamente delle distanze :math:`DM, CN` dei punti :math:`D` e :math:`C` dalla retta :math:`AB`. Se dunque saranno eguali, le distanze saranno eguali, e quindi le :math:`AB, DC` parallele; altrimenti convergeranno.
+
+.. unit-break:: 05-book-05/01-sec-86-third-prop
+
+**LIBRO QUINTO**
+
+**DELLE DISTANZE PROPORZIONALI**
+
+**86.** *Prob.* Trovare una terza proporzionale alle due distanze :math:`Qp, MN` (fig. 35), delle quali la prima :math:`Qp` è maggiore della seconda :math:`MN`.
+
+.. picture:: 0071.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0071, 0071.g2)
+
+.. picture:: 0071.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0071, 0071.g2)
+
+*Sol.* Col centro :math:`Q`, e col raggio :math:`Qp` si descriva un arco indefinito :math:`ApB`. Col centro :math:`p`, e col raggio :math:`MN` si descriva la semicirconferenza :math:`BAS`. Sarà :math:`AS` la terza proporzionale.
+
+*Dim.* Pel Lemma del § 22 sarà :math:`AS \cdot pQ = (Ap)^2`. Dunque :math:`AS \cdot pQ = (MN)^2`. Quindi (17, lib. VI) :math:`pQ : MN :: MN : AS`.
+
+**87.** Trovare una terza proporzionale alle due distanze :math:`Qp, MN` (fig. 36), delle quali la prima è minore della seconda, ma però maggiore della metà di quella.
+
+*Avv.* Ci accorgeremo, che la :math:`Qp` sia maggiore della metà della :math:`MN`, se i due circoli descritti coi centri :math:`Q` e :math:`p`, che sono gli estremi della prima distanza, e coi raggi :math:`Qp` ed :math:`MN`, che sono le due distanze date, si taglino tra loro come nella figura.

@@ -1,0 +1,17 @@
+:folio: 0146
+:page: 121
+:book: Libro Duodecimo
+:unit: 12-book-12/01-sec-193-approx-equations
+:title: §§ 193–197: Metodo di approssimazione e i tre punti memorabili a, b, e (p. 121)
+:language: it
+:status: ok
+
+lasciano certo in pratica tale dubbio di piccoli errori, talvolta non ben calcolabili, che si avrà in moltissimi casi a preferire all'esattezza teorica di que' metodi un'approssimazione pratica abbastanza grande d'una costruzione fatta col compasso e colla riga. In questi casi dico, che il maggior numero delle volte sarà preferibile ancora una risoluzione ottenuta col solo compasso. Gli esempj lo mostreranno a chi vorrà fare il confronto delle nostre Soluzioni colle già conosciute.
+
+**194.** Non essendovi finora metodo generale per ottenere colla Geometria Elementare queste approssimazioni, non si dovrà aspettare, che nemmeno io ne proponga uno per la mia *Geometria del Compasso*. Io non chiamo metodo Geometrico di approssimazione quello di ottenere prossimamente un valore coll'ajuto d'una di quelle scale, che si dicono geometriche, poichè all'uso di essa dovendo precedere un calcolo aritmetico; il metodo stesso si deve piuttosto chiamare aritmetico. Si supponga, per esempio, che si voglia la radice cubica del numero 2; l'estrazione, che si vuol fare aritmeticamente di questa radice per poter poi prendere le parti decimali o rotti di altra natura sopra una scala geometrica col compasso, ad oggetto di duplicare qualche cubo, fa sì, che il ripiego sia di ragione dell'Aritmetica, piuttosto che della Geometria.
+
+**195.** Io non ho potuto specolare finora altro mezzo di ottenere prossimamente la soluzione di molti Problemi utili, superiori al secondo grado, fuori di quello di trovare varj generi, e come classi di costruzioni di figure elementari; quindi di assoggettare al calcolo il più gran numero che si possa, dei casi particolari pressochè innumerabili, che ne risultano. Tra essi scegliere quelli, che servono meglio all'intento, e adoperarli a risolvere il Problema.
+
+**196.** Di questi generi, e quasi classi di costruzioni io ne ho esaminate molte, e tengo a parte delle ricerche sulle medesime. La più semplice classe e quella, della quale quasi unicamente faremo uso in quest'ultimo Libro della nostra Geometria, è fondata sui tre punti memorabili :math:`a, b` ed :math:`e` (fig. 9, 11 e 12) (§ 59), che ci hanno già servito tanto ne' libri antecedenti, e sui quali venghiamo ad esporre le dodici equazioni da noi promesse (§ 59).
+
+**197.** Sia (fig. 12) il punto :math:`Z` considerato per un punto qua-

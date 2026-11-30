@@ -1,0 +1,11 @@
+Folio 0147 (Page 122) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/01-sec-193-approx-equations`` (§§ 197–201).
+- **Running Header**: ``122`` (top left); omitted from ``0147.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Completes the cross-page hyphenated word ``qua-`` + ``lunque`` from Folio ``0146``.
+  - In ``§ 199``, the 1901 edition prints ``(Ae) = 2 - \sqrt{2}`` (omitting the exponent ``^2`` on ``(Ae)``; cf. ``(eB)^2 = (AB)^2 + (Ae)^2 = 3 - \sqrt{2}``), and labels the minus-sign equation ``(A') ..... a^2 = 3 - 2 \operatorname{sen} A \cdot \sqrt{2}``; both preserved verbatim. Also ``segno-`` at line end normalized to ``segno prefisso``.
+  - In ``§ 201``, ``(156)`` lacks the section sign ``§`` in print, and ``\operatorname{sen}`` in equation ``(1)`` has slightly chipped glyphs but is completely legible.
+- **Cross-Page Continuity**: Ends cleanly at equation ``(1)``; Folio ``0148`` begins ``202.``.

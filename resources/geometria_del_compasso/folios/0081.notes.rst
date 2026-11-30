@@ -1,0 +1,26 @@
+Folio 0081 (p. 56) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0080.rst``): Continuation of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{2}`–:math:`\frac{1}{2}\sqrt{6}`).
+- **Current Folio** (``0081.rst``): Continuation of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{7}` through :math:`\frac{1}{2}\sqrt{14}`, and setup for :math:`\frac{1}{2}\sqrt{15}`).
+- **Following Folio** (``0082.rst``): Continuation of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{15}` through :math:`\frac{1}{2}\sqrt{24}`).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``56`` (top left corner; omitted from ``0081.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printed Reference Error (`§ 2`)**: In paragraph 6, ``(BD)^2 = 3 (§ 2)`` prints ``§ 2`` (omitting ``9`` of ``§ 29``); preserved verbatim.
+- **Cross-Folio Hyphenation**: Ends mid-word with ``aven-``, continuing as ``do`` on folio ``0082``.

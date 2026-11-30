@@ -1,0 +1,28 @@
+Folio 0018 (Page V) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0017.rst``): Continues the sentence from the bottom of p. IV (``...essendo già stato dal Bonaparte, / primo Console...``).
+- **Current Folio** (``0018.rst``): Records Mascheroni's death in Paris on 14 July 1800, quotes Vincenzo Monti's tercet, and opens the numbered catalogue of Mascheroni's mathematical works (items 1–2).
+- **Following Folio** (``0019.rst``): Continues the sentence ending ``di sospendere ad`` onto p. VI.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: Unprinted/cropped at top (implicitly p. V, between p. IV on ``0017.png`` and p. VI on ``0019.png``).
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Asterism**: Centered triangular three-asterisk divider separating the biographical sketch from the catalogue of mathematical works, represented as ``* * *``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Intra-Page Line Wraps**: Soft line-break hyphens within the page (e.g., ``scien- / tifiche``) are joined into unbroken words (``scientifiche``).
+- **Verse Block**: Preserved the three-line indented tercet as an RST line block.
+- **Italics & Small Capitals**: Preserved printed italics for *alma gentile*, *Bibliografia mascheroniana*, *Elenco delle biografie, elogi e notizie*, *Della più bella proprietà...*, and *Maniera di misurare...*; normalized small-caps ``MASCHERONI`` to ``Mascheroni``.
+- **Inline Footnote Callout**: ``(3)`` preserved inline after ``nostro Autore``.
+- **Orthography**: Preserved ``in-8°``, ``tav.``, ``conosceasi``, ``dimostrasi``, ``Muscenbroeck``.

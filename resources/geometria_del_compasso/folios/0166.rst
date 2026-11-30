@@ -1,0 +1,31 @@
+:folio: 0166
+:page: 141
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/03-sec-236-minutes-decimal
+:title: Libro XII §§ 258–262 (p. 141)
+:language: it
+:kind: body
+:status: ok
+
+**258.** *Prob.* Trovare l'arco di un quinto di grado nuovo senza l'eccesso di un minuto secondo vecchio.
+
+*Sol.* Presa sul compasso la corda di :math:`51^\circ`, e fatto centro in :math:`e` si segni un arco, che tagli il quadrante in :math:`Z`; sarà l'arco :math:`BZ` di trentasette gradi nuovi coll'aggiunta di un quinto di grado col piccolo errore indicato.
+
+*Dim.* Se nell'equazione (6) si faccia :math:`E' = 51^\circ`, si avrà :math:`E = 33^\circ\,28'\,\frac{1968}{2426} = 33^\circ\,28'\,48''\,\frac{1632}{2426}`. Ma :math:`33^\circ\,28'\,48'' = 0{,}372`. Dunque ecc.
+
+**259.** *Prob.* Trovare l'arco di quattro decime di un nuovo grado senza l'eccesso di :math:`16'''` antichi.
+
+*Sol.* Sia l'arco :math:`BV = 76^\circ\,30'`, e si prenda un'apertura di compasso :math:`= bZ`, colla quale fatto centro in :math:`a` si segni un arco, che tagli il quadrante in un punto :math:`Z'`. Sarà l'arco :math:`BZ' = 0{,}094`, cioè a nove gradi nuovi, e quattro decime coll'eccesso indicato.
+
+*Dim.* Se nell'equazione (7) s'introduca :math:`B = 76^\circ\,30'`; ne verrà :math:`A = 8^\circ\,27'\,\frac{1738}{2877}`. Ma :math:`8^\circ\,27'\,\frac{1726}{2877} = 0{,}094`. Dunque ecc.
+
+**260.** *Prob.* Dividere un grado della nuova divisione in dieci parti eguali.
+
+*Sol.* Avendolo diviso per metà per via del § 257, si sottraggono dall'arco di :math:`0{,}005` gli archi di :math:`0{,}004` (§ 259) e di :math:`0{,}002` (§ 258), e si avranno gli archi di :math:`0{,}001`, e di :math:`0{,}003` con l'errore di soli minuti terzi della vecchia divisione. Si avranno dunque tutti gli archi per la divisione dell'arco di :math:`0{,}005` in cinque parti, e quindi dividendo similmente l'altra metà del grado, resterà diviso tutto in dieci parti eguali.
+
+**361.** Si potranno fare sottrazioni e somme de' suddetti archi in modo, che contrapponendo gli eccessi ai difetti ne risulti una millesima quasi esatta. Si potrà quindi innanzi supporre diviso il quadrante in millesime, ossia di dieci in dieci nuovi minuti. Questi si supporranno esatti per semplicità del calcolo.
+
+**262.** *Prob.* Trovare l'arco d'un nuovo minuto senza l'errore di un vecchio minuto terzo.
+
+*Sol.* Sia un arco :math:`Bz = -1^\circ\,30'`. La distanza :math:`az` sarà corda

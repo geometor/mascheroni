@@ -1,0 +1,28 @@
+Folio 0071 (p. 46) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0070.rst``): Conclusion of § 82, §§ 83–84, and opening of § 85.
+- **Current Folio** (``0071.rst``): Completion of § 85 (``04-book-04/05-sec-82-tests``), followed by ``.. unit-break:: 05-book-05/01-sec-86-third-prop``, Book V heading (*LIBRO QUINTO — DELLE DISTANZE PROPORZIONALI*), § 86, and opening of § 87.
+- **Following Folio** (``0072.rst``): *Sol.* and *Dim.* of § 87, §§ 88–89, and opening of § 90.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``46`` (top left corner; omitted from ``0071.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0071.g1``** (``0071.g1.png`` + ``0071.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 34`` beside § 85 *Dim.*, showing perpendiculars :math:`DE` and :math:`CF` bisected at :math:`M` and :math:`N` on :math:`AB`. Placed after the opening continuation line of *Sol.* so the cross-folio sentence merges cleanly.
+- **``0071.g2``** (``0071.g2.png`` + ``0071.g2.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 35`` beside § 86 *Sol.* and *Dim.*, showing semicircle :math:`BAS` centred at :math:`p`, arc :math:`ApB` centred at :math:`Q`, and reference segment :math:`MN`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Omitted Rubric**: Section ``**87.**`` omits ``*Prob.*`` in the 1901 print; preserved verbatim.
+- **Multi-Unit Boundary**: Transitions via ``.. unit-break:: 05-book-05/01-sec-86-third-prop`` immediately before ``**LIBRO QUINTO**``.
+- **Scan Artifacts**: Large dark ink blotch in the lower-left margin and minor specks near ``tagliate`` and above ``LIBRO QUINTO``.

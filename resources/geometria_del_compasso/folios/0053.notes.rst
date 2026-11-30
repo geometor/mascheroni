@@ -1,0 +1,27 @@
+Folio 0053 (Page 24) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0052.rst``): Printed page ``23``, ending cleanly with the enunciation of § 40.
+- **Current Folio** (``0053.rst``): Printed page ``24``, opening with *Fig. 12* and continuing § 40 *Sol.* and *Dim.*.
+- **Following Folio** (``0054.rst``): Printed page ``25``, continuing mid-sentence from ``e il triangolo NbX rettangolo`` into ``in X...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``24`` (omitted from ``0053.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **``0053.g1``** (``0053.g1.png`` and calibrated vector ``0053.g1.svg``, registered in ``0053.json``): Large octagonal black-ground woodcut diagram (*Fig. 12*) centered at the top of p. 24, showing the 120-part circle division and pentagon/decagon constructions (:math:`b, Q, X, y, T, V`).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer's Typo Preserved**: In the third line below *Fig. 12*, ``Sarà larco BQ`` omits the apostrophe in *l'arco*; preserved verbatim as ``larco``.
+- **Fractions**: Rendered printed ``3/4`` as ``\frac{3}{4}`` inside ``:math:``.
+- **Cross-Folio Break**: Ends mid-sentence at ``rettangolo``, continuing onto ``0054.rst``.

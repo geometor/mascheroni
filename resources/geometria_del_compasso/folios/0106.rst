@@ -1,0 +1,18 @@
+:folio: 0106
+:page: 81
+:book: Libro Nono
+:unit: 09-book-09/03-sec-135-given-side
+:language: it
+:status: transcribed
+
+**141.** *Prob.* Sopra un lato dato :math:`AB` costruire un poligono regolare (fig. 69) qualunque tra quelli, che si possono inscrivere al cerchio (§ 128).
+
+*Sol.* Col raggio :math:`AB` si descriva un cerchio :math:`BDd`. In esso si iscriva un poligono regolare simile a quello, che si vuole costruire sul lato :math:`AB`, cioè di un egual numero di lati (§ 128); e sia :math:`Bl` un lato di questo poligono inscritto. A questo lato :math:`Bl` e al raggio :math:`AB` si trovi la terza proporzionale (§§ 87, 89, 90, 91, 92). Con essa presa per raggio, e coi centri :math:`A` e :math:`B` si segnino due archi, che si taglino in :math:`V`. Collo stesso raggio :math:`VA`, centro :math:`V` si descriva un cerchio :math:`ABLMN`, ecc., e si faccia ad :math:`AB = BL = LM = MN` ecc. I punti :math:`A, B, L, M, N`, ecc. saranno i vertici del poligono cercato.
+
+*Dim.* Avendo il triangolo :math:`BAl` i lati proporzionali ai lati del triangolo :math:`BVA`, sarà l'angolo :math:`BAl = BVA` (5, lib. VI). Dunque gli archi :math:`Bl, BA`, che li misurano, saranno porzioni eguali delle loro circonferenze. Dunque ecc.
+
+**142.** *Prob.* Costruire (fig. 70) un quadrato intorno ad una data diagonale :math:`AB`.
+
+*Sol.* Col raggio :math:`AB`, centro :math:`A` si descriva l'arco :math:`BCDE`. Collo stesso raggio, e col centro :math:`B` si descriva l'arco indefinito :math:`CP`, e si faccia a :math:`BC = CD = DE`. Si faccia poi a :math:`BD = Ba = Ea`. Ora col raggio :math:`Aa`, e col centro :math:`E` si tagli l'arco :math:`CP` in :math:`P`. Col raggio :math:`AP`, e coi centri :math:`A` e :math:`B` si segnino due archi, che si taglino in :math:`L` ed :math:`M`. Sarà :math:`ALBM` il quadrato cercato.
+
+*Dim.* Se si supponga per brevità :math:`AB = 1`, sarà :math:`AP = \frac{1}{2}\sqrt{2}` (§ 104) :math:`= AL = BL`. Quindi :math:`(AL)^2 = (BL)^2 = \frac{1}{2}`, ed :math:`(AL)^2 + (BL)^2 = 1 = (AB)^2`. Dunque l'angolo :math:`BLA` è retto (48, lib. I), e semiretti i due angoli eguali tra loro :math:`LBA, LAB` (5 e 32, lib. I). Istessamente si dimostrerà essere retto l'angolo :math:`BMA`, e semiretti gli angoli :math:`MBA, MAB`. Dunque saranno retti gli angoli :math:`MBL, MAL` ed :math:`ALBM` sarà il quadrato cercato.

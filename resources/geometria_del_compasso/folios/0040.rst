@@ -1,0 +1,27 @@
+:folio: 0040
+:page: 11
+:book: Libro Primo
+:section: Preliminare
+:unit: 01-book-01/01-sec-01-definitions
+:title: Libro Primo — Preliminare (§§ 1–2)
+:language: it
+:kind: body
+:status: ok
+
+**LIBRO PRIMO**
+
+**PRELIMINARE**
+
+**1.** Chiamo *Geometria del Compasso* quella, che per via del solo compasso senza la riga determina la posizione dei punti.
+
+Dati per esempio due punti :math:`A` ed :math:`E` (fig. 1); se si cerchi il terzo :math:`D`, che sia tanto lontano da ciascuno di essi, quanto essi lo sono tra loro; si descrivano coll'intervallo, ossia raggio :math:`AE`, e coi centri :math:`A`, ed :math:`E` i due cerchj :math:`EDB`, :math:`ADV`, che si tagliano nel punto :math:`D`; questo punto sarà il cercato; poichè sarà lontano dai punti :math:`A`, ed :math:`E` d'un intervallo eguale ad :math:`AE` (Prop. 1, lib. I Eucl.). Questo punto :math:`D` si è trovato col solo compasso senza la riga.
+
+.. picture:: 0040.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0040, 0040.g1)
+
+.. picture:: 0040.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0040, 0040.g1)
+
+**2.** Può accadere che la posizione di un punto si trovi col solo compasso; ma per dimostrare la proposizione ci sia bisogno di costruire la figura col mezzo della riga.
+
+Se per esempio, dati due punti :math:`A` e :math:`B`, che sieno lontani

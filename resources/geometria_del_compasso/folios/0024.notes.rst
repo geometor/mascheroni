@@ -1,0 +1,27 @@
+Folio 0024 (Page XI) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0023.rst``): Completes the sentence from the bottom of p. X (``...facendo uso del solo compasso, tutti / i problemi euclidei...``).
+- **Current Folio** (``0024.rst``): Discusses Lemoine's *Géométrographie*, Mascheroni's presentation of the work to Bonaparte at Mombello (17 May 1797), the *Moniteur* notice of Carette's French translation, Laplace's remark at the Institut, and opens Delambre's report to Napoleon.
+- **Following Folio** (``0025.rst``): Continues the sentence ending ``sui progressi della`` onto p. XII.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``XI`` at top right (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printed Typographic Variants**: Preserved 1901 forms ``Geomeotrografia`` (for *Geometrografia*), ``Carrette`` (compare ``Carette`` on ``0025.rst``), ``giovine``, and the comma placement ``generale fuorchè, lezioni``.
+- **French Quotation**: Collapsed repeated line-initial ``«``; preserved the printed forms ``ancore``, ``déja``, ``fît connoitre``, and acute ``á`` in ``á Laplace et á Lagrange``.
+- **Small Capitals & Italics**: Normalized small-caps ``MASCHERONI`` to ``Mascheroni``; preserved italics for *Geomeotrografia del Lemoine*, *Bonaparte l'italico*, *Moniteur*, and *Geometria del compasso*.
+- **Inline Footnote Callouts**: ``(18)`` and ``(19)`` preserved inline.

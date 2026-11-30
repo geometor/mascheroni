@@ -1,0 +1,12 @@
+Folio 0138 (Page 113) — Diplomatic Notes
+========================================
+
+- **Units**: ``11-book-11/04-sec-180-kepler-platonic`` (§ 185 conclusion) → ``.. unit-break:: 11-book-11/05-sec-186-tessellations`` (§ 186).
+- **Running Header**: ``113`` (top right); omitted from ``0138.rst``.
+- **Signature**: None printed.
+- **Plate**: ``0138.g1`` (``Fig. 96``) — Five equal squares forming a Greek cross inscribed in a circle; embedded with both ``0138.g1.svg`` and ``0138.g1.png`` beside ``§ 186 Sol.``.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0137`` (``coi`` → ``punti Q, A, p, B, P``).
+  - ``alla tre BR, BD, RE`` in ``§ 185 Dim.`` is a 1901 print typo for ``alle tre``; preserved diplomatically.
+  - ``BR = 3/2`` and ``RE = 1/2`` use diagonal fraction bars in print, rendered cleanly via ``\frac{3}{2}`` and ``\frac{1}{2}``.
+- **Cross-Page Continuity**: Ends mid-sentence at ``Col``, continuing on Folio ``0139`` with ``raggio ga, e col centro g``.

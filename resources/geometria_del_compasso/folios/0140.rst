@@ -1,0 +1,21 @@
+:folio: 0140
+:page: 115
+:book: Libro Undicesimo
+:unit: 11-book-11/05-sec-186-tessellations
+:title: §§ 186–188: Pentalfa di Pitagora e sei pentagoni regolari nel cerchio (p. 115)
+:language: it
+:status: ok
+
+dunque lo saranno anche gli interni, e si avranno i cinque quadrati, che si volevano.
+
+**187. Prob.** Dati (fig. 97) i cinque punti :math:`A, B, C, D, E` estremi di un pentagono regolare; trovare i cinque punti :math:`a, b, c, d, e`, nei quali si taglierebbero le diagonali di esso pentagono.
+
+*Sol.* Col lato del pentagono :math:`AB` preso per raggio, e coi centri :math:`A, B, C, D, E` si segnino degli archi, che si taglino in :math:`a, b, c, d, e`. Sarà fatto.
+
+*Dim.* Se si suppongano condotte le diagonali, e segnati i lati del pentagono :math:`ABCDE`, si avrà l'angolo :math:`BAC = BDA` (29, lib. III) :math:`= CAD`. Quindi :math:`Ab = bD` (6, lib. I). Si avrà poi :math:`BbA = bDA + bAD` (32, lib. I) :math:`= BAb + bAD = BAD = ABD` (5, lib. I). Quindi il triangolo :math:`ABb` sarà isoscele (6, lib. I), cioè sarà :math:`AB = Ab = bD`. Dunque ecc.
+
+Questa figura è il pentalfa, ossia l'igia di Pitagora.
+
+**188. Prob.** In un cerchio (fig. 98) di raggio dato :math:`AB` inscrivere sei pentagoni regolari.
+
+*Sol.* Si faccia nella circonferenza ad :math:`AB = BC = CD = DE = Ed`. Quindi a :math:`BD = Ba = Ea`. Quindi ad :math:`Aa = BF = Db = db`. Si

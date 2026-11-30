@@ -1,0 +1,31 @@
+Folio 0131 (p. 106) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0130.rst``, p. 105): Completion of § 176, § 177, and opening of § 178.
+- **Current Folio** (``0131.rst``, p. 106): Completion of § 178 (Fig. 90), § 179 (decimal division note), followed by ``.. unit-break:: 11-book-11/04-sec-180-kepler-platonic`` at § 180 (*Prob.* and start of *Sol.*).
+- **Following Folio** (``0132.rst``, p. 107): Completion of § 180, § 181 (right triangle in geometric progression, Fig. 91), and § 182 (*Lemma* on circumradii of the five Platonic solids).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``106`` printed at top left (omitted from ``0131.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Figure on Scan**: Blackboard figure labeled *Fig. 90* appears in the upper right beside § 178 *Dim.*, showing circle :math:`BDp` centered at :math:`A` with points :math:`C, D, E, N, P, Q, g, n, p, \alpha`. Not yet extracted into ``0131.json`` / ``0131.g1.{png,svg}``, so no ``.. picture::`` directive is emitted in ``0131.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary**: Inserted ``.. unit-break:: 11-book-11/04-sec-180-kepler-platonic`` immediately before ``**180.**``.
+- **Printer Errors & Typography**:
+  - In paragraph 3, ``Quiudi AQ`` is printed with ``u`` instead of ``n`` (for *Quindi*); preserved verbatim as ``Quiudi`` in ``0131.rst``.
+  - Same paragraph prints ``A; p, B, P, Q`` with a semicolon after ``A``; preserved verbatim.
+  - Line-break ``è- / guali`` in *Dim.* normalized to ``eguali``; repeated ``=`` in ``BE = / = an`` collapsed to single ``=``.
+  - § 179 ends ``Serve ancora al seguente`` without terminal punctuation, introducing § 180.
+- **Cross-Page Continuity**: Completes ``cir- / conferenza`` from p. 105 and breaks at the bottom of § 180 *Sol.* (``... (§ 178),``) onto p. 107.

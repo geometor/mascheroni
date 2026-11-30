@@ -1,0 +1,23 @@
+:folio: 0176
+:page: 151
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/05-sec-273-sphere-cube
+:title: Libro XII §§ 277–280 (p. 151)
+:language: it
+:kind: body
+:status: ok
+
+:math:`31^\circ\,28'\,\frac{2518}{2799}` (§ 270). Dunque l'arco :math:`cB\mu\nu = 60^\circ + 54^\circ\,26'\,\frac{1408}{2588} + 31^\circ\,28'\,\frac{2518}{2799} = 145^\circ\,55'\,\frac{1607}{1022}`; del quale arco si trova essere la corda :math:`c\nu = 1{,}9122214`. Si ha poi :math:`\sqrt[3]{7} = 1{,}9129309`. Si commette dunque un difetto minore di :math:`0{,}000702`.
+
+Si ha poi :math:`BE = 2 = \sqrt[3]{8}`. Dunque ecc.
+
+**278.** *Prob.* Sudduplicare il cubo prossimamente.
+
+*Sol.* Sia :math:`AB` il lato del cubo dato. (Fig. 108). Si descriva col centro :math:`A`, raggio :math:`AB` la circonferenza :math:`BCDEd`, e si faccia ad :math:`AB = BC = CD = DE = Ed`; quindi col raggio :math:`BD`, centro :math:`B` si segni l'arco :math:`D\delta d`. Col centro :math:`d`, raggio :math:`dA` si segni l'arco :math:`A\delta E`. Sarà :math:`D\delta` il lato cercato.
+
+*Dim.* La :math:`D\delta` di questa Figura è determinata come la :math:`dL` della Fig. 103. Sarà dunque (§ 270) :math:`D\delta = 0{,}7922869`. Ora si ha :math:`\sqrt[3]{\frac{1}{2}} = 0{,}7937039`. Si commette dunque un difetto minore di :math:`0{,}002`.
+
+**279.** Non abbiamo voluto ommettere le Soluzioni di questi due ultimi Problemi (§§ 277 278), benchè alcuni risultati contengano errori di una o di due millesime, e gli altri di qualche diecimillesima; perchè in molti casi tali errori riusciranno trascurabili, e dall'altra parte le Soluzioni ci sono sembrati semplici. Si potrebbero avere valori molto più esatti, qualora facesse d'uopo non solo per formare cubi nei rapporti espressi qui sopra, ma anche in altri, se si cercasse di qual arco espresso in gradi, minuti e parti di minuti sieno corde le radici cubiche, o le metà, terzi ecc. delle radici cubiche richieste alla costruzione del cubo cercato, e si ricavassero poi queste corde dal cerchio diviso appunto in gradi minuti ecc. (§§ 244, 245 ecc.), e s'impiegassero poi queste corde, o i loro multipli (§§ 64, 65) alla stessa costruzione del cubo.
+
+**280.** E qui sia fine ormai a questa *Geometria del Compasso*, che se non dispiacerà ai Geometri, e se potrà in qualche modo servire agli Artisti, ai Disegnatori, e specialmente ai Divisori de' cerchj par gli usi Geografici ed Astronomici; io mi troverò della lunga noja divorata nel comporla abbastanza ricompensato.

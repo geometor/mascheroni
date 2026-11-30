@@ -1,0 +1,26 @@
+:folio: 0110
+:page: 85
+:book: Libro Decimo
+:unit: 10-book-10/02-sec-146-polygon-centers
+:language: it
+:status: transcribed
+
+tangente al cerchio descritto col raggio :math:`OM`. Lo stesso si dimostra degli altri lati :math:`AP, PT, TB`. Dunque il cerchio descritto col raggio :math:`OM`, e col centro :math:`O` è inscritto al quadrato.
+
+**148.** *Prob.* Ad un qualunque poligono regolare (fig. 74) circoscrivere e inscrivere un cerchio.
+
+.. picture:: 0110.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0110, 0110.g1)
+
+.. picture:: 0110.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0110, 0110.g1)
+
+*Sol.* Sieno :math:`B, A, M` tre vertici di questo poligono regolare, nei quali quello di mezzo :math:`A` è egualmente lontano dagli altri due :math:`B` ed :math:`M`. Fatto centro in :math:`A`, col raggio :math:`AB` si descriva la semicirconferenza :math:`BCDE` (§ 64). Col raggio :math:`ME`, e coi centri :math:`A` ed :math:`E` si segnino due archi, che si taglino in :math:`L`. Col centro :math:`L` e collo stesso raggio :math:`LA` si tagli la semicirconferenza :math:`BCDE` in :math:`Q`. La :math:`BQ` sarà il raggio del cerchio circoscritto. E però presi per centri due vertici del poligono, per esempio :math:`B` ed :math:`A`, e col raggio :math:`BQ` segnati due archi, che si taglino in :math:`O`; sarà :math:`O` il centro.
+
+Se :math:`AB` è un lato del poligono, si divida per metà in :math:`T` (§ 66). Sarà :math:`OT` il raggio del cerchio inscritto, che si descriverà col medesimo centro :math:`O`. Se fosse qualunque altro :math:`Ab` uno de' lati del poligono, si divida per metà :math:`Ab` in :math:`t`. Sarà :math:`Ot` il raggio del cerchio da inscriversi col medesimo centro.
+
+*Dim.* Che :math:`O` sia il centro del cerchio, che passa pei tre punti :math:`B, A, M`, risulta dalla dimostrazione del § 14. Dunque è centro del cerchio circoscritto, poichè pei tre punti :math:`B, A, M` non si può far passare che un cerchio (25, lib. III).
+
+È poi :math:`OT` perpendicolare alla :math:`TA` (§ 83). Quindi la :math:`TA` sarà tangente al cerchio descritto col raggio :math:`OT`, e col centro :math:`O` (16, lib. I). Lo stesso si dimostra di tutti gli altri lati eguali ad :math:`AB`. Dunque questo cerchio è inscritto al poligono, che ha per lato :math:`AB`. Istessamente si dimostra, che il cerchio descritto col raggio :math:`Ot`, e col centro :math:`O` è inscritto al poligono, che ha per lato :math:`Ab`.
+
+**149.** Se :math:`AB` è lato del poligono, nel quale si vuole inscrivere

@@ -1,0 +1,13 @@
+Folio 0145 (Page 120) — Diplomatic Notes
+========================================
+
+- **Units**: ``11-book-11/05-sec-186-tessellations`` (§ 192 conclusion) → ``.. unit-break:: 12-book-12/01-sec-193-approx-equations`` (``LIBRO DUODECIMO`` / § 193).
+- **Running Header**: ``120`` (top left); omitted from ``0145.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0144`` (``nel Libro Terzo § 64`` → ``e seguenti``).
+  - The Book XII subtitle is printed ``PBOBLEMI PER APPROSSIMAZIONE`` in the 1901 edition (wrong-font ``B`` for ``R``); emended cleanly to ``PROBLEMI PER APPROSSIMAZIONE``.
+  - ``la ciffoide`` (for *cissoide*, arising from the 1901 typesetter misreading long-s ``ſ`` in 1797 ``ciſſoide`` as ``f``) is preserved verbatim as printed in 1901.
+  - Archaic plural ``necessarj`` preserved.
+  - Paragraph number ``193.`` is set in roman type in the 1901 print; formatted as ``**193.**`` for codex uniformity.
+- **Cross-Page Continuity**: Ends mid-sentence at ``coll'intersezione di quella con altre linee,``, continuing on Folio ``0146`` with ``lasciano certo in pratica``.

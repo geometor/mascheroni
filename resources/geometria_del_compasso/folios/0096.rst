@@ -1,0 +1,18 @@
+:folio: 0096
+:page: 71
+:book: Libro Nono
+:unit: 09-book-09/02-sec-128-inscribed
+:language: it
+:status: transcribed
+
+ferenza con sei aperture di compasso al più (§ 59); tanti saranno i poligoni regolari, che con questi tre punti, e sei aperture di compasso si potranno iscrivere al cerchio, quanti sono i diversi numeri, che dividono esattamente il 240. Ora questi numeri sono i seguenti 2, 3, 4, 5, 6, 8, 10, 12, 15, 16, 20, 24, 30, 40, 48, 60, 80, 120, 240. Dunque omettendo il 2, si potrà iscrivere un poligono regolare di 3 lati, di 4 lati, di 5, di 6, di 8, di 10, ecc., fino al poligono di 240 lati.
+
+**130.** Se il numero dei lati del poligono che si vuole, si trova essere uno di quelli, pei quali si è divisa la circonferenza ai §§ 27, 30 e seguenti, per esempio il 12, si divida la circonferenza in 12 parti eguali (§ 31); i due punti estremi di ciascuna di queste saranno ai vertici degli angoli del poligono che si vuole iscrivere; ossia, ciò che è lo stesso, le corde di questi archi saranno i lati del poligono.
+
+Se il numero dei lati del poligono che si vuole, non si trovasse espressamente nei Problemi del Libro secondo: come per esempio se si volesse costruire un poligono di sessanta lati; si duplichi, si triplichi o si quadruplichi, ecc. questo numero, finchè si arrivi ad avere uno dei numeri, che si contengano espressamente nei Problemi; nell'esempio addotto si duplichi il 60, e si avrà 120; il qual numero si trova espressamente al § 42, dove si dà il modo di dividere la circonferenza in 120 parti eguali. Queste parti prendendole a due a due ci somministreranno 60 archi eguali; le corde dei quali saranno i 60 lati del poligono che si voleva. Se si avesse dovuto triplicare il numero, come nel caso, che si fosse voluto un poligono di 16 lati; divisa allora la circonferenza in 48 parti (§ 38), numero triplo del 16, si dovranno prendere tre di questi archi per avere un arco, che sia la sedicesima parte della circonferenza: ognuno di questi archi eguali avrà per corda un lato del poligono di sedici lati ed angoli.
+
+**130.** *Prob.* Ad un cerchio dato :math:`BCDd` (fig. 59) circoscrivere un triangolo equilatero (§ 124).
+
+*Sol.* Si faccia al raggio di questo cerchio :math:`AB = BC = CD`; a :math:`BD = BL = DL = Dd = DN = dN = dM = BM`.
+
+I tre punti :math:`L, M, N` saranno i vertici del triangolo equilatero circoscritto al cerchio.

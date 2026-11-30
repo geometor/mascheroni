@@ -1,0 +1,29 @@
+Folio 0163 (Page 138) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0162.rst``, p. 137): Closes § 248 on the :math:`10''` arc.
+- **Current Folio** (``0163.rst``, p. 138): Presents § 249 (arc of :math:`5''`), then introduces the French 400-grad decimal division of the circle in §§ 250–251.
+- **Following Folio** (``0164.rst``, p. 139): Continues with § 252.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-left page number**: ``138`` (omitted from ``0163.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended Printer Typos in Seconds Symbol (``'`` for ``''``)**:
+  - In § 249 (*Prob.*, *Sol. I*, *Sol. II*, and *Dim.* of *Sol. II*), the 1901 compositor systematically printed a single prime ``'`` instead of ``''`` for arc-seconds: ``5'``, ``32° 51' 5'``, ``51° 30' 55'``, ``51° 30' 50'``, ``10'`` (in *riferendosi a 10'*), ``darà 5'``, ``A = 51° 30' 55'``, and ``lascerà 5'``. Each has been emended to ``''`` in ``0163.rst``.
+  - In § 251, both occurrences of ``32' 24'''`` are printed with a single prime on ``32'``; emended to ``32'' 24'''`` (:math:`0{,}54' = 32{,}4'' = 32''\,24'''`).
+- **Prose Terminological Note**: In § 249 (*Dim.* of *Sol. I*), ``per dieci minuti`` means *per dieci minuti secondi* (``10''``), preserved verbatim as printed.
+- **Scan Artifacts**: Light ink speckling in lower right corner; ignored.

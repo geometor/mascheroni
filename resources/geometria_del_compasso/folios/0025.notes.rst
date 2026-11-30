@@ -1,0 +1,28 @@
+Folio 0025 (Page XII) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0024.rst``): Completes Delambre's assessment from the bottom of p. XI.
+- **Current Folio** (``0025.rst``): Records Delambre's praise, early French (Carette) and German (Güson) translations, subsequent studies on compass-only geometry (Dubouis, Cesàro, Adler, Gérard, Klein), and Fazzari's motive for the 1901 reprint.
+- **Following Folio** (``0026.rst``): Continues with Fazzari's editorial note on the reprint and the opening of his bibliography/footnotes on p. XIII.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``XII`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Manuscript Marginalia**: In the scan, the printed year ``1825`` (for Carette's second French edition) has the final ``5`` struck through by hand with a reader's marginal ``8`` (indicating 1828) in the left margin; transcribed diplomatically as printed ``1825``.
+- **Orthography & Printer Forms**: Preserved ``publicata`` (single ``b``, three occurrences), ``Carette`` (compare ``Carrette`` on ``0024.rst``), ``Güson``, ``Cesàro``, ``perchè``, ``ben tosto``.
+- **Small Capitals & Italics**: Normalized small-caps ``MASCHERONI`` to ``Mascheroni``; preserved italics for *Geometria del compasso*, *Journal de Math.*, *Mémoires de la société royale des sciences di Liège*, and *certamente possibile*.
+- **Quotation Marks**: Collapsed repeated line-initial ``«`` in the Delambre and closing quotations.
+- **Inline Footnote Callouts**: ``(20)``–``(24)`` preserved inline.

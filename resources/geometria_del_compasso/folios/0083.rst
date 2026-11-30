@@ -1,0 +1,23 @@
+:folio: 0083
+:page: 58
+:book: La Geometria del Compasso (1901)
+:section: 06-book-06
+:unit: 06-book-06/02-sec-104-half-roots
+:title: Libro Sesto — §§ 104–107
+:language: it
+:kind: body
+:status: ok
+
+dall'equazione :math:`(AQ)^2 = (AP)^2 + pQ \cdot PQ` (§ 18) si ricaverà per questa Fig. 45, :math:`(HS)^2 = (SE)^2 + EH \cdot RH = (RQ)^2 + EH \cdot RH = \frac{2}{4} + \frac{5}{2} \cdot 2 = \frac{22}{4}`. Quindi :math:`HS = \frac{1}{2}\sqrt{22}`.
+
+Essendo la base :math:`AE` del triangolo :math:`AME` divisa per metà dalla :math:`MR`, si avrà (§ 26) :math:`(AM)^2 + (EM)^2 = 2(RA)^2 + 2(RM)^2`; cioè :math:`\frac{6}{4} + 3 = \frac{2}{4} + 2(RM)^2`. Quindi riducendo risulta :math:`(RM)^2 = 2 = (BM)^2 = (Bm)^2`; del qual valore si dimostra nella stessa guisa essere :math:`(Rm)^2`. Quindi :math:`BM = MR = Rm = mB`. Se ora si confrontano i quattro punti :math:`B, M, R, m` di questa Figura coi quattro punti :math:`A, Q, B, q` della Fig. 3; avendosi dal § 15, :math:`(QM)^2 = (AQ)^2 - (AM)^2`, e quindi :math:`4(QM)^2 = 4(AQ)^2 - 4(AM)^2`, cioè :math:`(Qq)^2 = 4(AQ)^2 - (AB)^2`; si avrà per questa fig. 45, :math:`(Mm)^2 = 4(BM)^2 - (BR)^2 = 8 - (\frac{3}{2})^2 = \frac{32}{4} - \frac{9}{4} = \frac{23}{4}`; quindi :math:`Mm = \frac{1}{2}\sqrt{23}`.
+
+Essendo i triangoli :math:`BME, BnE` di lati eguali tra loro, ed avendo entrambi la base comune :math:`BE` divisa in due egualmente dalle :math:`AM, An`; dall'equazione del § 26 risulterà lo stesso valore per le due :math:`AM, An`. Avendo dunque i triangoli :math:`BAM, EAn` i lati tra loro eguali, sarà l'angolo :math:`BAM = EAn` (8, lib. I). Quindi a cagione della retta :math:`BAE` essendo la somma dei due angoli :math:`MAB, MAE` eguale a due retti (13, lib. I), sostituendo all'angolo :math:`MAB` il suo eguale :math:`EAn`, sarà anche la somma dei due angoli :math:`MAE, EAn` eguale a due retti. Quindi le due :math:`MA, An` faranno una sola retta (14, lib. I). Sarà dunque :math:`(Mn)^2 = 4(AM)^2 = \frac{24}{4}`. Quindi :math:`Mn = \frac{1}{2}\sqrt{24}`.
+
+Finalmente :math:`HE = \frac{5}{2} = \frac{1}{2}\sqrt{25}`.
+
+**105.** Essendo :math:`\frac{1}{2}\sqrt{n} = \sqrt{\frac{n}{4}}`; per esempio :math:`\frac{1}{2}\sqrt{7} = \sqrt{\frac{7}{4}}` ecc., si avranno facilmente da questo Problema le radici di tutti i quarti dall'un quarto fino al venticinque quarti; il che sarà di uso nella costruzione delle Figure simili, come vedremo.
+
+**106.** Se si fosse preso il raggio :math:`AB = 2`; si sarebbero ottenute tutte queste distanze doppie di valore; quindi avremmo avute le radici intere dei numeri dall'uno fino al venticinque. Si potrebbe però facilmente raddoppiare qualunque di quelle mezze radici, che si volesse, per avere l'intera (§ 64).
+
+**107.** La facilità di questa costruzione, che si eseguisce coi soli tre compassi delle tre aperture già osservate (§ 35) la prima :math:`= \sqrt{1}`, la terza :math:`= \sqrt{2}`, la seconda :math:`= \sqrt{3}`, coi quali si è già diviso il cerchio in 24 parti eguali, ed ora si sono trovate 25

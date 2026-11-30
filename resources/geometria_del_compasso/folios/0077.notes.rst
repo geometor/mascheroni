@@ -1,0 +1,26 @@
+Folio 0077 (p. 52) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0076.rst``): Book VI heading and § 100 through the start of *Dim.*.
+- **Current Folio** (``0077.rst``): Conclusion of § 100 *Dim.* (:math:`\sqrt{6}` through :math:`\sqrt{10}`) and complete § 101 (:math:`\sqrt{10}` through :math:`\sqrt{36}`).
+- **Following Folio** (``0078.rst``): §§ 102–103, followed by ``.. unit-break:: 06-book-06/02-sec-104-half-roots`` and opening of § 104.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``52`` (top left corner; omitted from ``0077.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0077.g1``** (``0077.g1.png`` + ``0077.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 44`` beside § 101 *Sol.*, showing semicircle :math:`QLR` centred at :math:`A` and intersection :math:`P`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Type Defects**: Slight ink speck on ``e`` in ``precedente`` (line 2 of § 101) and faint bar over ``=`` at the start of line 10; transcribed cleanly as ``precedente`` and ``= 1 + 9 = 10``.
+- **Scan Artifacts**: Faint specks in upper-right margin and a wide soft grey shadow/thumb smudge along the bottom margin below the text block.

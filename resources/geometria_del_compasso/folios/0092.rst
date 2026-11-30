@@ -1,0 +1,32 @@
+:folio: 0092
+:page: 67
+:book: Libro Ottavo
+:unit: 08-book-08/02-sec-118-trig-lines
+:language: it
+:status: transcribed
+
+in qualche punto :math:`C` della circonferenza si descriva un arco, che la tagli in :math:`c`. Si divida l'arco :math:`Cc` per metà in :math:`B` (§ 60). Sarà :math:`BC` l'arco cercato.
+
+*Dim.* Il seno dell'arco :math:`BC` per la definizione trigonometrica è la metà della corda dell'arco doppio di :math:`BC`. Dunque ecc.
+
+.. picture:: 0092.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0092, 0092.g1)
+
+.. picture:: 0092.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0092, 0092.g1)
+
+**121.** *Prob.* Dato il coseno :math:`ma` (fig. 57) d'un arco di un raggio dato :math:`AB`, trovare quest'arco.
+
+*Sol.* Descritto il cerchio :math:`CcK` col raggio :math:`AB` si trovi una dupla della :math:`ma` (§ 64). Fatto centro in qualche punto :math:`c` della circonferenza con questa dupla presa per raggio si tagli la circonferenza in :math:`K`. Si determini la semicirconferenza :math:`KcC` (§ 64). Si divida per metà l'arco :math:`Cc` in :math:`B` (§ 60). Sarà :math:`BC` l'arco cercato.
+
+*Dim.* Sia guidata l'altra corda :math:`Cc`. Essa sarà divisa per metà in :math:`M` ad angoli retti dal raggio :math:`AB` (§ 14). Ma anche l'angolo :math:`CcK` è retto (31, lib. III), essendo nel semicerchio :math:`CcK`. Dunque i due triangoli :math:`CMA, CcK`, che hanno un angolo comune in :math:`C` e l'altro retto, sono equiangoli tra loro (32, lib. I), e si ha (4, lib. VI) :math:`CM : Cc :: MA : cK`. Ma :math:`CM` è la metà di :math:`Cc`. Dunque :math:`MA = \frac{1}{2} cK = ma`. È poi :math:`MA` il coseno dell'arco :math:`BC`. Dunque ecc.
+
+**122.** *Prob.* Data la tangente :math:`sb` di un arco di raggio dato :math:`AB` (fig. 55), trovare quest'arco.
+
+*Sol.* Descritto col raggio :math:`AB` il cerchio :math:`BC\delta`; alla :math:`AB` si ponga in :math:`B` perpendicolare la :math:`BS = bs` (§ 76). Si trovi il punto :math:`C`, dove la :math:`SA` taglia la circonferenza (§ 111). Sarà :math:`BC` l'arco cercato.
+
+Questa Soluzione non ha bisogno di dimostrazione.
+
+**123.** *Prob.* Data la secante :math:`sa` di un arco di raggio dato :math:`AB` (fig. 55), trovare quest'arco.
+
+*Sol.* Descritta col raggio :math:`AB` la circonferenza :math:`BC\delta`, e posta sulla :math:`AB` l'eguale :math:`BV` (§ 64), coi centri :math:`A` e :math:`V`, e col raggio :math:`sa` si descrivano due archi, che si taglino in :math:`S`. Si trovi il punto :math:`C`, dove la :math:`SA` taglia la circonferenza (§ 111). Sarà :math:`BC` l'arco cercato.

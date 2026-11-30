@@ -1,0 +1,37 @@
+:folio: 0076
+:page: 51
+:book: La Geometria del Compasso (1901)
+:section: 06-book-06
+:unit: 06-book-06/01-sec-100-roots-1-10
+:title: Libro Sesto — § 100
+:language: it
+:kind: body
+:status: ok
+
+**LIBRO SESTO**
+
+**DELLE RADICI**
+
+**100.** *Prob.* Trovare facilmente le radici dei numeri interi dall'uno fino al dieci (fig. 43), prendendo per unità la distanza :math:`AB`.
+
+.. picture:: 0076.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0076, 0076.g1)
+
+.. picture:: 0076.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0076, 0076.g1)
+
+*Sol.* Col raggio :math:`AB` si descriva il cerchio :math:`BDd`; si faccia nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed = dc`. Coi centri :math:`B` ed :math:`E`, e col raggio :math:`BD` si segnino degli archi, che si taglino in :math:`a`, ed :math:`\alpha`. Collo stesso raggio :math:`BD`, e coi centri :math:`D` e :math:`d` si segnino due archi, che si taglino in :math:`V`. Col raggio :math:`Aa`, e col centro :math:`B` si tagli la circonferenza in :math:`F`. Coi centri :math:`B` ed :math:`F`, e col raggio :math:`AB` si segnino due archi, che si taglino in :math:`T`. Si avrà
+
+.. math::
+
+   \begin{aligned}
+   AB &= \sqrt{1} & aV &= \sqrt{6} \\
+   Aa &= \sqrt{2} & CV &= \sqrt{7} \\
+   BD &= \sqrt{3} & a\alpha &= \sqrt{8} \\
+   BE &= \sqrt{4} & BV &= \sqrt{9} \\
+   ET &= \sqrt{5} & TV &= \sqrt{10}
+   \end{aligned}
+
+*Dim.* Si è dimostrato essere :math:`(Aa)^2 = 2` (§ 27). Dunque :math:`Aa = \sqrt{2}`. Si è dimostrato essere :math:`BD = \sqrt{3}` (§ 2). Si ha poi :math:`BE = 2 = \sqrt{4}`.
+
+Avendo poi i due triangoli :math:`BTA, TAF` i lati eguali tra loro; sarà l'angolo :math:`BTA = TAF` (8, lib. I). Quindi :math:`BT` parallela ad :math:`FA` (28, lib. I), e però anche la :math:`BT` si troverà perpendicolare a :math:`BA`, come la :math:`FA` (§ 27) (27, lib. I). Avendo poi il punto :math:`A` e il punto :math:`E` la stessa distanza dai punti :math:`D` e :math:`d`, così pure il punto :math:`B` e il punto :math:`V`; saranno i quattro punti :math:`B, A, E, V` sulla stessa retta (§ 13), e sarà :math:`EV = BA` (§ 14). Sarà dunque :math:`(ET)^2 = (TB)^2 + (BE)^2` (47, lib. I) :math:`= (AB)^2 + 4(AB)^2 = 5`; quindi :math:`ET = \sqrt{5}`. Istessamente :math:`(aV)^2 = (Aa)^2 + (AV)^2`. Ma essendo :math:`EV = BA`; è ancora :math:`AV = BE = 2AB`; quindi :math:`(AV)^2 = 4(AB)^2 = 4`; ed è :math:`(Aa)^2 = 2` (§ 27).

@@ -1,0 +1,27 @@
+Folio 0084 (p. 59) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0083.rst``): Conclusion of § 104 *Dim.*, §§ 105–106, and opening of § 107.
+- **Current Folio** (``0084.rst``): Conclusion of § 107 (``06-book-06/02-sec-104-half-roots``), followed by ``.. unit-break:: 06-book-06/03-sec-108-precision-roots`` (§ 108, *Altra costruzione della fig. 45.*, and opening of § 109).
+- **Following Folio** (``0085.rst``): Conclusion of § 109 (end of Book VI), followed by ``07-book-07/01-sec-110-line-circle`` (*Libro Settimo*, § 110).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``59`` (top right corner; omitted from ``0084.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Line-Break Operator Repetition**: In § 109, ``Bo = / = BO`` repeats the ``=`` sign across the line break; collapsed to a single ``=`` inside ``:math:`ES = Bo = BO = AQ = RQ```.
+- **Multi-Unit Boundary**: Transitions via ``.. unit-break:: 06-book-06/03-sec-108-precision-roots`` immediately before ``**108.**``.
+- **Cross-Folio Hyphenation**: Ends mid-word with ``trian-``, continuing as ``golo`` on folio ``0085``.

@@ -1,0 +1,15 @@
+:folio: 0017
+:page: IV
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/02-fazzari-biography
+:title: Lorenzo Mascheroni e le sue opere matematiche (p. IV)
+:language: it
+:kind: frontmatter
+:status: ok
+
+trogradi dall'altra, avendo Egli osato di andare contro il sistema fino allora permanente della cieca devozione ai dettati dello Stagirita e di aver seguito le orme del Galileo, gli mossero guerra, ed il Consiglio, che presiedeva alle pubbliche scuole di Bergamo, con le sue deliberazioni incominciò ad inceppare il libero insegnamento di Lui, tanto che Egli fu costretto nel 1786 a rinunziare al suo posto e andare a Pavia, ove in quell'Ateneo trovò campo più propizio al suo ingegno (2). Ivi, succedendo all'illustre Paoli, insegnò gli elementi di Algebra e di Geometria prima e poi Matematica applicata; e negli anni scolastici 1789-90, 1793-94 ebbe altresì la carica di Rettore.
+
+Entrate le truppe francesi a Milano il 6 maggio 1796 e chiusasi per poco l'Università di Pavia, alla riapertura il Mascheroni fu riconfermato alla sua cattedra; nel 1797 fu dapprima eletto alla *Società di Pubblica Istruzione* e poi al *Corpo legislativo consulente*, il quale, promulgata la Repubblica Cisalpina, presiedette per qualche tempo ai pubblici affari. Nello stesso anno fu dal Bonaparte mandato prima in Valle Camonica come Commissario del *Direttorio esecutivo* a stabilire i confini fra' Dipartimenti del Serio e del Mella, e poi nominato fra' Rappresentanti del popolo nel gran Consiglio e riconfermato per l'anno successivo.
+
+Avendo il governo della Repubblica francese nominata una Commissione di matematici per studiare un nuovo sistema di pesi e misure dedotto dalla grandezza della Terra, il 25 maggio 1798 il Direttorio invitò a Parigi il Mascheroni per prendere parte ai lavori di questa commissione; ed il 17 settembre dello stesso anno Egli si recò nella capitale della Francia, ove si acquistò la stima e la benevolenza non solo dei suoi illustri colleghi della commissione, ma di tutti i dotti e scienziati che lo avvicinarono. Ivi però ben presto incominciarono pel Mascheroni i dolori che lo condussero alla tomba. Entrati gli Austro-Russi a Milano il 14 aprile 1799 e decaduta la Repubblica Cisalpina, Egli si trovò senza gli stipendi che gli venivano dall'Italia, e fu costretto a cercar di che vivere accettando l'insegnamento della Fisica e della Matematica nel Collegio di Antonio Dubois, al quale veniva raccomandato dal Lagrange. V'insegnò 4 mesi, dal 13 ottobre 1799 al 9 marzo 1800, quando e pel dolore di sapere la sua cara patria sotto il dispotismo austriaco e pel diverso regime di vita e per la fatica dell'insegnamento gravemente si ammalò. Dopo la battaglia di Marengo essendo già stato dal Bonaparte,

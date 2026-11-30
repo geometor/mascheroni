@@ -1,0 +1,51 @@
+:folio: 0018
+:page: V
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/02-fazzari-biography
+:title: Lorenzo Mascheroni e le sue opere matematiche (p. V)
+:language: it
+:kind: frontmatter
+:status: ok
+
+primo Console della Repubblica Francese, rinominato alla sua cattedra
+nell'Università di Pavia, Egli sperava di guarire presto per ritornare
+in Italia, ma il male non volle risparmiarlo, ed il 14 luglio del 1800,
+per ostinata malattia di petto, in età di 50 anni, quell'*alma gentile*
+
+| Dopo molto affannarsi entro il suo velo
+| E anelar stanca su l'uscita, alfine
+| L'ali aperse, e raggiando alzossi al cielo.
+
+Morì, scrisse il Mongili, come muore l'uomo dabbene che visse
+per dare esempi di virtù e per accrescere il sacro tesoro delle
+scientifiche cognizioni.
+
+Fu sepolto a Parigi con onori degni di Lui; ma, fatto doloroso,
+oggi ignorasi ove riposano le spoglie mortali del gentile poeta ed
+acuto matematico Bergamasco.
+
+* * *
+
+Nella *Bibliografia mascheroniana* del Ravelli trovasi un esteso
+*Elenco delle biografie, elogi e notizie* del nostro Autore (3). Altre
+notizie bibliografiche si possono desumere dal volume del Fiammazzo e
+dalle opere quivi citate. Senza fermarci in queste notizie daremo
+qui l'elenco delle opere matematiche del Mascheroni con un breve
+cenno su di esse, tralasciando completamente di occuparci delle sue
+opere letterarie e politiche.
+
+1\. *Della più bella proprietà della curva isocrona a direzioni convergenti, ecc.*
+
+È questa una breve nota pubblicata il 19 settembre 1782 e dedicata
+al matematico Achille Alessandri di Bergamo, ove dimostrasi che la
+curva isocrona tende verso una spirale infinita, la quale fa un angolo
+costante col raggio vettore. È il primo lavoro di matematica del Mascheroni.
+
+2\. Nello stesso anno 1782 pubblicò un opuscoletto intorno alla
+*Maniera di misurare l'inclinazione dell'ago calamitato* (Bergamo, 1782,
+in-8° con una tav.)
+
+In quel tempo per misurare l'intensità della forza magnetica in
+un luogo non conosceasi che un metodo inesatto del Muscenbroeck.
+Il Mascheroni suggerisce in questo suo studio di sospendere ad

@@ -1,0 +1,11 @@
+:folio: 0089
+:page: 64
+:unit: 08-book-08/01-sec-113-angle-copy
+
+Folio 0089 Notes (p. 64)
+========================
+
+* **Running Header / Page Number:** ``64`` (top left).
+* **Units:** ``08-book-08/01-sec-113-angle-copy`` (§ 114 conclusion through § 117).
+* **Plates:** ``0089.g1`` (Fig. 52, placed alongside § 116) and ``0089.g2`` (Fig. 53, placed alongside § 117 *Sol.*).
+* **Philological & Orthographic Notes:** Emended compositor typo ``semicirconfarenza`` to ``semicirconferenza`` in § 117 *Sol.* Cross-page hyphenation at foot of page: ``semi-`` continues as ``retto`` on folio ``0090``.

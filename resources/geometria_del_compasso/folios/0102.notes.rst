@@ -1,0 +1,11 @@
+:folio: 0102
+:page: 77
+:unit: 09-book-09/03-sec-135-given-side
+
+Folio 0102 Notes (p. 77)
+========================
+
+* **Running Header / Page Number:** ``77`` (top right).
+* **Units:** ``09-book-09/03-sec-135-given-side`` (§ 139 *Sol. I.* conclusion, *Dim.*, and *Sol. II.* start).
+* **Plates:** None on this folio.
+* **Philological & Orthographic Notes:** The left margin of this scan is partially obscured by a dark binding/crop shadow affecting lines 7–39. Restored clipped initial characters/tokens from visible word tails and parallel Euclidean syntax: ``[l]ato``, ``[p]er``, ``[s]critto``, ``[ci]rconferenza``, ``[e]``, ``[B]CH`` (preserving printed ``eguali``), ``[l'o]ttagono``, ``[\alpha B]``, ``[(28,] lib. I)``, ``[(27)]`` (clipped numeral before ``, lo farà``; note ``27`` vs ``§ 27``), ``[hB\alpha]``, ``[ah]``, ``[haH]``, ``[\frac{1}{2} H]AE``, ``[circ]onferenza``, ``[siem]e``, ``[per]``, ``[goli]``, ``[ahB]``, ``[dell]a``, ``[lo s]arà``, ``[ven]do``, ``[AB]a``, ``[sar]à``, ``[co]mpongono``, ``[sar]à``, ``[Sa]ranno``, ``[gli]``, ``[s]opra``, ``[E]a``, ``[s]egni``. Continuation at foot of page: ``Collo`` passes directly to ``stesso raggio`` on folio ``0103``.

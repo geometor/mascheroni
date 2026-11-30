@@ -1,0 +1,11 @@
+:folio: 0096
+:page: 71
+:unit: 09-book-09/02-sec-128-inscribed
+
+Folio 0096 Notes (p. 71)
+========================
+
+* **Running Header / Page Number:** ``71`` (top right).
+* **Units:** ``09-book-09/02-sec-128-inscribed`` (§ 129 tail through second § 130 *Sol.*).
+* **Plates:** None on this folio (Fig. 59 appears on folio ``0097``).
+* **Philological & Orthographic Notes:** Heals ``ferenza`` from ``circon-`` on folio ``0095``. Preserved duplicate section number ``130.`` as printed in the 1901 edition (both the paragraph on polygon inscription and the following *Prob.* for the circumscribed equilateral triangle are numbered ``130.``).

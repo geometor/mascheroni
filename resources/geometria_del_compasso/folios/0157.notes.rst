@@ -1,0 +1,10 @@
+Folio 0157 (Page 132) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/02-sec-215-twelve-equations`` (§§ 231–233).
+- **Running Header**: ``132`` (top left); omitted from ``0157.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0156`` (``prossimo`` → ``a qualche valore utile``).
+  - Archaic orthography ``varj esempj`` and ``dugento quaranta`` preserved verbatim.
+- **Cross-Page Continuity**: Ends mid-expression at ``BZ' = 29^\circ 29'``, continuing on Folio ``0158`` with the fractional minutes ``\frac{2511}{2532}``.

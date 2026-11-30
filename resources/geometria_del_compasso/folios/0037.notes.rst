@@ -1,0 +1,25 @@
+Folio 0037 (Page 8) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0036.rst``): Completes the sentence ending ``in tali nuovi`` from the bottom of p. 7.
+- **Current Folio** (``0037.rst``): States Mascheroni's fundamental theorem—that all ruler-and-compass Euclidean constructions can be performed by compass alone—and surveys key exact and approximate problems solved in the treatise.
+- **Following Folio** (``0038.rst``): Continues the sentence ending ``determinando sempre non con`` onto p. 9.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``8`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Preface Typography**: Running italic preface prose normalized to roman text; footnote ``(1)`` at the bottom of the page (printed below a short horizontal rule in upright roman type) is italicized to match the editorial apparatus convention of ``06-mascheroni-preface-ii`` and wired with auto-numbered RST footnote syntax (``[#]_`` / ``.. [#]``).
+- **Orthography**: Preserved ``stromento``, ``necessarj``, ``cerchj``, ``potrallo``, ``non ostante``, ``elementaristi``.

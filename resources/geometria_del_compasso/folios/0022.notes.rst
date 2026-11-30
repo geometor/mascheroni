@@ -1,0 +1,28 @@
+Folio 0022 (Page IX) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0021.rst``): Completes the split word ``ge-`` / ``neralizzando`` from the bottom of p. VIII.
+- **Current Folio** (``0022.rst``): Concludes item 9, presents items 10–11 (*Lettera...* to Annibale Beccaria, 1795; *La Geometria del compasso*, 1797), and introduces the classical problem of compass-only and fixed-compass constructions.
+- **Following Folio** (``0023.rst``): Continues the split final word ``ita-`` / ``liani`` onto p. X, where the unit transitions to ``00-preface/03-fazzari-critical-note``.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``IX`` at top right (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Italics & Small Capitals**: Preserved printed italics for *Giornale fisico-medico di L. Brugnatelli*, *Lettera all'illustre signor...*, *Geometria del compasso*, *La Geometria del compasso*, and *originale e curiosa*; normalized small-caps ``MASCHERONI`` to ``Mascheroni``.
+- **Orthography**: Preserved ``quantesivogliano``, ``publicavasi`` (single ``b``), ``diè``, ``poichè``, ``d'istrumenti``, ``in-8°``, ``tav.``, ``5°``.
+- **Inline Footnote Callouts**: ``(5)``, ``(6)``, ``(7)``, and ``(8)`` preserved inline.
+- **RST List Escaping**: Escaped ``10\.`` and ``11\.``.
+- **Cross-Page Hyphenation**: Ends mid-word with ``ita-``, continued by ``liani`` at the top of ``0023.rst`` (crossing the unit boundary between ``02-fazzari-biography`` and ``03-fazzari-critical-note``).

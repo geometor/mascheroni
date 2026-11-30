@@ -1,0 +1,28 @@
+Folio 0057 (Page 32) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0056.rst``): Printed page ``27``, ending with the enunciation of § 53. Printed pages ``28``–``31`` (§§ 53 *Sol.*–65, including the opening of *Libro Terzo*) are physically absent in the Harvard digitized scan lacuna.
+- **Current Folio** (``0057.rst``): Printed page ``32``, prefixed with an editorial lacuna notice and reconstructed vector diagram ``0057.g1.svg`` for ``03-book-03/01-sec-64-doubling``, followed after ``.. unit-break:: 03-book-03/02-sec-66-bisection`` by the verbatim text of p. 32 (conclusion of § 66 *Sol. I* *Dim.*, complete *Sol. II*, and opening of *Sol. III*).
+- **Following Folio** (``0058.rst``): Printed page ``33``, continuing from ``Coi centri`` into ``P e p, e collo stesso raggio PE...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``32`` (omitted from ``0057.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **``0057.g1.svg``** (reconstructed vector plate for missing p. 31): Placed under ``03-book-03/01-sec-64-doubling`` before the unit break.
+- **Unregistered Visual Figures (*Fig. 15*, *Fig. 16*)**: Two black-ground woodcut diagrams appear in the right column of ``0057.png`` (``Fig. 15`` beside *Sol. II*; ``Fig. 16`` beside *Dim.* / *Sol. III*); neither has a cropped PNG or JSON manifest entry in ``0057.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Lacuna Handling**: Recorded the pp. 28–31 physical gap in editorial brackets at the head of ``03-book-03/01-sec-64-doubling`` and at the resumption of ``03-book-03/02-sec-66-bisection``.
+- **Orthography & Spacing**: Preserved ``cangerà`` (§ 66 *Sol. I* *Dim.*), ``Fig. 5`` (capitalized in *Sol. II* *Dim.*), and normalized thin spaces in ``A S``, ``2 A B``, ``2 B M``, ``M E``, ``B E``, ``Q M``, ``l' arco``.
+- **Cross-Folio Break**: Ends mid-sentence at ``Coi centri``, continuing onto ``0058.rst``.

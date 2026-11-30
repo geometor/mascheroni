@@ -1,0 +1,26 @@
+Folio 0034 (Page 5) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0033.rst``): Explained why the compass avoids the mechanical inaccuracies of a straightedge.
+- **Current Folio** (``0034.rst``): Details four drawbacks of Graham's trial-and-error quadrant graduation and the flaws of Bird's chord-scale method, turning back to Mascheroni's own *Geometria del Compasso*.
+- **Following Folio** (``0035.rst``): Continues the split bold word ``**Com-**`` / ``**passo**`` onto p. 6.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``5`` at top right (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Preface Typography**: Running italic preface prose normalized to roman text; small-caps names ``GRAHAM`` and ``BIRD`` preserved in uppercase; bold contrast preserved for ``**Geometria del Com-**``.
+- **Orthography & Printer Variants**: Preserved ``soddivisioni``, ``decimaquinta``, ``bissezioni``, ``sassanta`` (printer's variant for *sessanta* in line 18, contrasting with ``sessanta`` in line 3), ``fino à che``, ``novantasei``, ``degl'istromenti``.
+- **Cross-Page Hyphenation**: Ends mid-word inside bold emphasis with ``**Geometria del Com-**``, continued by ``**passo**`` at the top of ``0035.rst``.

@@ -1,0 +1,11 @@
+:folio: 0092
+:page: 67
+:unit: 08-book-08/02-sec-118-trig-lines
+
+Folio 0092 Notes (p. 67)
+========================
+
+* **Running Header / Page Number:** ``67`` (top right).
+* **Units:** ``08-book-08/02-sec-118-trig-lines`` (§ 120 conclusion through § 123 *Sol.*).
+* **Plates:** ``0092.g1`` (Fig. 57, placed alongside § 120).
+* **Philological & Orthographic Notes:** Rendered stacked fraction ``1/2`` as ``\frac{1}{2}`` in § 121 *Dim.* Continuation at foot of page: ``l'arco cercato.`` concludes § 123 *Sol.*; its *Dim.* opens folio ``0093``.

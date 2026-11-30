@@ -1,0 +1,31 @@
+Folio 0162 (Page 137) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0161.rst``, p. 136): Starts § 245 (*Dim.*) with the logarithmic difference calculation.
+- **Current Folio** (``0162.rst``, p. 137): Concludes § 245, then presents §§ 246–248 (arcs of :math:`15''`, :math:`12''`, and :math:`10''`).
+- **Following Folio** (``0163.rst``, p. 138): Continues with § 249.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-right page number**: ``137`` (omitted from ``0162.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended Printer Typos in Seconds Symbol**:
+  - In § 246 (*Prob.*), the 1901 print has ``15'`` (single prime) before ``ossia un quarto di minuto``; emended to ``15''``.
+  - In § 248 (*Sol.*), the 1901 print has ``16° 15' 10'`` (missing second prime stroke); emended to ``10''`` to match *Prob.* and *Dim.*
+- **Printed Variants & Calculation Note**:
+  - In § 246 (*Sol.*), ``in punto Z`` is printed without an article and preserved verbatim.
+  - In § 246 (*Dim.*), ``\frac{392'}{1568} = \frac{1}{4}`` and ``\frac{4}{1563}`` are transcribed verbatim as printed in 1901.
+  - In § 248 (*Dim.*), the ``a`` in ``arriva a due`` has a slightly worn/damaged glyph in the scan.

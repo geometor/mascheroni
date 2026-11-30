@@ -1,0 +1,33 @@
+:folio: 0132
+:page: 107
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/04-sec-180-kepler-platonic
+:title: Libro XI, §§ 180–182 (Fig. 91)
+:language: it
+:kind: body
+:status: ok
+
+col centro :math:`E`, e col raggio :math:`EQ` si tagli la circonferenza in :math:`N`. Sarà il triangolo :math:`BNE` il cercato.
+
+*Dim.* Esso sarà rettangolo (31, lib. III). Posto poi :math:`AB = 1`, sarà :math:`EQ = EA + AQ = \frac{6}{5} = EN`. Ed avendosi :math:`(BE)^2 = (EN)^2 + (BN)^2` (47, lib. I), cioè :math:`4 = \frac{36}{25} + (BN)^2`, sarà :math:`(BN)^2 = \frac{64}{25}`, quindi :math:`BN = \frac{8}{5}`, :math:`BE = \frac{10}{5}` in proporzione aritmetica.
+
+**181.** *Prob.* Descrivere (fig. 91) un triangolo rettangolo, i di cui lati siano in proporzione geometrica.
+
+*Sol.* Con un raggio :math:`AB`, centro :math:`A` si descriva un cerchio :math:`BDd`, e si faccia nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed = dc`. Quindi si faccia a :math:`BD = Ba = Ea`, quindi ad :math:`Aa = D\beta = d\beta = Cb = cb`. Ora col raggio :math:`b\beta`, e col centro :math:`E` si tagli la circonferenza del cerchio in :math:`N`. Il triangolo :math:`BNE` sarà il cercato.
+
+.. picture:: 0132.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0132, 0132.g1)
+
+.. picture:: 0132.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0132, 0132.g1)
+
+*Dim.* La :math:`AB` resta divisa in :math:`\beta` in estrema e media ragione (§ 46). Quindi se si faccia :math:`AB = 1`; :math:`A\beta = x`, si avrà :math:`B\beta = 1 - x`; :math:`x^2 = 1 - x`; e quindi :math:`x = A\beta = \frac{1}{2}(\sqrt{5} - 1)`, donde risulta :math:`b\beta = 2A\beta = \sqrt{5} - 1 = EN`. Si ha poi :math:`(BE)^2 = (EN)^2 + (BN)^2` (31, lib. III; 47, lib. I), cioè :math:`4 = 6 - 2\sqrt{5} + (BN)^2`. Quindi :math:`(BN)^2 = 2(\sqrt{5} - 1) = BE \cdot NE`. Si ha dunque :math:`BE : BN :: BN : NE` (17, lib. VI). Dunque ecc.
+
+**182.** *Lemma.* Posti i lati dei cinque poliedri regolari :math:`= 1`, sarà il raggio d'una sfera, che contiene
+
+| il tetraedro :math:`= \frac{1}{2}\sqrt{\frac{3}{2}},`
+| il cubo :math:`= \frac{1}{2}\sqrt{3},`
+| l'ottaedro :math:`= \frac{1}{2}\sqrt{2},`
+| il dodecaedro :math:`= \frac{1}{4}\sqrt{3} \cdot (\sqrt{5} + 1),`
+| l'icosaedro :math:`= \frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}}.`

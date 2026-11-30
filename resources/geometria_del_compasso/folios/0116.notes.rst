@@ -1,0 +1,29 @@
+Folio 0116 (p. 91) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0115.rst``, p. 90): Opening of § 161 (*Prob.*, *Sol. I.*, and start of *Dim.*).
+- **Current Folio** (``0116.rst``, p. 91): Completion of § 161 *Dim.* I, full *Sol. II.*, and opening of *Dim.* II.
+- **Following Folio** (``0117.rst``, p. 92): Completion of § 161 *Dim.* II, and opening of § 162 (*Prob.* and *Sol. I.*, Fig. 80).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``91`` printed at top right (omitted from ``0116.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Variant**: The 1901 text prints ``in luogo di x si costituisce l'arco Kk`` (for *sostituisce*); preserved verbatim as ``costituisce`` in ``0116.rst`` and flagged here.
+- **Line-Break Equality Repetition**: In *Dim.*, ``2NX = NO = / = BD = \sqrt{3}`` repeats ``=`` at the start of the wrapped line; collapsed to a single ``=``.
+- **Orthography**: Preserved ``compito`` (without circumflex) as printed.
+- **Cross-Page Continuity**: Continues ``(2,`` / ``lib. VI)`` from p. 90 and ends with ``Ora`` at the bottom of p. 91, continuing onto p. 92 (``se coi centri D e \delta...``).
+- **Scan Artifacts**: Thin vertical scanner edge streak along the upper-right margin.

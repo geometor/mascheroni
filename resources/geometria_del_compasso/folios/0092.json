@@ -1,0 +1,17 @@
+{
+  "folio": "0092",
+  "page": "67",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0092.g1.png",
+      "svg_file": "0092.g1.svg",
+      "type": "diagram",
+      "size": [
+        440,
+        444
+      ],
+      "unit": "08-book-08/02-sec-118-trig-lines"
+    }
+  ]
+}

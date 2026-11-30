@@ -1,0 +1,29 @@
+Folio 0072 (p. 47) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0071.rst``): Completion of § 85, Book V heading, § 86, and opening of § 87.
+- **Current Folio** (``0072.rst``): *Sol.* and *Dim.* of § 87, §§ 88–89, and opening of § 90.
+- **Following Folio** (``0073.rst``): Completion of § 90, §§ 91–92, and transition to ``05-book-05/02-sec-93-fourth-prop`` (§ 93).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``47`` (top right corner; omitted from ``0072.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0072.g1``** (``0072.g1.png`` + ``0072.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 36`` beside § 87 *Sol.* and *Dim.*.
+- **``0072.g2``** (``0072.g2.png`` + ``0072.g2.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 37`` beside § 89 *Sol.*, illustrating doubled radius :math:`pQ'` intersecting :math:`BAS`.
+- **``0072.g3``** (``0072.g3.png`` + ``0072.g3.svg``): L-shaped chalkboard-style white-on-black diagram labelled ``Fig. 38`` printed in the left margin alongside § 89 *Sol.* and extending down beside § 90, showing iterated doublings :math:`Q, Q', Q''` and :math:`S, S', S''`. Placed immediately before ``**90.**`` so the cross-folio hyphenated ending of ``**90.**`` joins cleanly with ``0073.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Broken Type (`circolo`)**: In § 88 line 1, the final ``o`` of ``circolo`` is slightly broken at the top; transcribed as ``circolo``.
+- **Printed Reference Error (`17, lib. I`)**: In § 89 *Dim.*, the 1901 print reads ``(17, lib. I)`` (actually Euclid VI.17, as in § 86); preserved verbatim.
+- **Cross-Folio Hyphenation**: Ends mid-word with ``col rag-``, continuing as ``gio`` on folio ``0073``.

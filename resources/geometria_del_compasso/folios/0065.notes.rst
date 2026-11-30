@@ -1,0 +1,28 @@
+Folio 0065 (p. 40) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0064.rst``): Conclusion of Book III (§ 70).
+- **Current Folio** (``0065.rst``): Opening of Book IV (*LIBRO QUARTO*), § 71 (introductory remarks on compass-only addition and subtraction) and § 72 (*Prob.*, *Sol.*, and opening of *Dim.*).
+- **Following Folio** (``0066.rst``): Continuation of § 72 *Dim.*, followed by §§ 73–74.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: None printed (Book IV opening page, p. 40).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0065.g1``** (``0065.g1.png`` + ``0065.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 24`` positioned alongside *Sol.* of § 72, illustrating circle :math:`FGEH` centred at :math:`B`, arc :math:`EF` from :math:`A`, and collinear points :math:`H, B, G, A` with auxiliary distance :math:`CD`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Section Heading**: ``LIBRO QUARTO`` printed centered in capitals above the two-line small-cap subtitle ``DELL'ADDIZIONE E SOTTRAZIONE DELLE DISTANZE; / DELLA SITUAZIONE DELLE PERPENDICOLARI E DELLE PARALLELE``.
+- **Printed Quirk (`§ I` and lowercase `sarà`)**: The cross-reference ``(§ I)`` is printed with Roman numeral ``I`` (for ``§ 1``); ``in G. sarà`` prints lowercase ``sarà`` after the period. Both are preserved verbatim.
+- **Scan Artifacts**: Two dark ink/smudge marks appear along the bottom margin (lower left and lower center-left).
+- **Folio Boundary**: Ends mid-sentence at ``sarà``, continuing on folio ``0066``.

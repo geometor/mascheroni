@@ -1,0 +1,28 @@
+Folio 0087 (p. 62) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0086.rst``): Conclusion of § 110, § 111, and opening of § 112.
+- **Current Folio** (``0087.rst``): Continuation of § 112 *Sol.* and *Dim.* (figures 49–50: intersection of two straight lines via reflection and fourth proportional).
+- **Following Folio** (``0088.png``): Conclusion of § 112 *Dim.* and opening of Book VIII (§ 113).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``62`` (top left corner; omitted from ``0087.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0087.g1``** (``0087.g1.png`` + ``0087.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 49`` beside § 112 *Sol.*, illustrating the case where :math:`C` and :math:`D` lie on opposite sides of :math:`AB` (or reflexion yields sum of angles). Placed after the opening sentence of *Sol.* so the cross-folio continuation from ``0086`` merges cleanly.
+- **``0087.g2``** (``0087.g2.png`` + ``0087.g2.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 50`` beside § 112 *Sol.*–*Dim.*, illustrating the case where :math:`C` and :math:`D` lie on the same side of :math:`AB`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Error (`pendicolari`)**: In § 112 *Dim.* line 1, ``perpendicolari`` is printed as ``pendicolari`` (missing the initial ``per`` across the line break ``saranno / pendicolari``); preserved verbatim.
+- **Greek Glyph**: Lowercase Greek delta (:math:`\delta`) is used for the parallelogram fourth vertex :math:`\delta` (printed with a slightly open/worn top loop in ``c, C, \delta``).
+- **Folio Boundary**: Ends mid-sentence at ``che hanno due``, continuing on folio ``0088``.

@@ -1,0 +1,15 @@
+Folio 0154 (Page 129) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/02-sec-215-twelve-equations`` (§§ 220–224).
+- **Running Header**: ``129`` (top right); omitted from ``0154.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Completes the cross-page hyphenated word ``equa-`` + ``zioni`` from Folio ``0153``.
+  - Stray ink specks appear before ``sen B`` in ``(8)`` and before ``222.``.
+  - In ``(9)``, the constant term ``1 +`` inside the brace (from ``\frac{1}{2} = \frac{1}{2}(1)``) is omitted in the 1901 print; preserved verbatim as printed.
+  - In ``§ 223``:
+
+    - ``prepararè`` (with erroneous grave accent in the 1901 print) is emended cleanly to ``preparare``.
+    - ``67^\circ 30' - p; E = q;`` prints a minus sign ``-`` for ``=`` in the 1901 edition; preserved verbatim.
+- **Cross-Page Continuity**: Ends mid-sentence at ``Queste avranno i loro limiti,``, continuing on Folio ``0155`` with ``poichè l'arco BZ``.

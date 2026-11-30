@@ -1,0 +1,27 @@
+:folio: 0112
+:page: 87
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/01-sec-151-trigonometry
+:title: Libro XI, §§ 151–153 (Fig. 77)
+:language: it
+:kind: body
+:status: ok
+
+come qui sopra, il punto :math:`a`, si faccia a :math:`BC = Bc`, a :math:`DC = Dc`. Si trovino sulla scala le due distanze :math:`Aa`, :math:`Cc`, e sia per esempio :math:`Aa = 7`, :math:`Cc = 5`. Per la loro somma :math:`= 12` si moltiplichi la :math:`BD` trovata sulla scala per esempio :math:`= 8`. Del prodotto :math:`96` si pigli la quarta parte :math:`24`. Questo numero esprimerà l'area del quadrilatero :math:`ABCD`.
+
+*Dim.* La :math:`Aa` è doppia della perpendicolare, che da :math:`A` cade sopra la :math:`BD` (§ 14). Ma l'area del triangolo :math:`ABD` è eguale alla metà dell'area d'un parallelogrammo, che ha per base la :math:`BD`, e per altezza questa perpendicolare (41, lib. I). Dunque è eguale alla quarta parte del prodotto della :math:`Aa` nella :math:`BD`. Egualmente l'area del triangolo :math:`BCD` è eguale alla quarta parte del prodotto della :math:`Cc` nella :math:`BD`. Dunque l'area del quadrilatero :math:`ABCD` è eguale alla quarta parte della somma delle due parallele :math:`Aa`, :math:`Cc` nella loro perpendicolare :math:`BD`.
+
+**152.** Può servire questo problema a misurare l'area di tutto un disegno di un campo poligono, ripartendolo in tanti quadrilateri e triangoli coll'immaginarvi delle linee rette. Si potrebbero proporre anche altre maniere di ridurlo in trapezj, ma queste si possono, quando giovi, raccogliere facilmente dal metodo, col quale si è sciolto questo problema.
+
+**153.** *Prob.* Dati i piani triangolari (fig. 77), che contengono una piramide tetraedra, trovare nella sua base il punto, nel quale cade la perpendicolare dal vertice, e trovare la sua altezza.
+
+*Sol.* Sia il triangolo :math:`ABC` la base di questa piramide tetraedra, e sieno :math:`AEC`, :math:`BDC`, :math:`AFB` i piani triangolari, che vanno al suo vertice.
+
+.. picture:: 0112.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0112, 0112.g1)
+
+.. picture:: 0112.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0112, 0112.g1)
+
+Col centro :math:`C` e col raggio :math:`CD = CE` si descriva un arco, che passi per :math:`e` e :math:`d`.

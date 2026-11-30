@@ -1,0 +1,27 @@
+Folio 0177 (Page 152) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0176.rst``, p. 151): Closes Book XII (§ 280).
+- **Current Folio** (``0177.rst``, p. 152): Unnumbered *INDICE* summarizing the frontmatter and twelve books of the 1901 Palermo Centenary Edition.
+- **Following Folios** (``0178.png``–``0181.png``): Blank back endpapers and Harvard Library barcode sheet (non-content).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- None (unnumbered *Indice* page; assigned ``152`` in ``structure_map.json``).
+
+Graphics & Ornaments
+--------------------
+
+- **Headband Rule**: Centered wavy ornamental rule across the upper margin above ``INDICE``.
+- **Title Rule**: Short centered horizontal rule between ``INDICE`` and the table.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Table Formatting**: Transcribed as a headerless 3-column RST grid table preserving the printed ditto marks (``»``), ``Pag. III``, ``LIBRO I.``, and exact punctuation (periods after Books II and XI; none after the remaining entries).
+- **Leader Dots**: Printed typographic dot leaders between titles and page numbers are omitted in favor of structured RST table columns; a stray comma appears among the leader dots on the *Libro VIII* line in the 1901 scan.
+- **1901 Orthography**: Retained ``varj.`` and ``Figure`` (capitalized) verbatim.

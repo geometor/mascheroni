@@ -1,0 +1,33 @@
+:folio: 0055
+:page: 26
+:book: Libro Secondo
+:section: Della divisione della circonferenza e degli archi del cerchio
+:unit: 02-book-02/04-sec-40-pentagon
+:title: Libro Secondo — 120 parti ed estrema e media ragione (§§ 43–46)
+:language: it
+:kind: body
+:status: ok
+
+avrà diviso l'arco :math:`NG` in cinque parti eguali. Nello stesso modo si potranno dividere tutti gli altri archi :math:`GC`, :math:`CI`, ecc.
+
+*Dim.* Poichè essendo :math:`BQ = RE`; :math:`BF = FE`; :math:`IF = FL`: sarà anche :math:`IQ = LR`, ed essendo :math:`Lq = QR`: sarà anche :math:`Qq = LR = QI`. Nello stesso modo essendo :math:`QP = qp`: sarà anche :math:`Qq = Pp = QI`. Parimente a cagione di :math:`I\pi = QP`, sarà :math:`\pi P = QI`. Essendo poi :math:`O\omega = BQ`; :math:`OI = IB`; sarà ancora :math:`I\omega = QI`. Inoltre a cagione di :math:`\omega\varphi = I\pi`: sarà :math:`I\omega = \varphi\pi = QI`. Essendo poi :math:`O\varphi = O\rho + \rho\omega + \omega\varphi = BP + PQ + QR = BR`, tolti di qua e di là gli archi eguali :math:`OG`, :math:`BL`; si avrà il residuo :math:`G\varphi = LR = QI`. Finalmente a cagione di :math:`BI = LN`, tolti gli archi eguali :math:`BQ`, :math:`Lp`, sarà il residuo :math:`QI = Np`. Si sarà dunque diviso l'arco :math:`NG` ne' cinque archi :math:`Np`, :math:`pP`, :math:`P\pi`, :math:`\pi\varphi`, :math:`\varphi G` eguali ciascuno all'arco :math:`QI`, e però eguali tra loro. Essendo poi :math:`NG` una ventesimaquarta della circonferenza (§ 32), sarà ogni sua quinta parte una centoventesima della circonferenza.
+
+**44.** Abbiamo dunque ormai diviso col solo compasso la circonferenza in tutte quelle parti eguali, le quali si ottenevano dagli antichi inscrivendo al cerchio i cinque poligoni regolari triangolo, quadrato, pentagono, esagono e decagono, impiegando insieme il compasso e la riga. È poi riuscito di sommo comodo l'aver potuto ottenere tutto ciò coll'assumere solamente due punti fuori della circonferenza cioè :math:`a`, e :math:`b`, e coll'impiegare solamente quattro aperture di un compasso, ossia quattro compassi (§ 43, 8). Chi vorrà fare il confronto di questo metodo, col metodo conosciuto potrà giudicare della sua semplicità e speditezza, e della sua precisione nella pratica.
+
+.. unit-break:: 02-book-02/05-sec-45-golden-arc
+
+**45.** Essendo pel § 40
+
+.. math::
+
+   \begin{aligned}
+   Xb + XF &= Fb = Xb + XA \\
+   Ab &= Xb - XA \\
+   \hline
+   \text{sarà} \quad Fb \cdot Ab &= (Xb)^2 - (XA)^2 \\
+   &= (XB)^2 - (XA)^2 = (AB)^2
+   \end{aligned}
+
+ossia :math:`Fb \cdot Ab = (FA)^2`; quindi la :math:`Fb` sarà divisa in :math:`A` in estrema e media ragione (30, lib. VI).
+
+**46.** Sarà quindi :math:`Fb \cdot Ab = (FA + Ab) \cdot Ab = (fA)^2 = (fA + Ab) \cdot Ab = fA \cdot Ab + (Ab)^2 = fA \cdot (fA - fb) + (Ab)^2 = (fA)^2 - fA \cdot fb + (Ab)^2`. Avendosi dunque :math:`(fA)^2 = (fA)^2 - fA \cdot fb + (Ab)^2`, tolto :math:`(fA)^2`, e aggiunto :math:`fA \cdot fb`; si avrà :math:`fA \cdot fb = (Ab)^2`. Quindi anche la :math:`Af` sarà divisa in :math:`b` in estrema e media ragione.

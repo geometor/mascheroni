@@ -1,0 +1,28 @@
+Folio 0076 (p. 51) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0075.rst``): Conclusion of Book V (§§ 96–99).
+- **Current Folio** (``0076.rst``): Opening of Book VI (*LIBRO SESTO — DELLE RADICI*) and § 100 (*Prob.*, *Sol.* with two-column table of roots :math:`\sqrt{1}`–:math:`\sqrt{10}`, and first half of *Dim.*).
+- **Following Folio** (``0077.rst``): Completion of § 100 *Dim.* and complete § 101.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``51`` (top right corner; omitted from ``0076.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0076.g1``** (``0076.g1.png`` + ``0076.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 43`` beside § 100 *Sol.*, showing unit circle :math:`BDd` centred at :math:`A` and constructed points :math:`a, \alpha, F, T, V`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Root Table Layout**: The 1901 print displays the ten roots in two columns separated by a double vertical rule (``||``); represented as a two-column ``.. math::`` ``\begin{aligned}`` block.
+- **Printed Reference Error (`§ 2`)**: In § 100 *Dim.* line 2, ``BD = \sqrt{3} (§ 2)`` prints ``§ 2`` (omitting the ``9`` of ``§ 29``); preserved verbatim.
+- **Greek Glyph**: Lowercase Greek alpha (:math:`\alpha`) is used as a geometric point label alongside Latin :math:`a`.
+- **Scan Artifacts**: Tiny ink speck in the right margin beside the figure and faint thin vertical scanning line on the lower-left margin.

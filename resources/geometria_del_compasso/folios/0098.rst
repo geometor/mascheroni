@@ -1,0 +1,30 @@
+:folio: 0098
+:page: 73
+:book: Libro Nono
+:unit: 09-book-09/02-sec-128-inscribed
+:language: it
+:status: transcribed
+
+al diametro :math:`BE`, e però tangente al cerchio (16, lib. III). Lo stesso si dimostra delle altre :math:`TFV, VER, RfS`. Avendo poi il triangolo :math:`BFT` i lati eguali rispettivamente ai lati del triangolo :math:`BFA`; sarà l'angolo :math:`BTF = BAF` (8, lib. I); quindi retto (§ 27). Lo stesso si dimostra degli altri angoli :math:`V, R, S`. Dunque ecc.
+
+**133.** Ad un dato cerchio circoscrivere un pentagono regolare.
+
+*Sol.* Sia il cerchio :math:`BDE` descritto col raggio :math:`AB` (fig. 61). Si divida la sua circonferenza in cinque parti eguali (§ 40) nei punti :math:`B, C, D, E, F`. Fatto centro in uno di questi punti :math:`C`, col raggio :math:`CB` si descriva la semicirconferenza :math:`BDP` (§ 64). Preso per centro il punto :math:`E` opposto all'arco :math:`CB`, col raggio :math:`EC` si tagli l'arco :math:`BDP` in :math:`p`. Col raggio :math:`Pp`, e coi centri :math:`B, C, D, E, F` si segnino degli archi, che si taglino in :math:`b, c, d, e, f`. Saranno questi ultimi punti i vertici degli angoli del pentagono circoscritto al cerchio.
+
+.. picture:: 0098.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0098, 0098.g1)
+
+.. picture:: 0098.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0098, 0098.g1)
+
+Per dimostrazione di questo Problema servirà la dimostrazione del seguente.
+
+**134.** *Prob.* Dati i vertici d'un poligono regolare iscritto al cerchio (fig. 62); trovare i vertici d'un simile poligono regolare circoscritto.
+
+.. picture:: 0098.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0098, 0098.g2)
+
+.. picture:: 0098.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0098, 0098.g2)
+
+*Sol.* Sieno i punti :math:`B, C, D, E`, ecc. vertici del poligono iscritto al cerchio. Con uno di essi :math:`C` preso per centro, e colla distanza di due d'essi :math:`CB` presa per raggio si descriva la semicirconferenza :math:`BDP` (§ 64). Coi centri :math:`B` e :math:`C`, e col raggio :math:`BD` si segnino due archi, che si taglino in :math:`V`. (Nel caso del pentagono (fig. 61) il punto :math:`V` coincide col punto :math:`E`). Con questo stesso raggio :math:`BD`, e col centro :math:`V` si tagli la circonferenza :math:`BDP` in :math:`p`. Col raggio :math:`Pp`, e coi centri :math:`B, C, D, E`, ecc. vertici dell'inscritto si descri-

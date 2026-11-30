@@ -1,0 +1,31 @@
+Folio 0125 (p. 100) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0124.rst``, p. 99): End of § 168, § 169, and opening of § 170.
+- **Current Folio** (``0125.rst``, p. 100): Completion of § 170, § 171 (arc whose cosine equals its chord, Fig. 85), Ozanam attribution note, and opening of § 172 (*Prob.* and start of *Soluz.*).
+- **Following Folio** (``0126.rst``, p. 101): Continuation of § 172 (*Soluz.* and opening of *Dim.*, Fig. 86).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``100`` printed at top left (omitted from ``0125.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Figure on Scan**: Blackboard figure labeled *Fig. 85* appears to the right of § 171 (*Sol.*), showing arc :math:`BCDE` centered at :math:`A` with points :math:`C, D, F, P, Q, R, a`. Not yet extracted into ``0125.json`` / ``0125.g1.{png,svg}``, so no ``.. picture::`` directive is emitted in ``0125.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Punctuation & Citations**:
+  - In § 171 *Sol.*, the final sentence ``Sarà l'arco BQ il cercato`` lacks a terminal period in print; preserved as printed.
+  - In § 171 *Dim.*, ``(15, lib. VI)`` is preserved verbatim as printed (actually Book IV or III.15).
+  - Heading abbreviation ``*Soluz.*`` in § 172 preserved verbatim (distinct from ``*Sol.*`` elsewhere).
+  - Hyphenated compound ``semi-asse`` preserved as printed.
+- **Cross-Page Continuity**: Completes ``propor- / zionale`` from p. 99 and ends with cross-page hyphenated ``semi-`` continuing onto p. 101 (``circonferenza``).
+- **Scan Artifacts**: Dark black ink block smudge in the upper-right corner margin.

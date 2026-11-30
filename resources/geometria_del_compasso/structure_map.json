@@ -863,5 +863,1055 @@
         }
       ]
     }
-  ]
+  ],
+  "language": "it",
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "note": "Google Books English digitization usage notice"
+    },
+    "0002": {
+      "kind": "archive_boilerplate",
+      "note": "Google Books Italian digitization usage notice"
+    },
+    "0003": {
+      "kind": "archive_boilerplate",
+      "note": "Harvard Science Center Library Farrar bequest bookplate (Math 5409.01)"
+    },
+    "0004": {
+      "kind": "blank",
+      "note": "Blank front flyleaf 1"
+    },
+    "0005": {
+      "kind": "blank",
+      "note": "Blank front flyleaf 2"
+    },
+    "0006": {
+      "kind": "blank",
+      "note": "Blank front flyleaf 3"
+    },
+    "0007": {
+      "kind": "blank",
+      "note": "Blank front flyleaf 4"
+    },
+    "0008": {
+      "kind": "blank",
+      "note": "Blank front flyleaf 5"
+    },
+    "0009": {
+      "kind": "blank",
+      "note": "Blank front flyleaf 6"
+    },
+    "0010": {
+      "kind": "blank",
+      "note": "Blank front flyleaf 7"
+    },
+    "0011": {
+      "kind": "blank",
+      "note": "Blank front flyleaf 8"
+    },
+    "0012": {
+      "kind": "blank",
+      "note": "Blank front flyleaf 9"
+    },
+    "0013": {
+      "kind": "frontmatter",
+      "page": "frontispiece",
+      "unit": "00-preface/01-portrait-title"
+    },
+    "0014": {
+      "kind": "frontmatter",
+      "page": "title",
+      "unit": "00-preface/01-portrait-title"
+    },
+    "0015": {
+      "kind": "archive_boilerplate",
+      "note": "Title verso with Harvard acquisition stamp FEB 10 1903 (Farrar fund)"
+    },
+    "0016": {
+      "kind": "frontmatter",
+      "page": "III",
+      "unit": "00-preface/02-fazzari-biography"
+    },
+    "0017": {
+      "kind": "frontmatter",
+      "page": "IV",
+      "unit": "00-preface/02-fazzari-biography"
+    },
+    "0018": {
+      "kind": "frontmatter",
+      "page": "V",
+      "unit": "00-preface/02-fazzari-biography"
+    },
+    "0019": {
+      "kind": "frontmatter",
+      "page": "VI",
+      "unit": "00-preface/02-fazzari-biography"
+    },
+    "0020": {
+      "kind": "frontmatter",
+      "page": "VII",
+      "unit": "00-preface/02-fazzari-biography"
+    },
+    "0021": {
+      "kind": "frontmatter",
+      "page": "VIII",
+      "unit": "00-preface/02-fazzari-biography"
+    },
+    "0022": {
+      "kind": "frontmatter",
+      "page": "IX",
+      "unit": "00-preface/02-fazzari-biography"
+    },
+    "0023": {
+      "kind": "frontmatter",
+      "page": "X",
+      "unit": "00-preface/03-fazzari-critical-note"
+    },
+    "0024": {
+      "kind": "frontmatter",
+      "page": "XI",
+      "unit": "00-preface/03-fazzari-critical-note"
+    },
+    "0025": {
+      "kind": "frontmatter",
+      "page": "XII",
+      "unit": "00-preface/03-fazzari-critical-note"
+    },
+    "0026": {
+      "kind": "frontmatter",
+      "page": "XIII",
+      "unit": "00-preface/03-fazzari-critical-note"
+    },
+    "0027": {
+      "kind": "frontmatter",
+      "page": "XIV",
+      "unit": "00-preface/03-fazzari-critical-note"
+    },
+    "0028": {
+      "kind": "frontmatter",
+      "page": "XV",
+      "unit": "00-preface/03-fazzari-critical-note"
+    },
+    "0029": {
+      "kind": "frontmatter",
+      "page": "XVI",
+      "unit": "00-preface/03-fazzari-critical-note"
+    },
+    "0030": {
+      "kind": "frontmatter",
+      "page": "1",
+      "unit": "00-preface/04-dedication-bonaparte"
+    },
+    "0031": {
+      "kind": "blank",
+      "note": "Blank verso of Dedication A Bonaparte l'Italico"
+    },
+    "0032": {
+      "kind": "frontmatter",
+      "page": "3",
+      "unit": "00-preface/05-mascheroni-preface-i"
+    },
+    "0033": {
+      "kind": "frontmatter",
+      "page": "4",
+      "unit": "00-preface/05-mascheroni-preface-i"
+    },
+    "0034": {
+      "kind": "frontmatter",
+      "page": "5",
+      "unit": "00-preface/05-mascheroni-preface-i"
+    },
+    "0035": {
+      "kind": "frontmatter",
+      "page": "6",
+      "unit": "00-preface/05-mascheroni-preface-i",
+      "units": [
+        "00-preface/05-mascheroni-preface-i",
+        "00-preface/06-mascheroni-preface-ii"
+      ]
+    },
+    "0036": {
+      "kind": "frontmatter",
+      "page": "7",
+      "unit": "00-preface/06-mascheroni-preface-ii"
+    },
+    "0037": {
+      "kind": "frontmatter",
+      "page": "8",
+      "unit": "00-preface/06-mascheroni-preface-ii"
+    },
+    "0038": {
+      "kind": "frontmatter",
+      "page": "9",
+      "unit": "00-preface/06-mascheroni-preface-ii"
+    },
+    "0039": {
+      "kind": "blank",
+      "note": "Blank verso following Mascheroni's Prefazione"
+    },
+    "0040": {
+      "kind": "body",
+      "page": "11",
+      "unit": "01-book-01/01-sec-01-definitions"
+    },
+    "0041": {
+      "kind": "body",
+      "page": "12",
+      "unit": "01-book-01/01-sec-01-definitions",
+      "units": [
+        "01-book-01/01-sec-01-definitions",
+        "01-book-01/02-sec-06-notation"
+      ]
+    },
+    "0042": {
+      "kind": "body",
+      "page": "13",
+      "unit": "01-book-01/02-sec-06-notation"
+    },
+    "0043": {
+      "kind": "body",
+      "page": "14",
+      "unit": "01-book-01/02-sec-06-notation"
+    },
+    "0044": {
+      "kind": "body",
+      "page": "15",
+      "unit": "01-book-01/02-sec-06-notation",
+      "units": [
+        "01-book-01/02-sec-06-notation",
+        "01-book-01/03-sec-15-metric-lemmas"
+      ]
+    },
+    "0045": {
+      "kind": "body",
+      "page": "16",
+      "unit": "01-book-01/03-sec-15-metric-lemmas"
+    },
+    "0046": {
+      "kind": "body",
+      "page": "17",
+      "unit": "01-book-01/03-sec-15-metric-lemmas",
+      "units": [
+        "01-book-01/03-sec-15-metric-lemmas",
+        "01-book-01/04-sec-23-parallelograms"
+      ]
+    },
+    "0047": {
+      "kind": "body",
+      "page": "18",
+      "unit": "01-book-01/04-sec-23-parallelograms"
+    },
+    "0048": {
+      "kind": "body",
+      "page": "19",
+      "unit": "02-book-02/01-sec-27-quadrisection"
+    },
+    "0049": {
+      "kind": "body",
+      "page": "20",
+      "unit": "02-book-02/01-sec-27-quadrisection",
+      "units": [
+        "02-book-02/01-sec-27-quadrisection",
+        "02-book-02/02-sec-30-octants"
+      ]
+    },
+    "0050": {
+      "kind": "body",
+      "page": "21",
+      "unit": "02-book-02/02-sec-30-octants",
+      "units": [
+        "02-book-02/02-sec-30-octants",
+        "02-book-02/03-sec-36-chords-48"
+      ]
+    },
+    "0051": {
+      "kind": "body",
+      "page": "22",
+      "unit": "02-book-02/03-sec-36-chords-48"
+    },
+    "0052": {
+      "kind": "body",
+      "page": "23",
+      "unit": "02-book-02/03-sec-36-chords-48",
+      "units": [
+        "02-book-02/03-sec-36-chords-48",
+        "02-book-02/04-sec-40-pentagon"
+      ]
+    },
+    "0053": {
+      "kind": "body",
+      "page": "24",
+      "unit": "02-book-02/04-sec-40-pentagon"
+    },
+    "0054": {
+      "kind": "body",
+      "page": "25",
+      "unit": "02-book-02/04-sec-40-pentagon"
+    },
+    "0055": {
+      "kind": "body",
+      "page": "26",
+      "unit": "02-book-02/04-sec-40-pentagon",
+      "units": [
+        "02-book-02/04-sec-40-pentagon",
+        "02-book-02/05-sec-45-golden-arc"
+      ]
+    },
+    "0056": {
+      "kind": "body",
+      "page": "27",
+      "unit": "02-book-02/05-sec-45-golden-arc"
+    },
+    "0057": {
+      "kind": "body",
+      "page": "32",
+      "unit": "03-book-03/01-sec-64-doubling",
+      "units": [
+        "03-book-03/01-sec-64-doubling",
+        "03-book-03/02-sec-66-bisection"
+      ]
+    },
+    "0058": {
+      "kind": "body",
+      "page": "33",
+      "unit": "03-book-03/02-sec-66-bisection"
+    },
+    "0059": {
+      "kind": "body",
+      "page": "34",
+      "unit": "03-book-03/02-sec-66-bisection",
+      "units": [
+        "03-book-03/02-sec-66-bisection",
+        "03-book-03/03-sec-67-binary"
+      ]
+    },
+    "0060": {
+      "kind": "body",
+      "page": "35",
+      "unit": "03-book-03/03-sec-67-binary"
+    },
+    "0061": {
+      "kind": "body",
+      "page": "36",
+      "unit": "03-book-03/03-sec-67-binary",
+      "units": [
+        "03-book-03/03-sec-67-binary",
+        "03-book-03/04-sec-68-trisection"
+      ]
+    },
+    "0062": {
+      "kind": "body",
+      "page": "37",
+      "unit": "03-book-03/04-sec-68-trisection",
+      "units": [
+        "03-book-03/04-sec-68-trisection",
+        "03-book-03/05-sec-69-n-division"
+      ]
+    },
+    "0063": {
+      "kind": "body",
+      "page": "38",
+      "unit": "03-book-03/05-sec-69-n-division"
+    },
+    "0064": {
+      "kind": "body",
+      "page": "39",
+      "unit": "03-book-03/05-sec-69-n-division"
+    },
+    "0065": {
+      "kind": "body",
+      "page": "40",
+      "unit": "04-book-04/01-sec-71-add-sub"
+    },
+    "0066": {
+      "kind": "body",
+      "page": "41",
+      "unit": "04-book-04/01-sec-71-add-sub"
+    },
+    "0067": {
+      "kind": "body",
+      "page": "42",
+      "unit": "04-book-04/01-sec-71-add-sub",
+      "units": [
+        "04-book-04/01-sec-71-add-sub",
+        "04-book-04/02-sec-76-perpendiculars"
+      ]
+    },
+    "0068": {
+      "kind": "body",
+      "page": "43",
+      "unit": "04-book-04/02-sec-76-perpendiculars",
+      "units": [
+        "04-book-04/02-sec-76-perpendiculars",
+        "04-book-04/03-sec-78-drop-perp",
+        "04-book-04/04-sec-80-parallels"
+      ]
+    },
+    "0069": {
+      "kind": "body",
+      "page": "44",
+      "unit": "04-book-04/04-sec-80-parallels",
+      "units": [
+        "04-book-04/04-sec-80-parallels",
+        "04-book-04/05-sec-82-tests"
+      ]
+    },
+    "0070": {
+      "kind": "body",
+      "page": "45",
+      "unit": "04-book-04/05-sec-82-tests"
+    },
+    "0071": {
+      "kind": "body",
+      "page": "46",
+      "unit": "04-book-04/05-sec-82-tests",
+      "units": [
+        "04-book-04/05-sec-82-tests",
+        "05-book-05/01-sec-86-third-prop"
+      ]
+    },
+    "0072": {
+      "kind": "body",
+      "page": "47",
+      "unit": "05-book-05/01-sec-86-third-prop"
+    },
+    "0073": {
+      "kind": "body",
+      "page": "48",
+      "unit": "05-book-05/01-sec-86-third-prop",
+      "units": [
+        "05-book-05/01-sec-86-third-prop",
+        "05-book-05/02-sec-93-fourth-prop"
+      ]
+    },
+    "0074": {
+      "kind": "body",
+      "page": "49",
+      "unit": "05-book-05/02-sec-93-fourth-prop",
+      "units": [
+        "05-book-05/02-sec-93-fourth-prop",
+        "05-book-05/03-sec-96-div-ratio"
+      ]
+    },
+    "0075": {
+      "kind": "body",
+      "page": "50",
+      "unit": "05-book-05/03-sec-96-div-ratio",
+      "units": [
+        "05-book-05/03-sec-96-div-ratio",
+        "05-book-05/04-sec-97-golden-section",
+        "05-book-05/05-sec-99-mean-prop"
+      ]
+    },
+    "0076": {
+      "kind": "body",
+      "page": "51",
+      "unit": "06-book-06/01-sec-100-roots-1-10"
+    },
+    "0077": {
+      "kind": "body",
+      "page": "52",
+      "unit": "06-book-06/01-sec-100-roots-1-10"
+    },
+    "0078": {
+      "kind": "body",
+      "page": "53",
+      "unit": "06-book-06/01-sec-100-roots-1-10",
+      "units": [
+        "06-book-06/01-sec-100-roots-1-10",
+        "06-book-06/02-sec-104-half-roots"
+      ]
+    },
+    "0079": {
+      "kind": "body",
+      "page": "54",
+      "unit": "06-book-06/02-sec-104-half-roots"
+    },
+    "0080": {
+      "kind": "body",
+      "page": "55",
+      "unit": "06-book-06/02-sec-104-half-roots"
+    },
+    "0081": {
+      "kind": "body",
+      "page": "56",
+      "unit": "06-book-06/02-sec-104-half-roots"
+    },
+    "0082": {
+      "kind": "body",
+      "page": "57",
+      "unit": "06-book-06/02-sec-104-half-roots"
+    },
+    "0083": {
+      "kind": "body",
+      "page": "58",
+      "unit": "06-book-06/02-sec-104-half-roots"
+    },
+    "0084": {
+      "kind": "body",
+      "page": "59",
+      "unit": "06-book-06/02-sec-104-half-roots",
+      "units": [
+        "06-book-06/02-sec-104-half-roots",
+        "06-book-06/03-sec-108-precision-roots"
+      ]
+    },
+    "0085": {
+      "kind": "body",
+      "page": "60",
+      "unit": "06-book-06/03-sec-108-precision-roots",
+      "units": [
+        "06-book-06/03-sec-108-precision-roots",
+        "07-book-07/01-sec-110-line-circle"
+      ]
+    },
+    "0086": {
+      "kind": "body",
+      "page": "61",
+      "unit": "07-book-07/01-sec-110-line-circle",
+      "units": [
+        "07-book-07/01-sec-110-line-circle",
+        "07-book-07/02-sec-111-diametral",
+        "07-book-07/03-sec-112-line-line"
+      ]
+    },
+    "0087": {
+      "kind": "body",
+      "page": "62",
+      "unit": "07-book-07/03-sec-112-line-line"
+    },
+    "0088": {
+      "kind": "body",
+      "page": "63",
+      "unit": "07-book-07/03-sec-112-line-line",
+      "units": [
+        "07-book-07/03-sec-112-line-line",
+        "08-book-08/01-sec-113-angle-copy"
+      ]
+    },
+    "0089": {
+      "kind": "body",
+      "page": "64",
+      "unit": "08-book-08/01-sec-113-angle-copy"
+    },
+    "0090": {
+      "kind": "body",
+      "page": "65",
+      "unit": "08-book-08/01-sec-113-angle-copy",
+      "units": [
+        "08-book-08/01-sec-113-angle-copy",
+        "08-book-08/02-sec-118-trig-lines"
+      ]
+    },
+    "0091": {
+      "kind": "body",
+      "page": "66",
+      "unit": "08-book-08/02-sec-118-trig-lines"
+    },
+    "0092": {
+      "kind": "body",
+      "page": "67",
+      "unit": "08-book-08/02-sec-118-trig-lines"
+    },
+    "0093": {
+      "kind": "body",
+      "page": "68",
+      "unit": "08-book-08/02-sec-118-trig-lines",
+      "units": [
+        "08-book-08/02-sec-118-trig-lines",
+        "09-book-09/01-sec-124-similar"
+      ]
+    },
+    "0094": {
+      "kind": "body",
+      "page": "69",
+      "unit": "09-book-09/01-sec-124-similar"
+    },
+    "0095": {
+      "kind": "body",
+      "page": "70",
+      "unit": "09-book-09/01-sec-124-similar",
+      "units": [
+        "09-book-09/01-sec-124-similar",
+        "09-book-09/02-sec-128-inscribed"
+      ]
+    },
+    "0096": {
+      "kind": "body",
+      "page": "71",
+      "unit": "09-book-09/02-sec-128-inscribed"
+    },
+    "0097": {
+      "kind": "body",
+      "page": "72",
+      "unit": "09-book-09/02-sec-128-inscribed"
+    },
+    "0098": {
+      "kind": "body",
+      "page": "73",
+      "unit": "09-book-09/02-sec-128-inscribed"
+    },
+    "0099": {
+      "kind": "body",
+      "page": "74",
+      "unit": "09-book-09/02-sec-128-inscribed",
+      "units": [
+        "09-book-09/02-sec-128-inscribed",
+        "09-book-09/03-sec-135-given-side"
+      ]
+    },
+    "0100": {
+      "kind": "body",
+      "page": "75",
+      "unit": "09-book-09/03-sec-135-given-side"
+    },
+    "0101": {
+      "kind": "body",
+      "page": "76",
+      "unit": "09-book-09/03-sec-135-given-side"
+    },
+    "0102": {
+      "kind": "body",
+      "page": "77",
+      "unit": "09-book-09/03-sec-135-given-side"
+    },
+    "0103": {
+      "kind": "body",
+      "page": "78",
+      "unit": "09-book-09/03-sec-135-given-side"
+    },
+    "0104": {
+      "kind": "body",
+      "page": "79",
+      "unit": "09-book-09/03-sec-135-given-side"
+    },
+    "0105": {
+      "kind": "body",
+      "page": "80",
+      "unit": "09-book-09/03-sec-135-given-side"
+    },
+    "0106": {
+      "kind": "body",
+      "page": "81",
+      "unit": "09-book-09/03-sec-135-given-side"
+    },
+    "0107": {
+      "kind": "body",
+      "page": "82",
+      "unit": "10-book-10/01-sec-143-napoleon"
+    },
+    "0108": {
+      "kind": "body",
+      "page": "83",
+      "unit": "10-book-10/01-sec-143-napoleon",
+      "units": [
+        "10-book-10/01-sec-143-napoleon",
+        "10-book-10/02-sec-146-polygon-centers"
+      ]
+    },
+    "0109": {
+      "kind": "body",
+      "page": "84",
+      "unit": "10-book-10/02-sec-146-polygon-centers"
+    },
+    "0110": {
+      "kind": "body",
+      "page": "85",
+      "unit": "10-book-10/02-sec-146-polygon-centers"
+    },
+    "0111": {
+      "kind": "body",
+      "page": "86",
+      "unit": "10-book-10/02-sec-146-polygon-centers",
+      "units": [
+        "10-book-10/02-sec-146-polygon-centers",
+        "10-book-10/03-sec-150-three-points",
+        "11-book-11/01-sec-151-trigonometry"
+      ]
+    },
+    "0112": {
+      "kind": "body",
+      "page": "87",
+      "unit": "11-book-11/01-sec-151-trigonometry"
+    },
+    "0113": {
+      "kind": "body",
+      "page": "88",
+      "unit": "11-book-11/01-sec-151-trigonometry"
+    },
+    "0114": {
+      "kind": "body",
+      "page": "89",
+      "unit": "11-book-11/01-sec-151-trigonometry"
+    },
+    "0115": {
+      "kind": "body",
+      "page": "90",
+      "unit": "11-book-11/01-sec-151-trigonometry",
+      "units": [
+        "11-book-11/01-sec-151-trigonometry",
+        "11-book-11/02-sec-161-inscribed-polygons"
+      ]
+    },
+    "0116": {
+      "kind": "body",
+      "page": "91",
+      "unit": "11-book-11/02-sec-161-inscribed-polygons"
+    },
+    "0117": {
+      "kind": "body",
+      "page": "92",
+      "unit": "11-book-11/02-sec-161-inscribed-polygons"
+    },
+    "0118": {
+      "kind": "body",
+      "page": "93",
+      "unit": "11-book-11/02-sec-161-inscribed-polygons"
+    },
+    "0119": {
+      "kind": "body",
+      "page": "94",
+      "unit": "11-book-11/02-sec-161-inscribed-polygons"
+    },
+    "0120": {
+      "kind": "body",
+      "page": "95",
+      "unit": "11-book-11/02-sec-161-inscribed-polygons"
+    },
+    "0121": {
+      "kind": "body",
+      "page": "96",
+      "unit": "11-book-11/02-sec-161-inscribed-polygons"
+    },
+    "0122": {
+      "kind": "body",
+      "page": "97",
+      "unit": "11-book-11/02-sec-161-inscribed-polygons"
+    },
+    "0123": {
+      "kind": "body",
+      "page": "98",
+      "unit": "11-book-11/02-sec-161-inscribed-polygons"
+    },
+    "0124": {
+      "kind": "body",
+      "page": "99",
+      "unit": "11-book-11/02-sec-161-inscribed-polygons",
+      "units": [
+        "11-book-11/02-sec-161-inscribed-polygons",
+        "11-book-11/03-sec-170-ovals-tangents"
+      ]
+    },
+    "0125": {
+      "kind": "body",
+      "page": "100",
+      "unit": "11-book-11/03-sec-170-ovals-tangents"
+    },
+    "0126": {
+      "kind": "body",
+      "page": "101",
+      "unit": "11-book-11/03-sec-170-ovals-tangents"
+    },
+    "0127": {
+      "kind": "body",
+      "page": "102",
+      "unit": "11-book-11/03-sec-170-ovals-tangents"
+    },
+    "0128": {
+      "kind": "body",
+      "page": "103",
+      "unit": "11-book-11/03-sec-170-ovals-tangents"
+    },
+    "0129": {
+      "kind": "body",
+      "page": "104",
+      "unit": "11-book-11/03-sec-170-ovals-tangents"
+    },
+    "0130": {
+      "kind": "body",
+      "page": "105",
+      "unit": "11-book-11/03-sec-170-ovals-tangents"
+    },
+    "0131": {
+      "kind": "body",
+      "page": "106",
+      "unit": "11-book-11/03-sec-170-ovals-tangents",
+      "units": [
+        "11-book-11/03-sec-170-ovals-tangents",
+        "11-book-11/04-sec-180-kepler-platonic"
+      ]
+    },
+    "0132": {
+      "kind": "body",
+      "page": "107",
+      "unit": "11-book-11/04-sec-180-kepler-platonic"
+    },
+    "0133": {
+      "kind": "body",
+      "page": "108",
+      "unit": "11-book-11/04-sec-180-kepler-platonic"
+    },
+    "0134": {
+      "kind": "body",
+      "page": "109",
+      "unit": "11-book-11/04-sec-180-kepler-platonic"
+    },
+    "0135": {
+      "kind": "body",
+      "page": "110",
+      "unit": "11-book-11/04-sec-180-kepler-platonic"
+    },
+    "0136": {
+      "kind": "body",
+      "page": "111",
+      "unit": "11-book-11/04-sec-180-kepler-platonic"
+    },
+    "0137": {
+      "kind": "body",
+      "page": "112",
+      "unit": "11-book-11/04-sec-180-kepler-platonic"
+    },
+    "0138": {
+      "kind": "body",
+      "page": "113",
+      "unit": "11-book-11/04-sec-180-kepler-platonic",
+      "units": [
+        "11-book-11/04-sec-180-kepler-platonic",
+        "11-book-11/05-sec-186-tessellations"
+      ]
+    },
+    "0139": {
+      "kind": "body",
+      "page": "114",
+      "unit": "11-book-11/05-sec-186-tessellations"
+    },
+    "0140": {
+      "kind": "body",
+      "page": "115",
+      "unit": "11-book-11/05-sec-186-tessellations"
+    },
+    "0141": {
+      "kind": "body",
+      "page": "116",
+      "unit": "11-book-11/05-sec-186-tessellations"
+    },
+    "0142": {
+      "kind": "body",
+      "page": "117",
+      "unit": "11-book-11/05-sec-186-tessellations"
+    },
+    "0143": {
+      "kind": "body",
+      "page": "118",
+      "unit": "11-book-11/05-sec-186-tessellations"
+    },
+    "0144": {
+      "kind": "body",
+      "page": "119",
+      "unit": "11-book-11/05-sec-186-tessellations"
+    },
+    "0145": {
+      "kind": "body",
+      "page": "120",
+      "unit": "11-book-11/05-sec-186-tessellations",
+      "units": [
+        "11-book-11/05-sec-186-tessellations",
+        "12-book-12/01-sec-193-approx-equations"
+      ]
+    },
+    "0146": {
+      "kind": "body",
+      "page": "121",
+      "unit": "12-book-12/01-sec-193-approx-equations"
+    },
+    "0147": {
+      "kind": "body",
+      "page": "122",
+      "unit": "12-book-12/01-sec-193-approx-equations"
+    },
+    "0148": {
+      "kind": "body",
+      "page": "123",
+      "unit": "12-book-12/01-sec-193-approx-equations"
+    },
+    "0149": {
+      "kind": "body",
+      "page": "124",
+      "unit": "12-book-12/01-sec-193-approx-equations"
+    },
+    "0150": {
+      "kind": "body",
+      "page": "125",
+      "unit": "12-book-12/01-sec-193-approx-equations"
+    },
+    "0151": {
+      "kind": "body",
+      "page": "126",
+      "unit": "12-book-12/01-sec-193-approx-equations"
+    },
+    "0152": {
+      "kind": "body",
+      "page": "127",
+      "unit": "12-book-12/01-sec-193-approx-equations",
+      "units": [
+        "12-book-12/01-sec-193-approx-equations",
+        "12-book-12/02-sec-215-twelve-equations"
+      ]
+    },
+    "0153": {
+      "kind": "body",
+      "page": "128",
+      "unit": "12-book-12/02-sec-215-twelve-equations"
+    },
+    "0154": {
+      "kind": "body",
+      "page": "129",
+      "unit": "12-book-12/02-sec-215-twelve-equations"
+    },
+    "0155": {
+      "kind": "body",
+      "page": "130",
+      "unit": "12-book-12/02-sec-215-twelve-equations"
+    },
+    "0156": {
+      "kind": "body",
+      "page": "131",
+      "unit": "12-book-12/02-sec-215-twelve-equations"
+    },
+    "0157": {
+      "kind": "body",
+      "page": "132",
+      "unit": "12-book-12/02-sec-215-twelve-equations"
+    },
+    "0158": {
+      "kind": "body",
+      "page": "133",
+      "unit": "12-book-12/02-sec-215-twelve-equations",
+      "units": [
+        "12-book-12/02-sec-215-twelve-equations",
+        "12-book-12/03-sec-236-minutes-decimal"
+      ]
+    },
+    "0159": {
+      "kind": "body",
+      "page": "134",
+      "unit": "12-book-12/03-sec-236-minutes-decimal"
+    },
+    "0160": {
+      "kind": "body",
+      "page": "135",
+      "unit": "12-book-12/03-sec-236-minutes-decimal"
+    },
+    "0161": {
+      "kind": "body",
+      "page": "136",
+      "unit": "12-book-12/03-sec-236-minutes-decimal"
+    },
+    "0162": {
+      "kind": "body",
+      "page": "137",
+      "unit": "12-book-12/03-sec-236-minutes-decimal"
+    },
+    "0163": {
+      "kind": "body",
+      "page": "138",
+      "unit": "12-book-12/03-sec-236-minutes-decimal"
+    },
+    "0164": {
+      "kind": "body",
+      "page": "139",
+      "unit": "12-book-12/03-sec-236-minutes-decimal"
+    },
+    "0165": {
+      "kind": "body",
+      "page": "140",
+      "unit": "12-book-12/03-sec-236-minutes-decimal"
+    },
+    "0166": {
+      "kind": "body",
+      "page": "141",
+      "unit": "12-book-12/03-sec-236-minutes-decimal"
+    },
+    "0167": {
+      "kind": "body",
+      "page": "142",
+      "unit": "12-book-12/03-sec-236-minutes-decimal"
+    },
+    "0168": {
+      "kind": "body",
+      "page": "143",
+      "unit": "12-book-12/03-sec-236-minutes-decimal",
+      "units": [
+        "12-book-12/03-sec-236-minutes-decimal",
+        "12-book-12/04-sec-267-rectification-squaring"
+      ]
+    },
+    "0169": {
+      "kind": "body",
+      "page": "144",
+      "unit": "12-book-12/04-sec-267-rectification-squaring"
+    },
+    "0170": {
+      "kind": "body",
+      "page": "145",
+      "unit": "12-book-12/04-sec-267-rectification-squaring"
+    },
+    "0171": {
+      "kind": "body",
+      "page": "146",
+      "unit": "12-book-12/04-sec-267-rectification-squaring",
+      "units": [
+        "12-book-12/04-sec-267-rectification-squaring",
+        "12-book-12/05-sec-273-sphere-cube"
+      ]
+    },
+    "0172": {
+      "kind": "body",
+      "page": "147",
+      "unit": "12-book-12/05-sec-273-sphere-cube"
+    },
+    "0173": {
+      "kind": "body",
+      "page": "148",
+      "unit": "12-book-12/05-sec-273-sphere-cube"
+    },
+    "0174": {
+      "kind": "body",
+      "page": "149",
+      "unit": "12-book-12/05-sec-273-sphere-cube"
+    },
+    "0175": {
+      "kind": "body",
+      "page": "150",
+      "unit": "12-book-12/05-sec-273-sphere-cube"
+    },
+    "0176": {
+      "kind": "body",
+      "page": "151",
+      "unit": "12-book-12/05-sec-273-sphere-cube"
+    },
+    "0177": {
+      "kind": "index",
+      "page": "152",
+      "unit": "13-index/01-indice"
+    },
+    "0178": {
+      "kind": "blank",
+      "note": "Blank back endpaper 1"
+    },
+    "0179": {
+      "kind": "blank",
+      "note": "Blank back endpaper 2"
+    },
+    "0180": {
+      "kind": "archive_boilerplate",
+      "note": "Back endpaper with Harvard library barcode 3 2044 050 758 440"
+    },
+    "0181": {
+      "kind": "blank",
+      "note": "Blank back endpaper 4"
+    }
+  },
+  "total_scans": 181
 }

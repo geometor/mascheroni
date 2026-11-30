@@ -1,0 +1,26 @@
+:folio: 0095
+:page: 70
+:book: Libro Nono
+:unit: 09-book-09/01-sec-124-similar
+:language: it
+:status: transcribed
+
+l'area della figura minore eguale a due quinti della maggiore.
+
+Da quest'esempio si vede cosa si dovrà fare, qualunque altro sia il rapporto, nel quale si voglia, che l'area della figura da costruirsi sia alla data. Si descriveranno due circonferenze :math:`v` e :math:`V`, i raggi delle quali staranno tra loro nel rapporto delle radici dei numeri, che formano il rapporto delle aree. Nella circonferenza, che corrisponde alla figura data, si porranno successivamente per corde i lati dei triangoli, nei quali si suppone divisa la figura data. Per via di queste col metodo indicato si troveranno delle corde proporzionali nell'altra circonferenza. Queste saranno i rispettivi lati dei triangoli della nuova figura.
+
+Il rapporto delle mezze radici e delle intere essendo lo stesso, servirà in molti casi la fig. 45 (§ 104). Per gli altri casi vedi i §§ 101, 102 e 103.
+
+Si sceglie poi un raggio :math:`AB`, che sia il possibile maggiore comodamente (fig. 44 e 45), perchè i due cerchj sieno meglio capaci delle grandezze delle corde da applicarvisi, e perchè le intersezioni, che ne nascono, faccian angoli più vicini al retto.
+
+**127.** Se il rapporto fosse dato tra i lati :math:`AB` ed :math:`ab` di essi tra loro, o di qualunque altre due rette fra loro; in questo rapporto si sceglierebbero i due raggi :math:`OV, Ov`, i maggiori possibili.
+
+.. unit-break:: 09-book-09/02-sec-128-inscribed
+
+**128.** *Prob.* Iscrivere ad un cerchio dato un poligono regolare tra quelli, che si possono iscrivere ad esso col compasso e colla riga.
+
+*Sol.* Si divida la circonferenza in un numero di parti eguali al numero de' lati del poligono, che si vuole (§§ 27, 29, 30, 31, 32, 38, 40, 41, 42, 53, 57, 60, 63). I punti della divisione saranno i vertici del poligono regolare cercato (§ 124), e le corde degli archi saranno i lati.
+
+*Dim.* Tutti i lati sono eguali, perchè sono corde di archi eguali. Anche gli angoli sono eguali, poichè essendo alla circonferenza insistono ad un egual numero di archi eguali (21, lib. III). Dunque si ha un poligono regolare del numero che si voleva di lati iscritto al cerchio (def. 1ª, lib. III).
+
+**129.** Essendo 240 le parti (§ 57), nelle quali con tre punti soli presi fuori della circonferenza si può dividere essa circon-

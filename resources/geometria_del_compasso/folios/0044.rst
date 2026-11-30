@@ -1,0 +1,43 @@
+:folio: 0044
+:page: 15
+:book: Libro Primo
+:section: Preliminare
+:unit: 01-book-01/02-sec-06-notation
+:title: Libro Primo — Preliminare (§§ 14–19)
+:language: it
+:kind: body
+:status: ok
+
+:math:`Qq` si bipartiranno egualmente in :math:`M` ad angoli retti, e le :math:`QP`, :math:`qp` saranno eguali.
+
+*Dim.* Poichè per l'eguaglianza de' lati de' due triangoli :math:`APB`, :math:`ApB` si ha l'angolo :math:`PAB = pAB` (8, lib. I). Ma è ancora :math:`APp = ApP` (5, lib. I). Dunque anche :math:`AMP = AMp` (Cor. Prop. 32, lib. I). Dunque entrambi retti (13, lib. I). E sarà :math:`Pp` bipartita in :math:`M` per la dimostrazione della Prop. 10, lib. I. Nella stessa maniera si dimostrerà, che si bipartono in :math:`M` la :math:`Qq` e la :math:`AB`. Dalle eguali poi :math:`QM`, e :math:`qM` togliendo le eguali :math:`PM`, :math:`pM`; i residui :math:`QP`, :math:`qp` saranno eguali.
+
+.. unit-break:: 01-book-01/03-sec-15-metric-lemmas
+
+**15.** *Cor.* Sarà dunque :math:`(QM)^2 = (AQ)^2 - (AM)^2` (47, lib. I).
+
+**16.** *Lemma.* Stanti le stesse cose del § 13, sarà :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + Pp \cdot PQ`.
+
+*Dim.* Poichè è :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + 2MP \cdot PQ` (12, lib. II). Ma è :math:`2MP = Pp` (§ 14). Dunque ecc.
+
+**17.** *Lemma.* Sarà pure :math:`(AQ)^2 = (Ap)^2 + (pQ)^2 - pP \cdot pQ`.
+
+*Dim.* Poichè è :math:`(AQ)^2 = (Ap)^2 + (pQ)^2 - 2pM \cdot pQ` (13, lib. II). Ma è :math:`2pM = pP` (§ 14). Dunque ecc.
+
+**18.** *Cor. I.* Essendo :math:`pQ = pP + PQ`; sarà :math:`(pQ)^2 = pP \cdot pQ + PQ \cdot pQ` (2, lib. II); quindi sottraendo :math:`pP \cdot pQ` si ha :math:`(pQ)^2 - pP \cdot pQ = PQ \cdot pQ`. E fatta la sostituzione di questo valore nel valore di :math:`(AQ)^2` del § 17, si avrà :math:`(AQ)^2 = (Ap)^2 + pQ \cdot PQ`. Donde sottraendo di qua e di là :math:`(Ap)^2`, nasce :math:`(AQ)^2 - (Ap)^2 = pQ \cdot PQ`. Se ora si eseguisca la moltiplicazione di :math:`AQ + Ap` per :math:`AQ - Ap`; si troverà :math:`(AQ + Ap)(AQ - Ap) = (AQ)^2 - (Ap)^2`. Quindi si avrà :math:`(AQ + Ap)(AQ - Ap) = pQ \cdot PQ`. Donde per la 16, lib. VI si deduce l'analogia
+
+.. math::
+
+   pQ : AQ + Ap :: AQ - Ap : PQ,
+
+ossia sostituendo :math:`AP` in luogo di :math:`Ap`, e invertendo alternativamente
+
+.. math::
+
+   PQ : AQ + AP :: AQ - AP : pQ
+
+Da queste due analogie vien espresso il celebre
+
+*Teor.* In qualunque triangolo un lato qualunque stà alla somma degli altri due, come la loro differenza stà alla differenza o alla somma de' segmenti, che fa su quel lato la perpendicolare condotta dall'angolo opposto, secondo che essa cade dentro o fuori del triangolo.
+
+**19.** *Cor. II.* Se sarà :math:`AQ = pQ`; tolti di qua e di là i due

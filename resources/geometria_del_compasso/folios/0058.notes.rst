@@ -1,0 +1,26 @@
+Folio 0058 (Page 33) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0057.rst``): Printed page ``32``, ending mid-sentence in § 66 *Sol. III* at ``Coi centri``.
+- **Current Folio** (``0058.rst``): Printed page ``33``, completing § 66 *Sol. III*, *Sol. IV*, and *Sol. V* construction.
+- **Following Folio** (``0059.rst``): Printed page ``34``, continuing with § 66 *Sol. V* *Dim.*.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``33`` (omitted from ``0058.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **``0058.g1``** (``0058.g1.png`` and calibrated vector ``0058.g1.svg``, registered in ``0058.json``): Black-ground woodcut diagram (*Fig. 17*) set in the right column alongside *Sol. IV* / *Dim.*.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Spacing & Line-Wraps**: Collapsed line-wrapped ``=``/``+`` operators in *Sol. III* *Dim.* and *Sol. IV* *Dim.* and normalized thin spaces in ``A a``, ``a D p``, ``2 A B``.
+- **Cross-Reference**: Note that *Sol. V* refers to ``(fig. 14)``, which originally stood on missing p. 31.

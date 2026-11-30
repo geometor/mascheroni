@@ -1,0 +1,27 @@
+Folio 0174 (Page 149) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0173.rst``, p. 148): Presents § 276 (*Sol. I* and *Dim.*).
+- **Current Folio** (``0174.rst``, p. 149): Presents § 276 (*Sol. II* and *Dim.*), then § 277 (*Prob.*, *Sol.*, and summary table for tripling through octuplicating the cube, Fig. 108).
+- **Following Folio** (``0175.rst``, p. 150): Presents § 277 (*Dim.*) and begins § 278.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-right page number**: ``149`` (omitted from ``0174.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- **``0174.g1``** (``0174.g1.png`` & ``0174.g1.svg``, registered in ``0174.json``, 584 x 628 px): Chalkboard woodcut Fig. 108 positioned to the right of § 277 (*Sol.*), showing circle centered at ``A`` with Latin and Greek vertex labels (``B``, ``\omega``, ``G``, ``\mu``, ``C``, ``\varepsilon``, ``\nu``, ``F``, ``L``, ``D``, ``O``, ``E``, ``d``, ``c``, ``\beta``, ``\pi``, ``\delta``, ``\tau``, ``p``, ``q``, ``a``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Typo Preserved**: In § 276 (*Sol. II*), ``un'esattezza maggio;`` is printed ``maggio`` (for *maggiore*) in the 1901 witness; preserved verbatim.
+- **Orthography**: Retained ``lascierà`` and ``millionesime`` verbatim as printed.
+- **Table & Plate Placement**: The 3-column summary table introduced by ``Si avrà`` is formatted as an RST simple table immediately preceding the paired ``0174.g1`` plate directives so ``Si avrà`` is not separated from its table.

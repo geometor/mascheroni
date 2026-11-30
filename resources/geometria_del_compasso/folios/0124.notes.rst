@@ -1,0 +1,27 @@
+Folio 0124 (p. 99) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0123.rst``, p. 98): Completion of § 167 and § 168 (*Prob.*, *Sol.*, start of *Dim.*).
+- **Current Folio** (``0124.rst``, p. 99): Completion of § 168 *Dim.*, § 169 (four mutually tangent circles inscribed in a given circle), followed by ``.. unit-break:: 11-book-11/03-sec-170-ovals-tangents`` at § 170 (*Prob.*, *Sol.*, and opening of *Dim.*).
+- **Following Folio** (``0125.rst``, p. 100): Completion of § 170, § 171 (arc with cosine equal to chord, Fig. 85), Ozanam note, and opening of § 172 (oval of four tangent circular arcs, Fig. 86).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``99`` printed at top right (omitted from ``0124.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary**: Inserted ``.. unit-break:: 11-book-11/03-sec-170-ovals-tangents`` immediately before ``**170.**``.
+- **Printer Error**: On line 1, the 1901 edition prints ``Pra se dal raggio Ar = 1`` (for *Ora*); preserved verbatim as ``Pra`` in ``0124.rst``.
+- **Cross-Page Continuity**: Completes ``propor- / zionale`` from p. 98 and ends with cross-page hyphenated ``propor-`` continuing onto p. 100 (``zionale``).

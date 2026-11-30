@@ -1,0 +1,29 @@
+:folio: 0085
+:page: 60
+:book: La Geometria del Compasso (1901)
+:section: 06-book-06
+:unit: 06-book-06/03-sec-108-precision-roots
+:title: Libro Sesto — § 109; Libro Settimo — § 110
+:language: it
+:kind: body
+:status: ok
+
+golo :math:`TLR` divisa per metà in :math:`A` dalla retta :math:`LA`; si avrà (§ 26) :math:`(TL)^2 + (LR)^2 = 2(TA)^2 + 2(AL)^2`, e duplicando :math:`2(TL)^2 + 2(LR)^2 = 4(TA)^2 + 4(AL)^2 = 1 + 4 = 5`; quindi sottraendo :math:`2(LR)^2`, si ha :math:`2(TL)^2 = 5 - 2(LR)^2`. Ma si è trovato qui sopra :math:`2(TL)^2 = 2 + (LR)^2`. Dunque :math:`5 - 2(LR)^2 = 2 + (LR)^2`. E sottraendo 2 e aggiungendo :math:`2(LR)^2`, si ha :math:`3 = 3(LR)^2`; quindi :math:`1 = LR^2 = AB^2`. Sarà dunque :math:`LR = AB` come nella prima costruzione. Lo stesso si proverà di :math:`Rl`. Gli altri punti sono determinati come prima. Dunque tutti i punti della figura sono gli stessi di prima.
+
+.. unit-break:: 07-book-07/01-sec-110-line-circle
+
+**LIBRO SETTIMO**
+
+**DELLA INTERSEZIONE DELLE RETTE COGLI ARCHI DI CERCHIO E TRA LORO**
+
+**110.** Dati due punti :math:`L` ed :math:`M` (fig. 46) d'una retta, e il centro :math:`A` col raggio :math:`AB` d'un arco :math:`BCD`: trovare i due punti :math:`P` e :math:`Q`, nei quali la :math:`LM` taglia il detto arco, se pure lo taglia.
+
+.. picture:: 0085.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0085, 0085.g1)
+
+.. picture:: 0085.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0085, 0085.g1)
+
+*Sol.* Coi due qunti :math:`L` ed :math:`M` dati nella retta presi per centri, e colle rispettive loro distanze :math:`MA, LA` dal dato centro presi per raggi si descrivano due archi, che si taglino in :math:`V`. Col centro :math:`V`, e col dato raggio :math:`AB` si descriva un arco indefinito :math:`EFG`. Se questo taglia l'arco dato in :math:`P` e :math:`Q`, questi due punti saranno i cercati. Se non lo tagliasse, nemmeno la retta :math:`LM` taglierebbe l'arco dato.
+
+*Dim.* Essendo eguali tra loro le quattro distanze :math:`AP, AQ, VP, VQ`, e le due tra loro, :math:`AM, VM`; i tre punti :math:`P, M, Q` saranno nella stessa retta (§ 13). Nella stessa guisa si dimostra, che sono nella stessa retta i tre punti :math:`Q, P, L`. Dunque la retta :math:`LM` passa per :math:`P` e :math:`Q`, quando questi punti d'intersezione vi siano.

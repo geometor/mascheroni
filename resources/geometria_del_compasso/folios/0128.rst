@@ -1,0 +1,29 @@
+:folio: 0128
+:page: 103
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/03-sec-170-ovals-tangents
+:title: Libro XI, §§ 174–176 (Fig. 88)
+:language: it
+:kind: body
+:status: ok
+
+Col raggio :math:`AP`, e coi centri :math:`E` ed :math:`H` si segnino due archi, che si taglino in :math:`L` ed :math:`M`. Sarà :math:`LM = \sqrt{\sqrt{2}}`.
+
+Col raggio :math:`AB`, e coi centri :math:`a` e :math:`K` si segnino due archi, che si taglino in :math:`Q` ed :math:`R`. Sarà :math:`QR = \sqrt{\sqrt{3}}`.
+
+.. picture:: 0128.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0128, 0128.g1)
+
+.. picture:: 0128.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0128, 0128.g1)
+
+*Dim.* Essendo :math:`ELHM` un rombo, sarà (§ 139) :math:`(LM)^2 = 4(LH)^2 - (HE)^2 = 4(AP)^2 - (HE)^2`; ma :math:`(AP)^2 = \frac{1}{2}` (§ 104), :math:`(HE)^2 = 2 - \sqrt{2}` (§§ 30 e 36). Dunque :math:`(LM)^2 = \sqrt{2}`; quindi :math:`LM = \sqrt{\sqrt{2}}`.
+
+Essendo pure :math:`aQKR` un rombo, si avrà egualmente :math:`(QR)^2 = 4(aQ)^2 - (aK)^2`. Ma :math:`(aQ)^2 = (AB)^2 = 1`; :math:`(aK)^2 = 4 - \sqrt{3}` (§ 161). Dunque :math:`(QR)^2 = \sqrt{3}`; quindi :math:`QR = \sqrt{\sqrt{3}}`.
+
+**175.** Con simili artifizj si potrebbero trovare le radici quarte degli altri numeri interi senza servirsi del metodo di trovare le medie proporzionali (§ 99). Con esso per avere :math:`\sqrt{\sqrt{2}}` si sarebbe dovuta trovare una media proporzionale tra :math:`1` e :math:`\sqrt{2}`, ovvero tra :math:`\frac{1}{2}` e :math:`2\sqrt{2}`, o tra altre due quantità, che moltiplicate una per l'altra dessero :math:`\sqrt{2}`. Ma la sua strada sarebbe molto più complicata. Se si coltiverà questa Geometria del Compasso, se ne avranno dei frutti utilissimi. Io tengo preparate sopra ciò altre ricerche, che potranno aver luogo in un'Opera più estesa di questa. Ecco un uso del Problema antecedente per rapporto alla piramide tetraedra regolare.
+
+**176.** *Prob.* Dato il lato :math:`AB` (fig. 89) d'una piramide tetraedra regolare :math:`SABC`; trovare : 1° la sua altezza; 2° il lato d'un quadrato, che ne agguagli la superficie; 3° il lato d'un quadrato, sul quale costruendo una piramide, che abbia per altezza il lato della proposta, la agguagli in solidità; 4° il lato d'un quadrato, sul quale costruendo una piramide d'altezza eguale alla proposta, l'agguagli anche in solidità; 5° il raggio d'una sfera circoscritta.
+
+*Sol.* Costruita col raggio :math:`AB` la figura 88, come nel Proble-

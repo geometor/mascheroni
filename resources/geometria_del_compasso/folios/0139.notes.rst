@@ -1,0 +1,13 @@
+Folio 0139 (Page 114) — Diplomatic Notes
+========================================
+
+- **Unit**: ``11-book-11/05-sec-186-tessellations`` (§ 186 continued).
+- **Running Header**: ``114`` (top left); omitted from ``0139.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0138`` (``Col`` → ``raggio ga, e col centro g``).
+  - In ``§ 186 Dim.``, ``(BF)^2 = (Fm)^2 + (Bm)^2 + 2Bm \cdot x`` prints ``+ 2Bm . x`` (while the numerical substitution immediately following uses ``- 6x \sqrt{2/5}`` since the projection falls inside the triangle); preserved verbatim.
+  - Archaic plural ``semicerchj`` preserved.
+  - Missing space after comma in ``Bm,si avrà`` normalized cleanly to ``Bm, si avrà``.
+  - Faint radical bar over ``2/5`` in ``x = \sqrt{2/5} = mM`` and faint ``8`` in ``18/5`` verified clearly from context.
+- **Cross-Page Continuity**: Ends mid-sentence at ``esterni al quadrilatero LMNQ,``, continuing on Folio ``0140`` with ``dunque lo saranno anche gli interni``.

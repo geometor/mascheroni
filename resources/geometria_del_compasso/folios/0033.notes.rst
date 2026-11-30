@@ -1,0 +1,26 @@
+Folio 0033 (Page 4) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0032.rst``): Completes the split word ``av-`` / ``ventura`` from the bottom of p. 3.
+- **Current Folio** (``0033.rst``): Records Mascheroni's initial doubts and his turning point upon reading of Graham's and Bird's compass-only graduation of astronomical quadrants (contrasted with straightedge inaccuracies).
+- **Following Folio** (``0034.rst``): Continues with Mascheroni's four criticisms of Graham's trial-and-error division method on p. 5.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``4`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Preface Typography**: Running italic preface prose normalized to roman text; small-caps names ``GRAHAM``, ``BIRD``, ``RAMSDEN`` preserved in uppercase (matching ``06-mascheroni-preface-ii`` conventions). The parenthetical reference ``(Encyclop. Method. Articl. quart de cercle mural)`` appears in roman type within the italic preface.
+- **Orthography**: Preserved 1797/1901 forms ``da miei tentativi`` (without apostrophe), ``a più doppj``, ``Sicchè``, ``Mentre io era``, ``rettissima``, ``a luogo``, ``da sè``.
+- **Minor Ink Wear**: Slight ink flaw on ``dd`` in ``m'accadde`` (line 13) and faint ``n`` in ``non solo`` (line 16).

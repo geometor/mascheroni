@@ -1,0 +1,58 @@
+:folio: 0114
+:page: 89
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/01-sec-151-trigonometry
+:title: Libro XI, §§ 154–159
+:language: it
+:kind: body
+:status: ok
+
+più fare ogni volta senza troppa prolissità; porremo qui in sussidio alcune equazioni, che si trovano dimostrate in tutti i trattati di Trigonometria Piana.
+
+**155.** Se in un cerchio descritto col raggio :math:`= 1` sieno :math:`x` ed :math:`y` due archi qualunque; si avrà:
+
+.. math::
+
+   \mathrm{sen}\,(x + y) &= \mathrm{sen}\,x \cdot \cos y + \cos x \cdot \mathrm{sen}\,y, \\
+   \mathrm{sen}\,(x - y) &= \mathrm{sen}\,x \cdot \cos y - \cos x \cdot \mathrm{sen}\,y, \\
+   \cos\,(x + y) &= \cos x \cdot \cos y - \mathrm{sen}\,x \cdot \mathrm{sen}\,y, \\
+   \cos\,(x - y) &= \cos x \cdot \cos y + \mathrm{sen}\,x \cdot \mathrm{sen}\,y.
+
+**156.** Se nella terza di queste equazioni si ponga :math:`x = y`; si avrà:
+
+.. math::
+
+   \cos 2x = (\cos x)^2 - (\mathrm{sen}\,x)^2.
+
+E poichè :math:`(\cos x)^2 + (\mathrm{sen}\,x)^2 = 1`, e quindi :math:`(\cos x)^2 = 1 - (\mathrm{sen}\,x)^2`; ne verrà :math:`\cos 2x = 1 - 2\,(\mathrm{sen}\,x)^2` e quindi :math:`(\mathrm{sen}\,x)^2 = \frac{1 - \cos 2x}{2}`; e finalmente :math:`\mathrm{sen}\,x = \sqrt{\frac{1 - \cos 2x}{2}}`.
+
+**157.** Se si sommano la prima e la seconda delle equazioni del § 155, ne verrà
+
+.. math::
+
+   \mathrm{sen}\,(x + y) + \mathrm{sen}\,(x - y) = 2\,\mathrm{sen}\,x \cdot \cos y,
+
+e quindi
+
+.. math::
+
+   \mathrm{sen}\,x \cdot \cos y = \frac{\mathrm{sen}\,(x + y) + \mathrm{sen}\,(x - y)}{2}.
+
+Se si faccia :math:`x + y = p`; :math:`x - y = q`; si avrà :math:`2x = p + q`; quindi :math:`\mathrm{sen}\,p + \mathrm{sen}\,q = 2\,\mathrm{sen}\,\frac{p + q}{2} \cdot \cos\frac{p - q}{2}`.
+
+**158.** Se si sommano la terza e la quarta delle equazioni del § 155, ne verrà
+
+.. math::
+
+   \cos x \cdot \cos y = \frac{\cos\,(x + y) + \cos\,(x - y)}{2},
+
+e quindi :math:`\cos p + \cos q = 2\cos\frac{p + q}{2}\cos\frac{p - q}{2}`.
+
+**159.** Se si sottrae la terza dalla quarta delle predette equazioni, ne verrà
+
+.. math::
+
+   \mathrm{sen}\,x \cdot \mathrm{sen}\,y = \frac{\cos\,(x - y) - \cos\,(x + y)}{2},
+
+e quindi :math:`\cos q - \cos p = 2\,\mathrm{sen}\,\frac{p + q}{2} \cdot \mathrm{sen}\,\frac{p - q}{2}`.

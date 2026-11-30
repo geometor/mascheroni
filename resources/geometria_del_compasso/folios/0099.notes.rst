@@ -1,0 +1,11 @@
+:folio: 0099
+:page: 74
+:unit: 09-book-09/02-sec-128-inscribed
+
+Folio 0099 Notes (p. 74)
+========================
+
+* **Running Header / Page Number:** ``74`` (top left).
+* **Units:** Completes ``09-book-09/02-sec-128-inscribed`` (§ 134 conclusion, healing ``descri-`` + ``vano`` from folio ``0098``), then switches via ``.. unit-break:: 09-book-09/03-sec-135-given-side`` to §§ 135–137 start.
+* **Plates:** ``0099.g1`` (Fig. 63, placed between § 136 and § 137).
+* **Philological & Orthographic Notes:** Rendered baseline multiplication dot ``pP . VC`` and ``cC . BD`` with ``\cdot`` inside ``:math:``. Preserved ``def. 2ª, lib. IV`` and ``Def. 32, lib. I``. Continuation at foot of page: ``Col centro B,`` passes directly to folio ``0100``.

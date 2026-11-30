@@ -1,0 +1,12 @@
+Folio 0137 (Page 112) — Diplomatic Notes
+========================================
+
+- **Unit**: ``11-book-11/04-sec-180-kepler-platonic`` (§§ 184–185).
+- **Running Header**: ``112`` (top left); omitted from ``0137.rst``.
+- **Signature**: None printed.
+- **Printed Figure (Not Extracted as Plate)**: Chalkboard ``Fig. 95`` appears in the right column alongside ``185. Prob.`` and ``Sol.`` (showing circle center ``A``, vertices ``B, C, D, E, R, P``, external equilateral triangle vertices ``L, M``, and auxiliary points ``a, \alpha``). No ``0137.json`` / ``0137.g1`` plate files are registered for this folio.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0136`` (``Poichè il`` → ``rapporto del raggio...``).
+  - Printer anomalies preserved diplomatically in ``§ 184`` (icosahedron): ``hT : Lr`` is printed with ``Lr`` instead of ``Lt``; and in ``è \frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}} : (§ 182)``, the consequent ``1`` after the first ratio colon is omitted in the 1901 print.
+  - Small ink smudges/specks appear before ``\alpha E`` and near ``L`` and ``M`` in ``Sol.``.
+- **Cross-Page Continuity**: Ends mid-sentence at ``di questa figura 95 coi``, continuing on Folio ``0138`` with ``punti Q, A, p, B, P``.

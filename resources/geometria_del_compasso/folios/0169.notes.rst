@@ -1,0 +1,27 @@
+Folio 0169 (Page 144) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0168.rst``, p. 143): Breaks mid-equation at the start of § 269 (*Sol.*).
+- **Current Folio** (``0169.rst``, p. 144): Completes § 269 (radian arc, Fig. 102) and presents § 270 (squaring the circle, Fig. 103), breaking at the end of the page before ``= BP = PQ.``
+- **Following Folio** (``0170.rst``, p. 145): Completes § 270 (*Dim.*) and presents § 271.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-left page number**: ``144`` (omitted from ``0169.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- **``0169.g1``** (``0169.g1.png`` & ``0169.g1.svg``, registered in ``0169.json``, 488 x 584 px): Chalkboard woodcut Fig. 102 positioned to the right of § 269 (*Sol.* and *Dim.*), showing circle centered at ``A`` with points ``B``, ``L``, ``C``, ``M``, ``F``, ``D``, ``O``, ``E``, ``d`` and external point ``b``.
+- **``0169.g2``** (``0169.g2.png`` & ``0169.g2.svg``, registered in ``0169.json``, 576 x 636 px): Chalkboard woodcut Fig. 103 positioned to the right of § 270 (*Sol.*), showing circle centered at ``A`` with construction arcs intersecting at ``L``, ``M``, ``N``, ``c``, ``d`` and boundary points ``B``, ``P``, ``C``, ``Q``, ``D``, ``R``, ``E``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended Seconds Symbols**: In § 269 (*Dim.*), ``57° 17' 43' +`` and ``57° 17' 44'`` print a single prime ``'`` on ``43`` and ``44``; emended to ``43''+`` and ``44''``.
+- **Scan Artifacts**: A tiny horizontal alignment speck appears before ``\frac{786}{1721}`` in § 269 (*Dim.*); ignored (not a minus sign).

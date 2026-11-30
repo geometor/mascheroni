@@ -1,0 +1,31 @@
+Folio 0086 (p. 61) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0085.rst``): Conclusion of Book VI (§ 109), Book VII heading, and § 110 through first paragraph of *Dim.*.
+- **Current Folio** (``0086.rst``): Conclusion of § 110 *Dim.* (``07-book-07/01-sec-110-line-circle``), followed by ``.. unit-break:: 07-book-07/02-sec-111-diametral`` (§ 111 complete), and ``.. unit-break:: 07-book-07/03-sec-112-line-line`` (opening of § 112).
+- **Following Folio** (``0087.rst``): Continuation of § 112 *Sol.* and *Dim.*.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``61`` (top right corner; omitted from ``0086.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0086.g1``** (``0086.g1.png`` + ``0086.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 47`` beside the non-intersection proof of § 110 *Dim.*, showing disjoint circles around :math:`V` and :math:`A` with perpendicular bisector :math:`LM` at :math:`m`.
+- **``0086.g2``** (``0086.g2.png`` + ``0086.g2.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 48`` beside § 111 *Sol.*, showing circle :math:`BCD` centred at :math:`A`, secant arc from :math:`L`, and diametral intersections :math:`m, n`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printed Quirks & Typos**:
+  - In § 110 *Dim.*: ``(§ 14)fuori`` lacks a space after ``)`` (normalized to ``(§ 14) fuori``); ``triangolo rettangolo Pm`` omits ``A`` (preserved verbatim as ``Pm``).
+  - In § 111 *Sol.*: ``im m`` is printed for ``in m``, and ``(§ 64)..`` prints a double period; both preserved verbatim.
+  - In § 111 *Dim.*: ``(15, lib. IV), Dunque ecc.`` prints ``lib. IV`` (for ``lib. I``) followed by a comma before capital ``Dunque``; preserved verbatim.
+- **Multi-Unit Boundaries**: Three units appear on this folio: ``07-book-07/01-sec-110-line-circle``, ``07-book-07/02-sec-111-diametral`` (at ``**111.**``), and ``07-book-07/03-sec-112-line-line`` (at ``**112.**``).
+- **Folio Boundary**: Ends mid-sentence at ``per esempio coi``, continuing on folio ``0087``.

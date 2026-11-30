@@ -1,0 +1,10 @@
+Folio 0153 (Page 128) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/02-sec-215-twelve-equations`` (§§ 217–220).
+- **Running Header**: ``128`` (top left); omitted from ``0153.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0152`` (``ricaveremo dalle`` → ``tre equazioni (A), (B) ed (E)``).
+  - Equation ``(7)`` is formatted with a large brace enclosing five lines of stacked terms matching the 1901 display.
+- **Cross-Page Continuity**: Ends with the cross-page hyphenated word ``equa-``, continuing on Folio ``0154`` with ``zioni trigonometriche``.

@@ -1,0 +1,11 @@
+Folio 0155 (Page 130) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/02-sec-215-twelve-equations`` (§§ 224–228).
+- **Running Header**: ``130`` (top left); omitted from ``0155.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0154`` (``limiti,`` → ``poichè l'arco BZ``).
+  - In ``§ 225``, ``: e si moltiplichi`` retains the colon as printed; in ``\frac{\sqrt{2 + \sqrt{2}}}{2}`` (line 6), the nested ``\sqrt{2}`` is faintly/chippedly inked.
+  - In ``§ 228``, the radical stem in ``2\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}}`` is lightly inked, clearly ``\sqrt{2 - \sqrt{2}}``.
+- **Cross-Page Continuity**: Ends mid-sentence at ``avremo``, continuing on Folio ``0156`` with ``\operatorname{sen} B = ...``.

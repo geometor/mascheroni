@@ -1,0 +1,27 @@
+:folio: 0022
+:page: IX
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/02-fazzari-biography
+:title: Lorenzo Mascheroni e le sue opere matematiche (p. IX)
+:language: it
+:kind: frontmatter
+:status: ok
+
+neralizzando le formole per qualunque spazio chiuso da quantesivogliano rette; nel 5° infine tratta della misura dei solidi poliedri.
+
+10\. Nel vol. II (fasc. di Giugno, 1795, pag. 185-206) del *Giornale fisico-medico di L. Brugnatelli*, che publicavasi a Pavia, evvi del Mascheroni una
+
+*Lettera all'illustre signor don Annibale Beccaria patrizio milanese, con alcuni problemi geometrici sciolti col cerchio senza la regola.*
+
+È il primo saggio della *Geometria del compasso*, come l'Autore dice nella sua introduzione a quest'opera (v. pag. 6 della presente edizione) e contiene fra le altre costruzioni la divisione della circonferenza col solo compasso in 24 ed in 120 parti eguali. La prima semplicissima è stata riportata nella presente opera, la seconda invece complicata è stata dall'Autore sostituita da altra molto più semplice.
+
+11\. Due anni dopo diè alla luce l'opera
+
+*La Geometria del compasso* (Pavia, presso gli eredi di Pietro Galeazzi, anno V della Repubblica Francese, 1797, in-8° con 14 tav.) che integralmente ripubblichiamo in questa nuova edizione.
+
+Egli ideò questa opera *originale e curiosa* (5) che rese presso tutti i matematici glorioso il suo nome, per venire in aiuto ai costruttori d'istrumenti astronomici, poichè questi pervenivano a dividere la circonferenza in parti eguali mediante ripetuti tentativi, facendo uso anche di scale e di doppi piani, senza però raggiungere la precisione geometrica desiderata. Egli, mediante tre punti fuori della circonferenza determinati geometricamente, perviene a costruire mediante il solo compasso tutte le possibili divisioni della circonferenza senza nemmeno l'errore di un sesto di minuto secondo; ma non sono queste le sole costruzioni del libro.
+
+La risoluzione di qualsiasi problema si può ridurre alla determinazione di punti, poichè anche quando il problema richieda o tracciare una retta o descrivere una circonferenza, quella è individuata da due suoi punti, questa dal centro e da un punto della sua periferia; ed i punti richiesti sono sempre ottenuti mediante la mutua intersezione di rette e circonferenze. Facendo uso dei due istrumenti, la riga ed il compasso, si risolvono tutti i problemi, poichè con la sola riga si determina il punto d'intersezione di due rette, col solo compasso i punti d'intersezione di due circonferenze e con l'una e con l'altro i punti d'intersezione della retta e della circonferenza.
+
+Il Cardano (6), il Tartaglia (7) ed il Benedetti (8), geometri ita-

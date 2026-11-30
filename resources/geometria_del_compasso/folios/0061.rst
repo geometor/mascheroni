@@ -1,0 +1,29 @@
+:folio: 0061
+:page: 36
+:book: Libro Terzo
+:section: Della moltiplicazione e divisione delle distanze in linea retta
+:unit: 03-book-03/03-sec-67-binary
+:title: Libro Terzo — Suddivisione binaria (§ 67) e Trisezione (§ 68)
+:language: it
+:kind: body
+:status: ok
+
+avrà :math:`Qq \cdot BE = (BE)^2 - (BQ)^2`. Ma :math:`BE = 2AB`; :math:`(BQ)^2 = \frac{3}{2} AB)^2` (Vedi la dimostr. della Sol. I). Dunque :math:`2Qq \cdot AB = 4(AB)^2 - \frac{3}{2}(AB)^2`, e dividendo per :math:`2AB`, e riducendo si ha :math:`Qq = \frac{5}{4} AB`. Dunque anche :math:`EN = \frac{5}{4} AB`. Dunque essendo la :math:`AB` la stessa nelle due Figure 18 e 19, saranno pure gli stessi i lati dei due triangoli :math:`Q'NE` Fig. 18, :math:`QNE` Fig. 19. Quindi sovrapponendo i tre punti :math:`B`, :math:`Q`, :math:`E` della Fig. 19 sovra i tre :math:`B`, :math:`Q'`, :math:`E` della 18, anche i punti :math:`N` delle due Figure coincideranno. Dunque ecc.
+
+Istessamente facendo le dovute sostituzioni nella Fig. 5 (§ 23), si ha :math:`Rr \cdot BE = (BE)^2 - (BR)^2`. Ma :math:`(BR)^2 = \frac{7}{4}(AB)^2` (Dimostr. della Soluz. I); dunque :math:`Rr \cdot BE = (BE)^2 - \frac{7}{4}(AB)^2`. Ovvero sostituendo :math:`2AB` a :math:`BE`; :math:`2AB \cdot Rr = 4(AB)^2 - \frac{7}{4}(AB)^2`. E dividendo per :math:`2AB`, e riducendo si ha :math:`Rr = \frac{9}{8} AB = OE`. Dunque coincidendo i punti :math:`E`, :math:`R`, :math:`B` di questa Fig. 19 coi punti :math:`E`, :math:`R'`, :math:`B` della Fig. 18, ed essendo qui le :math:`RO` ed :math:`EO` eguali rispettivamente alle :math:`R'O`, :math:`EO` della Fig. 18; coinciderà anche il punto :math:`O`. Quindi :math:`O` sarà alla metà di :math:`AN`. Nella stessa guisa si dimostrerebbe in seguito fino all'infinito.
+
+Si potrebbero usare altre maniere di trovare gli stessi punti; ma passeremo ad altre divisioni della :math:`AB` in un diverso numero di parti.
+
+.. unit-break:: 03-book-03/04-sec-68-trisection
+
+**68.** *Prob.* Dividere in tre parti eguali la distanza :math:`AB`.
+
+*Sol.* Alla :math:`AB` si aggiungano in linea retta di qua e di là le due distanze :math:`AE`, :math:`BV` eguali alla :math:`AB` (§ 64) (Fig. 20).
+
+.. picture:: 0061.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0061, 0061.g1)
+
+.. picture:: 0061.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0061, 0061.g1)
+
+Coi centri :math:`E` e :math:`V`, e col raggio :math:`EV` si descrivano due archi indefiniti :math:`QEq`, :math:`PVp`. Cogli stessi centri :math:`E` e :math:`V`, e col raggio :math:`EB` si descrivano due altri archi, che tagliano i primi in :math:`Q`, :math:`q`, :math:`P`, :math:`p`. Con questo stesso raggio :math:`EB`, e coi centri :math:`P`, :math:`p` si descrivano due archi, che si tagliano in :math:`t`. Collo stesso raggio, e coi centri

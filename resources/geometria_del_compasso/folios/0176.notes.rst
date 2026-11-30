@@ -1,0 +1,29 @@
+Folio 0176 (Page 151) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0175.rst``, p. 150): Breaks mid-sentence at the end of the septuple-cube proof in § 277.
+- **Current Folio** (``0176.rst``, p. 151): Concludes § 277 (septuple and octuple cube), presents § 278 (halving the cube), § 279 (editorial remark on higher-precision cubic roots), and § 280 (author's closing colophon of *La Geometria del Compasso*).
+- **Following Folio** (``0177.rst``, p. 152): Archival *Indice* (unit ``13-index/01-indice``).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-right page number**: ``151`` (omitted from ``0176.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Typos & Variants Preserved**:
+  - In the top continuation of § 277 (*Dim.*), ``54° 26' \frac{1408}{2588}`` prints denominator ``2588`` (cf. ``2586`` at the bottom of p. 150); preserved verbatim.
+  - In line 3, the numerator of ``\frac{2518}{2799}`` has a slightly chipped ``8``; read as ``2518`` matching line 1.
+  - In § 279, ``ommettere``, ``(§§ 277 278)`` (without comma), ``ci sono sembrati semplici``, and ``gradi minuti ecc.`` are preserved verbatim as printed.
+  - In § 280, ``par gli usi`` (1901 misprint for *per gli usi*), ``cerchj``, and ``noja`` are preserved verbatim as printed.

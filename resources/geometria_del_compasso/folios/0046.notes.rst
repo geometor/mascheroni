@@ -1,0 +1,30 @@
+Folio 0046 (Page 17) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0045.rst``): Printed page ``16``, ending mid-sentence in § 22 at ``essendo eguali``.
+- **Current Folio** (``0046.rst``): Printed page ``17``, completing § 22 (unit ``01-book-01/03-sec-15-metric-lemmas``) and continuing after ``.. unit-break:: 01-book-01/04-sec-23-parallelograms`` with §§ 23–24.
+- **Following Folio** (``0047.rst``): Printed page ``18``, opening cleanly with § 25.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``17`` (omitted from ``0046.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **``0046.g1``** (``0046.g1.png`` and calibrated vector ``0046.g1.svg``, registered in ``0046.json`` under ``01-book-01/03-sec-15-metric-lemmas``): Black-ground woodcut diagram (*Fig. 5*) printed on the page beside § 23 *Dim.*, placed immediately before ``.. unit-break:: 01-book-01/04-sec-23-parallelograms`` to match the codex graphics manifest.
+- **``0046.g2``** (``0046.g2.png`` and calibrated vector ``0046.g2.svg``, registered in ``0046.json`` under ``01-book-01/04-sec-23-parallelograms``): Black-ground woodcut diagram (*Fig. 6*) set beside § 24 *Dim.*, depicting circular arc :math:`B\mu G` and right-angle construction :math:`Ae`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer's Typos & Variants Preserved**:
+  - § 23: ``Se si AB = AC = BD`` (1901 misprint for *Se sia*).
+  - § 23 *Dim.*: ``libr. I`` and ``lib. 6.`` (mixed book citation forms preserved verbatim).
+  - § 24 *Dim.*: ``l'angola`` (1901 misprint for *l'angolo*); ``s arà`` (loose letter spacing) regularized to ``sarà``. An ink smudge precedes ``\mu AM`` in ``\mu eM = \mu AM``, and ``angolo`` above it shows minor ink wear on the final ``o``.
+- **Unit Boundary**: Inserted ``.. unit-break:: 01-book-01/04-sec-23-parallelograms`` between ``0046.g1`` and ``**23.**``.

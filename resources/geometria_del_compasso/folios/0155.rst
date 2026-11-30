@@ -1,0 +1,31 @@
+:folio: 0155
+:page: 130
+:book: Libro Duodecimo
+:unit: 12-book-12/02-sec-215-twelve-equations
+:title: §§ 224–228: Equazioni (10), [10] e preparazione dell'equazione (11) (p. 130)
+:language: it
+:status: ok
+
+poichè l'arco :math:`BZ` dovrà essere tale, che non si abbia :math:`eZ` minore di :math:`aF`.
+
+**225.** Avendosi dal § 222, :math:`2\operatorname{sen} A \sqrt{2} = \sqrt{2} + 2\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}}` : e si moltiplichi questa equazione per :math:`\sqrt{\frac{2 + \sqrt{2}}{2}}`, avremo
+
+.. math::
+
+   2\operatorname{sen} A \cdot \sqrt{2 + \sqrt{2}} = \sqrt{2 + \sqrt{2}} + 2\operatorname{sen} E, \text{ e quindi } \operatorname{sen} E = 2\operatorname{sen} A \cdot \frac{\sqrt{2 + \sqrt{2}}}{2} - \frac{\sqrt{2 + \sqrt{2}}}{2} = 2\operatorname{sen} A \cdot \operatorname{sen} 67^\circ 30' - \operatorname{sen} 67^\circ 30'
+
+(§ 37); quindi (§ 159)
+
+.. math::
+
+   (10) \quad \operatorname{sen} E = \cos(A - 67^\circ 30') - \cos(A + 67^\circ 30') - \operatorname{sen} 67^\circ 30'.
+
+**226.** Anche questa equazione decima si può preparare diversamente ad uso de' logaritmi. Poichè essendo :math:`\operatorname{sen} E = (\operatorname{sen} A - \frac{1}{2})2\frac{\sqrt{2 + \sqrt{2}}}{2} = [\operatorname{sen} A + \operatorname{sen}(-30^\circ)]2\operatorname{sen} 67^\circ 30'`, facendo :math:`A = p; -30^\circ = q` si avrà (§ 157)
+
+.. math::
+
+   [10] \quad \operatorname{sen} E = 4\operatorname{sen} \frac{A - 30^\circ}{2} \cos \frac{A + 30^\circ}{2} \operatorname{sen} 67^\circ 30'.
+
+**227.** È chiaro, che tutti i valori dell'arco :math:`BZ`, ovvero :math:`Bz = \pm A`, che daranno :math:`aZ` maggiore di :math:`ef`, non si potranno introdurre nell'equazione decima, che quindi riceverà i suoi limiti.
+
+**228.** Finalmente due altre equazioni si possono ottenere dal confronto dell'equazione :math:`(B)` colla :math:`(E)`. Poichè se si piglia una distanza da :math:`e` a qualche punto :math:`Z` della circonferenza, che sia l'estremo d'un arco conosciuto :math:`BZ = E`, e con questa distanza :math:`eZ` presa per raggio, e fatto centro in :math:`b` si segni un arco, che tagli la circonferenza in qualche altro punto :math:`Z'`, che determini l'arco :math:`BZ' = B`; si conoscerà quest'arco per via del suo seno nel modo seguente. Fatto nell'equazione :math:`(B)` (§ 197), :math:`Zz = 2\operatorname{sen} B` e nell'equazione :math:`(E)`, :math:`Zz = 2\operatorname{sen} E`, e fatto in esse :math:`bZ = eZ`, si avrà dopo la sostituzione dei valori (§ 199) :math:`\frac{5 - \sqrt{5}}{2} + \operatorname{sen} B \cdot (\sqrt{5} - 1) = 3 - \sqrt{2} - 2\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}}`; donde si ricava :math:`2\operatorname{sen} B \cdot (\sqrt{5} - 1) = \sqrt{5} + 1 - 2\sqrt{2} - 4\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}}`; e moltiplicando da tutte due le parti per :math:`\frac{\sqrt{5} + 1}{8}`, avremo

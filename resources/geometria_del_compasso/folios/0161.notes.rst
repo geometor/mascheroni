@@ -1,0 +1,27 @@
+Folio 0161 (Page 136) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0160.rst``, p. 135): Opens § 244 on combining sexagesimal arc-minute constructions.
+- **Current Folio** (``0161.rst``, p. 136): Completes § 244, transitions to sexagesimal arc-seconds, and begins § 245 (*Prob.*, *Sol. I*, *Sol. II*, and opening of *Dim.*).
+- **Following Folio** (``0162.rst``, p. 137): Continues the displayed logarithmic calculation of § 245 (*Dim.*).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-left page number**: ``136`` (omitted from ``0161.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended Printer Typo in Seconds Symbol**: In § 245 (*Dim.*), lines 2 and 4 of the displayed calculation print ``20° 39' 40'`` (missing second prime stroke); emended to ``40''`` to match *Sol. II* above and ``50''`` on ``0162.rst``.
+- **1901 Orthography**: Retained ``ommettere`` and ``al 1'`` verbatim.
+- **Cross-Folio Continuation**: The displayed ``.. math::`` block at the bottom continues directly onto ``0162.rst``.

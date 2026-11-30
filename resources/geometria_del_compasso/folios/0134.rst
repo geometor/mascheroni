@@ -1,0 +1,27 @@
+:folio: 0134
+:page: 109
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/04-sec-180-kepler-platonic
+:title: Libro XI, §§ 182–183 (Fig. 93)
+:language: it
+:kind: body
+:status: ok
+
+rapporto al raggio del cerchio circoscritto, che ha la retta :math:`Bb` alla :math:`BA` (fig. 12) (§ 40). Ma posto :math:`AB = 1`, si ha :math:`Ab = \frac{1}{2}(\sqrt{5} - 1)`; :math:`(Ab)^2 = \frac{1}{4}(6 - 2\sqrt{5}) = \frac{1}{2}(3 - \sqrt{5})`; :math:`(Bb)^2 = (AB)^2 + (Ab)^2` (47, lib. I) :math:`= \frac{5 - \sqrt{5}}{2}`. Quindi si avrà :math:`Bb : AB :: \sqrt{\frac{5 - \sqrt{5}}{2}} : 1`; ma si ha
+
+.. math::
+
+   \sqrt{\frac{5 - \sqrt{5}}{2}} : 1 :: 1 : \sqrt{\frac{5 + \sqrt{5}}{10}}.
+
+Dunque posto il lato dell'icosaedro :math:`= 1`, sarà :math:`BD` (Fig. 92) :math:`= \sqrt{\frac{5 + \sqrt{5}}{10}}`. Si ha poi :math:`(AB)^2 = 5(BD)^2` (16, lib. 13) :math:`= \frac{5 + \sqrt{5}}{2}`. Dunque :math:`AB = \sqrt{\frac{5 + \sqrt{5}}{2}}`, e il raggio :math:`= \frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}}`.
+
+**183.** *Prob.* Dato il lato :math:`AB` (Fig. 93) dei cinque corpi regolari, trovare il raggio delle diverse sfere, che li comprendono.
+
+*Sol.* Col raggio :math:`AB`, centro :math:`A`, si descriva il cerchio :math:`BDd`, e si faccia nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed`. Quindi si faccia a :math:`BD = Ba = B\alpha = E\alpha = Ea`. Col centro :math:`\alpha`, e col raggio :math:`\alpha a` si descriva l'arco :math:`aP`. Collo stesso centro :math:`\alpha`, e col raggio :math:`\alpha B` si descriva l'arco :math:`Bpqs`. Collo stesso centro :math:`\alpha`, e col raggio :math:`AB` si descriva l'arco :math:`grt`. Collo stesso centro :math:`\alpha`, e col raggio :math:`BE` si descriva l'arco :math:`MQRST`. Col raggio :math:`Aa`, e coi centri :math:`D`, :math:`d` si descrivano due archi, che si taglino in :math:`b`. Col raggio :math:`Ab`, e col centro :math:`E` si tagli la circonferenza in :math:`L`. Si faccia ad :math:`AB = aP = MQ`, quindi
+
+.. picture:: 0134.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0134, 0134.g1)
+
+.. picture:: 0134.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0134, 0134.g1)

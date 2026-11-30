@@ -1,0 +1,28 @@
+Folio 0165 (Page 140) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0164.rst``, p. 139): Opens § 254 (*Dim.*) with the trigonometric sum :math:`-0{,}3438587`.
+- **Current Folio** (``0165.rst``, p. 140): Halves that sum to :math:`-0{,}1719293` to finish § 254, then presents §§ 255–257 (subdividing the 400-grad circle into 1-grad and 0.5-grad steps).
+- **Following Folio** (``0166.rst``, p. 141): Continues with § 258.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-left page number**: ``140`` (omitted from ``0165.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Typos Emended**:
+  - In the displayed calculation at the top of the page, ``sen 9° 57' = 0 ; 1719291`` prints a semicolon instead of a decimal comma; normalized to ``0{,}1719291``.
+  - In § 257 (*Sol.*), ``Bz = --4° 21'`` prints a doubled minus sign; normalized to ``-4^\circ\,21'``.
+- **Sign Note**: In § 254 (*Dim.*), :math:`-0{,}1719293` is half of :math:`-0{,}3438587` from p. 139, whose absolute value is compared against :math:`\mathrm{sen}\,9^\circ\,57'` and :math:`\mathrm{sen}\,9^\circ\,58'`.

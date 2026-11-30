@@ -1,0 +1,37 @@
+:folio: 0021
+:page: VIII
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/02-fazzari-biography
+:title: Lorenzo Mascheroni e le sue opere matematiche (p. VIII)
+:language: it
+:kind: frontmatter
+:status: ok
+
+*nulla problemata ab Eulero proposita resolventur*, etc. (Ticini, 1790).
+
+7\. *Adnotationum ad calculum integralem Euleri in quibus nonnullae formulae ab Eulero propositae plenius evolvuntur. Pars altera*, etc. (Ticini, 1792).
+
+Questi due volumetti, ove l'Autore addimostra sempre più l'acutezza del suo ingegno, hanno lo scopo di risolvere varie quistioni proposte dal più grande matematico del sec. XVIII e sopratutto sono da notarsi le ricerche intorno al così detto logaritmo integrale.
+
+8\. Alla fine del secondo volume della seconda edizione veronese delle opere di Wolfio (4) pubblicato nel 1791, vi sono le *Adnotationes Mascheronii in R. Archigymnasio Ticinensi Mathem. Prof.*
+
+Sono quindici note che tutte si riferiscono alla parte meccanico-statica dell'opera.
+
+9\. *Problemi per gli Agrimensori con varie soluzioni.*
+
+Quest'opera, che dà un contributo alla *geometria della riga*, fu la prima volta publicata a Pavia nel 1793 (in-8° con 4 tav.) e poi a Milano nel 1802 col titolo:
+
+*Problemi di geometria colle dimostrazioni aggiunte dal cittadino Sacchi, capitano in 2. d'artiglieria*, ecc. (in-8° con 4 tav.)
+
+Le dimostrazioni, come lo stesso Sacchi dice nella sua prefazione, sono state consigliate dal Mascheroni stesso.
+
+Della medesima opera a Milano nel 1832 apparve un'altra edizione col titolo:
+
+*Problemi di geometria colle dimostrazioni del capitano Sacchi, edizione arricchita coll'aggiunta di alcuni problemi ricavati da un esemplare della prima edizione postillata dall'autore* (in-16°, con 5 tav.).
+
+Inoltre quest'opera è stata tradotta in francese da un anonimo e pubblicata a Parigi nel 1803.
+
+Nella lusinga che anche di questo libro si faccia una nuova edizione, la quale possa essere studiata dai nostri giovani delle scuole secondarie, ne diamo qui un breve sommario.
+
+L'opera costa di 5 libri. Nel 1° che comprende l'altimetria, l'Autore dà dei metodi per misurare la distanza di punti inaccessibili; nel 2° dà dei metodi per la misura degli angoli e per tracciare rette ortogonali senza squadra o grafometri; il 3° contiene problemi sulla misura di superficie piane o curve e sulla loro divisione in parti che stiano fra loro in dato rapporto; nel 4° espone la sua poligonometria già pubblicata nell'opuscoletto di cui si fa cenno innanzi (n. 5), ge-

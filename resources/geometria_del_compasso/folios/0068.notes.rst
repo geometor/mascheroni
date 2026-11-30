@@ -1,0 +1,29 @@
+Folio 0068 (p. 43) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0067.rst``): Conclusion of § 74, §§ 75–76, and opening of § 77.
+- **Current Folio** (``0068.rst``): Conclusion of § 77 (``04-book-04/02-sec-76-perpendiculars``), followed by ``.. unit-break:: 04-book-04/03-sec-78-drop-perp`` (§§ 78–79) and ``.. unit-break:: 04-book-04/04-sec-80-parallels`` (§ 80 and opening of § 81).
+- **Following Folio** (``0069.rst``): Continuation of § 81 and transition to ``04-book-04/05-sec-82-tests`` (§ 82).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``43`` (top right corner; omitted from ``0068.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0068.g1``** (``0068.g1.png`` + ``0068.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 27`` beside § 77, showing semicircle :math:`BAD` centred at :math:`C` with perpendicular :math:`DA` to :math:`AB`. Placed immediately after the *Sol.* paragraph so the opening sentence merges cleanly across the folio 0067–0068 boundary.
+- **``0068.g2``** (``0068.g2.png`` + ``0068.g2.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 28`` beside § 78, illustrating perpendicular :math:`DE` intersecting :math:`AB` at :math:`M`.
+- **``0068.g3``** (``0068.g3.png`` + ``0068.g3.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 29`` beside § 80 *Sol.*, illustrating parallelogram :math:`ABDC` for parallel construction.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Error (`nn punto`)**: In the final line of the page (§ 81), ``un`` is printed with a turned ``u`` as ``nn`` (``e nn punto``); preserved verbatim.
+- **Multi-Unit Boundaries**: Three units are present on this folio: ``04-book-04/02-sec-76-perpendiculars``, ``04-book-04/03-sec-78-drop-perp`` (at ``**78.**``), and ``04-book-04/04-sec-80-parallels`` (at ``**80.**``).
+- **Folio Boundary**: Ends mid-sentence at ``e nn punto``, continuing on folio ``0069``.

@@ -1,0 +1,11 @@
+:folio: 0105
+:page: 80
+:unit: 09-book-09/03-sec-135-given-side
+
+Folio 0105 Notes (p. 80)
+========================
+
+* **Running Header / Page Number:** ``80`` (top left).
+* **Units:** ``09-book-09/03-sec-135-given-side`` (§ 139 *Sol. IV.* conclusion and § 140).
+* **Plates:** ``0105.g1`` (Fig. 69, placed in § 140).
+* **Philological & Orthographic Notes:** Rendered baseline multiplication dot ``BQ . AP`` with ``\cdot`` inside ``:math:``. Note ink smudge between ``nel`` and ``triangolo`` in § 140 *Dim.*

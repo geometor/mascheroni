@@ -1,0 +1,27 @@
+Folio 0038 (Page 9) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0037.rst``): Completes the sentence ending ``determinando sempre non con`` from the bottom of p. 8.
+- **Current Folio** (``0038.rst``): Concludes Mascheroni's *Prefazione* (on his Tacquet citations, classical proofs, large/small type conventions of the 1797 edition, Book XI recreations, and Fazzari's 1901 *Nota dell'Editore*).
+- **Following Folio** (``0039.png``): Unnumbered blank verso (p. 10, skipped as ``blank``); Book I begins on ``0040.png`` (p. 11).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``9`` at top right (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- **Closing Rule**: Short centered double horizontal rule beneath the final line of Mascheroni's preface.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Preface Typography**: Running italic preface prose normalized to roman text; ``**Geometria del Compasso**`` preserved in bold; small-caps names ``TACQUET``, ``PAPPO``, ``OZANAM``, ``SIMPSON`` preserved in uppercase.
+- **Editorial Footnote**: Wired Fazzari's ``(1)`` *Nota dell'Editore* with auto-numbered RST footnote syntax (``[#]_`` / ``.. [#]``), matching ``0037.rst`` so assembled ``it.rst`` auto-numbers ``1`` and ``2`` without duplicate target collisions.
+- **Printer Error Emendation**: In line 3 of the editor's footnote, the 1901 scan prints ``stampato iu un unico`` (turned ``n`` → ``u``); emended to ``in``.
+- **Orthography**: Preserved ``calcolarlo``, ``Ho posti``, ``undecimo``.

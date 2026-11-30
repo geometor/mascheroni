@@ -1,0 +1,28 @@
+Folio 0021 (Page VIII) — Transcription & Diplomatic Notes
+=========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0020.rst``): Completes the split italicized Latin word ``non-*`` / ``*nulla`` from the bottom of p. VII.
+- **Current Folio** (``0021.rst``): Completes item 6 and presents items 7–9 of Mascheroni's mathematical works (*Adnotationum ad calculum integralem Euleri*, 1792; Wolfio annotations, 1791; *Problemi per gli Agrimensori*, 1793, with a summary of Books 1–4).
+- **Following Folio** (``0022.rst``): Continues the split final word ``ge-`` / ``neralizzandola`` onto p. IX.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``VIII`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Italics & Small Capitals**: Preserved printed italics for Latin and Italian titles and for *geometria della riga*; normalized small-caps ``MASCHERONI`` to ``Mascheroni``.
+- **Orthography & Printer Forms**: Preserved ``addimostra``, ``quistioni``, ``sopratutto``, ``publicata`` (single ``b`` in line 15, versus ``pubblicata`` in lines 27 and 34), ``costa di 5 libri``, ``in-8°``, ``in-16°``, ``tav.``, ``1°``, ``2°``, ``3°``, ``4°``.
+- **Inline Footnote Callout**: ``(4)`` after ``Wolfio`` preserved inline.
+- **RST List Escaping**: Escaped ``7\.``, ``8\.``, and ``9\.``.
+- **Cross-Page Hyphenation**: Ends mid-word with ``ge-``, continued by ``neralizzandola`` at the top of ``0022.rst``.

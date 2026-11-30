@@ -1,0 +1,23 @@
+:folio: 0127
+:page: 102
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/03-sec-170-ovals-tangents
+:title: Libro XI, §§ 172–174 (Fig. 87)
+:language: it
+:kind: body
+:status: ok
+
+(§ 139) :math:`(Rr)^2 = 4(PR)^2 - (PQ)^2 = 3(PR)^2`. Quindi :math:`Rr = PR \cdot \sqrt{3} = de(3 + \sqrt{3})`, ed :math:`RA = \frac{1}{2}de(3 + \sqrt{3})`. Si ha poi :math:`AM = Am = AE - Em = AE - de = 1 - de`. Quindi :math:`RA + AM = 1 + \frac{1}{2}de(1 + \sqrt{3})`, ossia :math:`RM = 1 + \frac{1}{2}PR`. Essendo poi :math:`PF = PB = 1 - AP = 1 - \frac{1}{2}PR`, si avrà :math:`PF + PR = 1 + \frac{1}{2}PR`, cioè :math:`FR = RM`. Dunque l'arco :math:`FG` passerà per :math:`M`. Istessamente si mostrerà che l'arco :math:`fg` passerà per :math:`N`. Dunque ecc.
+
+**173.** *Prob.* Descrivere (fig. 87) una spirale :math:`BLEMFNGPH` composta di più archi di cerchio.
+
+*Sol.* Sia :math:`BE = BF` la distanza, che si vuol dare alle rivoluzioni di questa spirale. Divisa la :math:`BE` per metà in :math:`A` (§ 66), col centro :math:`A`, e col raggio :math:`AB` si descriva la semicirconferenza :math:`BLE` (§ 64). Col centro :math:`B`, e col raggio :math:`BE` si descriva la semicirconferenza :math:`EMF`. Di nuovo col centro :math:`A`, e col raggio :math:`AF` si descriva la semicirconferenza :math:`FNG`. Di nuovo col centro :math:`B`, e col raggio :math:`BG` si descriva la semicirconferenza :math:`GPH`. Nella stessa maniera si potrebbe proseguire questa spirale indefinitamente.
+
+Si potrà allo stesso modo duplicare questa spirale, se preso il punto :math:`b` ad una distanza qual si vuole da :math:`B` sulla :math:`AB` (§ 73), coi centri :math:`A` e :math:`b` a vicenda si descriveranno le semicirconferenze :math:`ble`, :math:`emf`, :math:`fng`, :math:`gph`, ecc.
+
+Questo Problema non ha bisogno di dimostrazione.
+
+**174.** *Prob.* Trovare :math:`\sqrt{\sqrt{2}}` e :math:`\sqrt{\sqrt{3}}`.
+
+*Sol.* Col raggio :math:`AB = 1`, e col centro :math:`A` (fig. 88) si descriva la semicirconferenza :math:`BCDE`, facendo ad :math:`AB = BC = CD = DE`. Quindi si faccia a :math:`BD = Ba = Ea`. Quindi ad :math:`Aa = BP`; ad :math:`AB = EP`. Sulla semicirconferenza si notino i punti :math:`H`, :math:`I`, :math:`K`, facendo alla stessa :math:`AB = aH = HI = IK`.

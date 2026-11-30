@@ -1,0 +1,19 @@
+:folio: 0137
+:page: 112
+:book: Libro Undicesimo
+:unit: 11-book-11/04-sec-180-kepler-platonic
+:title: §§ 184–185: Lati dei corpi regolari (fine) e triangolo equilatero circoscritto (p. 112)
+:language: it
+:status: ok
+
+rapporto del raggio della sfera al lato dell'ottaedro contenuto è :math:`\frac{1}{2}\sqrt{2} : 1` (§ 182) :math:`:: 1 : \sqrt{2}`. Dunque ecc.
+
+Egualmente si avrà :math:`aE : aL :: ES : Ls`, cioè :math:`\sqrt{3} : 2 :: \frac{1}{2}(\sqrt{5} - 1) : Ls`; quindi :math:`Ls = \frac{\sqrt{5} - 1}{\sqrt{3}}`. Ora il rapporto del raggio della sfera al lato del dodecaedro contenuto è :math:`= \frac{1}{4}\sqrt{3} \cdot (\sqrt{5} + 1) : 1` (§ 182) :math:`:: 1 : \frac{\sqrt{5} - 1}{\sqrt{3}}`. Dunque ecc.
+
+Finalmente si avrà :math:`ah : aL :: hT : Lr` (§ 93), cioè :math:`\sqrt{5} : 2 :: \sqrt{\frac{5 - \sqrt{5}}{2}} : Lt`. Quindi :math:`Lt = 2\sqrt{\frac{5 - \sqrt{5}}{10}}`. Ora il rapporto del raggio della sfera al lato dell'icosaedro contenuto è :math:`\frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}} :` (§ 182) :math:`:: 1 : 2\sqrt{\frac{5 - \sqrt{5}}{10}}`. Dunque ecc.
+
+**185. Prob.** Dato un punto :math:`B` (Fig. 95) nella circonferenza di un cerchio dato; trovare altri due punti :math:`L` ed :math:`M`, tali che il triangolo :math:`BLM` sia equilatero, e tocchi il cerchio col lato :math:`LM` alla metà di esso lato in :math:`E`.
+
+*Sol.* Si faccia al raggio del cerchio dato :math:`AB = BC = CD = DE = Ed` nella circonferenza di esso. Quindi si faccia a :math:`BD = Ba = Ea`. Col centro :math:`a`, e col raggio :math:`aA` si descriva un arco, che passi per :math:`\alpha`. Col centro :math:`E`, e col raggio :math:`EA` si descriva un arco, che lo tagli in :math:`\alpha`. Collo stesso raggio :math:`\alpha E`, e col centro :math:`\alpha` si tagli la circonferenza in :math:`P`. Ora col raggio :math:`EP`, e col centro :math:`E` si descriva un arco, che passi per :math:`L` ed :math:`M`. Col raggio :math:`aP`, e coi centri :math:`D` e :math:`d` si segnino due archi, che taglino il precedente in :math:`L` ed :math:`M`. Saranno :math:`L` ed :math:`M` i due punti cercati.
+
+*Dim.* Confrontando i punti :math:`a, A, E, \alpha, P` di questa figura 95 coi

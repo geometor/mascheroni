@@ -1,0 +1,28 @@
+Folio 0134 (p. 109) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0133.rst``, p. 108): § 182 *Dim.* (tetrahedron through opening of icosahedron).
+- **Current Folio** (``0134.rst``, p. 109): Completion of § 182 *Dim.* and § 183 (*Prob.* and opening of *Sol.*, Fig. 93).
+- **Following Folio** (``0135.rst``, p. 110): Completion of § 183 (*Sol.* table and *Dim.*) and opening of § 184 (Fig. 94).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``109`` printed at top right (omitted from ``0134.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0134.g1``** (``0134.g1.png``, ``0134.g1.svg``, 816 x 724 px): Blackboard figure labeled *Fig. 93* depicting circle :math:`BDd` centered at :math:`A` with concentric construction arcs about :math:`\alpha` (:math:`aP`, :math:`Bpqs`, :math:`grt`, :math:`MQRST`) yielding the circumradii of the five Platonic solids.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Typography & Citations**:
+  - Preserved ``(16, lib. 13)`` with Arabic ``13`` as printed.
+  - Line-break repeated ``=`` signs in § 183 *Sol.* (``BC = / = CD``, ``B\alpha = E\alpha = Ea``) collapsed to single ``=``.
+- **Cross-Page Continuity**: Completes ``quel / rapporto...`` from p. 108 and breaks at the bottom of § 183 *Sol.* (``... quindi``) onto p. 110 (``Aa = MR...``).

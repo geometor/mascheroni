@@ -1,0 +1,17 @@
+{
+  "folio": "0113",
+  "page": "88",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0113.g1.png",
+      "svg_file": "0113.g1.svg",
+      "type": "diagram",
+      "size": [
+        616,
+        564
+      ],
+      "unit": "11-book-11/01-sec-151-trigonometry"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+:folio: 0108
+:page: 83
+:unit: 10-book-10/01-sec-143-napoleon
+
+Folio 0108 Notes (p. 83)
+========================
+
+* **Running Header / Page Number:** ``83`` (top right).
+* **Units:** Completes ``10-book-10/01-sec-143-napoleon`` (§ 143 conclusion, healing ``Dun-`` + ``que`` from folio ``0107``, plus §§ 144–145), then switches via ``.. unit-break:: 10-book-10/02-sec-146-polygon-centers`` to § 146.
+* **Plates:** ``0108.g1`` (Fig. 72, placed in § 146).
+* **Philological & Orthographic Notes:** Normalized ``(32, lib. I.)`` to ``(32, lib. I)``. Notice § 146 *Sol.* concludes at foot of page; *Dim.* begins on folio ``0109``.

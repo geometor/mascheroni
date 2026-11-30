@@ -1,0 +1,28 @@
+Folio 0061 (Page 36) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0060.rst``): Printed page ``35``, ending mid-sentence in § 67 *Sol. III* *Dim.* at ``si``.
+- **Current Folio** (``0061.rst``): Printed page ``36``, completing § 67 (unit ``03-book-03/03-sec-67-binary``) and opening § 68 after ``.. unit-break:: 03-book-03/04-sec-68-trisection``.
+- **Following Folio** (``0062.rst``): Printed page ``37``, continuing from ``e coi centri`` into ``Q, q si descrivano due archi...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``36`` (omitted from ``0061.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **``0061.g1``** (``0061.g1.png`` and calibrated vector ``0061.g1.svg``, registered in ``0061.json``): Black-ground woodcut diagram (*Fig. 20*) set in the right column alongside § 68 *Sol.*, depicting the exact compass trisection of :math:`AB` at :math:`T, t`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer's Typo Preserved**: Line 1 prints ``(BQ)^2 = 3/2 AB)^2``, omitting the opening parenthesis before ``AB``; preserved verbatim as ``\frac{3}{2} AB)^2``.
+- **Damaged Corner Reading (§ 68 *Sol.*, last line)**: A paper fold/mask at the lower-left corner of ``0061.png`` obscures ``stesso rag`` before ``gio, e coi centri``; restored contextually as ``stesso raggio`` matching the immediately preceding phrase ``Con questo stesso raggio EB``.
+- **Unit Boundary**: Inserted ``.. unit-break:: 03-book-03/04-sec-68-trisection`` immediately before ``**68.**``.
+- **Cross-Folio Break**: Ends mid-sentence at ``coi centri``, continuing onto ``0062.rst``.

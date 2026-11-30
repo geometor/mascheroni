@@ -1,0 +1,30 @@
+:folio: 0101
+:page: 76
+:book: Libro Nono
+:unit: 09-book-09/03-sec-135-given-side
+:language: it
+:status: transcribed
+
+:math:`2Bb \cdot AB = (NE)^2`. Ma :math:`2Bb \cdot AB = 2(Ab)^2` (§ 46). Dunque :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 + (Ab)^2 = (NE)^2`. Ma :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 = (AB)^2`. Dunque :math:`(AB)^2 + (Ab)^2 = (NE)^2`. Sarà dunque :math:`NE` il lato del pentagono iscritto nel cerchio :math:`BDd` (§ 50) (10, lib. XIII); quindi essendo l'arco :math:`NE` eguale a due decime della circonferenza, sarà l'arco :math:`BCN` eguale a tre decime, e l'angolo :math:`BAN` sarà l'angolo del pentagono regolare. Essendo poi la :math:`BN` sottesa ai due lati :math:`BA, AN` del pentagono regolare; sarà essa il lato del triangolo isoscele, che ha per base :math:`AB` e ciascuno degli angoli alla base duplo dell'angolo al vertice (11, lib. IV). Saranno dunque anche i punti :math:`L` ed :math:`M` vertici del pentagono regolare.
+
+**138.** *Prob.* Sopra un dato lato :math:`AB` costruire un esagono regolare (Fig. 65).
+
+*Sol.* Col raggio :math:`AB`, e coi centri :math:`A` e :math:`B` si segnino due archi, che si taglino in :math:`O`. Collo stesso raggio, e col centro :math:`O` si descriva un cerchio, e nella sua circonferenza si faccia ad :math:`AB = BC = CD = DE = EF`. Sarà :math:`ABCDEF` l'esagono regolare cercato.
+
+.. picture:: 0101.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0101, 0101.g1)
+
+.. picture:: 0101.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0101, 0101.g1)
+
+Per la Dimostrazione vedi la 15, lib. IV.
+
+**139.** *Prob.* Sopra un dato lato :math:`AB` costruire un ottagono regolare (Fig. 66).
+
+.. picture:: 0101.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0101, 0101.g2)
+
+.. picture:: 0101.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0101, 0101.g2)
+
+*Sol. I.* Col raggio :math:`AB`, e coi centri :math:`A` e :math:`B` si descrivano le due semicirconferenze :math:`BCDE, ACde` (§ 64). Si faccia a :math:`CE = Ea = Ba = A\alpha = e\alpha`. Col raggio :math:`AB`, centro :math:`a` si tagli l'arco :math:`DE` in :math:`H`. Collo stesso raggio, e centro :math:`\alpha` si tagli l'arco :math:`de` in :math:`h`. Collo stesso raggio, e coi centri :math:`H` ed :math:`h` si segnino due archi, che passino per :math:`G` e :math:`g`. Col

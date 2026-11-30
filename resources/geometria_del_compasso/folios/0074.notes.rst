@@ -1,0 +1,27 @@
+Folio 0074 (p. 49) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0073.rst``): Completion of § 90, §§ 91–92, and *Prob.* and *Sol.* of § 93.
+- **Current Folio** (``0074.rst``): *Dim.* of § 93, §§ 94–95 (``05-book-05/02-sec-93-fourth-prop``), followed by ``.. unit-break:: 05-book-05/03-sec-96-div-ratio`` and § 96 (*Prob.*, *Sol.*, and opening of *Dim.*).
+- **Following Folio** (``0075.rst``): Completion of § 96 *Dim.*, followed by ``05-book-05/04-sec-97-golden-section`` (§§ 97–98) and ``05-book-05/05-sec-99-mean-prop`` (§ 99).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``49`` (top right corner; omitted from ``0074.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0074.g1``** (``0074.g1.png`` + ``0074.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 40`` beside § 96 *Sol.*, showing collinear :math:`P, Q, V`, segment :math:`RS`, and divided segment :math:`M, P, N`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Line-Break Operator Repetition**: In § 93 *Dim.*, ``COB = / = EOD`` repeats the ``=`` sign at the end of line 3 and start of line 4; collapsed to a single ``=`` inside ``:math:`COB = EOD```.
+- **Multi-Unit Boundary**: Transitions via ``.. unit-break:: 05-book-05/03-sec-96-div-ratio`` immediately before ``**96.**``.
+- **Folio Boundary**: Ends mid-proportion with ``PQ :``, continuing as ``MP :: QV : PN`` on folio ``0075``.

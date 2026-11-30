@@ -1,0 +1,17 @@
+{
+  "folio": "0078",
+  "page": "53",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0078.g1.png",
+      "svg_file": "0078.g1.svg",
+      "type": "diagram",
+      "size": [
+        808,
+        852
+      ],
+      "unit": "06-book-06/02-sec-104-half-roots"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Folio 0143 (Page 118) — Diplomatic Notes
+========================================
+
+- **Unit**: ``11-book-11/05-sec-186-tessellations`` (§§ 190–191).
+- **Running Header**: ``118`` (top left); omitted from ``0143.rst``.
+- **Signature**: None printed.
+- **Plate**: ``0143.g1`` (``Fig. 100``) — Seven equal regular hexagons inscribed in a circle; embedded with both ``0143.g1.svg`` and ``0143.g1.png`` inside ``§ 191 Sol.``.
+- **Diplomatic & Typography Observations**:
+  - Completes the cross-page hyphenated word ``Istes-`` + ``samente`` from Folio ``0142``.
+  - ``sette esagoni regolare`` in ``§ 191 Prob.`` is printed with singular ``regolare`` (for ``regolari``) in the 1901 text; preserved verbatim.
+- **Cross-Page Continuity**: Ends mid-sentence at ``Collo stesso raggio, e col centro A si descriva un cerchio, che``, continuing on Folio ``0144`` with ``passerà per np.``.

@@ -1,0 +1,15 @@
+:folio: 0038
+:page: 9
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/06-mascheroni-preface-ii
+:title: Prefazione dell'Autore (p. 9)
+:language: it
+:kind: frontmatter
+:status: ok
+
+altro che col compasso la lunghezza di que' lati o di quei raggi, che abbisognano alle richieste figure.
+
+Ecco in breve quanto forma la **Geometria del Compasso**, che presento al pubblico. Quanto alle dimostrazioni, ho studiato di farle geometriche all'antica. Questo m'è parso più proprio della natura de' miei problemi, e più breve. Dovunque geometricamente erano per riuscir troppo lunghe, ho scorciato il cammino col calcolarlo. Ho dunque servito ad un tempo alla brevità, alla chiarezza, ed all'eleganza quanto ho potuto farlo. Ho citato Euclide il gran maestro degli elementi. Dove occorrono proporzioni, i numeri delle proposizioni ch'io cito, son quelli del TACQUET. La ragione di ciò è, che questo libro è più nelle mani di tutti, che l'antico testo d'Euclide. Ho posti in carattere più grande i paragrafi, che serviranno maggiormente agli artisti. Chi ne vuole la dimostrazione, deve leggere tutto il libro. Chi non vuole che la parte pratica, potrà omettere quanto è stampato in minor carattere. Ciò lo faranno gli artisti; lo farà chi non vuole che divertirsi col compasso. [#f2]_ A questo genere di divertimento ho assegnati molti problemi tratti da PAPPO, dall'OZANAM, dal SIMPSON e da altri, che ho messi nel libro undecimo. Ecco tutto ciò che io aveva a dire a' miei lettori sopra questa **Geometria del Compasso**, che loro presento, la quale per la costruzione de' suoi problemi è la più semplice e la più elementare geometria che aver si possa; e che da nessuno finora, ch'io sappia, s'era toccata.
+
+.. [#f2] *Essendo lo scopo di questa ristampa principalmente didattico, abbiamo creduto di non fare nel testo la detta distinzione, e tutto il libro è perciò stampato in un unico corpo di carattere.* — **Nota dell'Editore**

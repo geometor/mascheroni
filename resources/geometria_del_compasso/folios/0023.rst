@@ -1,0 +1,17 @@
+:folio: 0023
+:page: X
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/03-fazzari-critical-note
+:title: Fazzari sulla Geometrografia e la fortuna dell'opera (p. X)
+:language: it
+:kind: frontmatter
+:status: ok
+
+liani del sec. XVI, si proposero e riuscirono nell'intento, di costruire tutti i problemi euclidei, cioè di 1° e di 2° grado, mediante la riga ed il compasso di apertura costante, geometria del resto non ignorata dai Greci come rilevasi da un passo di Pappo Alessandrino nella sua *Collezione matematica*, e che già avea destato l'interesse degli Arabi, come risulta da un *Libro di costruzioni geometriche* di Abû 'l Wafâ (9); il Poncelet (10) e lo Steiner (11) han poi dimostrato che i detti problemi possono altresì essere costruiti con la riga e con una circonferenza fissa di noto centro nel foglio di disegno. Il Brianchon (12) invece al principio del sec. XIX ha coltivato un altro ramo della Geometria, proponendosi la risoluzione di alcuni problemi mediante l'uso della sola riga. Pria del Brianchon si occuparono però della *Geometria della riga*, avendo specialmente di mira i problemi pratici che interessano gli agrimensori e gli artiglieri, quei problemi cioè che si propongono di eseguire sul terreno diverse operazioni geometriche, come *misurare distanze, tracciare parallele*, ecc., lo Schooten (13), il Lambert (14), il Servois (15), ed il nostro Mascheroni nell'opera qui precedentemente accennata (v. n. 9). Inoltre la *Geometria della riga*, la quale si collega alla *Geometria proiettiva* che pone fra tutte le linee in evidenza la *retta*, fu molto coltivata nel secolo or ora spirato da una schiera di valenti geometri di tutti i paesi (16).
+
+Ancora il Coatpont in un articolo publicato nel 1877 nella *Nouvelle correspondance mathématique* ha concepito la riga sotto un altro aspetto.
+
+Egli dice: « Je définis *règle* une *lame* offrant deux côtés rectilignes et paralléles, permettant de tracer des parallèles équidistantes », fondando così un nuovo ramo della Geometria, la *Geometria della riga piatta* (17). Non possiamo qui per i limiti prefissici dare più ampie notizie intorno a queste branche della Geometria, ma considerando l'utilità che di tali studî ne ricaverebbe specialmente l'insegnamento della matematica elementare nelle scuole medie, facciamo voti che qualche valente cultore delle discipline geometriche voglia scrivere un'opera per i nostri giovani studenti, dalla quale essi apprendano le costruzioni dei problemi euclidei coi diversi istrumenti di cui si possa fare uso.
+
+Il Mascheroni in quest'opera, ammirata anche dal non facile ammiratore Steiner, risolve, facendo uso del solo compasso, tutti

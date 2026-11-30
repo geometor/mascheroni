@@ -1,0 +1,28 @@
+Folio 0041 (Page 12) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0040.rst``): Printed page ``11``, ending mid-sentence in § 2 at ``che sieno lontani``.
+- **Current Folio** (``0041.rst``): Printed page ``12``, completing §§ 2–5 (unit ``01-book-01/01-sec-01-definitions``) and opening § 6 after ``.. unit-break:: 01-book-01/02-sec-06-notation``.
+- **Following Folio** (``0042.rst``): Printed page ``13``, continuing mid-sentence from ``che non`` in § 6.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``12`` (omitted from ``0041.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Unregistered Visual Figure (*Fig. 2*)**: A black-ground woodcut diagram labeled ``Fig. 2`` (circle centered at ``A`` with points ``B``, ``C``, ``D``, ``E``) appears at the top right of ``0041.png`` beside the opening of § 2. Because ``0041.json`` and cropped/vector plate files are not yet registered in the folio manifest, no ``.. picture::`` directive is emitted here.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer's Typo Preserved**: Line 19 prints ``diffesenza`` for *differenza* (``alla diffesenza de' quadrati``); preserved verbatim in ``0041.rst``.
+- **Orthography & Spacing**: Preserved ``esempj``, ``ufizio``, ``benchè``, and ``(BD)^2``; normalized thin 1901 typographic spaces after apostrophes (``l' intervallo`` → ``l'intervallo``, ``d' uopo`` → ``d'uopo``, ``L' uso`` → ``L'uso``, ``d' Euclide`` → ``d'Euclide``).
+- **Unit Boundary**: Inserted ``.. unit-break:: 01-book-01/02-sec-06-notation`` immediately before ``**6.**``.
+- **Cross-Folio Break**: Ends mid-sentence at ``che non``, continuing onto ``0042.rst``.

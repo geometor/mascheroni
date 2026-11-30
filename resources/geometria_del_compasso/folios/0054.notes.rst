@@ -1,0 +1,28 @@
+Folio 0054 (Page 25) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0053.rst``): Printed page ``24``, ending in § 40 *Dim.* at ``e il triangolo NbX rettangolo``.
+- **Current Folio** (``0054.rst``): Printed page ``25``, completing §§ 40–42 and opening § 43.
+- **Following Folio** (``0055.rst``): Printed page ``26``, continuing from ``Si`` into ``avrà diviso l'arco NG...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``25`` (omitted from ``0054.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Lacuna / Omission**: Page 24 ends ``e il triangolo NbX rettangolo`` and p. 25 begins ``(§ 12, 13, 14);``, omitting the words *in X* across the page turn in the 1901 print; transcribed verbatim.
+- **Greek Point Labels (§ 43)**: Verified ``\pi``, ``\rho``, ``\omega``, ``\varphi`` directly against the scan and ``0053.g1.png`` (Fig. 12). Minor ink speck above ``i`` in terminal ``Si``.
+- **Orthography**: Preserved ``Tolommeo``, ``iscrivere``, and ``1/4 (AF)^2`` → ``\frac{1}{4}(AF)^2``.
+- **Cross-Folio Break**: Ends mid-sentence at ``Si``, continuing onto ``0055.rst``.

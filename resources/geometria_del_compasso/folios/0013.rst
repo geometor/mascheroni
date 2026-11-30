@@ -1,0 +1,15 @@
+:folio: 0013
+:page: frontispiece
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/01-portrait-title
+:title: Ritratto di Lorenzo Mascheroni (1750–1800)
+:language: it
+:kind: frontmatter
+:status: ok
+
+.. picture:: 0013.g1.png
+   :alt: Ritratto di Lorenzo Mascheroni (1750–1800), frontespizio dell'edizione centenaria (Palermo, 1901)
+
+| **Lorenzo Mascheroni**
+| (1750-1800)

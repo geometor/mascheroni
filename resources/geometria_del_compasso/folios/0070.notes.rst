@@ -1,0 +1,27 @@
+Folio 0070 (p. 45) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0069.rst``): Completion of § 81 and opening of § 82.
+- **Current Folio** (``0070.rst``): Conclusion of § 82 *Dim.*, complete §§ 83–84, and opening of § 85 (*Prob.* and start of *Sol.*).
+- **Following Folio** (``0071.rst``): Completion of § 85, and transition to Book V (*Libro Quinto*, §§ 86–87).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``45`` (top right corner; omitted from ``0070.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0070.g1``** (``0070.g1.png`` + ``0070.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 32`` beside § 83 *Sol.*, showing semicircle :math:`BPQE` with centre :math:`A` and test point :math:`D`.
+- **``0070.g2``** (``0070.g2.png`` + ``0070.g2.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 33`` beside § 84 *Sol.* and *Dim.*, showing perpendicular :math:`DE` intersecting :math:`AB` with collinear test point :math:`F`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Word Spacing**: In § 83 *Sol.*, ``(§64)per`` lacks a space after ``)`` and shows a slight kerning gap in ``per``; normalized as ``(§ 64) per``.
+- **Folio Boundary**: Ends mid-sentence with semicolon ``DE = CF`;``, continuing on folio ``0071``.

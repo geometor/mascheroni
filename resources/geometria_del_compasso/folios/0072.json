@@ -1,0 +1,39 @@
+{
+  "folio": "0072",
+  "page": "47",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0072.g1.png",
+      "svg_file": "0072.g1.svg",
+      "type": "diagram",
+      "size": [
+        496,
+        524
+      ],
+      "unit": "05-book-05/01-sec-86-third-prop"
+    },
+    {
+      "id": "g2",
+      "file": "0072.g2.png",
+      "svg_file": "0072.g2.svg",
+      "type": "diagram",
+      "size": [
+        456,
+        636
+      ],
+      "unit": "05-book-05/01-sec-86-third-prop"
+    },
+    {
+      "id": "g3",
+      "file": "0072.g3.png",
+      "svg_file": "0072.g3.svg",
+      "type": "diagram",
+      "size": [
+        468,
+        892
+      ],
+      "unit": "05-book-05/01-sec-86-third-prop"
+    }
+  ]
+}

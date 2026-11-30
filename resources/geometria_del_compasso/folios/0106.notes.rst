@@ -1,0 +1,11 @@
+:folio: 0106
+:page: 81
+:unit: 09-book-09/03-sec-135-given-side
+
+Folio 0106 Notes (p. 81)
+========================
+
+* **Running Header / Page Number:** ``81`` (top right).
+* **Units:** Closes ``09-book-09/03-sec-135-given-side`` (§§ 141–142).
+* **Plates:** Fig. 70 appears inline alongside § 142 *Sol.* on this scan (not registered as a separate plate crop in ``0106.json``).
+* **Philological & Orthographic Notes:** Rendered stacked fractions ``1/2\sqrt{2}`` and ``1/2`` with ``\frac{1}{2}`` inside ``:math:``. Note end of Book IX at foot of page.

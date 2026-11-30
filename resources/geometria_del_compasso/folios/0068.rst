@@ -1,0 +1,55 @@
+:folio: 0068
+:page: 43
+:book: La Geometria del Compasso (1901)
+:section: 04-book-04
+:unit: 04-book-04/02-sec-76-perpendiculars
+:title: Libro Quarto — §§ 77–81
+:language: it
+:kind: body
+:status: ok
+
+con esso, e coi due centri :math:`A` e :math:`B` si descrivano due archi, che si taglino in :math:`C`. Con questo stesso raggio, e col centro :math:`C` si descriva la semicirconferenza :math:`BAD` (§ 64). Sarà :math:`D` il punto cercato.
+
+.. picture:: 0068.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0068, 0068.g1)
+
+.. picture:: 0068.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0068, 0068.g1)
+
+*Dim.* L'angolo :math:`DAB` è nel semicerchio. Dunque è retto (31, lib. III).
+
+.. unit-break:: 04-book-04/03-sec-78-drop-perp
+
+**78.** *Prob.* Dati i due estremi d'una retta :math:`AB` e un punto :math:`D` fuori di essa, trovare un altro punto :math:`E` (fig. 28), che determini la posizione della :math:`DE` perpendicolare alla :math:`AB`, e il punto :math:`M`, dove la taglia.
+
+.. picture:: 0068.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0068, 0068.g2)
+
+.. picture:: 0068.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0068, 0068.g2)
+
+*Sol.* Si faccia ad :math:`AD = AE`, a :math:`BD = BE` (§ 11). Sarà :math:`E` il primo punto cercato. Si divida :math:`DE` per metà in :math:`M` (§ 66). Sarà :math:`M` il secondo.
+
+*Dim.* Resta dimostrata questa Soluzione dal § 14.
+
+**79.** *Prob.* Trovare due punti di una retta, che sia perpendicolare al mezzo della :math:`DE` (fig. 28).
+
+*Sol.* Preso un raggio arbitrario, si faccia a questo :math:`= DA = EA`. Preso lo stesso raggio, o un altro arbitrario, si faccia a questo dall'altra parte :math:`= DB = EB`. Saranno :math:`A` e :math:`B` i due punti cercati.
+
+*Dim.* Resta dimostrata questa Soluzione dal § 14.
+
+.. unit-break:: 04-book-04/04-sec-80-parallels
+
+**80.** *Prob.* Dati due punti :math:`A` e :math:`B` d'una retta, e un punto :math:`C` fuori di essa (fig. 29), pel quale si voglia condurre una parallela alla :math:`AB`; trovare un altro punto :math:`D`, che ne determini la posizione.
+
+.. picture:: 0068.g3.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0068, 0068.g3)
+
+.. picture:: 0068.g3.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0068, 0068.g3)
+
+*Sol.* Si faccia a :math:`CA = BD` (§ 11); :math:`BA = CD`. Sarà :math:`D` il punto cercato.
+
+*Dim.* Nei due triangoli :math:`CDB, CAB`, che hanno i tre lati eguali fra loro, l'angolo :math:`DCB` è eguale all'angolo :math:`CBA` (8, lib. I). Dunque :math:`CD` è parallela ad :math:`AB` (28, lib. I).
+
+**81.** *Prob.* Dati due punti :math:`A`, e :math:`B` d'una retta, e nn punto

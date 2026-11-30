@@ -1,0 +1,19 @@
+:folio: 0126
+:page: 101
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/03-sec-170-ovals-tangents
+:title: Libro XI, § 172 (Fig. 86)
+:language: it
+:kind: body
+:status: ok
+
+circonferenza :math:`BDE`, e si faccia ad :math:`EA = ED`. Col centro :math:`B`, e col raggio :math:`BD` si tagli l'asse :math:`BA` in :math:`d`. Col centro :math:`A`, e col raggio :math:`AM` si tagli il semi-asse :math:`AE` in :math:`m`. Collo stesso centro :math:`A`, e col raggio :math:`Ad` si descriva l'arco :math:`de`, e si faccia ad :math:`Em = de`. Con un raggio arbitrario, e coi centri :math:`d` ed :math:`e` si tagli l'arco :math:`BDE` in :math:`\delta` ed :math:`\varepsilon`. Col raggio :math:`\delta\varepsilon`, e col centro :math:`A` si tagli l'asse :math:`BE` in :math:`P` e :math:`Q`. Coi centri :math:`P` e :math:`Q`, e col raggio :math:`PB = QE` si descrivano gli archi :math:`FBf`, :math:`GEg`, e si faccia a :math:`PB = BF = Bf = EG = Eg`. Quindi si faccia a :math:`PQ = PR = Pr = QR = Qr`. Quindi col centro :math:`R`, e col raggio :math:`RF` si descriva l'arco :math:`FG`, che passerà per :math:`M`. Collo stesso raggio :math:`RF = rf`, e col centro :math:`r` si descriva l'arco :math:`fg`, che passerà per :math:`N`, e sarà fatto quanto volevasi.
+
+.. picture:: 0126.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0126, 0126.g1)
+
+.. picture:: 0126.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0126, 0126.g1)
+
+*Dim.* Essendo equilateri i triangoli :math:`BFP` :math:`PQR`, saranno eguali gli angoli :math:`BPF`, :math:`QPR` (8, lib. I); quindi le due :math:`FP`, :math:`PR` formeranno una sola retta, perchè i due angoli :math:`FPA + APR` sono eguali ai due :math:`FPA + FPB` (13 e 14, lib. I). Dunque i due archi :math:`BF`, :math:`FG` si toccheranno l'un l'altro in :math:`F` (13, lib. III). Lo stesso contatto si dimostra ai punti :math:`f`, :math:`G`, :math:`g`. Se poi si supponga per brevità :math:`AB = 1`, sarà :math:`BD = \sqrt{3}` (§ 2) :math:`= Bd`; quindi :math:`Ad = \sqrt{3} - 1`. Essendo poi :math:`Ad : de :: A\delta : \delta\varepsilon` (§ 93), sarà ancora, moltiplicando tutti due i termini della prima ragione per :math:`\sqrt{3} + 1` (4, lib. V), :math:`Ad(\sqrt{3} + 1) : de(\sqrt{3} + 1) :: A\delta : \delta\varepsilon`, e sostituendo i valori numerici di :math:`Ad` ed :math:`A\delta`, ed eseguendo la moltiplicazione nel primo termine, si avrà :math:`2 : de(\sqrt{3} + 1) :: 1 : \delta\varepsilon`. Quindi :math:`2\delta\varepsilon = 2AP = de(\sqrt{3} + 1) = PQ = PR`. Essendo poi :math:`PRQr` un rombo, si avrà

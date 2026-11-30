@@ -1,0 +1,29 @@
+Folio 0122 (p. 97) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0121.rst``, p. 96): End of § 165 and opening of § 166.
+- **Current Folio** (``0122.rst``, p. 97): Completion of § 166 *Dim.* and opening of § 167 (reference to Thomas Simpson).
+- **Following Folio** (``0123.rst``, p. 98): Completion of § 167 and § 168 (*Prob.*, *Sol.*, and opening of *Dim.*, Fig. 84).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``97`` printed at top right (omitted from ``0122.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Omission & Punctuation**:
+  - On line 6, the 1901 edition omits ``coi`` before ``punti`` (printing ``A, E punti A, B, Q, P, p; q della Fig. 3`` with a semicolon before ``q``); preserved verbatim in ``0122.rst``.
+  - Extra vertical leading appears between ``Si è poi`` and ``preso nella costruzione...`` to accommodate the tall radical ``\sqrt{2 - \sqrt{3}}``; this is a single continuous paragraph.
+  - Line-break repeated ``=`` signs (``(AF)^2 = / = 7``, ``1 - 4 + / = 2\sqrt{3} - 3`` — wait, ``1 - 4 + / 2\sqrt{3} = 2\sqrt{3} - 3``) and ``(11, libro III)`` preserved as printed.
+- **Cross-Page Continuity**: Completes ``della / Ay.`` from p. 96 and ends with cross-page hyphenated ``com-`` continuing onto p. 98 (``passo``).

@@ -1,0 +1,68 @@
+:folio: 0156
+:page: 131
+:book: Libro Duodecimo
+:unit: 12-book-12/02-sec-215-twelve-equations
+:title: §§ 228–231: Equazioni (11) e (12) e chiusura del sistema delle dodici equazioni (p. 131)
+:language: it
+:status: ok
+
+.. math::
+
+   \begin{aligned}
+   \operatorname{sen} B &= \frac{3 + \sqrt{5}}{4} - \frac{\sqrt{5} + 1}{2} \cdot \sqrt{\frac{1}{2}} - 4\operatorname{sen} E \cdot \frac{\sqrt{2 - \sqrt{2}}}{2} \cdot \frac{\sqrt{5} + 1}{4} \\
+   &= 2\operatorname{sen}^2 54^\circ - 2\operatorname{sen} 54^\circ \operatorname{sen} 45^\circ - 4\operatorname{sen} E \cdot \operatorname{sen} 22^\circ 30' \operatorname{sen} 54^\circ.
+   \end{aligned}
+
+(§ 210); e quindi (§ 159)
+
+.. math::
+
+   \operatorname{sen} B = 1 - \cos 108^\circ - \cos 9^\circ - \operatorname{sen} 9^\circ - 2\operatorname{sen} E(\cos 31^\circ 30' - \cos 76^\circ 30'),
+
+e quindi (§ 157)
+
+.. math::
+
+   \begin{aligned}
+   (11) \quad \operatorname{sen} B = 1 + \operatorname{sen} 18^\circ &- \cos 9^\circ - \operatorname{sen} 9^\circ - \operatorname{sen}(E + 31^\circ 30') \\
+   &- \operatorname{sen}(E - 31^\circ 30') + \operatorname{sen}(E + 76^\circ 30') + \operatorname{sen}(E - 76^\circ 30').
+   \end{aligned}
+
+**229.** Anche quest'equazione (11) avrà limiti da due capi. Poichè la distanza minima :math:`eF = 1 - \sqrt{2 - \sqrt{2}}` è minore della distanza :math:`bf = 1 - \frac{1}{2}(\sqrt{5} - 1)`, e la massima :math:`ef` è maggiore della :math:`bF`.
+
+**230.** Se l'equazione
+
+.. math::
+
+   2\operatorname{sen} B \cdot (\sqrt{5} - 1) = \sqrt{5} + 1 - 2\sqrt{2} - 4\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}}
+
+trovata qui sopra § 228 si moltiplichi per :math:`\frac{\sqrt{2 + \sqrt{2}}}{4\sqrt{2}}`, si avrà
+
+.. math::
+
+   \begin{aligned}
+   \operatorname{sen} E &= 2\frac{\sqrt{5} + 1}{4} \cdot \frac{\sqrt{2 + \sqrt{2}}}{2} \cdot \sqrt{\frac{1}{2}} - \frac{\sqrt{2 + \sqrt{2}}}{2} \\
+   &- 4\operatorname{sen} B \cdot \frac{(\sqrt{5} - 1)}{4} \cdot \frac{\sqrt{2 + \sqrt{2}}}{2} \cdot \sqrt{\frac{1}{2}} = 2\operatorname{sen} 54^\circ \operatorname{sen} 67^\circ 30' \operatorname{sen} 45^\circ \\
+   &- \operatorname{sen} 67^\circ 30' - 4\operatorname{sen} B \cdot \operatorname{sen} 18^\circ \operatorname{sen} 67^\circ 30' \operatorname{sen} 45^\circ \\
+   &= \operatorname{sen} 67^\circ 30' (\cos 9^\circ + \operatorname{sen} 9^\circ) - \operatorname{sen} 67^\circ 30' - 2\operatorname{sen} B \operatorname{sen} 67^\circ 30' (\cos 27^\circ - \operatorname{sen} 27^\circ) \\
+   &= \frac{1}{2}(\operatorname{sen} 76^\circ 30' - \cos 76^\circ 30' + \operatorname{sen} 58^\circ 30' + \cos 58^\circ 30') \\
+   &- \operatorname{sen} 67^\circ 30' - \operatorname{sen} B \cdot (\operatorname{sen} 85^\circ 30' + \operatorname{sen} 40^\circ 30' - \cos 40^\circ 30' - \cos 85^\circ 30');
+   \end{aligned}
+
+donde si ha finalmente
+
+.. math::
+
+   \begin{aligned}
+   (12) \quad \operatorname{sen} E &= \frac{1}{2}\binom{\operatorname{sen} 76^\circ 30' - \cos 76^\circ 30'}{+ \operatorname{sen} 58^\circ 30' + \cos 58^\circ 30'} - \operatorname{sen} 67^\circ 30' \\
+   &- \frac{1}{2} \left\{ \begin{aligned}
+   &\cos(85^\circ 30' - B) + \operatorname{sen}(85^\circ 30' - B) \\
+   - &\cos(85^\circ 30' + B) - \operatorname{sen}(85^\circ 30' + B) \\
+   + &\cos(40^\circ 30' - B) + \operatorname{sen}(40^\circ 30' - B) \\
+   - &\cos(40^\circ 30' + B) - \operatorname{sen}(40^\circ 30' + B)
+   \end{aligned} \right\}
+   \end{aligned}
+
+La quale equazione non ha limiti.
+
+**231.** Se per accidente qualcuno dei valori, che si trovano con queste dodici equazioni, si trovi a prima giunta prossimo

@@ -1,0 +1,21 @@
+:folio: 0119
+:page: 94
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/02-sec-161-inscribed-polygons
+:title: Libro XI, §§ 163–164 (Fig. 82)
+:language: it
+:kind: body
+:status: ok
+
+sulla :math:`PQ`. Istessamente si dimostra, che gli altri punti :math:`C`, :math:`D`, :math:`E` sono sui lati del triangolo proposto. Dunque ecc.
+
+**164.** *Prob.* In un dato quadrato (fig. 82) :math:`ABLF` inscrivere un ottagono regolare.
+
+*Sol. I.* Se ci vogliamo servire dell'intersezione dei lati dati del quadrato, col centro :math:`A`, e col raggio :math:`AB` si descriva la semicirconferenza :math:`BCDE`, facendo ad :math:`AB = BC = CD = DE`. Si faccia a :math:`BF = BQ`, ad :math:`EA = EQ`. Col raggio :math:`AQ` e col centro :math:`A` si taglino due lati in :math:`b` e :math:`g`. Collo stesso raggio, e coi centri :math:`B`, :math:`L` ed :math:`F` si taglino in seguito i lati nei punti :math:`a`, :math:`d`, :math:`c`, :math:`f`, :math:`e`, :math:`h`. Saranno questi i vertici dell'ottagono :math:`abcdefgh`.
+
+*Sol. II.* Trovato come nella Soluzione I il punto :math:`Q`; col raggio :math:`AQ`, e coi centri :math:`A` e :math:`B` si segnino due archi, che si taglino in :math:`O`. Collo stesso raggio, e col centro :math:`A` si tagli il lato :math:`AB` in :math:`b`. Col centro :math:`O`, e col raggio :math:`Ob` si descriva un cerchio, che tagli i lati del quadrato negli altri punti :math:`c`, :math:`d`, :math:`e`, :math:`f`, :math:`g`, :math:`h`, :math:`a`. Saranno essi i vertici dell'ottagono.
+
+*Sol. III.* Se non fossero dati i lati del quadrato, ma solo i quattro i vertici :math:`A`, :math:`B`, :math:`L`, :math:`F`; trovato come nella Soluzione I il punto :math:`Q`, si faccia ad :math:`EC = EM`, a :math:`BF = BM`. Col raggio :math:`AM`, e col centro :math:`A` si descriva un arco, che passi per :math:`e`, :math:`d`. Collo stesso raggio, e col centro :math:`B` si descriva un arco, che passi per :math:`f`, :math:`g`. Collo stesso raggio, e col centro :math:`L` si descriva un arco, che passi per :math:`h`, :math:`a`. Collo stesso raggio, e col centro :math:`F` si descriva un arco, che passi per :math:`b`, :math:`c`. Col raggio :math:`AQ` e coi centri :math:`A`, :math:`B`, :math:`L`, :math:`F` si taglino questi archi nei punti :math:`b`, :math:`g`, :math:`d`, :math:`a`, :math:`c`, :math:`f`, :math:`e`, :math:`h`. Questi saranno i vertici dell'ottagono.
+
+*Dim.* Supposto per brevità, che sia :math:`AB = 1`; sarà :math:`AM = \frac{1}{2}\sqrt{6}` (§ 104); :math:`AQ = \frac{1}{2}\sqrt{2}`. Sarà dunque :math:`(Ad)^2 = (AM)^2 = \frac{6}{4} = 1 + \frac{1}{2} = (AB)^2 + (Bd)^2`, per essere :math:`(Bd)^2 = (AQ)^2 = \frac{1}{2}`. Sarà dunque retto l'angolo :math:`ABd` (48. lib. I), e però il punto :math:`d` sarà nella :math:`BL`.

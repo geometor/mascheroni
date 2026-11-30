@@ -1,0 +1,38 @@
+:folio: 0162
+:page: 137
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/03-sec-236-minutes-decimal
+:title: Libro XII §§ 245–248 (p. 137)
+:language: it
+:kind: body
+:status: ok
+
+.. math::
+
+   \begin{aligned}
+   \log\mathrm{sen}\,20^\circ\,39'\,50'' &= 9{,}5476334 \\
+   \text{differenza} &= \phantom{9{,}5476}558
+   \end{aligned}
+
+Dunque :math:`E` crescerà sopra l'arco :math:`20^\circ\,39'\,40''` di :math:`\frac{10''}{558}` circa, cioè di :math:`1'''` e poco più.
+
+**246.** *Prob.* Trovare l'arco di :math:`15''`, ossia un quarto di minuto, mancante di :math:`10'''` circa.
+
+*Sol.* Si prenda per raggio sul compasso la corda di :math:`31^\circ\,30'`, e fatto centro in :math:`e` si tagli la circonferenza in punto :math:`Z`. Sarà l'arco :math:`BZ = 57^\circ\,30'\,15''` mancante di :math:`9'''`.
+
+*Dim.* Se nell'equazione (6) s'introduca :math:`E' = 31^\circ\,30'`, si trova :math:`E = 57^\circ\,30'\,\frac{386}{1563}`. Ma si ha :math:`\frac{392'}{1568} = \frac{1}{4}`. Dunque la mancanza è di :math:`\frac{4}{1563}` circa, cioè di :math:`10'''` circa.
+
+**247.** *Prob.* Trovare l'arco di :math:`12''`, ossia un quinto di minuto, mancante di :math:`1'''` circa.
+
+*Sol.* Sia l'arco :math:`Bz = -10^\circ\,30'`. Presa sul compasso per raggio la distanza :math:`bz`, e fatto centro in :math:`a` si tagli la circonferenza in :math:`Z`. Sarà l'arco :math:`BZ = 40^\circ\,40'\,12''` colla mancanza di :math:`1'''` circa.
+
+*Dim.* Se nell'equazione (7) si ponga :math:`B = -10^\circ\,30'`, risulterà dal calcolo :math:`A = 40^\circ\,40'\,\frac{440}{2206}`. Ora si ha :math:`\frac{441}{2205} = \frac{1}{5}`. Si ha dunque la mancanza di :math:`\frac{1}{2206}` cioè di :math:`1'''` circa.
+
+Se si calcolasse con tavole più copiose, si rileverebbe più precisamente l'errore.
+
+**248.** *Prob.* Trovare l'arco di :math:`10''`, ossia di un sesto di minuto primo, crescente di :math:`1'''` circa.
+
+*Sol.* Sia l'arco :math:`Bz = -24^\circ`. Presa sul compasso per raggio la distanza :math:`ez`, e fatto centro in :math:`a` si segni un arco, che tagli la circonferenza in :math:`Z`. Sarà l'arco :math:`BZ = 16^\circ\,15'\,10''` coll'errore indicato.
+
+*Dim.* Se nell'equazione (9) si ponga :math:`E = -24^\circ`, ne verrà per risultato :math:`\log\mathrm{sen}\,A = 9{,}4469652`. Questo si trova essere logaritmo del seno di :math:`16^\circ\,15'\,10''\,\frac{20}{722}`. L'eccesso dunque non arriva a due minuti terzi.

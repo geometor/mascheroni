@@ -1,0 +1,23 @@
+:folio: 0048
+:page: 19
+:book: Libro Secondo
+:section: Della divisione della circonferenza e degli archi del cerchio
+:unit: 02-book-02/01-sec-27-quadrisection
+:title: Libro Secondo — Della divisione della circonferenza (§ 27)
+:language: it
+:kind: body
+:status: ok
+
+**LIBRO SECONDO**
+
+**DELLA DIVISIONE DELLA CIRCONFERENZA E DEGLI ARCHI DEL CERCHIO.**
+
+**27.** *Prob.* Dividere la circonferenza del cerchio :math:`BDd` in quattro parti eguali (fig. 9).
+
+.. picture:: 0048.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0048, 0048.g1)
+
+.. picture:: 0048.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0048, 0048.g1)
+
+*Sol.* Nella stessa circonferenza di faccia al raggio :math:`AB = Bc = BC = CD = DE = Ed` col primo compasso (§ 10, 8). Sarà :math:`dc =`

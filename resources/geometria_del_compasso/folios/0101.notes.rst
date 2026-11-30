@@ -1,0 +1,11 @@
+:folio: 0101
+:page: 76
+:unit: 09-book-09/03-sec-135-given-side
+
+Folio 0101 Notes (p. 76)
+========================
+
+* **Running Header / Page Number:** ``76`` (top left).
+* **Units:** ``09-book-09/03-sec-135-given-side`` (§ 137 *Sol. II.* *Dim.* conclusion through § 139 *Sol. I.* start).
+* **Plates:** ``0101.g1`` (Fig. 65, placed in § 138) and ``0101.g2`` (Fig. 66, placed in § 139 before *Sol. I.* so the final incomplete paragraph ending ``Col`` merges cleanly across the folio boundary).
+* **Philological & Orthographic Notes:** Emended dropped letter ``d to`` (defective type for ``dato``) in § 138 heading. Rendered baseline multiplication dots ``2Bb . AB`` and ``2Bb . Ab`` with ``\cdot`` inside ``:math:``. Continuation at foot of page: ``Col`` passes directly to ``raggio Ba`` on folio ``0102``.

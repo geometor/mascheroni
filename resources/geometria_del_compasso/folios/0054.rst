@@ -1,0 +1,31 @@
+:folio: 0054
+:page: 25
+:book: Libro Secondo
+:section: Della divisione della circonferenza e degli archi del cerchio
+:unit: 02-book-02/04-sec-40-pentagon
+:title: Libro Secondo — Pentagono, decagono e 120 parti (§§ 40–43)
+:language: it
+:kind: body
+:status: ok
+
+(§ 12, 13, 14); così :math:`(Nb)^2 = (Aa)^2 = 2` (§ 27). Laonde :math:`(Xb)^2 = (Nb)^2 - (NX)^2` (47, lib. I) :math:`= 2 - \frac{3}{4} = \frac{8}{4} - \frac{3}{4} = \frac{5}{4}`. Ma per l'angolo retto :math:`XAB` lo stesso che :math:`FAB` si ha :math:`(BX)^2 = (AB)^2 + (AX)^2` (47, lib. I).
+
+Ed è :math:`(AX)^2 = \frac{1}{4}(AF)^2` (per Coroll. Prop. 4 del II). Sarà dunque :math:`(BX)^2 = 1 + \frac{1}{4} = \frac{5}{4} = (Xb)^2`. Dunque le rette :math:`BX`, :math:`Xb` sono eguali. Sarà dunque questo punto :math:`b` quello stesso, che adopera Tolommeo nel primo Libro dell'Almagesto per iscrivere un pentagono, e un decagono equilatero ed equiangolo nel cerchio. Vedi la dimostrazione del Clavio nello Scolio alla Prop. 10 del Libro XIII d'Euclide. Vedi ancora i numeri seguenti (§ 45 ecc.), dai quali risulterà la dimostrazione intera di questa Proposizione e delle seguenti.
+
+**41.** *Prob.* Dividere la circonferenza in dieci parti eguali.
+
+*Sol.* Stanti le cose come nel Problema precedente (§ 40), si faccia ad :math:`Ab = BP`, sarà :math:`BP = PQ`, archi eguali alla decima parte della circonferenza (fig. 12).
+
+*Dim.* Vedi 10, lib. XIII d'Eucl.
+
+**42.** *Prob.* Dividere la circonferenza in centoventi parti eguali.
+
+*Sol.* Stanti le cose come ne' Problemi §§ 32 e 40, sarà :math:`QI` la centoventesima parte della circonferenza (fig. 12).
+
+*Dim.* Poichè l'arco :math:`BI` è eguale a cinque ventiquattresime della circonferenza (§ 32), e l'arco :math:`BQ` eguale a una quinta.
+
+Dunque :math:`QI = BI - BQ = \frac{5}{24} - \frac{1}{5} = \frac{25 - 24}{120} = \frac{1}{120}`.
+
+**43.** Potrà chi voglia con soli quattro compassi, ossia quattro aperture d'un compasso, e con soli due punti presi fuori della circonferenza, cioè coi soli due punti :math:`a` e :math:`b`, dividere la circonferenza del cerchio in centoventi parti eguali.
+
+Poichè col punto :math:`a`, e con tre compassi avendo divisa la circonferenza in 24 parti (Probl. § 32), e avendo trovato il punto :math:`b` (§ 40); si faccia col quarto compasso ad :math:`Ab = BP = PQ = QR = RS`, a cui sarà pure eguale :math:`SE` (§ 41). Ora per dividere l'arco :math:`NG` in cinque parti eguali, ciascuna delle quali sarà una centoventesima; si faccia ad :math:`Ab = Lq = qp = I\pi = O\rho = \rho\omega = \omega\varphi`. Si

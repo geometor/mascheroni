@@ -1,0 +1,17 @@
+:folio: 0145
+:page: 120
+:book: Libro Undicesimo / Libro Duodecimo
+:unit: 11-book-11/05-sec-186-tessellations
+:title: § 192 (fine) e Libro Duodecimo: Problemi per approssimazione (§ 193) (p. 120)
+:language: it
+:status: ok
+
+e seguenti, e nel Libro Quarto §§ 72, 73 e 74; a trovare poi le terze, le quarte, le medie proporzionali, così parimente a dividere una retta in qualunque ragione data, nel lib. V § 86 e seguenti. Riguardo alla posizione delle rette, essa si determina per via della posizione di due punti per ciascuna; ora servirà il Libro Quarto § 76 e seguenti a ritrovare i punti per ogni caso delle perpendicolari e delle parallele. Per collocar le rette tra loro ad ogni altro angolo dato per via di due punti, somministrerà quanto è necessario il Lib. VIII § 113 e seguenti. La divisione della circonferenza del cerchio e d'ogni arco in ogni maniera possibile alla Geometria Elementare è esaurita nel Libro II § 27 e seguenti. Dopo tutto ciò non veggo quale altro elemento si possa desiderare. Quanto poi riguarda la scelta dei Problemi, che abbiamo qui raccolti, lascieremo che i Matematici giudichino, se in un gran numero di casi utili o dilettevoli non sia pregio dell'opera, non solo per la precisione del risultato, ma ancora per la speditezza della costruzione, abbandonare la riga, e servirsi del solo compasso fino a quel termine, che trovati tutti i punti necessarj al Problema, si abbia, se ciò bisogna, a condurre da un punto all'altro una o più rette, le quali certo col solo compasso segnar non si possono, ed abbisognano della riga.
+
+.. unit-break:: 12-book-12/01-sec-193-approx-equations
+
+**LIBRO DUODECIMO**
+
+**PROBLEMI PER APPROSSIMAZIONE**
+
+**193.** Tutti i Problemi superiori al secondo grado non si possono sciogliere geometricamente colla sola riga e col compasso; ma richieggono intersezioni di curve coniche o di gradi superiori; quindi non si possono risolvere nemmeno colla sola Geometria del Compasso esattamente. Gli stromenti per descrivere la cicloide, la concoide, la ciffoide, la trattoria, ed altre tali curve, che servono alla risoluzione di que' Problemi, benchè inventati con grande ingegno e riusciti nella pratica eleganti e spediti, non ostante quando non si tratti di avere tutto l'andamento di quella curva, alla quale sono destinati, ma solo di ottenere un punto coll'intersezione di quella con altre linee,

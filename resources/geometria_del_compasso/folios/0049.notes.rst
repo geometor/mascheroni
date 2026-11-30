@@ -1,0 +1,30 @@
+Folio 0049 (Page 20) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0048.rst``): Printed page ``19``, ending mid-equation in § 27 *Sol.* at ``Sarà dc =``.
+- **Current Folio** (``0049.rst``): Printed page ``20``, completing §§ 27–29 (unit ``02-book-02/01-sec-27-quadrisection``) and continuing after ``.. unit-break:: 02-book-02/02-sec-30-octants`` with § 30 and the opening of § 31.
+- **Following Folio** (``0050.rst``): Printed page ``21``, continuing mid-equation from ``ad AB`` into ``= FN = Nn = FO = Oo.``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``20`` (omitted from ``0049.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Notation & Typographic Variants**:
+  - In § 27 *Dim.*, preserved ``(AF^2)`` verbatim with the exponent inside the parenthesis as printed.
+  - Normalized ordinal compass markers ``1°``, ``2°``, ``3°`` and collapsed thin spaces in ``a G A`` → ``aGA``.
+  - Minor ink specks appear above ``parti`` (§ 30 *Sol.*) and at the base of ``P`` in ``Prob.`` (§ 31).
+- **Unit Boundary**: Inserted ``.. unit-break:: 02-book-02/02-sec-30-octants`` immediately before ``**30.**``.
+- **Cross-Folio Break**: Ends mid-equation at ``ad AB``, continuing onto ``0050.rst``.

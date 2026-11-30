@@ -1,0 +1,29 @@
+Folio 0164 (Page 139) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0163.rst``, p. 138): Introduces the French 400-grad decimal circle division (§§ 250–251).
+- **Current Folio** (``0164.rst``, p. 139): Presents §§ 252–254 (5-grad exact subdivisions, impossibility of exact 1-grad compass division, and approximate construction of 1 grad = ``0,01``).
+- **Following Folio** (``0165.rst``, p. 140): Continues the arithmetic table of § 254 (*Dim.*).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-right page number**: ``139`` (omitted from ``0164.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **1901 Printed Expressions**:
+  - In § 254 (*Sol.*), ``138° gradi`` prints both the degree symbol and ``gradi``; retained verbatim.
+  - In § 254 (*Dim.*), ``sen 87`` lacks the degree symbol in the 1901 print; supplied as ``87^\circ`` in ``0164.rst``.
+  - In the displayed vertical subtraction, ``sen 45°`` is printed ``1 - 2928932`` (representing :math:`1 - 0{,}2928932 = 0{,}7071068`, yielding the printed sum :math:`-0{,}3438587`); preserved faithfully in the aligned array.
+- **Scan Artifacts**: Clipped letter fragments along the far left gutter margin (from adjacent bound leaf edge); ignored.

@@ -1,0 +1,25 @@
+:folio: 0173
+:page: 148
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/05-sec-273-sphere-cube
+:title: Libro XII §§ 274–276 (p. 148)
+:language: it
+:kind: body
+:status: ok
+
+essere corda di :math:`23^\circ\,54'\,\frac{976}{2846}`. Sarà dunque l'arco :math:`LM = 36^\circ\,5'\,\frac{1870}{2846}`, il quale ha per corda :math:`0{,}6195986`. Ora essendo, come è noto, la solidità d'una sfera di raggio :math:`R` espressa dalla formola :math:`\frac{4}{3}\pi R^3`, fatto :math:`\frac{4}{3}\pi R^3 = 1`, che è la solidità del dato cubo, si avrà :math:`\log R = \frac{\log 3 - \log 4 - \log\pi}{3} = -1 + 0{,}7926371 = \log 0{,}6203504`. L'errore dunque, che si commette per difetto, non arriva a :math:`0{,}0008`.
+
+**275.** Tutte queste approssimazioni nella rettificazione, quadratura e cubatura della circonferenza, del cerchio e della sfera, e nei Problemi inversi, non lasciando errori di una millesima di raggio, si stimano essere sufficienti per la pratica. Chi ne volesse di più avanzate, non avrà a far altro, che trovare col calcolo di quale arco in gradi e minuti sia corda quella quantità lineare, che cerca; quindi ricavare questa corda dal cerchio dopo d'averlo diviso in quei gradi e minuti, che occorrono, adoperando i metodi dimostrati qui sopra (§§ 236 e 244).
+
+**276.** *Prob.* Duplicare il cubo per approssimazione.
+
+*Sol. I.* Sia (fig. 107) :math:`AB` il lato del cubo, che si vuol duplicare. Col centro :math:`A`, e col raggio :math:`AB` descritta la circonferenza :math:`BQMNCFPDEdc`, e fatto in essa ad :math:`AB = BC = CD = DE`; quindi a :math:`BD = Ba = Ea`; quindi ad :math:`Aa = BF`; quindi ad :math:`FA = FN`; sarà :math:`aN` prossimamente il lato del cubo doppio.
+
+.. picture:: 0173.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0173, 0173.g1)
+
+.. picture:: 0173.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0173, 0173.g1)
+
+*Dim.* Sarà l'arco :math:`BN` una duodecima della circonferenza (§ 31) :math:`= 30^\circ`. Se s'introduce quest'arco :math:`BN = A` nell'equazione (1); l'arco :math:`A'`, del quale è corda la :math:`aN`, risulterà :math:`= 78^\circ\,2'\,\frac{2358}{2846}`. Si ha dunque (posto :math:`AB = 1`) :math:`aN = 2\,\mathrm{sen}\,39^\circ\,1'\,\frac{1179}{2846} = 1{,}2592800`. Si ha poi :math:`\sqrt[3]{2} = 1{,}2599209`. Non commette dunque un difetto di :math:`0{,}0007`.

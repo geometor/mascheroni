@@ -1,0 +1,25 @@
+:folio: 0153
+:page: 128
+:book: Libro Duodecimo
+:unit: 12-book-12/02-sec-215-twelve-equations
+:title: §§ 217–220: Equazione (7) e derivazione dell'equazione (8) (p. 128)
+:language: it
+:status: ok
+
+tre equazioni :math:`(A), (B)` ed :math:`(E)` altre sei equazioni per avere nuovi valori di archi e di corde.
+
+**218.** Se sia l'arco :math:`BZ` un arco conosciuto, per esempio uno di quelli, che si ottengono coi Problemi del Secondo Libro, e si chiami :math:`B`; e si prenda la distanza :math:`bZ` sul compasso, e si porti da :math:`a` a qualche altro punto :math:`Z'`, che determini un altro arco :math:`BZ' = A`, si può ricavare dal confronto delle due equazioni :math:`(A)` e :math:`(B)` una nuova equazione, che lo faccia conoscere. Poichè se in quelle due equazioni si farà :math:`bZ = aZ'`; facendo nella :math:`(A)` :math:`Zz = 2\operatorname{sen} A`, e nella :math:`(B)` :math:`Zz = 2\operatorname{sen} B`, si avrà :math:`(aB)^2 - 2\operatorname{sen} A \cdot Aa = (bB)^2 + 2\operatorname{sen} B \cdot Ab`, ossia :math:`3 - 2\operatorname{sen} A \cdot \sqrt{2} = \frac{5 - \sqrt{5}}{2} + \operatorname{sen} B(\sqrt{5} - 1)` (§ 199), e liberando :math:`\operatorname{sen} A`, avremo :math:`\operatorname{sen} A = \frac{\sqrt{5} + 1}{4} \cdot \sqrt{\frac{1}{2}} - 2\operatorname{sen} B \cdot \frac{\sqrt{5} - 1}{4} \cdot \sqrt{\frac{1}{2}} = \operatorname{sen} 54^\circ \operatorname{sen} 45^\circ - 2\operatorname{sen} B \cdot \operatorname{sen} 18^\circ \cdot \operatorname{sen} 45^\circ` (§ 210) :math:`= \frac{1}{2}(\cos 9^\circ + \operatorname{sen} 9^\circ) - \operatorname{sen} B \cdot (\cos 27^\circ - \operatorname{sen} 27^\circ)` (§ 159); quindi (§ 156 e segg.)
+
+.. math::
+
+   (7) \quad \operatorname{sen} A = \frac{1}{2} \left\{ \begin{aligned}
+   &\cos 9^\circ + \operatorname{sen} 9^\circ \\
+   + &\cos(B - 27^\circ) \\
+   - &\operatorname{sen}(B - 27^\circ) \\
+   - &\cos(B - 63^\circ) \\
+   + &\operatorname{sen}(B - 63^\circ)
+   \end{aligned} \right\}
+
+**219.** Anche qui per :math:`B` non si potranno prendere tutti gli archi, ma solamente quelli, che diano una distanza :math:`bZ`, ovvero :math:`bz` non minore di :math:`aF`.
+
+**220.** Ora se sia conosciuto un arco :math:`BZ`, che si chiami :math:`A`, e presa sul compasso la distanza :math:`aZ` si porti essa da :math:`b` a qualche punto :math:`Z'` della stessa circonferenza, che determini l'arco :math:`BZ' = B`; si conoscerà quest'arco :math:`B`, e la sua corda, se occorra, se nell'equazione :math:`\operatorname{sen} A = \frac{\sqrt{5} + 1}{4} \cdot \sqrt{\frac{1}{2}} - 2\operatorname{sen} B \cdot \frac{\sqrt{5} - 1}{4} \cdot \sqrt{\frac{1}{2}}` (§ 218) si libererà :math:`\operatorname{sen} B`. Si moltiplichi essa equazione pel fattore :math:`2(\sqrt{5} + 1)\sqrt{2}`, ed avremo :math:`2\operatorname{sen} A \cdot (\sqrt{5} + 1)\sqrt{2} = 3 + \sqrt{5} - 4\operatorname{sen} B`; onde avremo :math:`\operatorname{sen} B = \frac{3 + \sqrt{5}}{4} - 4\operatorname{sen} A \cdot \frac{\sqrt{5} + 1}{4} \cdot \sqrt{\frac{1}{2}} = 2\operatorname{sen}^2 54^\circ - 4\operatorname{sen} A \operatorname{sen} 54^\circ \cdot \operatorname{sen} 45^\circ` (§ 210), e adoperate come sopra le equa-

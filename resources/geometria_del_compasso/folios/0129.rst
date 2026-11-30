@@ -1,0 +1,25 @@
+:folio: 0129
+:page: 104
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/03-sec-170-ovals-tangents
+:title: Libro XI, § 176 (Fig. 89)
+:language: it
+:kind: body
+:status: ok
+
+ma § 174, col centro :math:`B`, e col raggio :math:`Ba` si descriva l'arco :math:`aN`, e si faccia ad :math:`Aa = EN`. Col raggio :math:`AN`, e coi centri :math:`A` ed :math:`E` si segnino due archi, che si taglino in :math:`n`. Collo stesso raggio :math:`nA`, centro :math:`n`, si tagli la semicirconferenza :math:`BCDE` in :math:`S`. Si divida :math:`LM` per metà in :math:`m` (§ 66), così pure :math:`QR` per metà in :math:`q`. Sarà:
+
+1° :math:`BS` l'altezza della piramide.
+
+2° :math:`QR` il lato del quadrato, che ne agguagli la superficie.
+
+3° :math:`Mm` il lato del quadrato base d'una piramide d'altezza eguale al lato della proposta, e ad essa eguale in solidità.
+
+4° :math:`Qq` il lato del quadrato base d'una piramide di altezza e di solidità eguale alla proposta.
+
+5° :math:`AN` il diametro d'una sfera circoscritta.
+
+*Dim.* Se dal vertice :math:`S` della piramide si cali una perpendicolare :math:`Sm` sul lato :math:`AB`, essendo equilatero il triangolo :math:`SAB`, essa taglierà in :math:`m` per metà la :math:`AB` (12, lib. I). Se quindi nella base :math:`ABC` si alza alla :math:`AB` da :math:`m` la perpendicolare :math:`mT`, essa passerà per :math:`C` (11, lib. I), e sarà in essa il punto :math:`T`, dove cade da :math:`S` la perpendicolare sulla base (11, lib. XI). Egualmente si dimostra, che il punto :math:`T` sarà nella retta :math:`Bn`, che taglia per metà il lato :math:`AC`. Si guidi la :math:`mn`, essa sarà parallela alla :math:`BC` (2, lib. VI), e il triangolo :math:`Amn` sarà equiangolo al triangolo :math:`ABC` (27, lib. I), e la :math:`BC` dupla della :math:`mn` (4, lib. VI). Saranno poi equiangoli tra loro i triangoli :math:`BCT`, :math:`mnT` (15 e 27, lib. I), e sarà :math:`BC : mn :: CT : mT` (4, lib. VI). Dunque :math:`CT` doppia della :math:`mT`; quindi :math:`mT = \frac{1}{3}Cm`. Posto poi :math:`AB = 1`, si ha :math:`Cm = Sm = \frac{1}{2}\sqrt{3}` (§ 104). Dunque :math:`Tm = \frac{1}{6}\sqrt{3}`. Essendo poi :math:`(Sm)^2 = (mT)^2 + (ST)^2` (47, lib. I), cioè :math:`\frac{3}{4} = \frac{1}{12} + (ST)^2`; si avrà :math:`(ST)^2 = \frac{8}{12} = \frac{2}{3}`; quindi :math:`ST = \sqrt{\frac{2}{3}}`. Si ha poi (fig. 88) :math:`AN = \frac{1}{2}\sqrt{6}` (§ 104) :math:`= \sqrt{\frac{6}{4}} = \sqrt{\frac{3}{2}} = An`. Si ha pure :math:`An : AS :: AS : SB` (§ 86); cioè :math:`\sqrt{\frac{3}{2}} : 1 :: 1 : SB`. Quindi :math:`SB = \sqrt{\frac{2}{3}} = ST`. (fig. 89) Che era il primo.
+
+La superficie poi della piramide tetraedra è eguale al quadruplo della superficie della base (fig. 89) :math:`ABC`, la quale es-

@@ -1,0 +1,28 @@
+Folio 0119 (p. 94) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0118.rst``, p. 93): § 162 (cont.) and § 163 (*Prob.*, *Sol.*, start of *Dim.*).
+- **Current Folio** (``0119.rst``, p. 94): Completion of § 163 *Dim.* and § 164 (*Prob.*, *Sol. I–III.*, and opening of *Dim.*, Fig. 82).
+- **Following Folio** (``0120.rst``, p. 95): Completion of § 164 *Dim.* and § 165 (*Prob.* and *Sol.*, Fig. 83).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``94`` printed at top left (omitted from ``0119.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Figure on Scan**: Blackboard figure labeled *Fig. 82* appears to the right of § 164 (*Sol. I.*), showing square :math:`ABLF`, semicircle :math:`BCDE`, and inscribed regular octagon :math:`abcdefgh`. Not yet extracted into ``0119.json`` / ``0119.g1.{png,svg}``, so no ``.. picture::`` directive is emitted in ``0119.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Dittography**: In § 164 *Sol. III.*, the 1901 print reads ``ma solo i quattro i vertici A, B, L, F`` (dittography of ``i`` before ``vertici``); preserved verbatim in ``0119.rst``.
+- **Line-Break Equality Repetition & Punctuation**: Collapsed repeated ``=`` across line wraps (``CD = / = DE``, ``BF = / = BQ``, ``1 + 1/2 = / = (AB)^2``). Preserved ``(48. lib. I)`` with period after ``48`` as printed.
+- **Cross-Page Continuity**: Completes ``Dunque il punto B è / sulla PQ.`` from p. 93 and ends cleanly at the bottom of the first paragraph of § 164 *Dim.*
+- **Scan Artifacts**: Small ink blot/smudge in the left margin opposite *Sol. III.* and heavy black scanner border strip at top right.

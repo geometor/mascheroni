@@ -1,0 +1,25 @@
+Folio 0030 (Page 1) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0029.rst``): Closed Fazzari's preface notes on p. XVI.
+- **Current Folio** (``0030.rst``): Opens Mascheroni's original 1797 treatise (unnumbered p. 1) with the 14-line unrhymed hendecasyllable dedicatory poem *A Bonaparte l'Italico*.
+- **Following Folio** (``0031.png``): Blank verso (p. 2, skipped as ``blank``); Mascheroni's *Prefazione* begins on ``0032.rst`` (p. 3).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- None printed (implicitly p. 1, as p. 4 appears on ``0033.png``).
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Rule**: Short centered horizontal rule with a central dot/diamond beneath ``A BONAPARTE L'ITALICO``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Poetry Formatting**: Preserved the 14 italicized hendecasyllable lines as an RST line block (``| *...*``). In the 1901 print, line 1 is set flush left relative to lines 2–14, which are slightly indented.
+- **Apostrophe Spacing & Orthography**: Preserved 1901 spacing after apostrophes (``coll' invitta``, ``D' ardui``, ``l' impresa``, ``all' Italia`` versus ``l'alpi``, ``d'antico``, ``Nell'abisso``) and lowercase ``l'alpi``, ``Annibal novo``.

@@ -1,0 +1,13 @@
+Folio 0136 (Page 111) — Diplomatic Notes
+========================================
+
+- **Unit**: ``11-book-11/04-sec-180-kepler-platonic`` (§ 184 continued).
+- **Running Header**: ``111`` (top right); omitted from ``0136.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0135`` (``**184. Prob.** Dato``).
+  - The synoptical five-row table mapping :math:`Lp, Lq, Aa, Ls, Lt` to the five Platonic solids uses vertical rules in the 1901 print with ``il lato`` in row 1 and ``del`` in row 2 of the middle column; represented as a clean 3-column ``.. list-table::``. A small ink speck precedes ``Aa`` in row 3.
+  - ``(§§. 13 , 27)`` retains the period after ``§§.`` as printed.
+  - ``Eq`` in ``aE : aL :: Eq : Lq`` is printed with lowercase ``q`` (whereas ``AB = EQ`` and ``Qq = Ss`` appear earlier in ``Sol.``); preserved verbatim.
+  - ``sfera=1;`` spaced cleanly as ``sfera :math:`= 1`;``.
+- **Cross-Page Continuity**: Ends mid-sentence at ``Poichè il``, continuing on Folio ``0137`` with ``rapporto del raggio della sfera``.

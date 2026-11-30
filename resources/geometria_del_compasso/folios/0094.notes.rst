@@ -1,0 +1,11 @@
+:folio: 0094
+:page: 69
+:unit: 09-book-09/01-sec-124-similar
+
+Folio 0094 Notes (p. 69)
+========================
+
+* **Running Header / Page Number:** ``69`` (top right).
+* **Units:** ``09-book-09/01-sec-124-similar`` (continuation of § 126 *Sol.* and *Dim.*).
+* **Plates:** None on this folio.
+* **Philological & Orthographic Notes:** Preserved 1901 ordinal ``def. 1ª`` and ``press'a poco``. Continuation at foot of page: ``Sarà dunque`` passes directly to ``l'area della figura minore`` on folio ``0095``.

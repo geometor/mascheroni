@@ -1,0 +1,28 @@
+Folio 0051 (Page 22) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0050.rst``): Printed page ``21``, ending mid-sentence in § 36 at ``sia``.
+- **Current Folio** (``0051.rst``): Printed page ``22``, completing §§ 36–37 and the enunciation and construction (*Sol.*) of § 38, and opening § 38 *Dim.*.
+- **Following Folio** (``0052.rst``): Printed page ``23``, continuing mid-sentence from ``essendo retto`` into ``l'angolo BAa...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``22`` (omitted from ``0051.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **``0051.g1``** (``0051.g1.png`` and calibrated vector ``0051.g1.svg``, registered in ``0051.json``): Black-ground woodcut diagram (*Fig. 10*) set in the right column alongside § 36 *Dim.*, showing semicircle :math:`BGE` and altitude :math:`GP`.
+- **``0051.g2``** (``0051.g2.png`` and calibrated vector ``0051.g2.svg``, registered in ``0051.json``): Black-ground woodcut diagram (*Fig. 11*) set in the right column alongside §§ 37–38, illustrating the 48-part division points :math:`\mu, \nu` constructed via :math:`e`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Line-Wrapped Operators & Fractions**: Collapsed wrapped ``=`` and ``-`` operators in § 36; rendered printed ``1/2 \sqrt{2}`` as ``\frac{1}{2}\sqrt{2}`` inside ``:math:``.
+- **Spacing**: Normalized tight narrow-column spacing ``parti(§32)eguali;suddi-`` → ``parti (§ 32) eguali; suddividerla``.
+- **Cross-Folio Break**: Ends mid-sentence at ``essendo retto``, continuing onto ``0052.rst``.

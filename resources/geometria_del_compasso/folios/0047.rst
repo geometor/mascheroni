@@ -1,0 +1,29 @@
+:folio: 0047
+:page: 18
+:book: Libro Primo
+:section: Preliminare
+:unit: 01-book-01/04-sec-23-parallelograms
+:title: Libro Primo — Preliminare (§§ 25–26)
+:language: it
+:kind: body
+:status: ok
+
+**25.** Se nel parallelogrammo :math:`ABMN` sarà la diagonale :math:`MA` eguale ai lati opposti :math:`MB`, :math:`AN`; sarà il quadrato dell'altra diagonale :math:`BN` eguale al quadrato della prima aggiuntivi i due quadrati degli altri due lati.
+
+.. picture:: 0047.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0047, 0047.g1)
+
+.. picture:: 0047.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0047, 0047.g1)
+
+*Dim.* Si divida :math:`AB` per metà in :math:`m` (fig. 7) colla perpendicolare :math:`Mm` (10, 11, lib. I), e sopra la :math:`BA` continuata si prenda :math:`An = Bm`; sarà :math:`mn = BA = MN`; e però :math:`MNnm` parallelogrammo (33, lib. I), e sarà retto l'angolo :math:`NnB` (27, lib. I). Quindi :math:`(BN)^2 = (AB)^2 + (AN)^2 + 2AB \cdot An` (12, lib. II). Ma :math:`An = \frac{1}{2} AB`. Dunque :math:`(NB)^2 = (AN)^2 + 2(AB)^2 = (AN)^2 + (AB)^2 + (MN)^2`.
+
+**26.** Se in qualunque triangolo :math:`BPE` si tagli in due egualmente la base :math:`BE` in :math:`A`, e dall'angolo opposto :math:`P` si guidi la :math:`PA` (fig. 8); sarà la somma de' quadrati dei lati :math:`BP` e :math:`PE` eguale alla somma de' quadrati eguali dei due segmenti, aggiuntovi il doppio quadrato della :math:`AP`.
+
+.. picture:: 0047.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0047, 0047.g2)
+
+.. picture:: 0047.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0047, 0047.g2)
+
+*Dim.* Poichè se si cali il perpendicolo :math:`PR` sulla base :math:`BE`; sarà :math:`(BP)^2 = (BA)^2 + (AP)^2 + 2BA \cdot AR` (12, lib. II). Sarà pure :math:`(PE)^2 = (AE)^2 + (AP)^2 - 2AE \cdot AR` (13, lib. II). Fatta dunque la somma dei valori dei due quadrati :math:`(BP)^2` e :math:`(PE)^2`, essendo :math:`BA = AE`; sarà :math:`(BP)^2 + (PE)^2 = (BA)^2 + (AE)^2 + 2(AP)^2 = 2(AB)^2 + 2(AP)^2`.

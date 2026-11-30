@@ -1,0 +1,28 @@
+Folio 0050 (Page 21) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0049.rst``): Printed page ``20``, ending mid-equation in § 31 *Sol.* at ``ad AB``.
+- **Current Folio** (``0050.rst``): Printed page ``21``, completing §§ 31–35 (unit ``02-book-02/02-sec-30-octants``) and opening § 36 after ``.. unit-break:: 02-book-02/03-sec-36-chords-48``.
+- **Following Folio** (``0051.rst``): Printed page ``22``, continuing mid-sentence from ``sia`` in § 36.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``21`` (omitted from ``0050.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None (faint hairline border artifact at lower-right margin edge).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Orthography**: Preserved 1901 forms ``sottragono`` (single ``g`` in § 32 *Dim.*), ``cerchj``, and ``varj``.
+- **Type Wear**: Minor ink specks appear above ``=`` in ``FN = Nn`` and above ``i`` in ``circonferenza`` (§ 31 *Sol.*).
+- **Unit Boundary**: Inserted ``.. unit-break:: 02-book-02/03-sec-36-chords-48`` immediately before ``**36.**``.
+- **Cross-Folio Break**: Ends mid-sentence at ``sia``, continuing onto ``0051.rst``.

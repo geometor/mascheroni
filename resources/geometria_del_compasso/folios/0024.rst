@@ -1,0 +1,19 @@
+:folio: 0024
+:page: XI
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/03-fazzari-critical-note
+:title: Fazzari sulla Geometrografia e la fortuna dell'opera (p. XI)
+:language: it
+:kind: frontmatter
+:status: ok
+
+i problemi euclidei con ingegnose costruzioni e risolve ancora con grandissima approssimazione diversi problemi di ordine superiore alla Geometria elementare propriamente detta, i quali esigono l'uso di altre curve oltre la circonferenza.
+
+Se le sue dimostrazioni, con il continuo richiamo alle proposizioni di Euclide, del resto unico testo allora di Geometria elementare, riescano qualche volta pesanti e potrebbero essere oggidì semplificate, le sue costruzioni sono sempre elegantissime e spesso più semplici di quelle che ordinariamente si fanno adoperando e riga e compasso: di ciò il lettore può facilmente persuadersi adoperando p. es. il metodo della *Geomeotrografia del Lemoine* (18) per determinare la semplicità e l'esattezza di una costruzione geometrica. E « non vi è dotto geometra che anche oggigiorno, dopo quasi un secolo di avanzamenti in questa scienza, non possa studiare l'opera del Mascheroni senza ricavarne buon frutto (19) ».
+
+Il Mascheroni dedicò il volume a *Bonaparte l'italico* con breve poesia, e a lui lo presentò a Mombello, ove Napoleone, sconfitto il nemico, erasi ritirato il 17 maggio 1797 intento ad ordinare la Repubblica Cisalpina.
+
+Il giovine Generale, sollecito sempre di far stupire il pubblico sia nelle piccole che nelle grandi cose, volle egli stesso partecipare le nuove costruzioni geometriche al Laplace e al Lagrange, come leggiamo nel *Moniteur* del 20 Ventoso, an. VI (10 marzo 1798; f. 170 p. 684) in occasione dell'annunzio della traduzione francese di quest'opera fatta da Antonio Michele Carrette: « Les géomètres français n'avaient pu se procurer ancore ce savant ouvrage de Mascheroni, déja célèbre dans la carrière des sciences mathématiques par un profond commentaire sur le calcul intégral d'Euler. Bonaparte le fît connoitre, il y a environ deux mois, á Laplace et á Lagrange qui conçurent la plus favorable opinion de ce nouveau genre de géométrie ». Nello stesso giornale è accennata la meraviglia destata l'11 Dicembre 1797 all'Istituto dal Bonaparte, il quale propose a quei matematici alcuni problemi della *Geometria del compasso* e si legge che il Laplace non seppe dare altra risposta che: « Tutto ci aspettavamo da voi, generale fuorchè, lezioni di matematica ».
+
+Il celebre matematico ed astronomo Delambre, segretario perpetuo dell'Istituto francese per la parte delle scienze esatte, nel rapporto generale che fa all'Imperatore Napoleone sui progressi della

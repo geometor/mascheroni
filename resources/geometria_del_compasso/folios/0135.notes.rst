@@ -1,0 +1,29 @@
+Folio 0135 (p. 110) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0134.rst``, p. 109): Completion of § 182 and opening of § 183.
+- **Current Folio** (``0135.rst``, p. 110): Completion of § 183 (*Sol.* table and *Dim.*) and opening of § 184 (*Prob.*, Fig. 94).
+- **Following Folio** (``0136.rst``, p. 111): Continuation of § 184.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``110`` printed at top left (omitted from ``0135.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Figure on Scan**: Blackboard figure labeled *Fig. 94* appears in the lower right beside the concluding paragraph of § 183 *Dim.*, belonging to § 184 (circle centered at :math:`A` with arcs :math:`P, Q, S, T` and points :math:`B, C, D, E, F, H, L, b, d, e, h, p, q, t, \alpha`). Not yet extracted into ``0135.json`` / ``0135.g1.{png,svg}``, so no ``.. picture::`` directive is emitted in ``0135.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Display Table**: The three-column correspondence in § 183 *Sol.* (separated in print by two vertical rules) is encoded as a headerless RST simple table preserving all five rows and the central bridging phrase ``il raggio / della sfera, / che / comprende``.
+- **Typography & Punctuation**:
+  - Preserved ``AB = 1. si ha`` (period before lowercase ``si``) and ``(§ 182)`` references as printed.
+  - In paragraph 5 of *Dim.*, ``= \frac{5 + \sqrt{5}}{2} Quindi`` lacks punctuation before ``Quindi``; preserved as printed.
+- **Cross-Page Continuity**: Continues ``quindi / Aa = MR...`` from p. 109 and breaks at the bottom (``184. Prob. Dato``) onto p. 111.

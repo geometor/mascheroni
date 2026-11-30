@@ -1,0 +1,17 @@
+{
+  "folio": "0105",
+  "page": "80",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0105.g1.png",
+      "svg_file": "0105.g1.svg",
+      "type": "diagram",
+      "size": [
+        696,
+        796
+      ],
+      "unit": "09-book-09/03-sec-135-given-side"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+Folio 0045 (Page 16) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0044.rst``): Printed page ``15``, ending mid-sentence in § 19 at ``i due``.
+- **Current Folio** (``0045.rst``): Printed page ``16``, completing §§ 19–21 and opening § 22.
+- **Following Folio** (``0046.rst``): Printed page ``17``, continuing mid-sentence from ``i quali essendo eguali`` into ``tra loro...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``16`` (omitted from ``0045.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **``0045.g1``** (``0045.g1.png`` and calibrated vector ``0045.g1.svg``, registered in ``0045.json``): Black-ground woodcut diagram (*Fig. 4*) set in the right column alongside § 20 *Dim.*, showing auxiliary points :math:`Q, P, M, A, B, R, S, p, q, T`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Citation Variant**: In § 20 *Dim.*, preserved ``(29, lib. 1)`` verbatim with Arabic ``1`` as printed in the 1901 edition (contrast ``lib. I`` immediately following).
+- **Line-Wrapped Operators**: Collapsed line-wrapped ``+``/``=`` signs in § 20 *Dim.* and § 21 into clean ``:math:`` spans.
+- **Cross-Folio Break**: Ends mid-sentence at ``essendo eguali``, continuing onto ``0046.rst``.

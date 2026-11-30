@@ -1,0 +1,32 @@
+:folio: 0099
+:page: 74
+:book: Libro Nono
+:unit: 09-book-09/02-sec-128-inscribed
+:language: it
+:status: transcribed
+
+vano degli archi, che si taglino nei punti :math:`b, c, d, e`, ecc. Questi saranno i vertici del poligono regolare circoscritto.
+
+*Dim.* Pel § 22 si ha :math:`pP \cdot VC = (CD)^2`, cioè :math:`cC \cdot BD = (BC)^2`. Quindi (17, lib. VI) :math:`BD : BC :: BC : Cc`. Ma :math:`BC = CD` e :math:`Bc = cC`. Dunque nei due triangoli isosceli :math:`BCD, BcC` tutti i lati saranno proporzionali. Dunque (5, lib. VI) sarà l'angolo :math:`cCB = CBD`. Quindi le due :math:`cC, BD` saranno parallele (28, lib. I). Nella stessa guisa si proverà, che alla stessa :math:`BD` è parallela anche la :math:`Cd`. Saranno dunque i punti :math:`c, C, d` nella stessa retta. Ma per essere :math:`BC = CD`, il raggio :math:`AC` è perpendicolare alla :math:`BD` (§ 14). Dunque anche alla :math:`cd` (29, lib. I). Dunque la :math:`cd` è tangente (16, lib. III) alla sua metà in :math:`C`. Lo stesso si dimostra della :math:`de = cd` nella sua metà in :math:`D`, e così delle altre. Saranno poi queste tante di numero, quanti sono i punti :math:`B, C, D, E`, ecc. Dunque ecc. (def. 2ª, lib. IV).
+
+.. unit-break:: 09-book-09/03-sec-135-given-side
+
+**135.** *Prob.* Sopra un dato lato :math:`AE` costruire un triangolo equilatero (Fig. 1).
+
+*Sol.* Si trovi il punto :math:`D` come nel § 1. Sarà :math:`ADE` il triangolo cercato.
+
+**136.** *Prob.* Sopra un dato lato :math:`AB` costruire un quadrato.
+
+*Sol.* Si trovino come al § 100 i due punti :math:`F, T`. Sarà :math:`ABTF` il quadrato cercato (fig. 43).
+
+*Dim.* Essendosi ivi dimostrato essere la :math:`BT` eguale e parallela ad :math:`FA`, e perciò perpendicolare ad :math:`AB`; anche la :math:`FT` sarà parallela alla :math:`BA` (33, lib. I). Quindi anche gli angoli :math:`BTF, AFT` saranno retti (27, lib. I), e :math:`ABTF` un quadrato (Def. 32, lib. I).
+
+.. picture:: 0099.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0099, 0099.g1)
+
+.. picture:: 0099.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0099, 0099.g1)
+
+**137.** *Prob.* Sopra un dato lato :math:`AB` costruire un pentagono regolare (Fig. 63).
+
+*Sol. I.* Col raggio :math:`AB` centro :math:`A` si descriva la circonferenza :math:`BCDEd`, e si faccia ad :math:`AB = BC = CD = DE = Ed`. Si faccia a :math:`BD = Ba = Ea`. Si faccia poi ad :math:`Aa = Db = db`. Col centro :math:`B`,

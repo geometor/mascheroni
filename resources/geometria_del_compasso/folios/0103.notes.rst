@@ -1,0 +1,11 @@
+:folio: 0103
+:page: 78
+:unit: 09-book-09/03-sec-135-given-side
+
+Folio 0103 Notes (p. 78)
+========================
+
+* **Running Header / Page Number:** ``78`` (top left).
+* **Units:** ``09-book-09/03-sec-135-given-side`` (§ 139 *Sol. II.* continuation, *Dim.*, and *Sol. III.* start).
+* **Plates:** None on this folio.
+* **Philological & Orthographic Notes:** Preserved ``quelli due angoli`` and ``Figura`` capitalization as printed. Cross-page hyphenation at foot of page: ``semi-`` continues as ``circonferenza`` on folio ``0104``.

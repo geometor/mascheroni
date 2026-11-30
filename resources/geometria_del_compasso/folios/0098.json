@@ -1,0 +1,28 @@
+{
+  "folio": "0098",
+  "page": "73",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0098.g1.png",
+      "svg_file": "0098.g1.svg",
+      "type": "diagram",
+      "size": [
+        560,
+        444
+      ],
+      "unit": "09-book-09/02-sec-128-inscribed"
+    },
+    {
+      "id": "g2",
+      "file": "0098.g2.png",
+      "svg_file": "0098.g2.svg",
+      "type": "diagram",
+      "size": [
+        480,
+        544
+      ],
+      "unit": "09-book-09/02-sec-128-inscribed"
+    }
+  ]
+}

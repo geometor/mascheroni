@@ -1,0 +1,27 @@
+Folio 0017 (Page IV) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0016.rst``): Continues the split word ``re-`` / ``trogradi`` from the bottom of p. III.
+- **Current Folio** (``0017.rst``): Biographical narrative covering Mascheroni's departure from Bergamo to Pavia (1786), his civic roles in the Cisalpine Republic (1796–1797), his mission to Paris for the metric commission (1798), and his teaching at the Collège Dubois during 1799–1800.
+- **Following Folio** (``0018.rst``): Continues the sentence ending ``essendo già stato dal Bonaparte,`` onto p. V (``primo Console della Repubblica Francese...``).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``IV`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Small Capitals**: Every instance of ``MASCHERONI`` printed in small capitals (lines 13, 25, 29) is normalized in title case (``Mascheroni``).
+- **Italics**: Preserved printed italics for *Società di Pubblica Istruzione*, *Corpo legislativo consulente*, and *Direttorio esecutivo*.
+- **Inline Footnote Callout**: ``(2)`` after ``ingegno`` preserved inline.
+- **Orthography**: Preserved 1901 forms ``fra'``, ``rinunziare``, ``dispotismo``, and ``1789-90, 1793-94``. Normalized ``giá`` (acute in the 1901 font) to ``già`` (or noted as acute-printed ``giá`` in scan).

@@ -1,0 +1,11 @@
+:folio: 0095
+:page: 70
+:unit: 09-book-09/01-sec-124-similar
+
+Folio 0095 Notes (p. 70)
+========================
+
+* **Running Header / Page Number:** ``70`` (top left).
+* **Units:** Completes ``09-book-09/01-sec-124-similar`` (§§ 126–127), then switches via ``.. unit-break:: 09-book-09/02-sec-128-inscribed`` to §§ 128–129.
+* **Plates:** None on this folio.
+* **Philological & Orthographic Notes:** Preserved 1901 orthography ``cerchj`` and ``def. 1ª``. Cross-page hyphenation at foot of page: ``circon-`` continues as ``ferenza`` on folio ``0096``.

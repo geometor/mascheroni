@@ -1,0 +1,17 @@
+{
+  "folio": "0110",
+  "page": "85",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0110.g1.png",
+      "svg_file": "0110.g1.svg",
+      "type": "diagram",
+      "size": [
+        620,
+        612
+      ],
+      "unit": "10-book-10/02-sec-146-polygon-centers"
+    }
+  ]
+}

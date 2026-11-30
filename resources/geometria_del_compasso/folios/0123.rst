@@ -1,0 +1,17 @@
+:folio: 0123
+:page: 98
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/02-sec-161-inscribed-polygons
+:title: Libro XI, §§ 167–168 (Fig. 84)
+:language: it
+:kind: body
+:status: ok
+
+passo, di quello che fa il Simpson, se condotta la retta :math:`Vav`, e fatto in essa ad :math:`AB = BV = Ev`, si faccia a :math:`BD = Vm = Bv = vm`, col centro :math:`A`, e col raggio :math:`mn` si descriva il cerchio :math:`PQR`, e si faccia il restante come nella Soluzione antecedente.
+
+**168.** *Prob.* Col centro :math:`A` (fig. 83) descrivere un cerchio, che tocchi esteriormente i tre cerchi inscritti per il Problema antecedente (§ 166) ad un cerchio dato.
+
+*Sol.* Si cerchi una terza proporzionale alle due :math:`AB`, :math:`Am` (§ 86). Con essa presa per raggio, e col centro :math:`A` si descriva un cerchio. Sarà esso il cercato.
+
+*Dim.* Essendo :math:`AB = 1`; :math:`Am = 2 - \sqrt{3}`, sarà la terza propor-

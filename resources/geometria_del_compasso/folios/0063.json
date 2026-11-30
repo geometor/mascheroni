@@ -1,0 +1,28 @@
+{
+  "folio": "0063",
+  "page": "38",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0063.g1.png",
+      "svg_file": "0063.g1.svg",
+      "type": "diagram",
+      "size": [
+        1160,
+        312
+      ],
+      "unit": "03-book-03/05-sec-69-n-division"
+    },
+    {
+      "id": "g2",
+      "file": "0063.g2.png",
+      "svg_file": "0063.g2.svg",
+      "type": "diagram",
+      "size": [
+        944,
+        428
+      ],
+      "unit": "03-book-03/05-sec-69-n-division"
+    }
+  ]
+}

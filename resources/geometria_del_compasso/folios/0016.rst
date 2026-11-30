@@ -1,0 +1,19 @@
+:folio: 0016
+:page: III
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/02-fazzari-biography
+:title: Lorenzo Mascheroni e le sue opere matematiche (p. III)
+:language: it
+:kind: frontmatter
+:status: ok
+
+**LORENZO MASCHERONI**
+
+e le sue opere matematiche
+
+Lorenzo Mario Mascheroni dell'Olmo nacque a Castagneta vicino Bergamo il 13 maggio 1750 da Paolo e da Maria Ceribelli (1). Entrato giovanetto nelle scuole del Seminario di Bergamo, le frequentò fino al 18° anno quale scolaro laico, riscotendo sempre il plauso dei suoi maestri e pel suo ingegno e per la sua diligenza: nel 1768 vestì l'abito di cherico e 6 anni dopo fu ordinato sacerdote.
+
+Non ancora ventenne si vuole dai suoi biografi ch'Egli succedesse nella cattedra di rettorica nel medesimo Seminario al suo maestro Ottavio Bolgeni: il 5 agosto del 1773 venne nominato per lo stesso insegnamento nel *Collegio Mariano*, ove erano le scuole pubbliche di Bergamo.
+
+In questo periodo di tempo coltivò l'amena letteratura, ed è nel suo 26° anno quando volse la sua vasta e profonda mente agli studi della filosofia e della matematica. Egli stesso solea dire che i primi passi nello studio della scienza esatta gli costarono non poca fatica; ma con la pazienza e l'acutezza del suo ingegno vinse felicemente tutte le difficoltà. E nel 1778 venne nominato nelle medesime scuole di Bergamo Lettore di filosofia, insegnamento che comprendea la logica, la metafisica e la fisica ed Egli vi aggiunse quello della matematica elementare prima e poi quello del calcolo integrale e differenziale, cosa novissima per quelle scuole. Però gl'invidiosi da una parte ed i re-

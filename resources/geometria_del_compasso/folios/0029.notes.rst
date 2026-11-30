@@ -1,0 +1,35 @@
+Folio 0029 (Page XVI) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0028.rst``): Completes note ``(12)`` (``pag. 383), ed ancora...``) from the bottom of p. XV.
+- **Current Folio** (``0029.rst``): Contains Fazzari's remaining scholarly notes ``(13)``–``(25)``, closing the ``00-preface/03-fazzari-critical-note`` unit.
+- **Following Folio** (``0030.rst``): Opens Mascheroni's original 1797 work with the poetic dedication *A Bonaparte l'Italico* on p. 1.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``XVI`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Typography & Spelling Variants (Preserved)**:
+  - Note (12) cont.: ``Memoire``, ``theorie`` (unaccented).
+  - Note (14): ``2. ed.`` (raised ordinal dot in print).
+  - Note (15): ``differents``, ``géometrie``.
+  - Note (16): ``Geometrie``, ``equerre``.
+  - Note (18): ``Geometrografia`` (contrast ``Geomeotrografia`` on p. XI).
+  - Note (19): ``Queste giudizio``, ``publicato``, unitalicized and unpunctuated citation ``Lorenzo Mascheroni Bollettino di bibliogr. e storia delle scienze mat. e fisica, Roma, (t. XIX, 1886).``.
+  - Note (20): ``Granz`` (for *Graz*), mismatched delimiters ``(Halle 1880]``, ``problemi geometri`` (for *geometrici*).
+  - Note (22): Period after ``E. Daniele.``; stray ink speck over ``e`` in ``Annalen``.
+  - Note (24): Unclosed parenthesis ``(l. c., pag. 250.``.
+  - Note (25): ``publicata`` (single ``b``) and double comma ``l. c,,``.
+- **RST List Escaping**: Leading parentheses ``\(13)``–``\(25)`` are backslash-escaped.

@@ -1,0 +1,27 @@
+Folio 0067 (p. 42) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0066.rst``): Continuation of § 72, § 73, and opening of § 74.
+- **Current Folio** (``0067.rst``): Conclusion of § 74 *Dim.*, complete § 75 (*Avv.*), unit transition ``.. unit-break:: 04-book-04/02-sec-76-perpendiculars``, complete § 76, and opening of § 77.
+- **Following Folio** (``0068.rst``): Continuation of § 77, followed by §§ 78–81.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``42`` (top left corner; omitted from ``0067.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0067.g1``** (``0067.g1.png`` + ``0067.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 26`` alongside *Sol.* and *Dim.* of § 76, showing circle :math:`FEHG` centred at :math:`B`, arc :math:`FE` from :math:`A`, perpendicular radius :math:`BH` (hidden/internal point :math:`H`), and given segment :math:`CD`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Section Reference Quirk**: In § 76 *Sol.*, ``in H (60).`` omits the ``§`` sign before ``60``; preserved verbatim.
+- **Multi-Unit Boundary**: Transitions via ``.. unit-break:: 04-book-04/02-sec-76-perpendiculars`` immediately before ``**76.**``.
+- **Folio Boundary**: Ends mid-sentence with semicolon ``AB);``, continuing on folio ``0068``.

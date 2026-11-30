@@ -1,0 +1,23 @@
+:folio: 0125
+:page: 100
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/03-sec-170-ovals-tangents
+:title: Libro XI, §§ 170–172 (Fig. 85)
+:language: it
+:kind: body
+:status: ok
+
+zionale eguale a :math:`3 - 2\sqrt{2}`. Ora sia :math:`q` il punto, dove il raggio :math:`Ar` taglia il cerchio descritto col centro :math:`R`. Sarà :math:`qr` diametro di esso cerchio :math:`= 2aF = 2\sqrt{2} - 2`; il qual valore sottratto da :math:`1 = Ar`, lascierà :math:`Aq = 3 - 2\sqrt{2}` eguale a quella terza proporzionale. Dunque il punto :math:`q` sarà nelle due circonferenze; ed essendo nella retta :math:`AR`, la perpendicolare ad essa retta in :math:`q` sarà tangente ai due cerchj, i quali si toccheranno in :math:`q` (13 e 16, libro III). Lo stesso si dimostrerà per gli altri.
+
+**171.** *Prob.* Trovare un arco di cerchio, che abbia il coseno eguale alla corda (Fig. 85).
+
+*Sol.* Con un raggio :math:`AB` supposto :math:`= 1` sia descritto l'arco :math:`BCDE`, e si faccia ad :math:`AB = BC = CD = DE = DP = CP`. Quindi si faccia a :math:`BD = Ba = Ea`. Quindi ad :math:`Aa = BF`. Col raggio :math:`PF`, e col centro :math:`B` si segni un arco che tagli l'arco :math:`BC` in :math:`Q`. Sarà l'arco :math:`BQ` il cercato
+
+*Dim.* I punti :math:`A`, :math:`F`, :math:`a`, :math:`P` sono nella stessa retta (§ 13). I punti poi :math:`B`, :math:`A`, :math:`D`, :math:`P` essendo lontani dal punto :math:`C` per la distanza :math:`CB` sono nella circonferenza d'un cerchio, che si descrive col centro :math:`C`, raggio :math:`CB`. Inoltre essendo a :math:`CB = BA = AD = DP`, sarà :math:`BCP` diametro di questo cerchio (15, lib. VI) e :math:`PA = \sqrt{3}` (§ 2). Quindi :math:`PF = \sqrt{3} - 1 = BQ`. Se ora si cala :math:`QR` perpendicolare sopra :math:`AB`, si avrà :math:`(BQ)^2 = (AB)^2 + (AQ)^2 - 2AB \cdot AR` (13, lib. II); cioè :math:`(\sqrt{3} - 1)^2 = 4 - 2\sqrt{3} = 2 - 2AR`, e quindi :math:`AR = \sqrt{3} - 1 = BQ`, come si era proposto di fare.
+
+Questi ultimi Problemi sono dell' Ozanam sciolti da esso colla riga e col compasso.
+
+**172.** *Prob.* Dati gli assi :math:`BE`, :math:`MN` (fig. 86) d'una elisse, descrivere intorno ad essi un'ovale composta di quattro archi di cerchio, che siano tangenti tra loro.
+
+*Soluz.* Col centro :math:`A`, dove si tagliano gli assi, e col raggio :math:`AB`, che è il semi-asse maggiore, si descriva la semi-

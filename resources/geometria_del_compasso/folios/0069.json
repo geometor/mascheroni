@@ -1,0 +1,28 @@
+{
+  "folio": "0069",
+  "page": "44",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0069.g1.png",
+      "svg_file": "0069.g1.svg",
+      "type": "diagram",
+      "size": [
+        720,
+        408
+      ],
+      "unit": "04-book-04/04-sec-80-parallels"
+    },
+    {
+      "id": "g2",
+      "file": "0069.g2.png",
+      "svg_file": "0069.g2.svg",
+      "type": "diagram",
+      "size": [
+        592,
+        472
+      ],
+      "unit": "04-book-04/05-sec-82-tests"
+    }
+  ]
+}

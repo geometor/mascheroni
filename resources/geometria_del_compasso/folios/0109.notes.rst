@@ -1,0 +1,11 @@
+:folio: 0109
+:page: 84
+:unit: 10-book-10/02-sec-146-polygon-centers
+
+Folio 0109 Notes (p. 84)
+========================
+
+* **Running Header / Page Number:** ``84`` (top left).
+* **Units:** ``10-book-10/02-sec-146-polygon-centers`` (§ 146 *Dim.* and § 147).
+* **Plates:** ``0109.g1`` (Fig. 73, placed in § 147).
+* **Philological & Orthographic Notes:** Right edge of scan is tightly cropped across lines 3–35; restored clipped characters from visible prefixes and Euclidean syntax: ``[che]``, ``inscritt[o al]``, ``N[B]`` (printed ``N`` before crop, representing altitude ``NB`` collinear with ``AB``), ``hann[o un]``, ``[(32,] lib. I)``, ``N[A :]``, ``doppi[a di]``, ``equ[ila-]``, ``ecc[.]``, ``[e q]``, ``[coi]``, ``C[ol]``, ``E[sso]``, ``rag[gio]``, ``quadr[ato.]``, ``\frac{1}{2}\sqrt{2}``, ``Qui[ndi]``, ``O[AB,]``, ``q[ua-]``, ``trian[goli]``, ``eg[uali]``, ``ste[ssa]``, ``cerc[hio]``, ``B[A è]``. Preserved specked ``segni`` as ``segni`` in § 147 *Sol.* Continuation at foot of page: ``Dunque la BA è`` passes directly to ``tangente al cerchio`` on folio ``0110``.

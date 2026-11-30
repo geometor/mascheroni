@@ -1,0 +1,11 @@
+:folio: 0093
+:page: 68
+:unit: 08-book-08/02-sec-118-trig-lines
+
+Folio 0093 Notes (p. 68)
+========================
+
+* **Running Header / Page Number:** ``68`` (top left).
+* **Units:** Closes ``08-book-08/02-sec-118-trig-lines`` (§ 123 *Dim.*), then switches via ``.. unit-break:: 09-book-09/01-sec-124-similar`` to **LIBRO NONO** (§§ 124–126 start).
+* **Plates:** ``0093.g1`` (Fig. 58, placed in § 126).
+* **Philological & Orthographic Notes:** Preserved 1901 form ``intendiremo`` in § 124. Continuation at foot of page: ``il cerchio`` passes directly to folio ``0094``.

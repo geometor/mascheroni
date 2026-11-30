@@ -1,0 +1,40 @@
+:folio: 0167
+:page: 142
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/03-sec-236-minutes-decimal
+:title: Libro XII §§ 262–266 (p. 142)
+:language: it
+:kind: body
+:status: ok
+
+di un arco di :math:`1{,}3609` senza l'errore indicato. Sottraendo quest'arco dall'arco di :math:`1{,}361` (§ 260), si avrà l'arco di :math:`0{,}0001`.
+
+*Dim.* Se nell'equazione (1) si ponga :math:`A = -1^\circ\,30'`, risulta :math:`A' = 122^\circ\,28'\,\frac{2111}{2454} = 122^\circ\,28'\,51'\,36'' = 1{,}3609` (§ 251). Dunque ecc.
+
+**263.** *Prob.* Trovare l'arco di due nuovi minuti senza l'errore di un vecchio minuto terzo.
+
+*Sol.* Sia l'arco :math:`Bz = -48^\circ`. La distanza :math:`bz` sarà corda di un arco di :math:`0{,}4422` colla precisione indicata. Da quest'arco sottraendo l'arco di :math:`0{,}442` (§ 260), resterà l'arco di :math:`0{,}0002`.
+
+*Dim.* Se nell'equazione (2) si ponga :math:`B = -48^\circ`, risulta :math:`B' = 39^\circ\,47'\,\frac{1639}{1862} = 39^\circ\,47'\,52'\,48'' = 0{,}4422` (§ 251). Dunque ecc.
+
+**264.** *Prob.* Trovare l'arco di tre nuovi minuti senza l'errore di un nuovo minuto terzo.
+
+*Sol.* Sia un arco :math:`Bz = -78^\circ`. Colla distanza :math:`ez` presa per raggio, e fatto centro in :math:`a` si segni un arco, che tagli il quadrante :math:`Bf` in un punto :math:`z'`. Sarà l'arco :math:`Bz' = -0{,}0187` senza l'errore indicato. Se si sottrae quest'arco dall'arco :math:`= -0{,}019` (§ 260), resterà l'arco :math:`= -0{,}0003`.
+
+*Dim.* Se nell'equazione [9] si ponga :math:`E = -78^\circ`, risulta negativo il seno di :math:`A`. Se si cambiano i segni ai due membri dell'equazione, risulta :math:`\log\mathrm{sen}\,A = 8{,}4678991`. Ora nelle nuove Tavole del Callet per la nuova divisione del cerchio si trova :math:`8{,}467{:}8990 = \log\mathrm{sen}\,0{,}0187`.
+
+.. math::
+
+   \begin{array}{r@{}l}
+   \text{Da }\log\mathrm{sen}\,A &= 8{,}4678991 \\
+   \text{si sottr. }DS &= 6{.}1960574\quad(\textit{Vedi Callet}) \\
+   \hline
+   \text{si avrà }\phantom{\log\mathrm{sen}\,A} &\phantom{=\ } 2{.}2718417 = \log\mathrm{.}187{,}0000.
+   \end{array}
+
+Si ha dunque :math:`A = -0{,}018700004`. L'errore si trova anche minore, se s'impiegano più cifre nei logaritmi.
+
+**265.** La somma approssimazione nella posizione del punto in questi tre Problemi antecedenti, e specialmente nell'ultimo, è tale, che non si può desiderare di più. Per via degli archi trovati con essi Problemi si può in più maniere dividere una millesima di quadrante (§ 260) in dieci parti eguali, cioè in minuti primi della nuova divisione del cerchio.
+
+**266.** Nella stessa guisa si potrebbe passare a divisioni più minute. Ma bisognerebbe impiegare tavole più copiose di cifre di quelle, che io ho generalmente impiegate nel calcolare le
