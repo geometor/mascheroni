@@ -4,6 +4,7 @@
 :nav_title: §§ 135–142: Polygons on a Side
 :breadcrumb_title: §§ 135–142: Polygons on a Side
 :folio: 0099
+:folios: 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106
 :page: 74
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -28,33 +29,6 @@ Paired Visual Assets
 * ``0101.g1.png`` — Archival Fig. 65 (folio 0101, p. 76): Regular hexagon constructed on a given side AB (§ 138)
 * ``0101.g2.png`` — Archival Fig. 66 (folio 0101, p. 76): Regular octagon constructed on a given side AB (§ 139)
 * ``0105.g1.png`` — Archival Fig. 69 (folio 0105, p. 80): Regular decagon constructed on a given side AB (§ 140)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0099
-   :page: 74
-
-.. folio:: 0100
-   :page: 75
-
-.. folio:: 0101
-   :page: 76
-
-.. folio:: 0102
-   :page: 77
-
-.. folio:: 0103
-   :page: 78
-
-.. folio:: 0104
-   :page: 79
-
-.. folio:: 0105
-   :page: 80
-
-.. folio:: 0106
-   :page: 81
 
 ----
 

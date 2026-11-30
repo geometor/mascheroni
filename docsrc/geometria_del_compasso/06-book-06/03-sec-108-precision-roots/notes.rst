@@ -4,6 +4,7 @@
 :nav_title: §§ 108–109: Precision Refinement
 :breadcrumb_title: §§ 108–109: Precision Refinement
 :folio: 0083
+:folios: 0083, 0084, 0085
 :page: 58
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -20,18 +21,6 @@ Witness & Folio Provenance
 * **Folio Span:** ``0083``–``0085`` (printed pp. ``58``–``60``)
 
 Folios ``0083``–``0085`` correspond to printed pages ``58``–``60`` (:cite:`fazzari-1901`). Book VI concludes at the top of folio ``0085`` (p. 60), where Book VII begins.
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0083
-   :page: 58
-
-.. folio:: 0084
-   :page: 59
-
-.. folio:: 0085
-   :page: 60
 
 ----
 

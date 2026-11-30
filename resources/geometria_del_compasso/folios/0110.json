@@ -11,7 +11,9 @@
         620,
         612
       ],
-      "unit": "10-book-10/02-sec-146-polygon-centers"
+      "unit": "10-book-10/02-sec-146-polygon-centers",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

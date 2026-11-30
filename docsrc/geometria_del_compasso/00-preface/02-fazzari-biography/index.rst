@@ -4,6 +4,7 @@
 :nav_title: Fazzari Biography (I)
 :breadcrumb_title: Fazzari Biography (I)
 :folio: 0016
+:folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
 :page: III
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -14,9 +15,6 @@
 Fazzari's Biographical Preface (pp. III–IX)
 ===========================================
 
-.. folio:: 0016
-   :page: III
-
 Lorenzo Mario Mascheroni dell'Olmo was born at Castagneta near Bergamo on May 13, 1750, to Paolo and Maria Ceribelli (1). Having entered the Seminary schools of Bergamo as a boy, he attended them until his eighteenth year as a lay pupil,
 always earning the applause of his teachers both for his talent and for his diligence: in 1768 he took the habit of a cleric, and six years later he was ordained a priest.
 
@@ -26,9 +24,6 @@ on August 5, 1773, he was appointed to the same teaching post in the *Collegio M
 During this period he cultivated polite literature, and it was in his twenty-sixth year that he turned his vast and profound mind to the studies of philosophy and mathematics.
 He himself used to say that his first steps in the study of exact science cost him no small labor; yet with patience and the acuteness of his intellect he happily overcame all difficulties.
 And in 1778 he was appointed Lecturer in philosophy in the same schools of Bergamo, a teaching post that comprised logic, metaphysics, and physics, to which he added elementary mathematics first and then integral and differential calculus, something wholly new for those schools.
-
-.. folio:: 0017
-   :page: IV
 
 However, the envious on one side and the reactionaries on the other, since he had dared to go against the hitherto permanent system of blind devotion to the dictates of the Stagirite and to follow in the footsteps of Galileo, waged war upon him,
 and the Council that presided over the public schools of Bergamo began by its deliberations to hamper his freedom of teaching, so much so that in 1786 he was forced to resign his post
@@ -46,9 +41,6 @@ and on September 17 of the same year he went to the capital of France, where he 
 When the Austro-Russians entered Milan on April 14, 1799, and the Cisalpine Republic fell, he found himself without the stipends coming to him from Italy, and was forced to seek a livelihood by accepting the teaching of Physics and Mathematics at the College of Antoine Dubois, to which he had been recommended by Lagrange.
 He taught there four months, from October 13, 1799, to March 9, 1800, when, both through the grief of knowing his dear homeland under Austrian despotism and through the changed way of life and the fatigue of teaching, he fell gravely ill.
 
-.. folio:: 0018
-   :page: V
-
 After the battle of Marengo, having already been reappointed by Bonaparte, First Consul of the French Republic, to his chair at the University of Pavia, he hoped to recover soon and return to Italy, but the illness would not spare him, and on July 14, 1800, of an obstinate chest ailment, at fifty years of age, that *gentle soul*
 
 | *After much striving within its veil*
@@ -56,7 +48,6 @@ After the battle of Marengo, having already been reappointed by Bonaparte, First
 | *Spread its wings, and shining rose to heaven.*
 
 He died, Mongili wrote, as the upright man dies who lived to give examples of virtue and to increase the sacred treasury of scientific knowledge.
-
 
 He was buried in Paris with honors worthy of him; yet, a grievous fact, today it is unknown where the mortal remains of the gentle poet and keen Bergamasque mathematician rest.
 
@@ -72,9 +63,6 @@ This is a brief note published on September 19, 1782, and dedicated to the mathe
 2. In the same year, 1782, he published a little pamphlet on the *Manner of measuring the inclination of the magnetic needle* (Bergamo, 1782, in-8vo with one plate).
 
 At that time only an inexact method of Musschenbroek was known for measuring the intensity of magnetic force at a given place.
-
-.. folio:: 0019
-   :page: VI
 
 In this study Mascheroni suggests suspending the magnetic needle at a right angle to the lower end of a vertical copper rod so that it may oscillate very easily according to the varying magnetic inclination at different places, or at the same place at different times.
 When the needle is placed in the local magnetic meridian, it does not stay horizontal, but one end inclines northward and by its oscillations describes a transcendental curve whose ordinates, as Mascheroni proves, are proportional to the magnetic force. He describes the curve's nature, closely analogous to Nicomedes' conchoid and Johann Bernoulli's epicycloid, studies its singular points, gives the rule for drawing tangents, and determines its quadrature.
@@ -92,9 +80,6 @@ This work, which is generally held to be his chief one and through which the Aut
 In it he proves himself not only a master of Mechanics and of the Geometry of the ancients, but also of the infinitesimal Calculus; and although the subject had already been treated by able mathematicians such as Jakob Bernoulli, Gregory, La Hire, and Lorgna, he remains original and adds new and important truths on the subject.
 Considering that matter cannot be held perfectly rigid and uniformly hard, and that therefore the intrados is not a true curve of equilibrium, he transfers this to the line passing through the centers of gravity of all the voussoirs forming the vault, studies the surface of equilibrium, the locus of these lines in the various vertical sections, and, through the principle of virtual velocities, creates the science of the solid foundation of buildings, examining equilibrium in every species of vaults.
 
-.. folio:: 0020
-   :page: VII
-
 For this work he received praise from the mathematicians of the age, and Bossut wrote to him: "You have treated in this work a great number of very interesting and very useful questions; and you show therein great sagacity in handling analysis. You seem to me destined to honor your country."
 
 5. In the second Italian edition (Pavia, 1787) of Abbé Bossut's course of mathematics translated by Father Andrea Mozzone—a textbook in very many Italian schools and also the one used by Mascheroni for his lectures on elementary mathematics at the University of Pavia—he inserted some notes of his own in an Appendix, notes later reproduced, in whole or in part, in other editions of the same Course.
@@ -106,9 +91,6 @@ At the end is the description of a sighting rule, by which one obtains not only 
 L'Huilier inserted the problems and solutions of this little work in his *Polygonométrie*, published two years later (Geneva, 1789), without mentioning the Italian mathematician.
 Mascheroni nobly alludes to this in the preface to his *Problems for Surveyors*, in the following words which we transcribe because they reveal his noble spirit: "I saw on reading this book (L'Huilier's) not only that my method contained all his problems, but moreover that in the analytical solutions I presented the same formulas and followed the same tracks as an author who had printed his book two years after mine:
 and I truly marveled at seeing myself coincide in such a way with that mathematician." And he adds: "Notwithstanding this, M. L'Huilier's book still deserves that you avail yourself of it, both for its erudition and for the geometric demonstrations added by him."
-
-.. folio:: 0021
-   :page: VIII
 
 6. *Adnotationes ad calculum integralem Euleri in quibus nonnulla problemata ab Eulero proposita resolventur, etc.* (Ticini, 1790).
 
@@ -135,9 +117,6 @@ In the hope that a new edition may also be made of this book, which can be studi
 The work consists of five books. In the first, which comprises altimetry, the Author gives methods for measuring the distance of inaccessible points;
 in the second he gives methods for measuring angles and for drawing orthogonal straight lines without squares or graphometers; the third contains problems on measuring plane or curved surfaces and dividing them into parts standing in a given ratio to one another;
 in the fourth he sets forth his polygonometry already published in the pamphlet mentioned above (no. 5), generalizing the formulas for any space enclosed by any number of straight lines; in the fifth, finally, he treats the measurement of polyhedral solids.
-
-.. folio:: 0022
-   :page: IX
 
 10. In vol. II (June 1795 issue, pp. 185–206) of the *Giornale fisico-medico of L. Brugnatelli*, which was published in Pavia, there is by Mascheroni a
 *Letter to the illustrious Signor Don Annibale Beccaria, Milanese patrician, with certain geometric problems solved with the circle without the rule.*

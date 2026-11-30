@@ -3,7 +3,8 @@
 :title: §§ 236–266: Arc-Minutes & French 400-Grad Decimal Circle
 :nav_title: §§ 236–266: Minutes & 400-Grad
 :breadcrumb_title: §§ 236–266: Minutes & 400-Grad
-:folio: 0159
+:folio: 0158
+:folios: 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168
 :page: 134
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 ========================================================
 §§ 236–266: Arc-Minutes & French 400-Grad Decimal Circle
 ========================================================
-
-.. folio:: 0158
-   :page: 133
 
 **236. Problem.** To find the arc of a quarter of a degree, that is, of :math:`15'`, without the error of a third-minute.
 
@@ -34,9 +32,6 @@ Then we have from the divisions of § 42 the arc of :math:`87^\circ = \frac{29}{
    \end{aligned}
 
 Now in the tables that give the natural sines to seven digits, one finds :math:`0.0479781 = \cos 87^\circ 15'` without any variation even in the last digit. Using more decimals one finds :math:`\cos E' = 0.0479780622`; :math:`\cos 87^\circ 15' = 0.047978128520`.
-
-.. folio:: 0159
-   :page: 134
 
 Using only eight decimal digits one has :math:`\cos 87^\circ 15' 1'' = 0.04797229`.
 
@@ -59,12 +54,7 @@ Subtracting then the arc :math:`38^\circ 50'` from the arc :math:`39^\circ = \fr
 *Sol.* Let the arc :math:`BZ = 45^\circ`, that is, let it be the arc :math:`BG`. Take on the compass the distance :math:`BG`, and with center at :math:`b` cut the circumference at :math:`z`. The arc :math:`Bz` will be :math:`-40^\circ 6'`, without the indicated error.
 Subtracting the arc of :math:`-40^\circ` (§ 237), there will remain the arc of :math:`6'`.
 
-*Demonstration.* If in equation (5) we set :math:`B' = 45^\circ`, there will result
-
-.. folio:: 0160
-   :page: 135
-
-:math:`\sin B = -0.6441228 = \sin\left(-40^\circ 5' \frac{2217}{2225}\right)`. The arc :math:`B = Bz` will therefore be :math:`-40^\circ 6'` with a defect of :math:`12'''`.
+*Demonstration.* If in equation (5) we set :math:`B' = 45^\circ`, there will result :math:`\sin B = -0.6441228 = \sin\left(-40^\circ 5' \frac{2217}{2225}\right)`. The arc :math:`B = Bz` will therefore be :math:`-40^\circ 6'` with a defect of :math:`12'''`.
 
 **241.** Subtracting from the arc of :math:`6'` (§ 240) the arc of :math:`5'` (§ 239), there will remain the arc of :math:`1'` with the error of a few third-minutes. But this arc can be found immediately by the following
 
@@ -85,9 +75,6 @@ This problem will also serve for the new division of the circle, as we shall see
 
 **244.** The arc of :math:`15'` lacking less than a third-minute (§ 236), that of :math:`10'` exceeding by less than :math:`10'''` (§ 238), that of :math:`6'` lacking less than :math:`13'''` (§ 240), that of :math:`1'` lacking less than :math:`22'''` (§ 242), and that of :math:`9'` lacking less than :math:`7'''` (§ 243) can be combined by addition or subtraction
 in such a way without greatly accumulating the errors that in the end the whole circumference results divided into degrees and prime minutes without an error of more than a very few third-minutes. For by doubling, for example, the arc of :math:`9'`, we shall have an arc of :math:`18'` lacking less than :math:`14'''`, from which subtracting the arc of :math:`6'` lacking less than :math:`13'''`, we shall have the arc of :math:`12'` lacking about one third-minute.
-
-.. folio:: 0161
-   :page: 136
 
 Subtracting now this arc from the arc of :math:`15'` lacking less than :math:`1'''` (§ 236), we shall have the arc of :math:`3'` with an error of scarcely one third-minute. With this one will be able to divide every arc of :math:`15'` into five parts,
 and the whole circumference will remain divided by three and three prime minutes with an error less than six third-minutes on account of this last division; which error, if placed on the side opposite to the error of at most three third-minutes committed in dividing by :math:`15'` (§ 236), will become even smaller. Hence employing the arc of :math:`1'` lacking less than :math:`4'''` (§ 241) to divide each arc of :math:`3'`, one will never commit an error of :math:`10'''`, and will have the whole circumference divided into degrees and prime minutes.
@@ -112,9 +99,6 @@ Hence subtracting this arc from the arc :math:`20^\circ 40'`, we shall have the 
    \text{Now} \quad \log 0.3528399 &= 9.5475777 \\
    \log \sin 20^\circ 39' 40'' &= 9.5475776
    \end{aligned}
-
-.. folio:: 0162
-   :page: 137
 
 .. math::
 
@@ -145,9 +129,6 @@ If one calculated with fuller tables, the error would be ascertained more precis
 
 *Demonstration.* If in equation (9) we set :math:`E = -24^\circ`, there will come out as result :math:`\log \sin A = 9.4469652`. This is found to be the logarithm of the sine of :math:`16^\circ 15' 10'' \frac{20}{722}`. The excess therefore does not reach two third-minutes.
 
-.. folio:: 0163
-   :page: 138
-
 **249. Problem.** To find the arc of :math:`5''`, or of one-twelfth of a prime minute, without an error sensible to common tables and less than :math:`2'''`.
 
 *Sol. I.* Let the arc :math:`BZ = 4^\circ 30'`. Take on the compass as radius the distance :math:`eZ`, and with center at :math:`a` mark an arc cutting the circumference at another point :math:`Z'`. The arc :math:`BZ'` will be :math:`32^\circ 51' 5''` without the indicated error.
@@ -168,9 +149,6 @@ But it is time to pass on to showing what use can be made of the twelve equation
 **250.** According to this manner, the circumference is divided into 400 degrees, so that the quadrant, which is the foundation of all trigonometry, remains divided into 100 degrees. Each degree is divided into 100 prime minutes, each prime minute into 100 seconds, and so forth. The nature of decimals dispenses, if one wishes, from naming degrees, minutes, or seconds, the nature of the fraction being sufficiently understood from the place of the decimals.
 
 **251.** Hence it follows that nine ancient degrees are worth 10 modern degrees, that is, :math:`9^\circ = 0.10`; that :math:`54' = 0.01`; that :math:`27' = 0.005`; that :math:`5' 24'' = 0.001`; that :math:`32' 24''' = 0.0001`; that is, that one modern degree is worth :math:`54` ancient prime minutes, that one modern minute is worth :math:`32' 24'''` of the ancient division, etc.
-
-.. folio:: 0164
-   :page: 139
 
 **252.** The accurate divisions obtained by means of the three points :math:`a`, :math:`b`, and :math:`e` in the Second Book give as far as a :math:`240^{\text{th}}` of the circumference (§ 59). The arc that forms it is in the ancient division :math:`1^\circ 30'` exactly. It is not equally expressed by a finite number of decimal digits in the modern division.
 The first arc formed by aggregating the :math:`240^{\text{ths}}` that is expressed by a finite number of decimals of the quadrant is the arc of :math:`\frac{3}{240}`, or of :math:`\frac{1}{80}` of the circumference, which is :math:`4^\circ 30' = 0.05` of the quadrant, that is, :math:`5` degrees of the new division. One can therefore by the methods of the Second Book, and by means of the three points :math:`a`, :math:`b`, and :math:`e` alone taken outside the circumference, divide it into equal parts of five modern degrees each, and this with geometrical precision, which is already a great advantage of this Geometry.
@@ -193,9 +171,6 @@ The arc :math:`Bz` will be eleven degrees of the new division, from which subtra
    \hline
    &\phantom{=} -0.3438587
    \end{aligned}
-
-.. folio:: 0165
-   :page: 140
 
 .. math::
 
@@ -220,9 +195,6 @@ that is, one degree and a half of the new division, with whose chord taken as ra
 
 *Demonstration.* If in equation (12) we introduce :math:`B = BK = 15^\circ` (§ 32), there will result :math:`E = -4^\circ 21' \frac{5}{2901}`. Therefore, etc. (§ 243).
 
-.. folio:: 0166
-   :page: 141
-
 **258. Problem.** To find the arc of a fifth of a new degree without the excess of one old second.
 
 *Sol.* Taking on the compass the chord of :math:`51^\circ`, and with center at :math:`e`, mark an arc cutting the quadrant at :math:`Z`; the arc :math:`BZ` will be thirty-seven new degrees with the addition of a fifth of a degree with the small indicated error.
@@ -243,12 +215,7 @@ that is, one degree and a half of the new division, with whose chord taken as ra
 
 **262. Problem.** To find the arc of a new minute without the error of an old third-minute.
 
-*Sol.* Let there be an arc :math:`Bz = -1^\circ 30'`. The distance :math:`az` will be the chord
-
-.. folio:: 0167
-   :page: 142
-
-of an arc of :math:`1.3609` without the indicated error. Subtracting this arc from the arc of :math:`1.361` (§ 260), we shall have the arc of :math:`0.0001`.
+*Sol.* Let there be an arc :math:`Bz = -1^\circ 30'`. The distance :math:`az` will be the chord of an arc of :math:`1.3609` without the indicated error. Subtracting this arc from the arc of :math:`1.361` (§ 260), we shall have the arc of :math:`0.0001`.
 
 *Demonstration.* If in equation (1) we set :math:`A = -1^\circ 30'`, there results :math:`A' = 122^\circ 28' \frac{2111}{2454} = 122^\circ 28' 51'' 36''' = 1.3609` (§ 251). Therefore, etc.
 
@@ -277,13 +244,7 @@ We have therefore :math:`A = -0.018700004`. The error is found to be even smalle
 
 **265.** The extreme closeness in the position of the point in these three preceding problems, and especially in the last, is such that nothing more can be desired. By means of the arcs found with these problems one can in several ways divide a thousandth of a quadrant (§ 260) into ten equal parts, that is, into prime minutes of the new division of the circle.
 
-**266.** In the same manner one could pass to more minute divisions. But it would be necessary to employ tables fuller in digits than those which I have generally employed in calculating the
-
-.. folio:: 0168
-   :page: 143
-
-twelve equations mentioned above. This could be done whenever use required that the division of a circumference be pushed beyond the prime minutes of the new French system.
-
+**266.** In the same manner one could pass to more minute divisions. But it would be necessary to employ tables fuller in digits than those which I have generally employed in calculating the twelve equations mentioned above. This could be done whenever use required that the division of a circumference be pushed beyond the prime minutes of the new French system.
 
 .. toctree::
    :hidden:

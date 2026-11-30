@@ -4,6 +4,7 @@
 :nav_title: § 96: Proportional Division
 :breadcrumb_title: § 96: Proportional Division
 :folio: 0074
+:folios: 0074
 :page: 49
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 ===================================================
 § 96: Dividing a Segment in a Given Ratio — Summary
 ===================================================
-
-.. folio:: 0074
-   :page: 49
 
 Compass-only proportional subdivision of a segment (§ 96, Fig. 40), answering Euclid VI.10.

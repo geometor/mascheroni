@@ -2,6 +2,7 @@
 :layout: book
 :order: 5
 :folio: 0032
+:folios: 0032, 0033, 0034, 0035
 :title: Prefazione dell'Autore: Scopo e precisione del compasso (pp. 3–6)
 :nav_title: Mascheroni Preface (I)
 :breadcrumb_title: Mascheroni Preface (I)
@@ -14,9 +15,6 @@
 Prefazione dell'Autore: Scopo e precisione del compasso (pp. 3–6)
 =================================================================
 
-.. folio:: 0032
-   :page: p. 3
-
 PREFAZIONE
 ----------
 
@@ -24,13 +22,7 @@ Il primo pensiero, che mi invitò a tentare le strade nuove di questa **Geometri
 
 Fin qui conobbi, che questo era un ramo finora non coltivato per nulla dai matematici, e che soluzioni di simil genere ottenute per avventura col solo compasso sarebbero state per la loro costruzione più elementari di ogni altra. Ma due cose mi trattennero per poco di accingermi a tentar nulla per questa via. La prima fu il pensiero: qual pro ne verrà se tu arrivi a trovare col solo compasso que' punti, che altri hanno già finora trovati con esso e colla riga? La seconda era il timore, che da principio sembrommi ben ragionevole, che anzi che avere vantaggio da miei tentativi, fossero pure coronati dall'esito; avrei avuto discapito. Le costruzioni col solo compasso per trovare i punti della geometria elementare sarebbero state complicate a più doppj sopra le già conosciute, nelle quali interviene la riga. Avrebbe dunque la teoria mancato d'eleganza, e la pratica di precisione. Sicchè io era al procinto d'abbandonare l'impresa.
 
-.. folio:: 0033
-   :page: p. 4
-
 Mentre io era così irresoluto, m'accadde di rileggere la maniera colla quale GRAHAM e BIRD dividevano in Inghilterra i loro grandi quadranti astronomici (Encyclop. Method. Articl. quart de cercle mural). Il quadrante di GRAHAM fatto da lui per Greenwich non solo si dice aver servito di modello alla maggior parte di quelli che si sono fatti dopo; ma vien considerato ancora per la sua precisione dagli astronomi per uno de' migliori, che siansi mai adoperati nell'astronomia, fino all'epoca dei quadranti di RAMSDEN. Ora vidi che la divisione di quella celebre macchina, abbandonata affatto la riga, fu eseguita col solo compasso. È interessante la descrizione del metodo impiegato in quella lunga ed ingegnosa operazione. Io non entrerò qui a dire le ragioni, per le quali la riga ne fu esclusa. Le indovineranno facilmente tutti quelli, che hanno perizia di simil genere di lavori. Per accennare in generale i vantaggi, che ha il compasso sopra la riga, qualora si tratti di una descrizione precisa di linee, che non debbano temere l'esame del microscopio, basta avvertire, che trattandosi specialmente d'una riga alquanto lunga, è quasi impossibile ch'ella sia così diritta, che ne garantisca per tutto il suo tratto della posizione a luogo de' punti, che in essa sono. E sia pur essa rettissima. Sanno i pratici, che il dovere strisciare lungo essa colla punta che segna, porta seco una incertezza di parallelismo nel moto dell'asse di questa punta, o di perfetto adattamento allo spigolo, che rende spesso inutile la sua massima perfezione. A queste due difficoltà non va soggetto il compasso. Qualora esso sia fermo nell'apertura, e finissimo nelle punte; centratane una immobilmente, il che non è difficile, l'altra scorrendo segna da sè un arco così preciso ed esatto, che nulla più.
-
-.. folio:: 0034
-   :page: p. 5
 
 Nel leggere quella descrizione avvertii, che GRAHAM ebbe quattro incomodi. Il primo fu, che dovette operare per via di tentativi. Prescindendo dall'arco di sessanta gradi, che fu da lui determinato col raggio del cerchio; tutte le sue soddivisioni furono eseguite tentando. Gli Antichi non hanno somministrato mezzo di dividere la circonferenza di un cerchio col solo compasso, altro che in sei; questo viene esposto e dimostrato nella proposizione decimaquinta del libro quarto d'Euclide. Non potè dunque GRAHAM ottenere precisione geometrica, fuorchè in un punto.
 
@@ -43,9 +35,6 @@ Il quarto fu l'aver dovuto eseguire due divisioni di diverse specie. Siccome la 
 Tutti questi inconvenienti furono forse la cagione, per la quale BIRD si appigliò ad un altro metodo per dividere i suoi quadranti. Egli determinava gli archi per via delle loro corde, che prendeva sopra una scala di parti eguali. Ma nemmeno questa seconda maniera è libera d'imperfezioni; poichè in primo luogo manca di precisione geometrica; ed in secondo luogo trasporta sul quadrante le inesattezze, che trovar si potessero nella scala.
 
 La considerazione dell'importanza degl'istromenti astronomici mi richiamò la mente a guardare il mio progetto della **Geometria del Com-** **passo** sotto un punto di vista più favorevole. Cominciai a credere, che avrei fatto molto, se avessi potuto dividere la circonferenza col solo compasso in più parti, che in sei. Quanto più avanti avessi potuto spingere la soddivisione, e quanto più questa fosse stata concorde colla divisione del quadrante in novanta gradi; tanto maggior servizio avrei prestato agli artefici d'astronomia. Avrei procurato loro la precisione geometrica; avrei risparmiato loro il tempo de' tentativi, il doppio genere di divisioni, la necessità di due piani, e l'uso non affatto sicuro, e non geometrico delle scale.
-
-.. folio:: 0035
-   :page: p. 6
 
 Mi restava solo il timore, che anche trovandosi per avventura questo nuovo metodo, non riuscisse poi complicato, e lungo a segno di non essere più abbastanza opportuno per l'uso. M'accinsi all'opera. Vedendo, che l'applicazione dell'algebra alla geometria non m'assisteva molto in simil genere di ricerche, m'aggirai per altre strade quasi semplicemente geometriche, che io qui indicherei se giovasse; ma siccome io non ho tenuto gran fatto una traccia costante nel mio cammino, e devo molto all'accidente, che dopo varj andirivieni di ripieghi diversi, m'ha presentato, e non sempre così prontamente il risultato ch'io bramava, così non ne dirò nulla. Forse altri potrà speculare un filo in questa dottrina, che conduca per ordine da un problema all'altro, e che se si fosse scoperto da principio, avrebbe facilitata ed abbreviata l'invenzione.
 

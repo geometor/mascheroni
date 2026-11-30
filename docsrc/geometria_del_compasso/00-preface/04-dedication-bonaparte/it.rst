@@ -2,6 +2,7 @@
 :layout: book
 :order: 4
 :folio: 0030
+:folios: 0030
 :title: A Bonaparte l'Italico
 :nav_title: Dedication to Bonaparte
 :breadcrumb_title: Dedication to Bonaparte
@@ -13,9 +14,6 @@
 
 A Bonaparte l'Italico
 =====================
-
-.. folio:: 0030
-   :page: p. 1
 
 **A BONAPARTE L'ITALICO**
 

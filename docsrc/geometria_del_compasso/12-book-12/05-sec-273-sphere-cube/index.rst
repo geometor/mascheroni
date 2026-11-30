@@ -3,7 +3,8 @@
 :title: §§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8)
 :nav_title: §§ 273–280: Sphere & Cube ∛2–∛8
 :breadcrumb_title: §§ 273–280: Sphere & Cube ∛2–∛8
-:folio: 0172
+:folio: 0171
+:folios: 0171, 0172, 0173, 0174, 0175, 0176
 :page: 147
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,15 +14,7 @@
 §§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8)
 ==============================================================
 
-.. folio:: 0171
-   :page: 146
-
-**273. Problem.** Given (Fig. 105) the radius :math:`AB` of a sphere, to find
-
-.. folio:: 0172
-   :page: 147
-
-the side of a cube approximately equal in volume to the same.
+**273. Problem.** Given (Fig. 105) the radius :math:`AB` of a sphere, to find the side of a cube approximately equal in volume to the same.
 
 *Sol.* With radius :math:`AB`, center :math:`A`, describe the circumference :math:`BGCDPEd`; make :math:`AB = BC = CD = DE = Ed`. With center :math:`B`, radius :math:`BD`, mark the arc :math:`aDNd`. With the same radius, and center :math:`E`, cut this arc at :math:`a`. Make :math:`AB = aG = dN`. Then :math:`CN = CP`. :math:`PG` will be the side sought.
 
@@ -30,9 +23,6 @@ the side of a cube approximately equal in volume to the same.
 .. picture:: 0172.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XII § 273 (Fig. 105): Sphere and Cube Inscribed Relation
 
-.. picture:: 0172.g1.png
-   :alt: Archival Fig. 105 (folio 0172, p. 147): Edge of a cube equal in volume to a given sphere (§ 273)
-
 **274. Problem.** Given (Fig. 106) the side :math:`AB` of a cube, to find the radius of a sphere that is approximately equal to it in volume.
 
 *Sol.* With radius :math:`AB`, center :math:`A`, describe the circumference :math:`BLCMFDE`. Make :math:`AB = BC = CD = DE`. Then :math:`BD = Ba = Ea`; then :math:`Aa = BF`; then :math:`Fa = FM`, :math:`FA = FL`. :math:`LM` will be the radius sought.
@@ -40,15 +30,7 @@ the side of a cube approximately equal in volume to the same.
 .. picture:: 0172.g2.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XII § 274 (Fig. 105): Cube-Sphere Arc Construction
 
-.. picture:: 0172.g2.png
-   :alt: Archival Fig. 106 (folio 0172, p. 147): Radius of a sphere equal in volume to a given cube (§ 274)
-
-*Demonstration.* The arc :math:`FL` will be :math:`= 60^\circ` (15, Book IV). Moreover (putting :math:`AB = 1`), we have :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0.4142136`, which is found
-
-.. folio:: 0173
-   :page: 148
-
-to be the chord of :math:`23^\circ 54' \frac{976}{2846}`. Hence the arc :math:`LM` will be :math:`= 36^\circ 5' \frac{1870}{2846}`, which has for its chord :math:`0.6195986`.
+*Demonstration.* The arc :math:`FL` will be :math:`= 60^\circ` (15, Book IV). Moreover (putting :math:`AB = 1`), we have :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0.4142136`, which is found to be the chord of :math:`23^\circ 54' \frac{976}{2846}`. Hence the arc :math:`LM` will be :math:`= 36^\circ 5' \frac{1870}{2846}`, which has for its chord :math:`0.6195986`.
 Now since, as is known, the volume of a sphere of radius :math:`R` is expressed by the formula :math:`\frac{4}{3}\pi R^3`, setting :math:`\frac{4}{3}\pi R^3 = 1`, which is the volume of the given cube, we shall have :math:`\log R = \frac{\log 3 - \log 4 - \log \pi}{3} = -1 + 0.7926371 = \log 0.6203504`. The error committed in defect therefore does not reach :math:`0.0008`.
 
 **275.** All these approximations in the rectification, quadrature, and cubature of the circumference, the circle, and the sphere, and in the inverse Problems, leaving no errors of one-thousandth of the radius, are judged to be sufficient for practice.
@@ -62,12 +44,6 @@ Whoever should wish for more accurate ones will have nothing else to do than to 
 
 .. picture:: 0173.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XII § 276 (Fig. 107): Sphere and Equal-Volume Cube
-
-.. picture:: 0173.g1.png
-   :alt: Archival Fig. 107 (folio 0173, p. 148): Duplication of the cube ∛2 to two millionths accuracy (§ 276)
-
-.. folio:: 0174
-   :page: 149
 
 *Sol. II.* If greater exactness were desired, having made the construction of Solution I, and having also made :math:`AB = Ed = dc`; then :math:`Aa = BF = Db = db`; then :math:`aN = cM = MP`; then :math:`Fb = FQ`; :math:`PQ` will be the side sought with much greater approximation.
 
@@ -100,12 +76,6 @@ With radius :math:`BD`, center :math:`B`, describe the arc :math:`d\tau\delta Da
 .. picture:: 0174.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XII § 278 (Fig. 108): Compound Arc Intersection for Solid Problems
 
-.. picture:: 0174.g1.png
-   :alt: Archival Fig. 108 (folio 0174, p. 149): Unified figure for cube roots ∛2 through ∛8 (§ 277)
-
-.. folio:: 0175
-   :page: 150
-
 *Demonstration.* Putting :math:`AB = 1`, we shall have (§ 272) :math:`C\delta = \sqrt{4 - \frac{1}{3}\sqrt{33}} = 1.4440033`. Moreover we have :math:`\sqrt[3]{3} = 1.4422493`. The excess therefore does not reach :math:`0.002`.
 
 Since the arc :math:`OFG = 105^\circ` (§ 29, 30), its chord will be :math:`OG = 2\sin 52^\circ 30' = 1.5867066`. Moreover we have :math:`\sqrt[3]{4} = 1.5874007`. The defect therefore is about :math:`0.0007`.
@@ -118,12 +88,7 @@ Moreover we have :math:`\sqrt[3]{6} = 1.8171204`. Therefore a defect less than :
 
 The two triangles :math:`C\delta p`, :math:`Bp\delta`, having their sides respectively equal, will be equal (8, 26 Book I); and being on the same base :math:`p\delta`, they will lie between the same parallels :math:`p\delta`, :math:`BC` (39, Book I). Therefore the angle :math:`BC\delta` will be :math:`= B\delta p` (27, Book I). Hence :math:`\cos CB\delta = \frac{1}{6}\sqrt{11}` (§ 272) :math:`= \cos B\delta p`. Moreover we have from Trigonometry :math:`(Bp)^2 = (B\delta)^2 + (p\delta)^2 - 2 B\delta \cdot p\delta \cos B\delta p`;
 and since :math:`Bp = C\delta`, because it is determined by the same construction, we shall have :math:`4 - \frac{1}{3}\sqrt{33} = 3 + (p\delta)^2 - 2 p\delta \cdot \sqrt{3} \cdot \frac{1}{6}\sqrt{11}`; hence :math:`1 - \frac{1}{3}\sqrt{33} = (p\delta)^2 - p\delta \cdot \frac{1}{3}\sqrt{33}`. Adding to both sides of the equation the square of :math:`\frac{1}{6}\sqrt{33}`, there will result :math:`\left(1 - \frac{1}{6}\sqrt{33}\right)^2 = \left(p\delta - \frac{1}{6}\sqrt{33}\right)^2`; hence :math:`p\delta - \frac{1}{6}\sqrt{33} = \pm \left(1 - \frac{1}{6}\sqrt{33}\right)`.
-Moreover we have (§ 23) :math:`p\delta \cdot dE = (dE)^2 - (pd)^2`; that is, :math:`p\delta = 1 - (pd)^2`, and hence less than unity; therefore we shall determine :math:`p\delta = \frac{1}{3}\sqrt{33} - 1 = 0.9148541`, which is found to be the chord of :math:`54^\circ 26' \frac{1408}{2586}`. Moreover we have :math:`q\tau = LM` of Fig. 103 :math:`=` the chord of the arc
-
-.. folio:: 0176
-   :page: 151
-
-:math:`31^\circ 28' \frac{2518}{2799}` (§ 270).
+Moreover we have (§ 23) :math:`p\delta \cdot dE = (dE)^2 - (pd)^2`; that is, :math:`p\delta = 1 - (pd)^2`, and hence less than unity; therefore we shall determine :math:`p\delta = \frac{1}{3}\sqrt{33} - 1 = 0.9148541`, which is found to be the chord of :math:`54^\circ 26' \frac{1408}{2586}`. Moreover we have :math:`q\tau = LM` of Fig. 103 :math:`=` the chord of the arc :math:`31^\circ 28' \frac{2518}{2799}` (§ 270).
 Therefore the arc :math:`cB\mu\nu = 60^\circ + 54^\circ 26' \frac{1408}{2588} + 31^\circ 28' \frac{2513}{2799} = 145^\circ 55' \frac{1607}{1022}`, of which arc the chord is found to be :math:`c\nu = 1.9122214`. Moreover we have :math:`\sqrt[3]{7} = 1.9129309`. Therefore a defect less than :math:`0.000702` is committed.
 
 Moreover we have :math:`BE = 2 = \sqrt[3]{8}`. Therefore etc.

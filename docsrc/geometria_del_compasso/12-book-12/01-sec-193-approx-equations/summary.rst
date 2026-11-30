@@ -4,6 +4,7 @@
 :nav_title: §§ 193–214: Chord Equations
 :breadcrumb_title: §§ 193–214: Chord Equations
 :folio: 0145
+:folios: 0145
 :page: 120
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 =======================================================================
 §§ 193–214: Fundamental Chord Equations & Sexagesimal Degrees — Summary
 =======================================================================
-
-.. folio:: 0145
-   :page: 120
 
 Foundational trigonometric chord equations of Book XII (§§ 193–214), generating non-constructible sexagesimal arcs to sub-arcsecond (:math:`< 1'''`) accuracy using Book II Fig. 12.

@@ -11,7 +11,9 @@
         584,
         628
       ],
-      "unit": "12-book-12/05-sec-273-sphere-cube"
+      "unit": "12-book-12/05-sec-273-sphere-cube",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

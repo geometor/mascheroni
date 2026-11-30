@@ -2,6 +2,7 @@
 :layout: book
 :order: 3
 :folio: 0044
+:folios: 0044, 0045, 0046
 :title: §§ 15–22: Identità metriche dei triangoli isosceli e delle corde
 :nav_title: §§ 15–22: Metric Identities
 :breadcrumb_title: §§ 15–22: Metric Identities
@@ -12,9 +13,6 @@
 
 §§ 15–22: Identità metriche dei triangoli isosceli e delle corde
 ================================================================
-
-.. folio:: 0044
-   :page: p. 15
 
 **15.** *Cor.* Sarà dunque :math:`(QM)^2 = (AQ)^2 - (AM)^2` (47, lib. I).
 
@@ -44,16 +42,10 @@ Da queste due analogie vien espresso il celebre
 
 **19.** *Cor. II.* Se sarà :math:`AQ = pQ`; tolti di qua e di là i due termini eguali :math:`(AQ)^2`, :math:`(pQ)^2`, e aggiungendo d'ambe le parti :math:`pP \cdot pQ`; risulterà :math:`pP \cdot pQ = (Ap)^2`.
 
-.. folio:: 0045
-   :page: p. 16
-
 **20.** *Lemma.* Stanti le stesse cose (§ 13), se sia retto l'angolo :math:`RpQ`; sia poi l'angolo :math:`RpS = RpA`; e :math:`pS = pR = pA`; sarà :math:`AS` parallela ed eguale alla :math:`Pp`: e sarà :math:`(AQ)^2 = (RQ)^2 - AS \cdot pQ`.
 
 .. picture:: 0045.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0045, 0045.g1)
-
-.. picture:: 0045.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0045, 0045.g1)
 
 *Dim.* Poichè se dai due angoli retti :math:`RpQ`, :math:`Rpq` (fig. 4) si sottraggono i due eguali :math:`RpA`, :math:`RpS`; rimarranno eguali gli angoli :math:`ApP`, :math:`Spq`. Ma :math:`ApP = APp` (5, lib. I). Dunque :math:`Spq = APq`. Dunque :math:`AP`, :math:`Sp` sono parallele (29, lib. 1). Ma sono anche eguali per costruzione. Dunque le due :math:`AS`, :math:`Pp` sono eguali e parallele (33, lib. I).
 
@@ -69,11 +61,5 @@ Dai due Lemmi precedenti segue per Corollario essere :math:`(AQ)^2 + (SQ)^2 = 2(
 
 *Dim.* Avendo i triangoli isosceli :math:`AQp`, :math:`BQp` i lati eguali tra loro; sarà l'angolo :math:`QpA = QpB` (8, lib. I). Sarà poi l'angolo :math:`ApB`, che è la somma dei due, eguale anche alla somma de' due angoli :math:`SAp`, :math:`ASp` (32, lib. I), i quali essendo eguali tra loro per essere isoscele il triangolo :math:`ApS` (5, lib. I); sarà ciascuno d'essi eguale all'angolo :math:`ApQ = pAQ` (5, lib. I). Sarà dunque il triangolo :math:`pAS` simile al triangolo :math:`QpA` (32, lib. I, 4, lib. VI); e quindi :math:`pQ : Ap :: Ap : AS`, e :math:`AS \cdot pQ = (Ap)^2` (17, lib. VI).
 
-.. folio:: 0046
-   :page: p. 17
-
 .. picture:: 0046.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0046, 0046.g1)
-
-.. picture:: 0046.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0046, 0046.g1)

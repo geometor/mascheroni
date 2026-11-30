@@ -4,6 +4,7 @@
 :nav_title: §§ 71–75: Add & Subtract
 :breadcrumb_title: §§ 71–75: Add & Subtract
 :folio: 0065
+:folios: 0065
 :page: 40
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 =======================================================
 §§ 71–75: Addition & Subtraction of Distances — Summary
 =======================================================
-
-.. folio:: 0065
-   :page: 40
 
 Collinear vector addition and subtraction of arbitrary distances (§§ 71–75, Figs. 24–25) by symmetric arc bisection (§ 60).

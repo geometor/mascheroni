@@ -4,6 +4,7 @@
 :nav_title: §§ 128–134: Inscribed & Circumscribed
 :breadcrumb_title: §§ 128–134: Inscribed & Circumscribed
 :folio: 0095
+:folios: 0095, 0096, 0097, 0098, 0099
 :page: 70
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -28,24 +29,6 @@ Paired Visual Assets
 * ``0097.g2.png`` — Archival Fig. 60 (folio 0097, p. 72): Circumscribing a square about a circle (§ 132)
 * ``0098.g1.png`` — Archival Fig. 61 (folio 0098, p. 73): Circumscribing a regular hexagon or octagon (§ 133)
 * ``0098.g2.png`` — Archival Fig. 62 (folio 0098, p. 73): General regular polygon circumscribed about a circle (§ 134)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0095
-   :page: 70
-
-.. folio:: 0096
-   :page: 71
-
-.. folio:: 0097
-   :page: 72
-
-.. folio:: 0098
-   :page: 73
-
-.. folio:: 0099
-   :page: 74
 
 ----
 

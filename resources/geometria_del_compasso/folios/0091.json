@@ -11,7 +11,9 @@
         452,
         504
       ],
-      "unit": "08-book-08/02-sec-118-trig-lines"
+      "unit": "08-book-08/02-sec-118-trig-lines",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

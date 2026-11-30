@@ -4,6 +4,7 @@
 :nav_title: § 67: Binary Subdivision
 :breadcrumb_title: § 67: Binary Subdivision
 :folio: 0059
+:folios: 0059
 :page: 34
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,8 +14,5 @@
 ===========================================
 § 67: Repeated Binary Subdivision — Summary
 ===========================================
-
-.. folio:: 0059
-   :page: 34
 
 Efficient dyadic subdivision (:math:`2^{-k}\,AB`, § 67, Fig. 19) reusing a shared doubling axis across Solutions I–III.

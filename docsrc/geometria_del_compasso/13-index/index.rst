@@ -6,6 +6,7 @@
 :nav_title: Index
 :breadcrumb_title: Index
 :folio: 0177
+:folios: 0177
 :page: 152
 
 .. _mascheroni-indice-en:
@@ -18,9 +19,6 @@ Index of the Twelve Books
 =========================
 
 .. rubric:: *Indice dei Libri*
-
-.. folio:: 0177
-   :page: 152
 
 .. collection::
    :sort: order

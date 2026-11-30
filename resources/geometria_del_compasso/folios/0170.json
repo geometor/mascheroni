@@ -11,7 +11,9 @@
         580,
         624
       ],
-      "unit": "12-book-12/04-sec-267-rectification-squaring"
+      "unit": "12-book-12/04-sec-267-rectification-squaring",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

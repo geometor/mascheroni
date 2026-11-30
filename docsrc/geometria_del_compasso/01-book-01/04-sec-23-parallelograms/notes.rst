@@ -4,6 +4,7 @@
 :nav_title: §§ 23–26: Parallelograms & Medians
 :breadcrumb_title: §§ 23–26: Parallelograms & Medians
 :folio: 0046
+:folios: 0046, 0047
 :page: 17
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -27,15 +28,6 @@ Paired Visual Assets
 * ``0046.g2.png`` — Archival Fig. 5 (folio 0046, p. 17): Trapezoid and diagonal relation
 * ``0047.g1.png`` — Archival Fig. 6 (folio 0047, p. 18): Parallelogram diagonal sum of squares
 * ``0047.g2.png`` — Archival Fig. 7 (folio 0047, p. 18): Apollonius median identity
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0046
-   :page: 17
-
-.. folio:: 0047
-   :page: 18
 
 ----
 

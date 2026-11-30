@@ -4,6 +4,7 @@
 :nav_title: §§ 100–103: Roots √1–√36
 :breadcrumb_title: §§ 100–103: Roots √1–√36
 :folio: 0076
+:folios: 0076
 :page: 51
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 =======================================================
 §§ 100–103: Square Roots √1 through √10 & √36 — Summary
 =======================================================
-
-.. folio:: 0076
-   :page: 51
 
 Master radical lattice (§§ 100–103, Figs. 43–44): all ten square roots :math:`\sqrt{1}`–:math:`\sqrt{10}` in one compass diagram, extended to :math:`\sqrt{36}` via Pythagorean differences.

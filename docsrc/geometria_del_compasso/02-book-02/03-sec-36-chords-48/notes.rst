@@ -4,6 +4,7 @@
 :nav_title: §§ 36–39: 48-Part Division
 :breadcrumb_title: §§ 36–39: 48-Part Division
 :folio: 0051
+:folios: 0051, 0052
 :page: 22
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,15 +27,6 @@ Paired Visual Assets
 
 * ``0051.g1.png`` — Archival Fig. 10 (folio 0051, p. 22): Half-angle chord relation
 * ``0051.g2.png`` — Archival Fig. 11 (folio 0051, p. 22): Exact 48-part division of the circle
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0051
-   :page: 22
-
-.. folio:: 0052
-   :page: 23
 
 ----
 

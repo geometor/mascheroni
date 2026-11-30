@@ -4,6 +4,7 @@
 :nav_title: Dedication to Bonaparte
 :breadcrumb_title: Dedication to Bonaparte
 :folio: 0030
+:folios: 0030, 0031
 :page: 1
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -21,15 +22,6 @@ Witness & Folio Provenance
 * **Folio Span:** ``0030``–``0031`` (printed pp. ``1``–``2``)
 
 Folio ``0030`` is printed page ``1`` (beginning the exact offset ``F = P + 29`` valid through folio ``0056`` = p. ``27``). Folio ``0031`` is the unnumbered blank verso (p. 2).
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0030
-   :page: 1
-
-.. folio:: 0031
-   :page: 2
 
 ----
 

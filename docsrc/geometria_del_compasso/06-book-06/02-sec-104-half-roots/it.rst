@@ -2,6 +2,7 @@
 :layout: book
 :order: 2
 :folio: 0078
+:folios: 0078, 0079, 0080, 0081, 0082, 0083, 0084
 :title: §§ 104–107: Mezze radici ½√1 fino a ½√25 (Fig. 45)
 :nav_title: §§ 104–107: Half-Roots
 :breadcrumb_title: §§ 104–107: Half-Roots
@@ -13,16 +14,10 @@
 §§ 104–107: Mezze radici ½√1 fino a ½√25 (Fig. 45)
 ==================================================
 
-.. folio:: 0078
-   :page: p. 53
-
 **104.** *Prob.* Trovare (fig. 45) facilmente la metà delle radici dei numeri interi dall'uno fino al venticinque.
 
 .. picture:: 0078.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0078, 0078.g1)
-
-.. picture:: 0078.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0078, 0078.g1)
 
 *Sol.* Preso il raggio :math:`AB` eguale ad uno, col centro :math:`A` si descriva il cerchio :math:`BDd`, e nella sua circonferenza si faccia ad :math:`AB = BC = CD = DE = Ed`.
 
@@ -31,9 +26,6 @@ Col centro :math:`B`, e col raggio :math:`BD` si descriva un arco, che passi pei
 Collo stesso raggio, e col centro :math:`E` si descriva un arco, che passi pei punti :math:`a, M, C, m, \alpha`.
 
 Col raggio :math:`Aa`, e col centro :math:`B` si descriva un arco, che passi pei punti :math:`M, F, Q, q, m`.
-
-.. folio:: 0079
-   :page: p. 54
 
 Collo stesso raggio, e col centro :math:`E` si descriva un arco, che passi pei punti :math:`N, F, P, p, n`.
 
@@ -69,9 +61,6 @@ Collo stesso raggio, e col centro :math:`\alpha` si tagli con un arco la circonf
 
 Essendo il punto :math:`T` alla metà della :math:`AB` per la stessa ragione, colla quale si è dimostrato, che il punto :math:`R` è alla metà della :math:`AE`; sarà :math:`AT = RE`, quindi confrontandosi i punti di questa fig. 45, :math:`Q, T, q, E, R` coi punti :math:`A, q, B, Q, P` della fig. 3, il punto :math:`A` della fig. 45 sarà il punto :math:`p` della fig. 3. Dunque dall'equazione del § 16, :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + Pp \cdot PQ` si ricaverà per questa fig. 45 l'equazione :math:`(QE)^2 = (RQ)^2 + (RE)^2 + AR \cdot RE`; ossia sostituendo i valori numerici :math:`1 = (RQ)^2 + \frac{1}{4} + \frac{1}{4}`. Quindi :math:`(RQ)^2 = \frac{1}{4} \cdot 2`; :math:`RQ = \frac{1}{2}\sqrt{2}`.
 
-.. folio:: 0080
-   :page: p. 55
-
 Confrontando i punti :math:`D, A, d, E` di questa figura 45, coi punti :math:`P, A, p, B` della fig. 3, resterà dimostrato dal § 14, che le due :math:`AE, Dd` si taglino vicendevolmente in due parti eguali. Ma la :math:`AE` è tagliata in due parti eguali in :math:`R`; dunque anche la :math:`Dd`. Ma :math:`Dd = BD = \sqrt{3}` (§ 2). Dnnque :math:`RD = \frac{1}{2}\sqrt{3}`.
 
 Si ritenga, che la :math:`DRd` è anche perpendicolare alla :math:`AE` (§ 14).
@@ -85,9 +74,6 @@ Essendo la base :math:`BAE` del triangolo :math:`BME` tagliata per metà della r
 Essendosi confrontati qui sopra i punti :math:`Q, T, q, E, R, A` di questa Fig. 45 coi punti :math:`A, q, B, Q, P, p` della Fig. 3, risulterà dal § 13 essere in questa Fig. 45 :math:`AQ = Aq = QR = Rq`. Per le stesse ragioni risulterà essere eguali tra loro, ed a queste quattro le quattro :math:`AP, Ap, PT, Tp`. Avendo dunque i due triangoli isosceli :math:`PTA, QAR` tutti i lati eguali tra loro; sarà l'angolo :math:`PAT = QRA` (8, lib. I), ed essendo :math:`TAR` retta, sarà :math:`PA` parallela a :math:`QR` (29, lib. I). Quindi anche :math:`PQ` eguale e parallela alla :math:`AR` (33, lib. 1).
 
 Ma :math:`Qq` è perpendicolare alla :math:`AR` (§ 14). Dunque anche alla :math:`PQ` (27, lib. I). Si hanno poi nei due triangoli :math:`PAT, RAq` i due angoli :math:`PAT, RAq` eguali (8, lib. I), e :math:`TAR` retta. Dunque essendo eguali a due retti i due angoli :math:`PAT, PAR` (13, lib. I), lo saranno anche i due :math:`PAR, RAq`. Quindi sarà retta anche la :math:`PAq`, (14, lib. I). Dunque :math:`(Pq)^2 = (2RQ)^2 = (PQ)^2 + (Qq)^2` (47, lib. I); cioè :math:`2 = \frac{1}{4} + (Qq)^2`; quindi :math:`\frac{7}{4} = (Qq)^2`, e :math:`Qq = \frac{1}{2}\sqrt{7}`.
-
-.. folio:: 0081
-   :page: p. 56
 
 Si ha poi :math:`(Aa)^2 = 2` (§ 27) :math:`= \frac{8}{4}`. Quindi :math:`Aa = \frac{\sqrt{8}}{\sqrt{4}} = \frac{1}{2}\sqrt{8}`.
 
@@ -105,9 +91,6 @@ Se si confrontino i punti :math:`E, O, H, o, A` coi punti :math:`Q, A, p, B, P` 
 
 In seguito se si confrontino i punti :math:`A, R, L, Q, q, l` di questa Fig. 45 coi punti :math:`A, B, Q, P, p, q` della fig. 3, avendosi (§ 15) l'equazione per la fig. 3, :math:`(QM)^2 = (AQ)^2 - (AM)^2`, e moltiplicando per 4, :math:`4(QM)^2 = 4(AQ)^2 - 4(AM)^2`, ossia :math:`(Qq)^2 = 4(AQ)^2 - (AB)^2`; si ricaverà per questa Fig. 45, :math:`(Ll)^2 = 4(AL)^2 - (AR)^2 = 4 - \frac{1}{4} = \frac{15}{4}`, quindi risulta :math:`Ll = \frac{1}{2}\sqrt{15}`.
 
-.. folio:: 0082
-   :page: p. 57
-
 Si ha poi :math:`BE = 2 = \frac{1}{2} \cdot 4 = \frac{1}{2}\sqrt{16}`.
 
 Per l'angolo retto :math:`aAH` (§ 27, si ha :math:`(Ha)^2 = (HA)^2 + (Aa)^2 = (\frac{3}{2})^2 + 2 = \frac{17}{4}`; quindi :math:`Ha = \frac{1}{2}\sqrt{17}`.
@@ -122,9 +105,6 @@ Essendo i due triangoli :math:`HTV, AED` di lati eguali tra loro; quindi l'angol
 
 Essendosi dimostrata la :math:`PS` eguale e parallela alla :math:`AE`; così la :math:`ps` per la stessa ragione; sarà anche la :math:`SE` eguale e parallela alla :math:`AP` (33, lib. I); così la :math:`sE` alla :math:`Ap`. Per l'eguaglianza e parallelismo delle tre :math:`PS, TR, ps` si proverà istessamente l'eguaglianza delle :math:`RS, Rs` alla :math:`PT, pT` entrambe dimostrate eguali alla :math:`AP = RQ`. Confrontando ora i punti :math:`H, S, E, s, R` di questa Figura coi punti :math:`Q, A, p, B, P` della Fig. 3, dall'equazione :math:`(AQ)^2 = (AP)^2 + pQ \cdot PQ` (§ 18) si ricaverà per questa Fig. 45, :math:`(HS)^2 = (SE)^2 + EH \cdot RH = (RQ)^2 + EH \cdot RH = \frac{2}{4} + \frac{5}{2} \cdot 2 = \frac{22}{4}`. Quindi :math:`HS = \frac{1}{2}\sqrt{22}`.
 
-.. folio:: 0083
-   :page: p. 58
-
 Essendo la base :math:`AE` del triangolo :math:`AME` divisa per metà dalla :math:`MR`, si avrà (§ 26) :math:`(AM)^2 + (EM)^2 = 2(RA)^2 + 2(RM)^2`; cioè :math:`\frac{6}{4} + 3 = \frac{2}{4} + 2(RM)^2`. Quindi riducendo risulta :math:`(RM)^2 = 2 = (BM)^2 = (Bm)^2`; del qual valore si dimostra nella stessa guisa essere :math:`(Rm)^2`. Quindi :math:`BM = MR = Rm = mB`. Se ora si confrontano i quattro punti :math:`B, M, R, m` di questa Figura coi quattro punti :math:`A, Q, B, q` della Fig. 3; avendosi dal § 15, :math:`(QM)^2 = (AQ)^2 - (AM)^2`, e quindi :math:`4(QM)^2 = 4(AQ)^2 - 4(AM)^2`, cioè :math:`(Qq)^2 = 4(AQ)^2 - (AB)^2`; si avrà per questa fig. 45, :math:`(Mm)^2 = 4(BM)^2 - (BR)^2 = 8 - (\frac{3}{2})^2 = \frac{32}{4} - \frac{9}{4} = \frac{23}{4}`; quindi :math:`Mm = \frac{1}{2}\sqrt{23}`.
 
 Essendo i triangoli :math:`BME, BnE` di lati eguali tra loro, ed avendo entrambi la base comune :math:`BE` divisa in due egualmente dalle :math:`AM, An`; dall'equazione del § 26 risulterà lo stesso valore per le due :math:`AM, An`. Avendo dunque i triangoli :math:`BAM, EAn` i lati tra loro eguali, sarà l'angolo :math:`BAM = EAn` (8, lib. I). Quindi a cagione della retta :math:`BAE` essendo la somma dei due angoli :math:`MAB, MAE` eguale a due retti (13, lib. I), sostituendo all'angolo :math:`MAB` il suo eguale :math:`EAn`, sarà anche la somma dei due angoli :math:`MAE, EAn` eguale a due retti. Quindi le due :math:`MA, An` faranno una sola retta (14, lib. I). Sarà dunque :math:`(Mn)^2 = 4(AM)^2 = \frac{24}{4}`. Quindi :math:`Mn = \frac{1}{2}\sqrt{24}`.
@@ -136,6 +116,3 @@ Finalmente :math:`HE = \frac{5}{2} = \frac{1}{2}\sqrt{25}`.
 **106.** Se si fosse preso il raggio :math:`AB = 2`; si sarebbero ottenute tutte queste distanze doppie di valore; quindi avremmo avute le radici intere dei numeri dall'uno fino al venticinque. Si potrebbe però facilmente raddoppiare qualunque di quelle mezze radici, che si volesse, per avere l'intera (§ 64).
 
 **107.** La facilità di questa costruzione, che si eseguisce coi soli tre compassi delle tre aperture già osservate (§ 35) la prima :math:`= \sqrt{1}`, la terza :math:`= \sqrt{2}`, la seconda :math:`= \sqrt{3}`, coi quali si è già diviso il cerchio in 24 parti eguali, ed ora si sono trovate 25 radici successive dei primi numeri; mostra l'eccellenza della Geometria del Compasso, e quanto possa servire alla perfezione delle Arti.
-
-.. folio:: 0084
-   :page: p. 59

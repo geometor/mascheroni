@@ -4,6 +4,7 @@
 :nav_title: §§ 151–160: Trig Identities
 :breadcrumb_title: §§ 151–160: Trig Identities
 :folio: 0111
+:folios: 0111, 0112, 0113, 0114
 :page: 86
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -27,21 +28,6 @@ Paired Visual Assets
 * ``0111.g2.png`` — Archival Fig. 76 (folio 0111, p. 86): Opening trigonometric circle figure of Book XI (§ 151)
 * ``0112.g1.png`` — Archival Fig. 77 (folio 0112, p. 87): Sine and cosine sum/difference diagram (§§ 154–155)
 * ``0113.g1.png`` — Archival Fig. 78 (folio 0113, p. 88): Half-angle and chord conversion lemmas (§§ 156–160)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0111
-   :page: 86
-
-.. folio:: 0112
-   :page: 87
-
-.. folio:: 0113
-   :page: 88
-
-.. folio:: 0114
-   :page: 89
 
 ----
 

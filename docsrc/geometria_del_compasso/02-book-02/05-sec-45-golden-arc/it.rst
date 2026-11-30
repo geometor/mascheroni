@@ -2,6 +2,7 @@
 :layout: book
 :order: 5
 :folio: 0055
+:folios: 0055, 0056
 :title: §§ 45–63: Estrema e media ragione, divisione in 240 parti e bisezione d'arco
 :nav_title: §§ 45–63: Golden Ratio & Arc Bisection
 :breadcrumb_title: §§ 45–63: Golden Ratio & Arc Bisection
@@ -12,9 +13,6 @@
 
 §§ 45–63: Estrema e media ragione, divisione in 240 parti e bisezione d'arco
 ============================================================================
-
-.. folio:: 0055
-   :page: p. 26
 
 **45.** Essendo pel § 40
 
@@ -31,9 +29,6 @@
 ossia :math:`Fb \cdot Ab = (FA)^2`; quindi la :math:`Fb` sarà divisa in :math:`A` in estrema e media ragione (30, lib. VI).
 
 **46.** Sarà quindi :math:`Fb \cdot Ab = (FA + Ab) \cdot Ab = (fA)^2 = (fA + Ab) \cdot Ab = fA \cdot Ab + (Ab)^2 = fA \cdot (fA - fb) + (Ab)^2 = (fA)^2 - fA \cdot fb + (Ab)^2`. Avendosi dunque :math:`(fA)^2 = (fA)^2 - fA \cdot fb + (Ab)^2`, tolto :math:`(fA)^2`, e aggiunto :math:`fA \cdot fb`; si avrà :math:`fA \cdot fb = (Ab)^2`. Quindi anche la :math:`Af` sarà divisa in :math:`b` in estrema e media ragione.
-
-.. folio:: 0056
-   :page: p. 27
 
 **47.** Se col centro :math:`f`, raggio :math:`bA` si tagli la circonferenza in :math:`T`; sarà :math:`Tf = Tb = bA`. Poichè si avrà :math:`fA \cdot fb = (Ab)^2` (§ 46) :math:`= (Tf)^2`. E quindi (17, lib. VI) :math:`fA : fT :: fT : fb`. Dunque i due triangoli :math:`fAT`, :math:`fbT`, che hanno l'angolo comune in :math:`f`, avranno i lati che lo contengono proporzionali; e quindi (6, lib. VI), saranno simili. Sarà dunque isoscele anche il triangolo :math:`fbT`, e sarà :math:`Tb = Tf`.
 

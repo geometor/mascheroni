@@ -4,6 +4,7 @@
 :nav_title: §§ 86–92: Third Proportional
 :breadcrumb_title: §§ 86–92: Third Proportional
 :folio: 0071
+:folios: 0071, 0072, 0073
 :page: 46
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -28,18 +29,6 @@ Paired Visual Assets
 * ``0072.g1.png`` — Archival Fig. 36 (folio 0072, p. 47): Alternative third proportional configuration (§ 87)
 * ``0072.g2.png`` — Archival Fig. 37 (folio 0072, p. 47): Third proportional by doubling Q to Q' (§ 89)
 * ``0072.g3.png`` — Archival Fig. 38 (folio 0072, p. 47): Iterated doubling Q, Q', Q'' for small first term (§ 90)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0071
-   :page: 46
-
-.. folio:: 0072
-   :page: 47
-
-.. folio:: 0073
-   :page: 48
 
 ----
 

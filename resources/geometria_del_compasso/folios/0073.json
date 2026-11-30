@@ -11,7 +11,9 @@
         660,
         768
       ],
-      "unit": "05-book-05/02-sec-93-fourth-prop"
+      "unit": "05-book-05/02-sec-93-fourth-prop",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

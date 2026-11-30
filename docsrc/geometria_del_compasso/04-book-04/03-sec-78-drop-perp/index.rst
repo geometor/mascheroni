@@ -4,6 +4,7 @@
 :nav_title: §§ 78–79: Drop Perpendicular
 :breadcrumb_title: §§ 78–79: Drop Perpendicular
 :folio: 0068
+:folios: 0068
 :page: 43
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,16 +14,10 @@
 §§ 78–79: Dropping a Perpendicular & Orthogonal Reflection
 ==========================================================
 
-.. folio:: 0068
-   :page: 43
-
 **78.** *Prob.* Given the two endpoints of a straight line :math:`AB` and a point :math:`D` outside it, to find another point :math:`E` (fig. 28) which determines the position of :math:`DE` perpendicular to :math:`AB`, and the point :math:`M` where it cuts it.
 
 .. picture:: 0068.g2.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book IV § 78 (Fig. 28): Dropping a Perpendicular from D onto AB
-
-.. picture:: 0068.g2.png
-   :alt: Archival Fig. 28 (folio 0068, p. 43): Reflecting point P across virtual line (A, B) to locate perpendicular foot
 
 *Sol.* Make :math:`AD = AE`, and :math:`BD = BE` (§ 11). Then :math:`E` will be the first point sought. Bisect :math:`DE` at :math:`M` (§ 66). Then :math:`M` will be the second.
 
@@ -33,7 +28,6 @@
 *Sol.* Taking an arbitrary radius, make :math:`= DA = EA` with it. Taking the same radius, or another arbitrary one, make :math:`= DB = EB` on the other side. Then :math:`A` and :math:`B` will be the two points sought.
 
 *Dem.* This Solution remains demonstrated by § 14.
-
 
 .. toctree::
    :hidden:

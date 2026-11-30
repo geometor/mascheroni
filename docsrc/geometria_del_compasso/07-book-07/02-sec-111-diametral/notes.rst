@@ -4,6 +4,7 @@
 :nav_title: § 111: Diametral Intersection
 :breadcrumb_title: § 111: Diametral Intersection
 :folio: 0086
+:folios: 0086
 :page: 61
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -25,12 +26,6 @@ Paired Visual Assets
 --------------------
 
 * ``0086.g2.png`` — Archival Fig. 48 (folio 0086, p. 61): Intersecting a circle with a virtual line passing through its center
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0086
-   :page: 61
 
 ----
 

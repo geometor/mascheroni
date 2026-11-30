@@ -6,6 +6,7 @@
 :nav_title: Book VIII: Angles & Trig Lines
 :breadcrumb_title: Book VIII: Angles & Trig Lines
 :folio: 0088
+:folios: 0088
 :page: 63
 
 .. _mascheroni-libro-8-en:
@@ -18,9 +19,6 @@ Book VIII: Angles & Trigonometric Lines
 =======================================
 
 .. rubric:: *Libro Ottavo: Della costruzione, moltiplicazione e divisione degli angoli e delle linee trigonometriche (§§ 113–123)*
-
-.. folio:: 0088
-   :page: 63
 
 .. collection::
    :sort: order

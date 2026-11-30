@@ -6,6 +6,7 @@
 :nav_title: Book V: Proportions
 :breadcrumb_title: Book V: Proportions
 :folio: 0071
+:folios: 0071
 :page: 46
 
 .. _mascheroni-libro-5-en:
@@ -18,9 +19,6 @@ Book V: Proportional Distances
 ==============================
 
 .. rubric:: *Libro Quinto: Delle distanze proporzionali (§§ 86–99)*
-
-.. folio:: 0071
-   :page: 46
 
 .. collection::
    :sort: order

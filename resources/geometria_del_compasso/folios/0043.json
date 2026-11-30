@@ -11,7 +11,9 @@
         476,
         476
       ],
-      "unit": "01-book-01/02-sec-06-notation"
+      "unit": "01-book-01/02-sec-06-notation",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

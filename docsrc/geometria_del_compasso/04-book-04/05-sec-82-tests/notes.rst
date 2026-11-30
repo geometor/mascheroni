@@ -4,6 +4,7 @@
 :nav_title: §§ 82–85: Incidence Tests
 :breadcrumb_title: §§ 82–85: Incidence Tests
 :folio: 0069
+:folios: 0069, 0070, 0071
 :page: 44
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -28,18 +29,6 @@ Paired Visual Assets
 * ``0070.g1.png`` — Archival Fig. 32 (folio 0070, p. 45): Testing whether angle DAB is right (§ 83)
 * ``0070.g2.png`` — Archival Fig. 33 (folio 0070, p. 45): Testing perpendicularity of two point-pairs (§ 84)
 * ``0071.g1.png`` — Archival Fig. 34 (folio 0071, p. 46): Testing parallelism of two virtual lines (§ 85)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0069
-   :page: 44
-
-.. folio:: 0070
-   :page: 45
-
-.. folio:: 0071
-   :page: 46
 
 ----
 

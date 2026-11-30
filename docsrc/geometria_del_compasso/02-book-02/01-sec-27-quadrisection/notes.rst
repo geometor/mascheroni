@@ -4,6 +4,7 @@
 :nav_title: §§ 27–29: Circle Quadrisection
 :breadcrumb_title: §§ 27–29: Circle Quadrisection
 :folio: 0048
+:folios: 0048, 0049
 :page: 19
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,15 +27,6 @@ Paired Visual Assets
 
 * ``0048.g1.svg`` — Calibrated 5-layer vector diagram of Book II § 27 (Fig. 9): compass-only circle quadrisection BFEf
 * ``0048.g1.png`` — Archival Fig. 9 (folio 0048, p. 19): Quadrisection and multi-division of the circumference
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0048
-   :page: 19
-
-.. folio:: 0049
-   :page: 20
 
 ----
 

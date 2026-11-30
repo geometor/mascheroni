@@ -4,6 +4,7 @@
 :nav_title: §§ 1–5: Principles
 :breadcrumb_title: §§ 1–5: Principles
 :folio: 0040
+:folios: 0040, 0041
 :page: 11
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -27,15 +28,6 @@ Paired Visual Assets
 
 * ``0040.g1.svg`` — Calibrated 5-layer vector diagram of Book I § 1 (Fig. 1): circles (A, AE) and (E, EA) intersecting at D and d
 * ``0040.g1.png`` — Archival Fig. 1 (folio 0040, p. 11): Fundamental circle intersection and equilateral chords
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0040
-   :page: 11
-
-.. folio:: 0041
-   :page: 12
 
 ----
 

@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0177
+:folios: 0177
 :title: Indice generale dell'edizione centenaria (1901)
 :nav_title: Archival Indice
 :breadcrumb_title: Archival Indice
@@ -12,9 +13,6 @@
 
 Indice generale dell'edizione centenaria (1901)
 ===============================================
-
-.. folio:: 0177
-   :page: p. 152
 
 INDICE
 ======

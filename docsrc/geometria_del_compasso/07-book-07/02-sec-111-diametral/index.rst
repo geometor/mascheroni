@@ -4,6 +4,7 @@
 :nav_title: § 111: Diametral Intersection
 :breadcrumb_title: § 111: Diametral Intersection
 :folio: 0086
+:folios: 0086
 :page: 61
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,9 +14,6 @@
 § 111: Line–Circle Intersection Through the Center
 ==================================================
 
-.. folio:: 0086
-   :page: 61
-
 **111. Problem.** Given an arc :math:`BCD` described with center :math:`A` (fig. 48); to find the two points where the straight line passing through :math:`A` and another given point :math:`L` cuts the circumference.
 
 *Solution.* With center :math:`L`, and with an arbitrary radius :math:`LP`, describe an arc cutting arc :math:`BCD` at :math:`P` and :math:`Q`. Bisect arc :math:`PQ` at :math:`m` (§ 60). Determine the semicircumference :math:`mDn` (§ 64). Then :math:`m` and :math:`n` will be the two points sought.
@@ -24,10 +22,6 @@
 
 .. picture:: 0086.g2.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VII § 111 (Fig. 48): Diametral Line–Circle Intersection
-
-.. picture:: 0086.g2.png
-   :alt: Archival Fig. 48 (folio 0086, p. 61): Intersecting a circle with a virtual line passing through its center
-
 
 .. toctree::
    :hidden:

@@ -6,6 +6,7 @@
 :nav_title: Book XII: Approximations
 :breadcrumb_title: Book XII: Approximations
 :folio: 0145
+:folios: 0145
 :page: 120
 
 .. _mascheroni-libro-12-en:
@@ -18,9 +19,6 @@ Book XII: Problems by Approximation
 ===================================
 
 .. rubric:: *Libro Duodecimo: Problemi per approssimazione (§§ 193–280)*
-
-.. folio:: 0145
-   :page: 120
 
 .. collection::
    :sort: order

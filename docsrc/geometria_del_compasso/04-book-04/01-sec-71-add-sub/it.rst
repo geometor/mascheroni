@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0065
+:folios: 0065, 0066, 0067
 :title: §§ 71–75: Addizione e sottrazione delle distanze in linea retta
 :nav_title: §§ 71–75: Add & Subtract
 :breadcrumb_title: §§ 71–75: Add & Subtract
@@ -12,9 +13,6 @@
 
 §§ 71–75: Addizione e sottrazione delle distanze in linea retta
 ===============================================================
-
-.. folio:: 0065
-   :page: p. 40
 
 **LIBRO QUARTO**
 
@@ -27,15 +25,9 @@
 .. picture:: 0065.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0065, 0065.g1)
 
-.. picture:: 0065.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0065, 0065.g1)
-
 *Sol.* Col raggio :math:`CD`, e col centro :math:`B` (se la distanza si vuol togliere da quella parte) si descriva un cerchio :math:`FGEH`. Col centro :math:`A`, e con qualche raggio si descriva un arco, che tagli il cerchio in :math:`E` ed :math:`F`. Si divida in due l'arco :math:`EGF` (§ 60) in :math:`G`. sarà il punto :math:`G` sulla retta :math:`BA`, e sarà :math:`GA` il residuo.
 
 *Dim.* Avendo i due triangoli :math:`EBG, FBG` i lati eguali; sarà l'angolo :math:`EBG = FBG` (8, lib. I). Sarà dunque l'angolo :math:`EBG` eguale alla metà dell'angolo :math:`EBF`. Avendo pure i lati eguali tra loro i due triangoli :math:`EBA, FBA`; si proverà nella stessa maniera, che anche l'angolo :math:`EBA` è la metà dell'angolo :math:`EBF`. Dunque l'angolo :math:`EBG` è eguale ad :math:`EBA`. Dunque il punto :math:`G` è sulla :math:`BA`. Ma è anche :math:`BG` eguale alla :math:`CD`. Dunque :math:`GA` sarà il residuo della :math:`AB` toltane la :math:`CD`.
-
-.. folio:: 0066
-   :page: p. 41
 
 **73.** *Prob.* Alla distanza :math:`AB` aggiungere la distanza :math:`CD` in linea retta (fig. 24).
 
@@ -48,14 +40,8 @@
 .. picture:: 0066.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0066, 0066.g1)
 
-.. picture:: 0066.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0066, 0066.g1)
-
 *Sol.* Col centro :math:`A`, e col raggio :math:`CD` si descriva un arco indefinito :math:`LMN`, ovvero un cerchio intero. Col centro :math:`B`, e con raggio arbitrario si descriva un arco, che tagli il primo ne' due punti :math:`L` ed :math:`N`. Si divida in due parti eguali l'arco :math:`LN` (§ 60) in :math:`M`. Sarà la :math:`AM` la stessa :math:`CD` posta a quel luogo, che che si voleva.
 
 *Dim.* Col metodo delle dimostrazioni de' due Problemi precedenti (§§ 72 e 73) si troverà, che essendo l'angolo :math:`LMA = NMA` (8, lib. I) :math:`= \frac{1}{2} LMN`; così pure :math:`LMB = NMB = \frac{1}{2} LMN`; sarà :math:`LMA = LMB`, e quindi :math:`ABM` retta. È poi anche eguale a :math:`CD`. Dunque ecc.
-
-.. folio:: 0067
-   :page: p. 42
 
 **75.** *Avv.* Se l'arco descritto col centro :math:`B` tagliasse ad angoli troppo acuti l'arco descritto col centro :math:`A`; il che succede, quando :math:`AB` è troppo piccola per rapporto a :math:`CD`; alla :math:`BA` si aggiunga l'eguale :math:`AE` in linea retta, e l'arco :math:`LMN` descritto col centro :math:`A` si tagli con un arco descritto col centro :math:`E` in :math:`L` ed :math:`N`. Se anche in tal caso gli angoli de' due archi riuscissero troppo acuti; si triplichi, si quadruplichi, ecc. (§ 65) la retta :math:`AB` da :math:`A` verso :math:`B`, fino a che l'ultimo suo punto preso per centro del secondo arco dia gli angoli d'intersezione in :math:`L` ed :math:`N` più vicini all'angolo retto. Si faccia lo stesso in casi simili pei §§ 72 e 73.

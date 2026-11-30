@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0040
+:folios: 0040, 0041
 :title: §§ 1–5: Principî e operazioni fondamentali del compasso
 :nav_title: §§ 1–5: Principles
 :breadcrumb_title: §§ 1–5: Principles
@@ -14,9 +15,6 @@
 §§ 1–5: Principî e operazioni fondamentali del compasso
 =======================================================
 
-.. folio:: 0040
-   :page: p. 11
-
 **LIBRO PRIMO**
 
 **PRELIMINARE**
@@ -28,15 +26,9 @@ Dati per esempio due punti :math:`A` ed :math:`E` (fig. 1); se si cerchi il terz
 .. picture:: 0040.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0040, 0040.g1)
 
-.. picture:: 0040.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0040, 0040.g1)
-
 **2.** Può accadere che la posizione di un punto si trovi col solo compasso; ma per dimostrare la proposizione ci sia bisogno di costruire la figura col mezzo della riga.
 
 Se per esempio, dati due punti :math:`A` e :math:`B`, che sieno lontani tra loro d'un certo intervallo, che si prende per l'unità, ossia si fa :math:`= 1`; si cerchi un punto :math:`D`, che sia lontano da :math:`B` dell'intervallo :math:`BD = \sqrt{3}`; la soluzione del Problema sarà come segue.
-
-.. folio:: 0041
-   :page: p. 12
 
 Col centro :math:`A`, (fig. 2) raggio :math:`AB` si descriva il cerchio :math:`BCD`. Collo stesso raggio, centro :math:`B` si descriva un arco, che tagli la circonferenza in :math:`C`. Di nuovo collo stesso raggio, centro :math:`C` si descriva un arco, che tagli la circonferenza più oltre in :math:`D`. Sarà questo il punto cercato, e trovato senza la riga.
 

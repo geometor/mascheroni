@@ -4,6 +4,7 @@
 :nav_title: § 150: Circumcenter & Duality
 :breadcrumb_title: § 150: Circumcenter & Duality
 :folio: 0111
+:folios: 0111
 :page: 86
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,12 +27,6 @@ Paired Visual Assets
 
 * ``0111.g1.svg`` — Calibrated 5-layer vector diagram of minimal-instrument duality: Mascheroni (compass only, 1797) vs. Steiner (straightedge + 1 fixed circle, 1833)
 * ``0111.g1.png`` — Archival Fig. 75 (folio 0111, p. 86): Finding the center of the circle passing through three arbitrary points
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0111
-   :page: 86
 
 ----
 

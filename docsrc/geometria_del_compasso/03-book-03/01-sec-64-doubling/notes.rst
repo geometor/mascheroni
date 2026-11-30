@@ -4,6 +4,7 @@
 :nav_title: §§ 64–65: Collinear Doubling
 :breadcrumb_title: §§ 64–65: Collinear Doubling
 :folio: 0057
+:folios: 0057
 :page: 32
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,12 +27,6 @@ Paired Visual Assets
 --------------------
 
 * ``0057.g1.svg`` — Calibrated 5-layer vector diagram of Book III § 64: collinear doubling BE = 2·AB via three hexagon steps
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0057
-   :page: 32
 
 ----
 

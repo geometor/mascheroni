@@ -4,6 +4,7 @@
 :nav_title: §§ 76–77: Erect Perpendicular
 :breadcrumb_title: §§ 76–77: Erect Perpendicular
 :folio: 0067
+:folios: 0067, 0068
 :page: 42
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -27,15 +28,6 @@ Paired Visual Assets
 
 * ``0067.g1.png`` — Archival Fig. 26 (folio 0067, p. 42): Erecting a perpendicular at endpoint B via semicircle doubling
 * ``0068.g1.png`` — Archival Fig. 27 (folio 0068, p. 43): Perpendicular of prescribed length at an endpoint
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0067
-   :page: 42
-
-.. folio:: 0068
-   :page: 43
 
 ----
 

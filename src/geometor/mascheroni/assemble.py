@@ -27,8 +27,10 @@ try:
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
+        migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
         render_provenance_table,
+        strip_superseded_png_pictures,
         sync_unit_graphics,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -40,8 +42,10 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         assemble_unit_folios,
         audit_edition_structure,
         load_structure_map,
+        migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
         render_provenance_table,
+        strip_superseded_png_pictures,
         sync_unit_graphics,
     )
 
@@ -298,9 +302,35 @@ def assemble_edition(
 
         if write:
             it_path.write_text(compiled, encoding="utf-8")
+            en_path = unit_dir / "index.rst"
+            if en_path.is_file():
+                en_txt = en_path.read_text(encoding="utf-8")
+                en_txt = strip_superseded_png_pictures(en_txt, folios)
+                en_txt = migrate_inline_folios_to_frontmatter(
+                    en_txt,
+                    explicit_folios=[r.folio_id for r in folios],
+                )
+                en_path.write_text(en_txt, encoding="utf-8")
+            for aux_name in ("summary.rst", "notes.rst"):
+                aux_path = unit_dir / aux_name
+                if aux_path.is_file():
+                    aux_txt = aux_path.read_text(encoding="utf-8")
+                    aux_txt = migrate_inline_folios_to_frontmatter(aux_txt)
+                    aux_txt = re.sub(
+                        r"\n*Tracked Archival Folios\n-{3,}\n+"
+                        r"(?=----|\.\.\s+BEGIN_FOLIO_PROVENANCE|\Z)",
+                        "\n\n",
+                        aux_txt,
+                    )
+                    aux_path.write_text(aux_txt, encoding="utf-8")
 
         synced = (
-            sync_unit_graphics(folios, unit_dir)
+            sync_unit_graphics(
+                folios,
+                unit_dir,
+                invert_art_pngs=True,
+                prune_superseded_pngs=True,
+            )
             if write
             else {"copied": [], "missing_png": [], "missing_svg": []}
         )
@@ -318,6 +348,14 @@ def assemble_edition(
                 "synced_graphics": synced["copied"],
             }
         )
+
+    if write:
+        # Migrate any inline .. folio:: blocks on book root, title-it, and section containers
+        for extra_rst in sorted(book_dir.rglob("*.rst")):
+            txt = extra_rst.read_text(encoding="utf-8")
+            if ".. folio::" in txt:
+                migrated = migrate_inline_folios_to_frontmatter(txt)
+                extra_rst.write_text(migrated, encoding="utf-8")
 
     return {"edition": EDITION_SLUG, "audit": audit, "units": units_report}
 

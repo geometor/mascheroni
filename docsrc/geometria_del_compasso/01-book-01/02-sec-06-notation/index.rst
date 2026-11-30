@@ -3,7 +3,8 @@
 :title: §§ 6–14: Compass Notation & Symmetry Lemmas
 :nav_title: §§ 6–14: Notation & Symmetry
 :breadcrumb_title: §§ 6–14: Notation & Symmetry
-:folio: 0042
+:folio: 0041
+:folios: 0041, 0042, 0043, 0044
 :page: 13
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -14,15 +15,7 @@
 §§ 6–14: Compass Notation & Symmetry Lemmas
 ===========================================
 
-.. folio:: 0041
-   :page: 12
-
-**6.** Thus then we shall reach the end of this treatise, so that no
-
-.. folio:: 0042
-   :page: 13
-
-element may be lacking whereby, with the compass alone, all those points of any Problem whatsoever may be determined which until now were wont to be determined with the circle and straightedge.
+**6.** Thus then we shall reach the end of this treatise, so that no element may be lacking whereby, with the compass alone, all those points of any Problem whatsoever may be determined which until now were wont to be determined with the circle and straightedge.
 
 **7.** Nevertheless we shall not set down all these Problems here; rather, having demonstrated the elements necessary and sufficient for all, we shall choose among them a good number of the principal ones, that is, all those that seem to us the most useful or noteworthy for a certain elegance.
 
@@ -36,12 +29,7 @@ we shall always arrange that one arc cuts the other either at right angles, if t
 
 **10.** To be briefer, without however becoming obscure, in indicating the constructions of figures we shall often employ certain abbreviations, which will be immediately understood merely by looking at the figure.
 For example in fig. 2, instead of saying: *with radius* :math:`AB`, *and with center* :math:`B` *describe an arc cutting the circumference* :math:`BCD` *at point* :math:`C`. *Then with the same radius, and with center* :math:`C` *describe an arc cutting the same circumference at* :math:`D` *etc.*;
-we shall say only: *let* :math:`AB = BC = CD`, *etc.* *be made*. For it is clear enough that the points :math:`B, C, D` by which the same circumference
-
-.. folio:: 0043
-   :page: 14
-
-:math:`BCD` is designated lie upon it; so that there is no danger of ambiguity.
+we shall say only: *let* :math:`AB = BC = CD`, *etc.* *be made*. For it is clear enough that the points :math:`B, C, D` by which the same circumference :math:`BCD` is designated lie upon it; so that there is no danger of ambiguity.
 
 **11.** Likewise, given for example three intervals :math:`AB`, :math:`CD`, :math:`EF`; if I say: *let* :math:`CD = EG`, *and* :math:`AB = FG` *be made*; it must be understood that I mean: *with radius* :math:`CD`, *and with center* :math:`E` *describe a circle, on whose circumference let point* :math:`G` *lie*.
 *Then with interval* :math:`AB`, *and with center* :math:`F` *describe another circle cutting the first at point* :math:`G`.
@@ -54,18 +42,10 @@ as if in the figure of § 11 I should name the straight line :math:`AB`, or :mat
 .. picture:: 0043.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book I § 6 (Fig. 3): Symmetric Loci on Perpendicular Bisector
 
-.. picture:: 0043.g1.png
-   :alt: Archival Fig. 2 (folio 0043, p. 14): Equidistant symmetry and perpendicular bisector criterion
-
 *Dem.* Since by construction all the sides of the triangles :math:`APp`, :math:`BPp` are respectively equal to one another, angle :math:`APp` will be equal to angle :math:`BPp` (I.8). By the same reasoning :math:`APQ = BPQ` is proved. Therefore the sum of the two angles :math:`APp`, :math:`APQ` is equal to the sum of the two :math:`BPp`, :math:`BPQ`.
 But the sum of these four angles is equal to four right angles (I.13, Coroll.). Therefore each of the two equal sums equals two right angles. Hence :math:`QPp` is a straight line (I.14). In the same manner :math:`Ppq` is proved to be a straight line. Therefore the points :math:`Q, P, p, q` lie on the same straight line.
 
-**14.** The same things remaining as in § 13, the straight lines :math:`AB`, :math:`Pp`, and likewise :math:`AB`,
-
-.. folio:: 0044
-   :page: 15
-
-:math:`Qq` will bisect each other equally at :math:`M` at right angles, and :math:`QP`, :math:`qp` will be equal.
+**14.** The same things remaining as in § 13, the straight lines :math:`AB`, :math:`Pp`, and likewise :math:`AB`, :math:`Qq` will bisect each other equally at :math:`M` at right angles, and :math:`QP`, :math:`qp` will be equal.
 
 *Dem.* Since by the equality of the sides of the two triangles :math:`APB`, :math:`ApB` we have angle :math:`PAB = pAB` (I.8). But we also have :math:`APp = ApP` (I.5). Therefore also :math:`AMP = AMp` (I.32, Cor.). Therefore both are right angles (I.13).
 And :math:`Pp` will be bisected at :math:`M` by the demonstration of Prop. 10, Book I. In the same manner it will be shown that :math:`Qq` and :math:`AB` are bisected at :math:`M`. Then from the equals :math:`QM` and :math:`qM` taking away the equals :math:`PM`, :math:`pM`, the remainders :math:`QP`, :math:`qp` will be equal.

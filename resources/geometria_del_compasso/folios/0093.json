@@ -11,7 +11,9 @@
         780,
         1068
       ],
-      "unit": "09-book-09/01-sec-124-similar"
+      "unit": "09-book-09/01-sec-124-similar",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

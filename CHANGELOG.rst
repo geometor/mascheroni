@@ -2,6 +2,11 @@
 changelog
 =========
 
+0.2.1 (2026-11-30)
+------------------
+
+- **changed**: Adopted ``photon-platform/publish`` ``v0.9.0`` + ``v0.10.0`` Book Codex standards — retained the frontispiece medallion portrait ``0013.g1.png`` in natural portrait polarity with transparent outer-corner matting (``type: portrait``, ``invert_png: false``), promoted all 84 routine geometric construction figures to interactive vector-only ``.euclid-graphic`` ``.g*.svg`` plates in ``docsrc/`` (preserving all 85 original crops in ``resources/``), updated the book hero card to ``0073.g1.svg`` (``:media_style: vector``), removed all inline ``.. folio::`` directives across the codex in favor of unbroken prose, and moved all 181 source folio links into ``:folios:`` frontmatter rendered in the Book Codex bottom navigation bar.
+
 0.2.0 (2026-11-30)
 ------------------
 

@@ -6,6 +6,7 @@
 :nav_title: Book I: Preliminaries
 :breadcrumb_title: Book I: Preliminaries
 :folio: 0040
+:folios: 0040
 :page: 11
 
 .. _mascheroni-libro-1-en:
@@ -19,9 +20,6 @@ Book I: Preliminaries
 =====================
 
 .. rubric:: *Libro Primo: Preliminare (§§ 1–26)*
-
-.. folio:: 0040
-   :page: 11
 
 .. collection::
    :sort: order

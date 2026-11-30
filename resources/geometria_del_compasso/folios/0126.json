@@ -11,7 +11,9 @@
         900,
         772
       ],
-      "unit": "11-book-11/03-sec-170-ovals-tangents"
+      "unit": "11-book-11/03-sec-170-ovals-tangents",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

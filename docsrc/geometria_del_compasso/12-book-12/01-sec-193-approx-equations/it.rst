@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0145
+:folios: 0145, 0146, 0147, 0148, 0149, 0150, 0151, 0152
 :title: §§ 193–214: Equazioni fondamentali delle corde e divisione in gradi (pp. 120–126)
 :nav_title: §§ 193–214: Chord Equations
 :breadcrumb_title: §§ 193–214: Chord Equations
@@ -13,17 +14,11 @@
 §§ 193–214: Equazioni fondamentali delle corde e divisione in gradi (pp. 120–126)
 =================================================================================
 
-.. folio:: 0145
-   :page: p. 120
-
 **LIBRO DUODECIMO**
 
 **PROBLEMI PER APPROSSIMAZIONE**
 
 **193.** Tutti i Problemi superiori al secondo grado non si possono sciogliere geometricamente colla sola riga e col compasso; ma richieggono intersezioni di curve coniche o di gradi superiori; quindi non si possono risolvere nemmeno colla sola Geometria del Compasso esattamente. Gli stromenti per descrivere la cicloide, la concoide, la ciffoide, la trattoria, ed altre tali curve, che servono alla risoluzione di que' Problemi, benchè inventati con grande ingegno e riusciti nella pratica eleganti e spediti, non ostante quando non si tratti di avere tutto l'andamento di quella curva, alla quale sono destinati, ma solo di ottenere un punto coll'intersezione di quella con altre linee, lasciano certo in pratica tale dubbio di piccoli errori, talvolta non ben calcolabili, che si avrà in moltissimi casi a preferire all'esattezza teorica di que' metodi un'approssimazione pratica abbastanza grande d'una costruzione fatta col compasso e colla riga. In questi casi dico, che il maggior numero delle volte sarà preferibile ancora una risoluzione ottenuta col solo compasso. Gli esempj lo mostreranno a chi vorrà fare il confronto delle nostre Soluzioni colle già conosciute.
-
-.. folio:: 0146
-   :page: p. 121
 
 **194.** Non essendovi finora metodo generale per ottenere colla Geometria Elementare queste approssimazioni, non si dovrà aspettare, che nemmeno io ne proponga uno per la mia *Geometria del Compasso*. Io non chiamo metodo Geometrico di approssimazione quello di ottenere prossimamente un valore coll'ajuto d'una di quelle scale, che si dicono geometriche, poichè all'uso di essa dovendo precedere un calcolo aritmetico; il metodo stesso si deve piuttosto chiamare aritmetico. Si supponga, per esempio, che si voglia la radice cubica del numero 2; l'estrazione, che si vuol fare aritmeticamente di questa radice per poter poi prendere le parti decimali o rotti di altra natura sopra una scala geometrica col compasso, ad oggetto di duplicare qualche cubo, fa sì, che il ripiego sia di ragione dell'Aritmetica, piuttosto che della Geometria.
 
@@ -32,9 +27,6 @@
 **196.** Di questi generi, e quasi classi di costruzioni io ne ho esaminate molte, e tengo a parte delle ricerche sulle medesime. La più semplice classe e quella, della quale quasi unicamente faremo uso in quest'ultimo Libro della nostra Geometria, è fondata sui tre punti memorabili :math:`a, b` ed :math:`e` (fig. 9, 11 e 12) (§ 59), che ci hanno già servito tanto ne' libri antecedenti, e sui quali venghiamo ad esporre le dodici equazioni da noi promesse (§ 59).
 
 **197.** Sia (fig. 12) il punto :math:`Z` considerato per un punto qualunque preso sul quarto di circonferenza :math:`BF` nella figura 12 costruita come nel lib. II, e nell'altro quarto :math:`Bf` sia il punto :math:`z`, cosicchè si abbia :math:`Bz = BZ`. Si avrà (§§ 20 e 21).
-
-.. folio:: 0147
-   :page: p. 122
 
 .. math::
 
@@ -74,9 +66,6 @@ ovvero
 
    (1) \quad \cos A' = \cos(45^\circ - A) - \operatorname{sen}(45^\circ - A) - \operatorname{sen} 30^\circ.
 
-.. folio:: 0148
-   :page: p. 123
-
 **202.** Se si vuole far servire questa equazione (1) alla divisione della circonferenza in quelle parti, che non si possono ottenere con precisione, si introdurrà in luogo di :math:`A` un arco preciso, per esempio la ventesima parte (fig. 12) della circonferenza :math:`= 18^\circ`, supponendo :math:`BZ = 18^\circ`, e si avrà :math:`\cos A' = \cos 27^\circ - \operatorname{sen} 27^\circ - \operatorname{sen} 30^\circ`.
 
 Ora
@@ -99,9 +88,6 @@ Si trova poi sulle tavole :math:`0{,}0629840 = \operatorname{sen} 3^\circ 36' \f
 
 **204.** Posto tutto ciò, ecco l'uso, che si potrebbe fare di questo valore per la divisione antica del cerchio. Lasciamo stare, (fig. 12) che potrebbe servire a dividere in tre un minuto primo in que' cerchj, dove fossero notati i minuti primi, poichè si troverebbero i :math:`40''`, cioè i :math:`\frac{2'}{3}` tra un minuto primo e l'altro seguente, e ciò senza l'errore di un minuto terzo; esso può anche servire a trovare la terza parte di un grado. Poichè essendo l'arco :math:`cBN = 90^\circ` ed :math:`Np = 3^\circ` (§§ 31, 43), se preso :math:`BZ = Kp`, nel qual caso riuscirà l'arco :math:`BZ = 18^\circ` (§ 32), col raggio :math:`aZ`, fatto centro in :math:`c` si descriverà un arco, esso taglierà la circonferenza tra :math:`p` e :math:`P` in un punto distante da :math:`p` di :math:`36' 40''` col piccolo errore calcolato. Si chiami :math:`y` questo punto, e si triplichi per esempio l'arco :math:`Ny = 3^\circ 36' 40''`. Avremo un arco :math:`= 10^\circ 50'` senza l'errore di tre minuti terzi, e se questa triplicazione si è fatta da :math:`N` verso :math:`G`, caderà l'ultima divisione tra :math:`\pi` e :math:`\varphi`. Si chiami :math:`\eta` il punto, dove esso cade, cosicchè :math:`N\eta = 10^\circ 50'`. Si chiami poi :math:`\mu` il punto, che è alla metà dell'arco :math:`\pi\varphi` ottenuto col § 58. Sarà l'arco :math:`\mu\eta = 20'` senza l'errore di tre minuti terzi, cioè si avrà ottenuto un terzo di grado antico con tanta precisione, ch'io non so, se abbiasi per la pratica a desiderarsene una maggiore.
 
-.. folio:: 0149
-   :page: p. 124
-
 **205.** Noi abbiamo tratto quest'esempio dalla lista di tutti i valori di :math:`\cos A'` calcolati, introducendo nell'equazione (1) in luogo di :math:`A` successivamente :math:`90^\circ, 88^\circ 30', 87^\circ`, e così in seguito fino a :math:`0^\circ`, quindi :math:`-1^\circ 30', -3^\circ` ecc. fino a :math:`-19^\circ 30'` inclusivamente; oltre il qual caso non ha più luogo l'equazione (1) venendo i suoi valori maggiori di 1.
 
 **206.** Ora proseguiremo a trovare le altre equazioni. Ogni distanza del punto :math:`b` dai punti della circonferenza, riuscendo minore del diametro 2, potrà essere corda di un arco. Questo arco, di cui la :math:`bZ` è corda si chiami :math:`B'`; si avrà :math:`\frac{1}{2}bZ = \operatorname{sen} \frac{1}{2}B'`, e chiamando :math:`B` l'arco :math:`BZ`, si avrà :math:`Zz = 2\operatorname{sen} B`, quindi dall'equazione :math:`(B)` del § 197, divisa per 4, risulterà :math:`\operatorname{sen}^2 \frac{1}{2}B' = \frac{1 - \cos B'}{2}` (§ 156) :math:`= \frac{5 - \sqrt{5}}{8} + \operatorname{sen} B \cdot \frac{\sqrt{5} - 1}{4}`. Quindi :math:`\cos B' = 1 - \left(\frac{5 - \sqrt{5}}{4}\right) - \operatorname{sen} B \cdot \frac{\sqrt{5} - 1}{2} = 1 - 2\operatorname{sen}^2 36^\circ - 2\operatorname{sen} B \operatorname{sen} 18^\circ = \cos 72^\circ - \cos(B - 18^\circ) + \cos(B + 18^\circ)` (§§ 156, 159). Si avrà dunque
@@ -111,9 +97,6 @@ Si trova poi sulle tavole :math:`0{,}0629840 = \operatorname{sen} 3^\circ 36' \f
    (2) \quad \cos B' = \operatorname{sen} 18^\circ + \cos(B + 18^\circ) - \cos(B - 18^\circ).
 
 **207.** Parimente se si chiami :math:`E'` l'arco, del quale è corda la :math:`eZ`, ed :math:`E` l'arco :math:`BZ`, si avrà dall'equazione :math:`(E)` (§ 197) :math:`\operatorname{sen}^2 \frac{1}{2}E' = \frac{1 - \cos E'}{2} = \frac{3 - \sqrt{2}}{4} - \operatorname{sen} E \cdot \frac{\sqrt{2 - \sqrt{2}}}{2}`. Quindi ne viene
-
-.. folio:: 0150
-   :page: p. 125
 
 .. math::
 
@@ -140,9 +123,6 @@ Quindi finalmente
    (4) \quad \operatorname{sen} A = \frac{1}{2}[\operatorname{sen} 45^\circ + \operatorname{sen}(45^\circ - A') + \cos(45^\circ - A')].
 
 **210.** Istessamente se sia noto l'arco :math:`B'`, di cui è corda la distanza :math:`bZ`, e si cerchi l'arco :math:`B = BZ` per via della :math:`Zz`, che è corda di :math:`2B`; moltiplicando l'equazione :math:`(B)` (§ 197) per :math:`\sqrt{5} + 1`, per essere :math:`(bB)^2 = \frac{5 - \sqrt{5}}{2}` ed :math:`Ab = \frac{1}{2}(\sqrt{5} - 1)`, avremo :math:`(bZ)^2 (\sqrt{5} + 1) = 2\sqrt{5} + 4\operatorname{sen} B`, e sostituendo il valore di :math:`(bZ)^2 = 4\operatorname{sen}^2 \frac{1}{2}B' = 2 - 2\cos B'` (§ 156), si avrà dopo fatte le riduzioni :math:`\operatorname{sen} B = \frac{1}{2} - 2\cos B' \cdot \left(\frac{\sqrt{5} + 1}{4}\right)`. Ora essendo :math:`Bb` il lato del pentagono :math:`= \sqrt{\frac{5 - \sqrt{5}}{2}}` corda di :math:`72^\circ`, sarà :math:`\frac{1}{2}\sqrt{\frac{5 - \sqrt{5}}{2}} = \operatorname{sen} 36^\circ`. Quindi :math:`\frac{1}{4} \cdot \frac{5 - \sqrt{5}}{2} = \operatorname{sen}^2 36^\circ`; quindi :math:`1 - \operatorname{sen}^2 36^\circ = \cos^2 36^\circ = \operatorname{sen}^2 54^\circ` :math:`= \frac{6 + 2\sqrt{5}}{16} = \left(\frac{\sqrt{5} + 1}{4}\right)^2`; quindi risulterà :math:`\operatorname{sen} B = \frac{1}{2} - 2\cos B' \operatorname{sen} 54^\circ`, e finalmente (§ 157)
-
-.. folio:: 0151
-   :page: p. 126
 
 .. math::
 
@@ -174,8 +154,5 @@ e dividendo per 4, e considerando, che è :math:`\sqrt{2 + \sqrt{2}} = 2\operato
 **212.** Così dalle tre equazioni :math:`(A), (B)` ed :math:`(E)` ne abbiamo ricavate sei, per mezzo delle quali da archi dati possiamo ricavare nuovi archi coll'ajuto dei soli tre punti :math:`a, b` ed :math:`e` e insieme le nuove loro corde.
 
 **213.** Potendo essere infiniti gli archi dati, sono ancora infiniti i casi di ciascuna di queste equazioni. Ma se non ci vogliamo prevalere che degli archi, che si possono trovare per mezzo degli stessi tre punti :math:`a, b` ed :math:`e`, essi sarebbero 120 per ogni equazione, quando per alcuna di esse non vi fossero alcuni limiti particolari. Difatti potendosi per via di quei tre punti la circonferenza in 240 parti eguali (§ 57), e per conseguenza la semicirconferenza in 120, saranno 60 i punti :math:`Z` e 60 i :math:`z`, che presi insieme determinerebbero 120 casi per ogni equazione. Ma alcuna di esse avrà dei limiti particolari.
-
-.. folio:: 0152
-   :page: p. 127
 
 **214.** Per esempio s'io volessi prendere sul compasso la corda :math:`3^\circ`, cioè della centoventesima parte della circonferenza (§ 42), e collocando la punta del compasso in :math:`a` segnare un arco, esso non potrebbe tagliare la circonferenza in alcun punto :math:`Z`, essendo questa corda minore della distanza :math:`aF = \sqrt{2} - 1`. Non si potrà dunque nell'equazione (4) introdurre in luogo :math:`A'` l'arco di :math:`3^\circ`, e se ciò si volesse fare, ne verrebbe un valore maggiore dell'unità, cioè assurdo per :math:`\operatorname{sen} A`. Per vedere, quale sia il primo arco, che si potrà introdurre in luogo di :math:`A'` tra gli archi della serie :math:`1^\circ 30', 3^\circ, 4^\circ 30'`, ecc., si osservi di che arco sia corda la distanza :math:`aF`, che è la minima del punto :math:`a` dal cerchio, ed è :math:`= \sqrt{2} - 1 = 2\operatorname{sen} 45^\circ - \frac{1}{2} = 0{,}91421356 = \cos 23^\circ 54'+`. Dunque il primo arco, che si possa adoperare di quelli, che si trovano per via dei tre punti :math:`a, b` ed :math:`e`, sarà l'arco di :math:`24^\circ`. Dietro ad esso poi si potranno adoperare tutti gli altri in serie :math:`25^\circ 30', 27^\circ, 29^\circ 30'`, ecc. sino al :math:`180^\circ`; poichè le corde di tutti questi possono essere distanze dal punto :math:`a` da qualche punto :math:`Z`, ovvero :math:`z` della circonferenza.

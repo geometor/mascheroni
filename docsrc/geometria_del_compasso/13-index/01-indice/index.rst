@@ -4,6 +4,7 @@
 :nav_title: Archival Indice
 :breadcrumb_title: Archival Indice
 :folio: 0177
+:folios: 0177
 :page: 152
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 ===================================
 Archival Table of Contents (Indice)
 ===================================
-
-.. folio:: 0177
-   :page: 152
 
 **INDEX**
 
@@ -33,8 +31,6 @@ Archival Table of Contents (Indice)
 * **BOOK X.** *Of centers* — Page 82
 * **BOOK XI.** *Miscellaneous problems* — Page 86
 * **BOOK XII.** *Problems by approximation* — Page 120
-
-
 
 .. toctree::
    :hidden:

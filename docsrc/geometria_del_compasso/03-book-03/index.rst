@@ -6,6 +6,7 @@
 :nav_title: Book III: Linear Distances
 :breadcrumb_title: Book III: Linear Distances
 :folio: 0057
+:folios: 0057
 :page: 32
 
 .. _mascheroni-libro-3-en:
@@ -19,9 +20,6 @@ Book III: Multiplication & Division of Straight Distances
 =========================================================
 
 .. rubric:: *Libro Terzo: Della moltiplicazione e divisione delle distanze in linea retta (§§ 64–70)*
-
-.. folio:: 0057
-   :page: 32
 
 .. collection::
    :sort: order

@@ -4,6 +4,7 @@
 :nav_title: §§ 15–22: Metric Identities
 :breadcrumb_title: §§ 15–22: Metric Identities
 :folio: 0045
+:folios: 0045, 0046
 :page: 16
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,15 +27,6 @@ Paired Visual Assets
 
 * ``0045.g1.png`` — Archival Fig. 3 (folio 0045, p. 16): Collinear cevian and Stewart-type distance identity
 * ``0046.g1.png`` — Archival Fig. 4 (folio 0046, p. 17): Isosceles secant-chord proportion
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0045
-   :page: 16
-
-.. folio:: 0046
-   :page: 17
 
 ----
 

@@ -4,6 +4,7 @@
 :nav_title: §§ 71–75: Add & Subtract
 :breadcrumb_title: §§ 71–75: Add & Subtract
 :folio: 0065
+:folios: 0065, 0066
 :page: 40
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,15 +27,6 @@ Paired Visual Assets
 
 * ``0065.g1.png`` — Archival Fig. 24 (folio 0065, p. 40): Collinear addition and subtraction of distances AB ± CD
 * ``0066.g1.png`` — Archival Fig. 25 (folio 0066, p. 41): Laying off a larger distance CD along ray AB
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0065
-   :page: 40
-
-.. folio:: 0066
-   :page: 41
 
 ----
 

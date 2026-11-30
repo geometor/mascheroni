@@ -4,6 +4,7 @@
 :nav_title: § 99: Mean Proportional
 :breadcrumb_title: § 99: Mean Proportional
 :folio: 0075
+:folios: 0075
 :page: 50
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -25,12 +26,6 @@ Paired Visual Assets
 --------------------
 
 * ``0075.g2.png`` — Archival Fig. 42 (folio 0075, p. 50): Mean proportional BM = sqrt(AB · CD)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0075
-   :page: 50
 
 ----
 

@@ -11,7 +11,9 @@
         424,
         332
       ],
-      "unit": "01-book-01/03-sec-15-metric-lemmas"
+      "unit": "01-book-01/03-sec-15-metric-lemmas",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         328,
         392
       ],
-      "unit": "01-book-01/04-sec-23-parallelograms"
+      "unit": "01-book-01/04-sec-23-parallelograms",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

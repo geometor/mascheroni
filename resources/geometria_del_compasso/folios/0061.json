@@ -11,7 +11,9 @@
         636,
         740
       ],
-      "unit": "03-book-03/04-sec-68-trisection"
+      "unit": "03-book-03/04-sec-68-trisection",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

@@ -11,7 +11,9 @@
         416,
         384
       ],
-      "unit": "04-book-04/02-sec-76-perpendiculars"
+      "unit": "04-book-04/02-sec-76-perpendiculars",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         536,
         440
       ],
-      "unit": "04-book-04/03-sec-78-drop-perp"
+      "unit": "04-book-04/03-sec-78-drop-perp",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g3",
@@ -33,7 +37,9 @@
         476,
         288
       ],
-      "unit": "04-book-04/04-sec-80-parallels"
+      "unit": "04-book-04/04-sec-80-parallels",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

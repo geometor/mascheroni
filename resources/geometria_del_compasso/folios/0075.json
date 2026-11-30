@@ -11,7 +11,9 @@
         544,
         604
       ],
-      "unit": "05-book-05/04-sec-97-golden-section"
+      "unit": "05-book-05/04-sec-97-golden-section",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         692,
         448
       ],
-      "unit": "05-book-05/05-sec-99-mean-prop"
+      "unit": "05-book-05/05-sec-99-mean-prop",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

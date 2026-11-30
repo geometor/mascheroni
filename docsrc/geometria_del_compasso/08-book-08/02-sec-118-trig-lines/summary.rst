@@ -4,6 +4,7 @@
 :nav_title: §§ 118–123: Sine, Cosine, Tangent
 :breadcrumb_title: §§ 118–123: Sine, Cosine, Tangent
 :folio: 0090
+:folios: 0090
 :page: 65
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 ===========================================================
 §§ 118–123: Angle Bisection & Trigonometric Lines — Summary
 ===========================================================
-
-.. folio:: 0090
-   :page: 65
 
 Angle bisection for unequal arms (§ 118) and complete bidirectional compass constructions between circular arcs and sine, cosine, tangent, and secant (§§ 119–123, Figs. 54–57).

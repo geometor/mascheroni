@@ -11,7 +11,9 @@
         512,
         524
       ],
-      "unit": "09-book-09/03-sec-135-given-side"
+      "unit": "09-book-09/03-sec-135-given-side",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         672,
         576
       ],
-      "unit": "09-book-09/03-sec-135-given-side"
+      "unit": "09-book-09/03-sec-135-given-side",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

@@ -11,7 +11,9 @@
         588,
         572
       ],
-      "unit": "12-book-12/05-sec-273-sphere-cube"
+      "unit": "12-book-12/05-sec-273-sphere-cube",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         572,
         624
       ],
-      "unit": "12-book-12/05-sec-273-sphere-cube"
+      "unit": "12-book-12/05-sec-273-sphere-cube",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

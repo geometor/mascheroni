@@ -4,6 +4,7 @@
 :nav_title: § 68: Distance Trisection
 :breadcrumb_title: § 68: Distance Trisection
 :folio: 0061
+:folios: 0061, 0062
 :page: 36
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -27,15 +28,6 @@ Paired Visual Assets
 
 * ``0061.g1.svg`` — Calibrated 5-layer vector diagram of Book III § 68 (Fig. 20): authentic compass trisection AT = Tt = tB = AB/3
 * ``0061.g1.png`` — Archival Fig. 20 (folio 0061, p. 36): Mascheroni's exact compass-only trisection of AB
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0061
-   :page: 36
-
-.. folio:: 0062
-   :page: 37
 
 ----
 

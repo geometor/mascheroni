@@ -4,6 +4,7 @@
 :nav_title: § 99: Mean Proportional
 :breadcrumb_title: § 99: Mean Proportional
 :folio: 0075
+:folios: 0075
 :page: 50
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 ==================================================
 § 99: Mean Proportional by Compass Alone — Summary
 ==================================================
-
-.. folio:: 0075
-   :page: 50
 
 Exact compass-only geometric mean :math:`BM = \sqrt{AB \cdot CD}` (§ 99, Fig. 42), closing Book V and opening the radical constructions of Book VI.

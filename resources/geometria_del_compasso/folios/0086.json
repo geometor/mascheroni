@@ -11,7 +11,9 @@
         796,
         564
       ],
-      "unit": "07-book-07/01-sec-110-line-circle"
+      "unit": "07-book-07/01-sec-110-line-circle",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         448,
         468
       ],
-      "unit": "07-book-07/02-sec-111-diametral"
+      "unit": "07-book-07/02-sec-111-diametral",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

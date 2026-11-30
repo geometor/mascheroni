@@ -4,6 +4,7 @@
 :nav_title: §§ 40–44: Pentagon & Decagon
 :breadcrumb_title: §§ 40–44: Pentagon & Decagon
 :folio: 0053
+:folios: 0053, 0054
 :page: 24
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,15 +27,6 @@ Paired Visual Assets
 
 * ``0053.g1.svg`` — Calibrated 5-layer vector diagram of Book II §§ 40–41 (Fig. 12): regular pentagon, decagon, and Golden Ratio φ⁻¹
 * ``0053.g1.png`` — Archival Fig. 12 (folio 0053, p. 24): Master compass plate for 5, 10, 20, 120, and 240 divisions
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0053
-   :page: 24
-
-.. folio:: 0054
-   :page: 25
 
 ----
 
