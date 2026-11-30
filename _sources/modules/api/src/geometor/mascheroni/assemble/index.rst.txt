@@ -1,0 +1,74 @@
+src.geometor.mascheroni.assemble
+================================
+
+.. py:module:: src.geometor.mascheroni.assemble
+
+.. autoapi-nested-parse::
+
+   Auditable folio-to-codex assembly pipeline for GEOMETOR Mascheroni.
+
+   Compiles the 162 visually verified 1901 Palermo Centenary Italian folio
+   transcriptions under ``resources/geometria_del_compasso/folios/`` into all 55
+   Book Codex ``it.rst`` leaves under ``docsrc/geometria_del_compasso/``,
+   synchronizes all paired archival plates, and injects live GitHub scholar-audit
+   provenance tables into every leaf's ``notes.rst``.
+
+   Usage::
+
+       python -m geometor.mascheroni.assemble --check
+       python -m geometor.mascheroni.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.mascheroni.assemble.EDITION_SLUG
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.mascheroni.assemble.default_repo_root
+   src.geometor.mascheroni.assemble.collect_edition_folios
+   src.geometor.mascheroni.assemble.inject_provenance_into_notes
+   src.geometor.mascheroni.assemble.assemble_edition
+   src.geometor.mascheroni.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'geometria_del_compasso'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/mascheroni`` repository.
+
+
+.. py:function:: collect_edition_folios(repo_root: pathlib.Path) -> dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]
+
+   Load all transcribed content folios and group them by canonical relative unit ID.
+
+
+.. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
+
+   Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
+
+   Audit and compile all 55 Italian leaves of *La Geometria del Compasso*.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entry point for the GEOMETOR Mascheroni auditable folio assembler.
+
+

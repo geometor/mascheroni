@@ -1,29 +1,29 @@
-:order: 1
+:type: it
 :layout: book
+:order: 1
+:folio: 0013
 :title: Ritratto e Frontespizio (Palermo, 1901)
 :nav_title: Portrait & Title Page
 :breadcrumb_title: Portrait & Title Page
-:folio: 0013
 :page: frontispiece
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-00-preface-01-portrait-title-it:
 
-=======================================
 Ritratto e Frontespizio (Palermo, 1901)
 =======================================
 
 .. folio:: 0013
-   :page: frontispiece
+   :page: p. frontispiece
 
 .. picture:: 0013.g1.png
-   :alt: Medallion portrait of Lorenzo Mascheroni (1750–1800), frontispiece of the 1901 Palermo centenary edition
+   :alt: Ritratto di Lorenzo Mascheroni (1750–1800), frontespizio dell'edizione centenaria (Palermo, 1901)
 
 | **Lorenzo Mascheroni**
-| (1750–1800)
+| (1750-1800)
 
 .. folio:: 0014
-   :page: title
+   :page: p. title
 
 | **LORENZO MASCHERONI**
 |
@@ -32,5 +32,5 @@ Ritratto e Frontespizio (Palermo, 1901)
 | *(Nuova edizione)*
 |
 | PALERMO
-| PREM. CASA ED. «ERA NOVA»
+| PREM. CASA ED. « ERA NOVA »
 | 1901
