@@ -1,0 +1,47 @@
+:folio: 0147
+:page: 122
+:book: Libro Duodecimo
+:unit: 12-book-12/01-sec-193-approx-equations
+:title: §§ 197–201: Equazioni fondamentali (A), (B), (E) e prima formula (1) (p. 122)
+:language: it
+:status: ok
+
+lunque preso sul quarto di circonferenza :math:`BF` nella figura 12 costruita come nel lib. II, e nell'altro quarto :math:`Bf` sia il punto :math:`z`, cosicchè si abbia :math:`Bz = BZ`. Si avrà (§§ 20 e 21).
+
+.. math::
+
+   \begin{aligned}
+   (A) \dots (aZ)^2 &= (aB)^2 - Zz \cdot Aa, \\
+   (B) \dots (bZ)^2 &= (bB)^2 + Zz \cdot Ab, \\
+   (E) \dots (eZ)^2 &= (eB)^2 - Zz \cdot Ae.
+   \end{aligned}
+
+**198.** Se vogliamo le equazioni per le distanze dei tre punti :math:`a, b` ed :math:`e` dal punto :math:`z`, non si avranno, che a cambiare i segni nel secondo membro delle equazioni antecedenti, e si avrà (§§ 20 e 21)
+
+.. math::
+
+   \begin{aligned}
+   (A') \dots (az)^2 &= (aB)^2 + zZ \cdot Aa, \\
+   (B') \dots (bz)^2 &= (bB)^2 - zZ \cdot Ab, \\
+   (E') \dots (ez)^2 &= (eB)^2 + zZ \cdot Ae.
+   \end{aligned}
+
+**199.** Essendo :math:`Zz`, corda dell'arco doppio di :math:`BZ`, :math:`= 2\operatorname{sen} BZ`; ed essendo nella supposizione di :math:`AB = 1`, che noi sempre riterremo, :math:`(aB)^2 = (BD)^2 = 3` (§ 2); :math:`(Aa)^2 = 2` (§ 27); :math:`(Bb)^2 = \frac{5 - \sqrt{5}}{2}` (§ 182); :math:`(Ae) = 2 - \sqrt{2}` (§ 38), quindi :math:`(eB)^2 = (AB)^2 + (Ae)^2 = 3 - \sqrt{2}`; :math:`Ab = \frac{1}{2}(\sqrt{5} - 1)` (§ 181); se si faccia :math:`aZ = a`, si avrà :math:`(A') \dots a^2 = 3 - 2\operatorname{sen} A \cdot \sqrt{2}`; comprendiamo sotto questa equazione anche il caso, che l'arco :math:`A` sia negativo, cioè :math:`Bz`, nel quale il segno prefisso a :math:`2\operatorname{sen} A \cdot \sqrt{2}` si cambia in :math:`+`.
+
+**200.** Il valore di :math:`a` può sempre essere quello d'una qualche corda del cerchio :math:`BDd`, fuori che nel caso, che la distanza :math:`az` espressa per :math:`a` superi il valore di 2. Per calcolare più facilmente il valore di :math:`a` in questi casi, essendo :math:`\sqrt{2} = BF = 2\operatorname{sen} 45^\circ`, e :math:`2\operatorname{sen} A \operatorname{sen} 45^\circ = \cos(A - 45^\circ) - \cos(A + 45^\circ) = \cos(45^\circ - A) - \operatorname{sen}(45^\circ - A)` (§ 159), si avrà
+
+.. math::
+
+   (*) \quad a^2 = 3 - 2\cos(45^\circ - A) + 2\operatorname{sen}(45^\circ - A).
+
+**201.** Negli altri casi, nei quali :math:`a` è minore di 2, chiamando :math:`A'` quell'arco, del quale :math:`a` è corda, si avrà :math:`\frac{a^2}{4} = \operatorname{sen}^2 \frac{1}{2}A' = \frac{1 - \cos A'}{2}` (156) :math:`= \frac{3}{4} - \operatorname{sen} A \cdot \sqrt{\frac{1}{2}} = \frac{3}{4} - \operatorname{sen} A \cdot \cos 45^\circ`; quindi riducendo :math:`\cos A' = 2\operatorname{sen} A \cdot \cos 45^\circ - \frac{1}{2}`; quindi ancora (§ 157)
+
+.. math::
+
+   \cos A' = \operatorname{sen}(A + 45^\circ) + \operatorname{sen}(A - 45^\circ) - \operatorname{sen} 30^\circ,
+
+ovvero
+
+.. math::
+
+   (1) \quad \cos A' = \cos(45^\circ - A) - \operatorname{sen}(45^\circ - A) - \operatorname{sen} 30^\circ.

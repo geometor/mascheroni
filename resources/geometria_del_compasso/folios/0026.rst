@@ -1,0 +1,25 @@
+:folio: 0026
+:page: XIII
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/03-fazzari-critical-note
+:title: Fazzari sulla Geometrografia e la fortuna dell'opera (p. XIII)
+:language: it
+:kind: frontmatter
+:status: ok
+
+12\. Seguitiamo l'enumerazione delle opere del Mascheroni.
+
+*Notizie generali del nuovo sistema dei pesi e misure dedotte dalla grandezza della Terra* (Milano, 1798, in-8°).
+
+Cesare Beccaria fin dal 25 gennaio 1780 avea presentato una relazione al Magistrato Camerale per lo Stato di Milano per la uniformità delle misure di lunghezze, proponendo di dividere le dette misure in frazioni decimali; ma la proposta dell'autore del celebre libro *Dei delitti e delle pene* rimase inascoltata fino a quando il Consiglio legislativo della Repubblica Cisalpina l'11 marzo 1798 non approvò di eleggere una speciale Commissione per statuire un sistema decimale di pesi, misure e monete analogo a quello della Repubblica Francese. Fra' Commissari eravi il Mascheroni, il quale, per rendere accetto al pubblico il nuovo sistema, spiegandone tutta l'utilità pratica, publicò detto opuscolo, che gli procurò l'onore di essere chiamato fra' delegati della Repubblica francese e degli Stati alleati o neutri nella Commissione che dovea stabilire le nuove comuni misure; onore ch'Egli pagò con la morte.
+
+13\. Nel vol. IX delle *Memorie di Matematica e Fisica della Società Italiana delle scienze*, (Modena, 1802) trovasi inserita un'opera postuma del Mascheroni dal titolo
+
+*Spiegazione popolare della maniera con la quale si regola l'anno sestile o intercalare ed il cominciamento dell'anno Republicano*, ch'egli avea mandato il 24 Germinale an. VII (13 aprile 1799) al Serbelloni, ambasciatore della Repubblica Cisalpina presso la Repubblica Francese.
+
+Di questo studio il Reullier così scrivea al Serbelloni: « Cet ouvrage m'a paru infiniment propre à rendre familieres ces idées naturellement abstraites. Il ne peut á mon avis qu'être très-utile á l'Italie, et faire honneur á son Auteur ».
+
+* * *
+
+Morto il Mascheroni, i numerosi suoi manoscritti esistenti a Parigi furono consegnati al fratello Giuseppe e da questi venduti nel 1819 al dotto bibliofilo avv. Aloisio Fantoni di Rovetta, il quale con venerabile affetto li ordinò, legandoli in volumi. Morto nel 1874 il Fantoni, gli eredi ne proposero la vendita ed il D.r Vincenzo Barca ne facea l'acquisto; morto questi i preziosi volumi passarono alla di lui erede la Signora Chiarina Barca-Albani.

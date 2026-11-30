@@ -1,0 +1,31 @@
+:folio: 0159
+:page: 134
+:book: Libro Duodecimo
+:unit: 12-book-12/03-sec-236-minutes-decimal
+:title: §§ 236–240: Archi di 15', 10', 5' e 6' (p. 134)
+:language: it
+:status: ok
+
+Impiegando sole otto cifre decimali si ha
+
+.. math::
+
+   \cos 87^\circ 15' 1'' = 0{,}04797229.
+
+Si ha dunque per :math:`1''` la differenza 584. Se 584 dà di differenza :math:`60'''`, 7 darà :math:`\frac{105}{146}` di minuto terzo. Sarà dunque l'arco :math:`E'`, del quale è corda la :math:`eZ'`, di :math:`87^\circ 15` con una mancanza minore di un minuto terzo.
+
+**237.** Si potrà per mezzo di questo Problema dividere la circonferenza in 1440 parti, cioè in tanti quarti di grado, senzachè vi sia in alcun punto di divisione l'errore di tre minuti terzi. Poichè fatte sopra ogni arco :math:`P\delta` di :math:`1^\circ 30'` tre divisioni di :math:`15'` in :math:`15'` da :math:`P` verso :math:`\delta` e due da :math:`\delta` verso :math:`P`, resterà l'arco :math:`P\delta` diviso in sei parti, ciascuna delle quali sarà di un quarto di grado senza l'errore indicato nella posizione di alcun punto di divisione. Così nel resto della circonferenza. Quindi innanzi supporremo la circonferenza divisa in gradi e quarti, che per semplicità del calcolo supporremo esatti. Si potrà tener conto dei loro errori, qualor si voglia.
+
+**238. Prob.** Trovare un arco di :math:`10'`, ossia la sesta parte di un grado senza l'errore di :math:`10'''`, ossia della sesta parte d'un secondo.
+
+*Sol.* Sia l'arco :math:`Bz = -49^\circ 30'`; sarà la distanza :math:`bz` eguale alla corda dell'arco :math:`38^\circ 50'`, senza l'errore indicato. Sottraendo poi l'arco :math:`38^\circ 50'` dall'arco :math:`39^\circ = \frac{13}{120}` della circonferenza, che si ha col § 42, rimarrà l'arco di :math:`10'`.
+
+*Dim.* Se nell'equazione (2) si porrà :math:`B = -49^\circ 30'`, ne verrà :math:`\cos B' = 0{,}7789738 = \cos 38^\circ 49' \frac{1819}{1824}`. Si ha dunque :math:`B' = 38^\circ 50'` col difetto di :math:`9'''`.
+
+**239.** Sottraendo da un arco di :math:`50'` mancante di :math:`9'''` un arco di :math:`45'` (§ 237) mancante di qualche minuto terzo, si avrà l'arco di :math:`5'`, ossia la dodicesima parte del grado senza l'errore di :math:`9'''`.
+
+**240. Prob.** Trovare l'arco di :math:`6'`, ossia un decimo di grado senza l'errore di :math:`13'''`.
+
+*Sol.* Sia l'arco :math:`BZ = 45^\circ`, cioè sia l'arco :math:`BG`. Si prenda sul compasso la distanza :math:`BG`, e fatto centro in :math:`b` si tagli la circonferenza in :math:`z`. Sarà l'arco :math:`Bz = -40^\circ 6'`, senza l'errore indicato. Sottraendo l'arco di :math:`-40^\circ` (§ 237), resterà l'arco di :math:`6'`.
+
+*Dim.* Se nell'equazione (5) si ponga :math:`B' = 45^\circ`; ne verrà

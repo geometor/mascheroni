@@ -1,0 +1,26 @@
+Folio 0078 (p. 53) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0077.rst``): Completion of § 100 *Dim.* and complete § 101.
+- **Current Folio** (``0078.rst``): Complete §§ 102–103 (``06-book-06/01-sec-100-roots-1-10``), followed by ``.. unit-break:: 06-book-06/02-sec-104-half-roots`` and opening of § 104 (*Prob.* and first four paragraphs of *Sol.*).
+- **Following Folio** (``0079.rst``): Continuation of § 104 *Sol.*, half-roots table (:math:`\frac{1}{2}\sqrt{1}`–:math:`\frac{1}{2}\sqrt{25}`), and opening of *Dim.*.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``53`` (top right corner; omitted from ``0078.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0078.g1``** (``0078.g1.png`` + ``0078.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 45`` beside § 104 *Sol.*, showing the dense compass lattice centred on unit circle :math:`BDd` with points :math:`a, \alpha, C, D, E, F, H, L, l, M, m, N, n, O, o, P, p, Q, q, R, S, s, T, V, v, g`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Clipped Right Margin (`radic`)**: At the end of line 1 of § 104, the final ``i`` of ``radici`` is lost/clipped at the right margin (printed ``radic``); transcribed as ``radici``.
+- **Multi-Unit Boundary**: Transitions via ``.. unit-break:: 06-book-06/02-sec-104-half-roots`` immediately before ``**104.**``.

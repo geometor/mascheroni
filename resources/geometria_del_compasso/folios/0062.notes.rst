@@ -1,0 +1,29 @@
+Folio 0062 (Page 37) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0061.rst``): Printed page ``36``, ending mid-sentence in § 68 *Sol.* at ``e coi centri``.
+- **Current Folio** (``0062.rst``): Printed page ``37``, completing § 68 (unit ``03-book-03/04-sec-68-trisection``) and opening § 69 *Es. I* after ``.. unit-break:: 03-book-03/05-sec-69-n-division``.
+- **Following Folio** (``0063.rst``): Printed page ``38``, continuing § 69 with *Es. II* and *Sol. II*.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``37`` (omitted from ``0062.rst``).
+- Lower-left margin bears a small stray ink blotch/smudge below the text block.
+
+Graphics & Ornaments
+--------------------
+
+- **``0062.g1``** (``0062.g1.png`` and calibrated vector ``0062.g1.svg``, registered in ``0062.json``): Wide black-ground woodcut diagram (*Fig. 21*) centered below § 69 *Sol.*, illustrating 5-part division of :math:`AB` via quintupled segment :math:`BH`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer's Typos & Punctuation Preserved**:
+  - § 69 *Es. I.*: ``AE, EF, FG GH`` omits the comma between ``FG`` and ``GH``; preserved verbatim.
+  - § 69 *Es. I.*: ``Sàrà la distanza`` prints an accented first ``a`` (``Sàrà`` for *Sarà*); preserved verbatim.
+- **Fractions**: Rendered printed ``4/3 AB`` and ``1/3 AB`` as ``\frac{4}{3} AB`` and ``\frac{1}{3} AB`` inside ``:math:``.
+- **Unit Boundary**: Inserted ``.. unit-break:: 03-book-03/05-sec-69-n-division`` immediately before ``**69.**``.

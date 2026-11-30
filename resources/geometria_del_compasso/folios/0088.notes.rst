@@ -1,0 +1,11 @@
+:folio: 0088
+:page: 63
+:unit: 07-book-07/03-sec-112-line-line
+
+Folio 0088 Notes (p. 63)
+========================
+
+* **Running Header / Page Number:** ``63`` (top right).
+* **Units:** Closes ``07-book-07/03-sec-112-line-line`` (conclusion of § 112 demonstration), then switches via ``.. unit-break:: 08-book-08/01-sec-113-angle-copy`` to **LIBRO OTTAVO** (§§ 113–114 start).
+* **Plates:** ``0088.g1`` (Fig. 51, placed alongside § 113).
+* **Philological & Orthographic Notes:** Preserved 1901 printing ``intendiremo`` (line-broken ``inten-`` / ``diremo``) and comma after ``dato`` (``ovvero dato, alcuno di essi``) in § 113. Normalized typographic spacing after apostrophes (``l'angolo``, ``un'altra``). Continuation at foot of page: ``e col`` passes directly to ``centro a`` on folio ``0089``.

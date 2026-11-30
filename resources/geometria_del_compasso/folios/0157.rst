@@ -1,0 +1,19 @@
+:folio: 0157
+:page: 132
+:book: Libro Duodecimo
+:unit: 12-book-12/02-sec-215-twelve-equations
+:title: §§ 231–233: Uso delle dodici equazioni e arco di un grado (p. 132)
+:language: it
+:status: ok
+
+a qualche valore utile e cercato nella soluzione de' Problemi; avremo il vantaggio di arrivare all'intento per una via semplicissima. Poichè non si avranno ad impiegare altri punti presi fuori della circonferenza, che i soli tre già rimarcati tante volte :math:`a, b` ed :math:`e`, e nella circonferenza qualcuno di quelli, che servono alla divisione esatta della circonferenza per via delle soluzioni dei Problemi del lib. II. Passiamo dunque oramai a darne varj esempj.
+
+**232.** E prima vedremo come si possa dividere il cerchio alla maniera antica in gradi e minuti, senza l'errore di secondi. Per far questo (fig. 12) supporremo, che la circonferenza del cerchio :math:`BDd` sia divisa in dugento quaranta parti (§§ 57, 58), ciascuna delle quali come la :math:`P\delta` contiene :math:`1^\circ 30'`, e che la numerazione positiva cominci da :math:`B` verso :math:`F`, e una simile numerazione negativa vada da :math:`B` verso :math:`f`, e sieno i punti :math:`Z` e :math:`Z'` punti vaghi, che non hanno per ora altra condizione, se non che si trovino tra :math:`B` ed :math:`F` sulla circonferenza; e istessamente i punti :math:`z` e :math:`z'` tra :math:`B` ed :math:`f`. Questo lo facciamo a scanso delle troppe figure, che bisognerebbero se se ne replicasse una ad ogni Problema. Inoltre la minutezza delle divisioni appena le lascerebbe scorgere anche in figure molto maggiori della fig. 12.
+
+**233. Prob.** Trovare l'arco d'un grado antico, ossia di :math:`1^\circ`, senza l'errore di mezzo secondo (fig. 12).
+
+*Sol. I.* Sia l'arco :math:`Bz = -55^\circ 30'` (§ 232). Si prenda sul compasso la distanza :math:`bz`, e fatto centro in :math:`e` si segni un arco, che tagli la circonferenza in un punto :math:`Z`. Sarà l'arco :math:`BZ = 52^\circ 59' \frac{1739}{1751}`, cioè di :math:`53^\circ`, senza che vi manchino venticinque minuti terzi. Si ha poi nelle divisioni da :math:`B` verso :math:`F` eseguite col Problema § 42 l'arco di :math:`54^\circ = \frac{18}{120}`. Si avrà dunque anche l'arco :math:`54^\circ - 53^\circ = 1^\circ` colla approssimazione, che si voleva.
+
+*Dim.* Se nell'equazione (12) si faccia :math:`B = -55^\circ 30'`, risulta in fine del calcolo :math:`\operatorname{sen} E = 0{,}7986343 = \operatorname{sen} 52^\circ 59' \frac{1739}{1751}`.
+
+*Sol. II.* Sia l'arco :math:`BZ = 10^\circ 30'`. Colla distanza :math:`bZ` presa per raggio, e col centro :math:`a` si descriva un arco, che tagli la circonferenza in un altro punto :math:`Z'`. Sarà l'arco :math:`BZ' = 29^\circ 29'`

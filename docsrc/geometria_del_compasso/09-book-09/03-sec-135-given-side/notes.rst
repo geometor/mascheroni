@@ -55,3 +55,57 @@ Tracked Archival Folios
 
 .. folio:: 0106
    :page: 81
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0099``
+     - 74
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0099.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0099.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0099.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0099.json>`_
+   * - ``0100``
+     - 75
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0100.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0100.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0100.notes.rst>`_
+   * - ``0101``
+     - 76
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0101.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0101.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0101.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0101.json>`_
+   * - ``0102``
+     - 77
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0102.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0102.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0102.notes.rst>`_
+   * - ``0103``
+     - 78
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0103.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0103.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0103.notes.rst>`_
+   * - ``0104``
+     - 79
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0104.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0104.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0104.notes.rst>`_
+   * - ``0105``
+     - 80
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0105.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0105.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0105.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0105.json>`_
+   * - ``0106``
+     - 81
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0106.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0106.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0106.notes.rst>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/09-book-09/03-sec-135-given-side <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/09-book-09/03-sec-135-given-side>`_.
+
+.. END_FOLIO_PROVENANCE

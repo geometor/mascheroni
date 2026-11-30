@@ -30,7 +30,7 @@ FOLIOS_DIR = REPO_ROOT / "resources" / "geometria_del_compasso" / "folios"
 
 def test_version_and_cli() -> None:
     """Verify initial semantic version and clean zero-argument CLI execution."""
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.2.0"
     assert run([]) == 0
 
 
@@ -224,7 +224,7 @@ def test_codex_leaf_partitioning_and_folio_coverage() -> None:
 
     all_codex_text = "\n".join(p.read_text(encoding="utf-8") for p in CODEX_DIR.rglob("*.rst"))
     linked_folios = set(re.findall(r"\.\.\s+folio::\s+(\d{4})", all_codex_text))
-    tracked_scans = {p.stem for p in FOLIOS_DIR.glob("*.png")}
+    tracked_scans = {p.stem for p in FOLIOS_DIR.glob("[0-9][0-9][0-9][0-9].png")}
     assert len(tracked_scans) == 181
     assert tracked_scans.issubset(linked_folios), (
         f"Unlinked folios: {sorted(tracked_scans - linked_folios)}"

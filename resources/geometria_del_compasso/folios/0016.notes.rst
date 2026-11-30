@@ -1,0 +1,28 @@
+Folio 0016 (Page III) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0015.png``): Title verso with Harvard Library stamp (skipped as ``archive_boilerplate``).
+- **Current Folio** (``0016.rst``): Opening page (unnumbered p. III) of Gaetano Fazzari's biographical and bibliographical preface, *Lorenzo Mascheroni e le sue opere matematiche*.
+- **Following Folio** (``0017.rst``): Continues the split final word ``re-`` / ``trogradi`` on p. IV.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- None printed on this opening page (implicitly p. III; page IV follows on ``0017.png``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Title Typography**: ``LORENZO MASCHERONI`` is set in bold condensed sans-serif capitals above ``e le sue opere matematiche`` in wide-set typewriter/slab lowercase.
+- **Small Capitals**: The opening name ``LORENZO MARIO MASCHERONI DELL'OLMO`` is printed in small capitals; transcribed in standard title case ``Lorenzo Mario Mascheroni dell'Olmo``.
+- **Orthography & Numerals**: Preserved 1901 forms ``18°``, ``26°``, ``riscotendo``, ``rettorica``, ``comprendea``, and ``gl'invidiosi``.
+- **Inline Footnote Callout**: ``(1)`` after ``Maria Ceribelli`` is preserved inline; the corresponding numbered note appears later in Fazzari's preface.
+- **Cross-Page Hyphenation**: Ends mid-word with ``re-``, continued by ``trogradi`` at the top of ``0017.rst``.

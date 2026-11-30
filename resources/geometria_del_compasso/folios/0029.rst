@@ -1,0 +1,37 @@
+:folio: 0029
+:page: XVI
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/03-fazzari-critical-note
+:title: Fazzari sulla Geometrografia e la fortuna dell'opera — Note (p. XVI)
+:language: it
+:kind: frontmatter
+:status: ok
+
+pag. 383), ed ancora *Memoire sur l'application de la theorie des transversales* (Parigi, 1822).
+
+\(13) *Exercitationum mathematicarum*, liber II. (Lugduno-Batavia, 1656).
+
+\(14) *Freie Perspective* (2. ed. 1773).
+
+\(15) *Solutions peu connues de differents problèmes de géometrie pratique* (Parigi 1805).
+
+\(16) Sull'argomento veggasi G. de Longchamps, *Essai sur la Geometrie de la règle et de l'equerre* ed inoltre i due articoli 9 e 10 l'uno del professore A. Giacomini, l'altro del prof. G. Castelnuovo nelle *Questioni riguardanti la Geometria elementare, raccolte e coordinate da F. Enriques* (Bologna, 1900).
+
+\(17) Per l'uso della riga piatta nelle costruzioni dei problemi geometrici veggasi, oltre l'opera del de Longchamps e l'articolo del prof. A. Giacomini, già citati, l'opuscolo di A. Tummarello, *La Geometria della riga a due orli paralleli* (nel *Bollettino di mat. e di scienze fisiche e mat.* an. II, Bologna, 1901) ed ancora la nota di A. Tummarello, *La Parallelometrografia* (nel *Pitagora*, an. VII, Palermo, 1901).
+
+\(18) Per questo metodo veggasi la nota del prof. E. Nannei, *La Geometrografia di Lemoine o l'Arte delle costruzioni geometriche* (*Il Pitagora*, an. IV, 2. sem., 1898).
+
+\(19) Queste giudizio leggesi nell'articolo publicato dall'illustre prof. Pietro Riccardi. Per una completa collezione delle opere matematiche di Lorenzo Mascheroni Bollettino di bibliogr. e storia delle scienze mat. e fisica, Roma, (t. XIX, 1886).
+
+\(20) Frischauf, *Die geometrischen Constructionen von Mascheroni und Steiner* [Granz; 1869]; Hutt, *Die Mascheroni'schen Constructionen* (Halle 1880]; E. Daniele, *Sulla risoluzione dei problemi geometri col compasso* [art. 8, nelle *Questioni* ecc. di Enriques].
+
+\(21) Adler, *Zur Theorie der Mascheroni'schen Constructionen* [Wiener Berichte, 99, 1890].
+
+\(22) Questa costruzione del Gérard trovasi nei *Math. Annalen*, 48, 1897. Essa è anche riportata nell'art. di E. Daniele. *Sulle costruzioni dell'ettadecagono regolare* [pag. 411 delle *Questioni* ecc. di Enriques].
+
+\(23) Klein, *Conferenze sopra alcune questioni di Geometria elementare*, tradotte dal prof. F. Giudice [Torino, 1896, nota pag. 29].
+
+\(24) E. Daniele, *Sulla risoluzione* ecc. (l. c., pag. 250.
+
+\(25) Vedi la lettera dell'Oriani publicata dal Fiammazzo, l. c,, pag. 73, 74.

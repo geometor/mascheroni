@@ -1,0 +1,29 @@
+:folio: 0084
+:page: 59
+:book: La Geometria del Compasso (1901)
+:section: 06-book-06
+:unit: 06-book-06/02-sec-104-half-roots
+:title: Libro Sesto — §§ 107–109
+:language: it
+:kind: body
+:status: ok
+
+radici successive dei primi numeri; mostra l'eccellenza della Geometria del Compasso, e quanto possa servire alla perfezione delle Arti.
+
+.. unit-break:: 06-book-06/03-sec-108-precision-roots
+
+**108.** Nella costruzione precedente si ha avuto riguardo ad impiegare più che fosse possibile il primo compasso di apertura :math:`= 1`, col quale si è descritta la circonferenza :math:`BDd`, il quale conservando l'apertura fondamentale, merita più degli altri fiducia. Così pure non si è voluto impiegare che i tre primi compassi più rimarcabili (§ 107). Ciò ha fatto, che alcune poche sezioni degli archi sono riuscite di angoli alquanto acuti, come quelle dei punti :math:`S, s, O, o` e più quelle dei punti :math:`L` ed :math:`l`. Chi volesse avere tutti gli angoli d'intersezione più vicini all'angolo retto si potrà servire della seguente
+
+*Altra costruzione della fig. 45.*
+
+**109.** Trovati come nella soluzione del § 104 i punti :math:`M` ed :math:`m`; col raggio :math:`BD`, e coi centri :math:`M` ed :math:`m` si descrivano due archi, che si taglino in :math:`H`.
+
+Col raggio :math:`AB`, e col centro :math:`H` si descriva un arco, che tagli la circonferenza in :math:`O` ed :math:`o`. Collo stesso raggio si determinino le semicirconferenze :math:`OEs, oES` (§ 64).
+
+Col raggio :math:`BE`, e col centro :math:`H` si tagli la circonferenza in :math:`L` ed :math:`l`.
+
+Tutti gli altri punti della figura si trovino come al § 104.
+
+Dimostreremo, che i punti, che si trovano con questa costruzione, sono gli stessi dell'altra.
+
+Essendosi dimostrato (§ 104), che :math:`BM = MR = Rm = mB`, e che i tre punti :math:`B, A, R` sono nella stessa retta; essendo anche :math:`MH = ME = mH = mE` per costruzione; :math:`H` sarà sulla stessa retta :math:`BAR` (§ 13), e si avrà :math:`HB = RE` (§ 14). Dunque :math:`H` sarà lo stesso punto, che nell'altra costruzione. Essendo poi eguali le :math:`HO, Ho` nelle due costruzioni; anche i punti :math:`O, o` saranno gli stessi. Se si sottrae l'arco :math:`osE` dalle due semicirconferenze :math:`BsE, oES`; si avranno gli archi residui :math:`Bo, ES` eguali. Quindi :math:`ES = Bo = BO = AQ = RQ`. Quindi anche il punto :math:`S` sarà il medesimo che prima. Egualmente lo sarà il punto :math:`s`. Essendo poi la base :math:`HTR` del triangolo :math:`HLR` divisa in due egualmente dalla :math:`LT`; si avrà (§ 26) :math:`(HL)^2 + (LR)^2 = 2(HT)^2 + 2(TL)^2`; cioè :math:`4 + (LR)^2 = 2 + 2(TL)^2`, cioè :math:`2 + (LR)^2 = 2(TL)^2`. Ma essendo ancora la base :math:`TR` del trian-

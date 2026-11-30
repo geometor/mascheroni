@@ -1,0 +1,28 @@
+Folio 0064 (p. 39) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0063.png``): End of Book III, § 69, *Sol. II* (opening phrase ``col raggio HB si de-``).
+- **Current Folio** (``0064.rst``): Conclusion of Book III, § 69 (*Sol. II* and *Dim.*) and § 70 (practical subdivision of a foot into *linee* and a metre into centimetres).
+- **Following Folio** (``0065.rst``): Opening of Book IV (*Libro Quarto*), §§ 71–72.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``39`` (top right corner; omitted from ``0064.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphenation**: Opens mid-word with ``scriva`` completing ``si de- / scriva`` from folio ``0063``.
+- **Typographic Spacing**: The 1901 print sets thin spaces after apostrophes (``quest' arco``, ``l' eguaglianza``, ``l' angolo``, ``l' arco``, ``l' operazione``) and between adjacent capital labels (``A B``); normalized cleanly in ``0064.rst``.
+- **Math Notation**: Printed baseline dot in ``KC . BH = (BC)² = (AB)²`` rendered as ``:math:`KC \cdot BH = (BC)^2 = (AB)^2```; ``5AB`` and ``5BQ`` rendered as ``:math:`BH = 5\,AB``` and ``:math:`AB = 5\,BQ```.
+- **Reference Note**: ``(15, lib. IV)`` in *Dim.* is printed verbatim in the 1901 edition (referring to Euclid I.15 / Book I prop. 15, a historical slip carried from the 1797 Pavia edition); preserved verbatim.

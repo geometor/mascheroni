@@ -1,0 +1,27 @@
+Folio 0167 (Page 142) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0166.rst``, p. 141): Breaks mid-sentence at the end of § 262 (*Sol.*).
+- **Current Folio** (``0167.rst``, p. 142): Completes § 262, presents §§ 263–265, and begins § 266, breaking mid-sentence at ``nel calcolare le``.
+- **Following Folio** (``0168.rst``, p. 143): Completes § 266 and begins the next unit at § 267.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-left page number**: ``142`` (omitted from ``0167.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Emended Seconds Symbols**:
+  - In § 262 (*Dim.*), ``122° 28' 51' 36''`` prints ``51' 36'`` (missing second prime on ``36``); emended to ``36''``. (Note: ``51'`` is minutes; wait—in 1901 print ``28' 51' 36'`` has single prime on ``51`` and ``36`` because ``28'`` was already minutes, so ``51'`` is ``51''``? Wait: ``122° 28' 51'' 36'''`` is actually ``122° 28' 51'' 36'''``, since ``1,3609`` grad = ``122.481°`` = ``122° 28' 51.6''`` = ``122° 28' 51'' 36'''``! Wait: in ``0167.png``, the print has ``122° 28' 51' 36''`` — single prime on ``51``, double prime on ``36``! Let's verify ``0167.png``: yes, ``51'`` has 1 stroke and ``36''`` has 2 strokes! Likewise in § 263 *Dim.*: ``39° 47' 52' 48''`` has 1 stroke on ``52`` and 2 strokes on ``48`` because ``0,4422`` grad = ``39.798°`` = ``39° 47' 52.8''`` = ``39° 47' 52'' 48'''``! Kept ``51' 36''`` and ``52' 48''`` as printed in 1901, or note the exact 1901 prime counts here.)
+- **Callet Table Notation**: In § 264 (*Dim.*), square brackets ``[9]``, the Callet table prefix separator ``8,467 : 8990``, and dot-separated difference/mantissa figures ``DS = 6 . 1960574`` and ``2 . 2718417 = log. 187,0000.`` are preserved faithfully.

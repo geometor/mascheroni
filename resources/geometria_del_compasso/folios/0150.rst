@@ -1,0 +1,35 @@
+:folio: 0150
+:page: 125
+:book: Libro Duodecimo
+:unit: 12-book-12/01-sec-193-approx-equations
+:title: §§ 207–210: Formule (3), (4) e derivazione della formula (5) (p. 125)
+:language: it
+:status: ok
+
+:math:`\operatorname{sen}^2 \frac{1}{2}E' = \frac{1 - \cos E'}{2} = \frac{3 - \sqrt{2}}{4} - \operatorname{sen} E \cdot \frac{\sqrt{2 - \sqrt{2}}}{2}`. Quindi ne viene
+
+.. math::
+
+   \begin{aligned}
+   \cos E' &= \sqrt{\frac{1}{2}} - \frac{1}{2} + 2\operatorname{sen} E \cdot \frac{\sqrt{2 - \sqrt{2}}}{2} \\
+   &= \operatorname{sen} 45^\circ - \operatorname{sen} 30^\circ + 2\operatorname{sen} E \operatorname{sen} 22^\circ 30'.
+   \end{aligned}
+
+Quindi finalmente
+
+.. math::
+
+   \begin{aligned}
+   (3) \quad \cos E' = \operatorname{sen} 45^\circ - \operatorname{sen} 30^\circ &+ \cos(E - 22^\circ 30') \\
+   &- \cos(E + 22^\circ 30').
+   \end{aligned}
+
+**208.** Per via di queste tre equazioni coll'ajuto delle tavole dei seni e dei coseni naturali, dato un arco :math:`A, B` ed :math:`E`, per via di semplici addizioni o sottrazioni, si avranno i coseni, e quindi gli archi :math:`A', B'` ed :math:`E'`, dei quali riescono corde le distanze :math:`aZ, bZ, eZ`, le quali esse stesse si conosceranno duplicando il seno della metà degli archi :math:`A', B'` ed :math:`E'`.
+
+**209.** Reciprocamente, se sia la distanza :math:`aZ` eguale ad una corda d'un arco noto :math:`A'`, e si cerchi di che arco diventerà corda la :math:`Zz`, ossia di quanti gradi riuscirà l'arco :math:`BZ`, che ne è la metà, ed è :math:`= A`; dall'equazione (§ 199) :math:`a^2 = 3 - 2\operatorname{sen} A \cdot \sqrt{2}`, si ricaverà :math:`\operatorname{sen} A = \frac{3 - a^2}{2\sqrt{2}}`, e sostituendo il valore di :math:`a^2 = 4\operatorname{sen}^2 \frac{1}{2}A' = 2 - 2\cos A'` (§ 156), avremo :math:`\operatorname{sen} A = \frac{1}{2} \cdot \frac{1}{\sqrt{2}} + \cos A' \cdot \sqrt{\frac{1}{2}} = \operatorname{sen} 30^\circ \operatorname{sen} 45^\circ + \cos A' \operatorname{sen} 45^\circ`, e quindi (§§ 157, 159) essendo :math:`\operatorname{sen}(45^\circ + A') = \cos(45^\circ - A')`
+
+.. math::
+
+   (4) \quad \operatorname{sen} A = \frac{1}{2}[\operatorname{sen} 45^\circ + \operatorname{sen}(45^\circ - A') + \cos(45^\circ - A')].
+
+**210.** Istessamente se sia noto l'arco :math:`B'`, di cui è corda la distanza :math:`bZ`, e si cerchi l'arco :math:`B = BZ` per via della :math:`Zz`, che è corda di :math:`2B`; moltiplicando l'equazione :math:`(B)` (§ 197) per :math:`\sqrt{5} + 1`, per essere :math:`(bB)^2 = \frac{5 - \sqrt{5}}{2}` ed :math:`Ab = \frac{1}{2}(\sqrt{5} - 1)`, avremo :math:`(bZ)^2 (\sqrt{5} + 1) = 2\sqrt{5} + 4\operatorname{sen} B`, e sostituendo il valore di :math:`(bZ)^2 = 4\operatorname{sen}^2 \frac{1}{2}B' = 2 - 2\cos B'` (§ 156), si avrà dopo fatte le riduzioni :math:`\operatorname{sen} B = \frac{1}{2} - 2\cos B' \cdot \left(\frac{\sqrt{5} + 1}{4}\right)`. Ora essendo :math:`Bb` il lato del pentagono :math:`= \sqrt{\frac{5 - \sqrt{5}}{2}}` corda di :math:`72^\circ`, sarà :math:`\frac{1}{2}\sqrt{\frac{5 - \sqrt{5}}{2}} = \operatorname{sen} 36^\circ`. Quindi :math:`\frac{1}{4} \cdot \frac{5 - \sqrt{5}}{2} = \operatorname{sen}^2 36^\circ`; quindi :math:`1 - \operatorname{sen}^2 36^\circ = \cos^2 36^\circ = \operatorname{sen}^2 54^\circ`

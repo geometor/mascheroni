@@ -1,0 +1,28 @@
+Folio 0172 (Page 147) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0171.rst``, p. 146): Breaks mid-sentence at the opening of § 273 (*Prob.*).
+- **Current Folio** (``0172.rst``, p. 147): Completes § 273 (cube equal in volume to a given sphere, Fig. 105) and begins § 274 (sphere equal in volume to a given cube, Fig. 106).
+- **Following Folio** (``0173.rst``, p. 148): Completes § 274 (*Dim.*), presents § 275, and begins § 276.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-right page number**: ``147`` (omitted from ``0172.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- **``0172.g1``** (``0172.g1.png`` & ``0172.g1.svg``, registered in ``0172.json``, 588 x 572 px): Chalkboard woodcut Fig. 105 positioned to the right of § 273 (*Sol.*), showing circle centered at ``A`` with points ``B``, ``G``, ``C``, ``D``, ``P``, ``E``, ``d`` and arc ``aDNd``.
+- **``0172.g2``** (``0172.g2.png`` & ``0172.g2.svg``, registered in ``0172.json``, 572 x 624 px): Chalkboard woodcut Fig. 106 positioned to the right of § 274 (*Sol.* and *Dim.*), showing circle centered at ``A`` with points ``B``, ``L``, ``C``, ``M``, ``F``, ``D``, ``E`` and external point ``a``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Missing Opening Parenthesis in § 274 (*Dim.*)**: The 1901 edition prints ``FL = 60° 15, lib. IV).`` lacking the opening parenthesis before ``15``; supplied as ``(15, lib. IV)`` for readability and recorded here.
+- **Section Heading**: Section ``274.`` has no ``*Prob.*`` label in the 1901 edition.
+- **Scan Artifacts**: Tiny ink speck above ``l'errore`` in § 273 (*Dim.*), and a faint ink blot at the start of ``Sarà LM`` in § 274 (*Sol.*); ignored.

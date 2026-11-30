@@ -1,0 +1,31 @@
+Folio 0082 (p. 57) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0081.rst``): Continuation of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{7}`–:math:`\frac{1}{2}\sqrt{14}`).
+- **Current Folio** (``0082.rst``): Continuation of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{15}` through :math:`\frac{1}{2}\sqrt{21}`, and setup for :math:`\frac{1}{2}\sqrt{22}`).
+- **Following Folio** (``0083.rst``): Conclusion of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{22}`–:math:`\frac{1}{2}\sqrt{25}`) and complete §§ 105–107.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``57`` (top right corner; omitted from ``0082.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphenation**: Opens mid-word with ``dosi`` completing ``aven- / dosi`` from folio ``0081``.
+- **Printed Quirks & Typos**:
+  - ``(§ 27,`` omits the closing parenthesis ``)`` after ``27``.
+  - ``dei triangolo`` prints ``dei`` instead of ``del``.
+  - ``(§ 2)`` in the :math:`\frac{1}{2}\sqrt{21}` paragraph omits ``9`` of ``§ 29``.
+  All preserved verbatim.
+- **Folio Boundary**: Ends mid-sentence with comma ``della Fig. 3,``, continuing on folio ``0083``.

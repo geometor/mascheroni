@@ -1,0 +1,26 @@
+Folio 0168 (Page 143) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0167.rst``, p. 142): Breaks mid-sentence at the opening of § 266.
+- **Current Folio** (``0168.rst``, p. 143): Concludes § 266 (and unit ``12-book-12/03-sec-236-minutes-decimal``), then inserts ``.. unit-break:: 12-book-12/04-sec-267-rectification-squaring`` at **267.**, presenting §§ 267–268 (rectification of the quadrant, Fig. 101) and beginning § 269.
+- **Following Folio** (``0169.rst``, p. 144): Completes § 269 (*Sol.* and *Dim.*).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-right page number**: ``143`` (omitted from ``0168.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- **``0168.g1``** (``0168.g1.png`` & ``0168.g1.svg``, registered in ``0168.json``, 744 x 596 px): Chalkboard woodcut Fig. 101 positioned to the right of § 267 (*Prob.* and *Sol.*), showing circle centered at ``A`` with points ``B``, ``C``, ``b``, ``D``, ``E`` and outer point ``a``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printed Fraction Typo Preserved**: In § 267 (*Dim.*), ``51° 46' \frac{1145}{1005}`` has denominator ``1005`` in the 1901 print (for ``2005``, since half of ``103° 33' 286/2005`` is ``51° 46' 1145/2005``); preserved verbatim as printed and noted here.
+- **Unit Boundary**: ``.. unit-break:: 12-book-12/04-sec-267-rectification-squaring`` is placed immediately before ``**267.**``.

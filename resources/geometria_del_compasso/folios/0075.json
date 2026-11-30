@@ -1,0 +1,28 @@
+{
+  "folio": "0075",
+  "page": "50",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0075.g1.png",
+      "svg_file": "0075.g1.svg",
+      "type": "diagram",
+      "size": [
+        544,
+        604
+      ],
+      "unit": "05-book-05/04-sec-97-golden-section"
+    },
+    {
+      "id": "g2",
+      "file": "0075.g2.png",
+      "svg_file": "0075.g2.svg",
+      "type": "diagram",
+      "size": [
+        692,
+        448
+      ],
+      "unit": "05-book-05/05-sec-99-mean-prop"
+    }
+  ]
+}

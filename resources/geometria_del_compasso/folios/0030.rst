@@ -1,0 +1,26 @@
+:folio: 0030
+:page: 1
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/04-dedication-bonaparte
+:title: A Bonaparte l'Italico
+:language: it
+:kind: frontmatter
+:status: ok
+
+**A BONAPARTE L'ITALICO**
+
+| *Io pur ti vidi coll' invitta mano,*
+| *Che parte i regni, e a Vienna intimò pace,*
+| *Meco divider con attento guardo*
+| *Il curvo giro del fedel compasso.*
+| *E te pur vidi aprir le arcane cifre*
+| *D' ardui problemi col valor d'antico*
+| *Geometra Maestro, e mi sovvenne*
+| *Quando l'alpi varcasti Annibal novo*
+| *Per liberar tua cara Italia, e tutto*
+| *Rapidamente mi passò davanti*
+| *L'anno di tue vittorie, anno che splende*
+| *Nell'abisso de' secoli qual sole.*
+| *Segui l' impresa, e coll' invitta mano*
+| *Guida all' Italia tua liberi giorni.*

@@ -1,0 +1,11 @@
+:folio: 0107
+:page: 82
+:unit: 10-book-10/01-sec-143-napoleon
+
+Folio 0107 Notes (p. 82)
+========================
+
+* **Running Header / Page Number:** ``82`` (top left).
+* **Units:** Opens ``10-book-10/01-sec-143-napoleon`` (**LIBRO DECIMO — DEI CENTRI**, § 143 Napoleon's Problem).
+* **Plates:** ``0107.g1`` (Fig. 71, placed in § 143).
+* **Philological & Orthographic Notes:** Supplied missing closing parenthesis in ``(fig. 71)`` (printed ``(fig. 71``) and restored ``si segnino`` across line break ``s.`` / ``gnino`` in § 143 *Sol.* Restored broken ``t`` in ``lati`` (printed ``lali``) in *Dim.* line 4. Preserved ``uno raggio`` and absence of ``Prob.`` rubric in ``143.``. Cross-page hyphenation at foot of page: ``Dun-`` continues as ``que`` on folio ``0108``.

@@ -1,0 +1,29 @@
+Folio 0170 (Page 145) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0169.rst``, p. 144): Breaks at the end of § 270 (*Dim.*) right before ``= BP = PQ.``
+- **Current Folio** (``0170.rst``, p. 145): Completes § 270 (*Dim.*) and presents § 271, with the chalkboard diagram for § 272 (Fig. 104) placed at bottom right.
+- **Following Folio** (``0171.rst``, p. 146): Presents § 272 (referencing Fig. 104) and begins § 273.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-right page number**: ``145`` (omitted from ``0170.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- **``0170.g1``** (``0170.g1.png`` & ``0170.g1.svg``, registered in ``0170.json``, 580 x 624 px): Chalkboard woodcut Fig. 104 positioned at the bottom right alongside § 271 (*Dim.*), illustrating § 272 (*circle equal in area to a given square*): circle centered at ``A`` with points ``B``, ``C``, ``F``, ``D``, ``L``, ``P``, ``M``, ``E``, ``d`` and external/interior points ``a``, ``b``, ``n``, ``N``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printed Mathematical Variants Preserved**:
+  - At the top of the page, ``BQ = 93° 20' 2544/2671`` prints denominator ``2671`` (cf. ``2071`` on p. 144); preserved verbatim.
+  - In § 270 (*Dim.*), ``sen DBn = Dn/BB`` prints ``BB`` in the denominator (for ``DB``); preserved verbatim.
+  - In § 271 (*Dim.*), ``--`` before ``\frac{1}{2}\sqrt{3}`` is normalized to ``-``.
+- **Scan Artifacts**: A dark vertical gutter edge mark appears along the left margin beside lines 14–22.

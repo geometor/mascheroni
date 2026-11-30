@@ -1,0 +1,28 @@
+Folio 0115 (p. 90) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0114.rst``, p. 89): Trigonometric auxiliary identities (§§ 155–159).
+- **Current Folio** (``0115.rst``, p. 90): Chord and complementary-chord identities (§ 160), followed by ``.. unit-break:: 11-book-11/02-sec-161-inscribed-polygons`` at § 161 (*Prob.*, *Sol. I.*, and opening of *Dim.*, Fig. 79).
+- **Following Folio** (``0116.rst``, p. 91): Completion of § 161 (*Dim.*, *Sol. II.*, and second *Dim.*).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``90`` printed at top left (omitted from ``0115.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0115.g1``** (``0115.g1.png``, ``0115.g1.svg``, 664 x 744 px): Blackboard figure labeled *Fig. 79* showing equilateral triangle :math:`ABC`, inscribed square :math:`becd`, semicircle :math:`BCDE`, and auxiliary division points :math:`H, I, K, T, a, R, \delta`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Unit Boundary**: Inserted ``.. unit-break:: 11-book-11/02-sec-161-inscribed-polygons`` immediately before ``**161.**``.
+- **Line-Break Equality Repetition**: In *Dim.*, ``be = AB - 2Ab = / = 2\sqrt{3} - 3`` repeats the ``=`` sign at the start of the wrapped line per 1901 typesetting convention; collapsed to a single ``=``.
+- **Cross-Page Continuity**: Breaks at the bottom mid-citation (``Dunque la ec è parallela alla TC (2,``) onto p. 91 (``lib. VI)...``).
+- **Scan Artifacts**: Light ink flecks in the upper-right margin and bottom margin; slightly faint radical hooks in § 160 (`\sqrt{...}`).

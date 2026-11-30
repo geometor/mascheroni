@@ -1,0 +1,29 @@
+Folio 0044 (Page 15) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0043.rst``): Printed page ``14``, ending mid-sentence in § 14 at ``così AB,``.
+- **Current Folio** (``0044.rst``): Printed page ``15``, completing § 14 (unit ``01-book-01/02-sec-06-notation``) and continuing after ``.. unit-break:: 01-book-01/03-sec-15-metric-lemmas`` with §§ 15–18 and the opening of § 19.
+- **Following Folio** (``0045.rst``): Printed page ``16``, continuing mid-sentence from ``i due`` into ``termini eguali...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``15`` (omitted from ``0044.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Line-Wrapped Equation Signs**: In §§ 16–18, the 1901 print repeats ``=``, ``+``, or ``-`` at the start of a wrapped line (e.g. ``=`` at end of line and ``=(AP)^2...`` at start of next line); collapsed into single clean ``:math:`` operators with ``\cdot`` for the baseline multiplication dot (``.``).
+- **Displayed Proportions (§ 18)**: Transcribed the two centered proportions using ``.. math::`` blocks preserving the classical ``::`` ratio notation and comma after the first proportion.
+- **Orthography**: Preserved ``stà`` (accented verb form in 1901 print) and ``Poichè``. Minor ink speck follows ``celebre`` in § 18.
+- **Unit Boundary**: Inserted ``.. unit-break:: 01-book-01/03-sec-15-metric-lemmas`` immediately before ``**15.**``.
+- **Cross-Folio Break**: Ends mid-sentence at ``i due``, continuing onto ``0045.rst``.

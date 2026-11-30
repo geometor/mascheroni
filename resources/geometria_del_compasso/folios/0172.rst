@@ -1,0 +1,33 @@
+:folio: 0172
+:page: 147
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/05-sec-273-sphere-cube
+:title: Libro XII §§ 273–274 (p. 147)
+:language: it
+:kind: body
+:status: ok
+
+il lato di un cubo eguale prossimamente in solidità alla medesima.
+
+*Sol.* Col raggio :math:`AB`, centro :math:`A` descritta la circonferenza :math:`BGCDPEd`; si faccia ad :math:`AB = BC = CD = DE = Ed`. Col centro :math:`B`, raggio :math:`BD` si segni l'arco :math:`aDNd`. Collo stesso raggio, e col centro :math:`E` si tagli quest'arco in :math:`a`. Si faccia ad :math:`AB = aG = dN`. Quindi a :math:`CN = CP`. Sarà :math:`PG` il lato cercato.
+
+.. picture:: 0172.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0172, 0172.g1)
+
+.. picture:: 0172.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0172, 0172.g1)
+
+*Dim.* Poichè sarà (§ 272) :math:`CN` corda di :math:`9^\circ\,26'\,\frac{804}{2013}`. Sarà poi :math:`GC = 15^\circ` (§ 32). Quindi :math:`PG = 107^\circ\,26'\,\frac{804}{2013}`, del quale arco la corda si trova essere eguale a :math:`1{,}6122696`, supponendo :math:`AB = 1`. Ora nella stessa supposizione, e supposto il rapporto della circonferenza al diametro :math:`= \pi`; si ha la solidità della sfera :math:`= \frac{4}{3}\pi`, e il suo :math:`\text{logaritmo} = \log 4 + \log\pi - \log 3 = 0{,}6220886`, il di cui terzo :math:`0{,}2073628` si trova essere logaritmo di :math:`1{,}611991`. Laonde l'errore che si commette, non arriva a :math:`0{,}0003`.
+
+**274.** Dato (fig. 106) il lato :math:`AB` di un cubo, trovare il raggio d'una sfera, che gli sia prossimamente eguale in solidità.
+
+*Sol.* Col raggio :math:`AB`, centro :math:`A` si descriva la circonferenza :math:`BLCMFDE`. Si faccia ad :math:`AB = BC = CD = DE`. Quindi a :math:`BD = Ba = Ea`; quindi ad :math:`Aa = BF`; quindi ad :math:`Fa = FM`, ad :math:`FA = FL`. Sarà :math:`LM` il raggio cercato.
+
+.. picture:: 0172.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0172, 0172.g2)
+
+.. picture:: 0172.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0172, 0172.g2)
+
+*Dim.* Sarà l'arco :math:`FL = 60^\circ` (15, lib. IV). Si ha poi (posto :math:`AB = 1`) :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0{,}4142136`, che si trova

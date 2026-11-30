@@ -1,0 +1,32 @@
+Folio 0080 (p. 55) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0079.rst``): Continuation of § 104 *Sol.*, half-roots table, and opening of *Dim.* (ending ``ra-``).
+- **Current Folio** (``0080.rst``): Continuation of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{2}` through :math:`\frac{1}{2}\sqrt{6}` and setup for :math:`\frac{1}{2}\sqrt{7}`).
+- **Following Folio** (``0081.rst``): Continuation of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{7}` through :math:`\frac{1}{2}\sqrt{14}`).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``55`` (top right corner; omitted from ``0080.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphenation**: Opens mid-word with ``gione`` completing ``ra- / gione`` from folio ``0079``.
+- **Printed Quirks & Errors**:
+  - ``BD = \sqrt{3} (§ 2)`` prints ``§ 2`` (omitting ``9`` of ``§ 29``).
+  - ``Dnnque`` prints a turned ``u`` (``nn``) for ``Dunque``.
+  - ``per metà della retta AM`` prints ``della`` rather than ``dalla``.
+  - ``(33, lib. 1)`` uses Arabic ``1`` instead of Roman ``I``.
+  All preserved verbatim.
+- **Folio Boundary**: Ends mid-sentence with comma ``PAT, PAR (13, lib. I),``, continuing on folio ``0081``.

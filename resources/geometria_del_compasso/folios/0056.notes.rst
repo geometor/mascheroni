@@ -1,0 +1,27 @@
+Folio 0056 (Page 27) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0055.rst``): Printed page ``26``, concluding § 46.
+- **Current Folio** (``0056.rst``): Printed page ``27``, containing §§ 47–52 and the enunciation of § 53.
+- **Following Folio** (``0057.rst``): Printed page ``32`` (physical witness lacuna omits printed pp. 28–31, spanning §§ 53 *Sol.*–65).
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``27`` (omitted from ``0056.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer's Typo Preserved**: In § 49, ``(BA)^2 + (Ab) = (Bb)^2`` prints ``(Ab)`` without the superscript exponent ``2`` (meaning ``(Ab)^2``); preserved verbatim in ``0056.rst``.
+- **Lexicon & Punctuation**: Preserved ``una decina`` (§ 48, for a tenth part) and ``contrarmonica`` (§ 51), as well as the terminal ``Quindi`` without final period at the end of § 49 leading into § 50.
+- **Physical Witness Lacuna**: Printed pp. 28–31 are absent from the Harvard scan between ``0056.png`` (p. 27) and ``0057.png`` (p. 32).

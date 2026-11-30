@@ -1,0 +1,21 @@
+:folio: 0020
+:page: VII
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/02-fazzari-biography
+:title: Lorenzo Mascheroni e le sue opere matematiche (p. VII)
+:language: it
+:kind: frontmatter
+:status: ok
+
+zioni verticali e, mediante il principio delle velocità virtuali, crea la scienza del solido fondamento degli edifizi, esaminando l'equilibrio in tutte le specie di volte.
+
+Per quest'opera si ebbe lodi dai matematici dell'epoca ed il Bossut scriveagli: « Vous avez traité dans cet ouvrage un grand nombre de questions très-intéressantes et très-utiles; et vous y montrez une grande sagacité á manier l'analyse. Vous me paroissez destiné á honorer votre patrie ».
+
+5\. Nella seconda edizione italiana (Pavia 1787) del corso di matematica dell'abate Bossut tradotto dal p. Andrea Mozzone, libro di testo in moltissime scuole italiane ed anche quello usato dal Mascheroni per le sue lezioni di matematica elementare nell'Università di Pavia, v'inserì alcune sue note in Appendice, note che vennero poi riprodotte, in tutto o in parte, in altre edizioni del medesimo Corso. Fra le note trovasi il *Metodo di misurare i poligoni piani*, che poi nello stesso anno a Pavia fu anche pubblicato a parte.
+
+Quivi insegna a misurare un qualsiasi poligono, convesso o concavo, senza far uso della risoluzione del poligono in triangoli, determinando alcuni elementi da altri dati. Alla fine trovasi la descrizione di un traguardo, mediante il quale non solo si ha la misura dell'angolo, ma anche il seno ed il coseno di esso. In questo opuscolo oltre la novità sono da ammirarsi l'ordine e la chiarezza, doti che del resto riscontransi in tutte le opere del Mascheroni.
+
+L'Huilier inserì i problemi e le soluzioni di quest'operetta nella sua *Polygonométrie*, pubblicata due anni dopo (Ginevra, 1789), senza far cenno del matematico italiano. Ciò il Mascheroni nobilmente accenna nella prefazione dei suoi *Problemi per gli agrimensori*, colle seguenti parole che trascriviamo, poichè addimostrano il nobile animo suo: « Io conobbi nel leggère questo libro (dell'Huilier) non solo che il mio metodo conteneva tutti i suoi problemi, ma inoltre che io nelle soluzioni analitiche presentava le stesse formole e camminava sulle stesse traccie di un autore che aveva stampato il suo libro due anni dopo il mio: ed ebbi in vero meraviglia nel vedermi coincidere in tal modo con quel matematico ». E soggiunge poi: « Non ostante ciò, merita ancora il libro di M. l'Huilier, che tu te ne prevalga, sì per l'erudizione, che per le dimostrazioni geometriche da lui aggiunte ».
+
+6\. *Ad notationes ad calculum integralem Euleri in quibus non-*

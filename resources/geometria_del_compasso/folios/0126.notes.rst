@@ -1,0 +1,29 @@
+Folio 0126 (p. 101) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0125.rst``, p. 100): Completion of § 170, § 171, and opening of § 172.
+- **Current Folio** (``0126.rst``, p. 101): Continuation of § 172 (*Soluz.* and opening of *Dim.*, Fig. 86).
+- **Following Folio** (``0127.rst``, p. 102): Completion of § 172 *Dim.* and §§ 173–175.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``101`` printed at top right (omitted from ``0126.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0126.g1``** (``0126.g1.png``, ``0126.g1.svg``, 900 x 772 px): Blackboard figure labeled *Fig. 86* showing the four-centered oval :math:`BFGMEgfN` on axes :math:`BE` and :math:`MN`, arc :math:`BDE`, and construction points :math:`A, P, Q, R, r, d, e, m, \delta, \varepsilon`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Word-Spacing & Punctuation**:
+  - Line 2 prints ``centroB`` without a space before ``B``; normalized to ``centro :math:`B```.
+  - In *Dim.* line 1, ``i triangoli BFP  PQR`` omits a comma or conjunction between ``BFP`` and ``PQR`` in print; preserved as ``:math:`BFP` :math:`PQR```.
+  - Line-break repeated ``=`` in ``= de(\sqrt{3} + 1)`` collapsed to single ``=``.
+- **Cross-Page Continuity**: Completes ``semi- / circonferenza`` from p. 100 and breaks at the bottom (``Essendo poi PRQr un rombo, si avrà``) onto p. 102.

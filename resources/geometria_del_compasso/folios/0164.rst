@@ -1,0 +1,31 @@
+:folio: 0164
+:page: 139
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/03-sec-236-minutes-decimal
+:title: Libro XII §§ 252–254 (p. 139)
+:language: it
+:kind: body
+:status: ok
+
+**252.** Le divisioni accurate ottenute per via dei tre punti :math:`a`, :math:`b` ed :math:`e` nel Secondo Libro dànno fino ad una :math:`240^{\mathrm{ma}}` della circonferenza (§ 59). L'arco, che la forma, è nella divisione antica di :math:`1^\circ\,30'` in punto. Esso non si esprime egualmente con un numero finito di cifre decimali nella divisione moderna. Il primo arco che si formi coll'aggregare delle :math:`240^{\mathrm{me}}`, e che si esprima con un numero finito di decimali del quadrante, è l'arco di :math:`\frac{3}{240}`, ossia di :math:`\frac{1}{80}` della circonferenza, il quale è di :math:`4^\circ\,30' = 0{,}05` del quadrante, cioè di 5 gradi della nuova divisione. Si può dunque coi metodi del Secondo Libro, e per via dei soli tre punti :math:`a`, :math:`b` ed :math:`e` presi fuori della circonferenza, dividerla in parti eguali di cinque gradi moderni ciascuna, e ciò con precisione geometrica, il che è già molto vantaggio di questa Geometria.
+
+**253.** Si potrebbe, se si volesse, colla bissezione degli archi (§ 60) dividere in seguito la circonferenza in archi di due gradi e mezzo ciascuno, ossia di :math:`0{,}025`, quindi proseguire la bissezione, ma con essa non si potrà avere, come è chiaro, un grado precisamente. Non resta dunque mezzo alla Geometria per ottenere l'arco d'un grado (§ 63), e solo è da cercarsi qualche costruzione, che lo dia almeno prossimamente.
+
+**254.** *Prob.* Trovare l'arco d'un nuovo grado, ossia di :math:`0{,}01` senza l'eccesso d'un sesto di minuto secondo della nuova divisione, ossia di tre minuti terzi della vecchia.
+
+*Sol.* Si pigli sul compasso la corda di :math:`138^\circ` gradi della divisione vecchia, ossia di quarantasei centoventesime parti della circonferenza (§ 42), e fatto centro in :math:`a` si segni un arco, che tagli il quadrante :math:`Bf` in un punto :math:`z`. Sarà l'arco :math:`Bz` undici gradi della nuova divisione, dal quale sottraendo l'arco di :math:`9^\circ = 0{,}10` (§ 252), resterà un :math:`\text{arco} = 0{,}01` coll'eccesso piccolissimo indicato.
+
+*Dim.* Se nell'equazione (4) si ponga :math:`A' = 138^\circ`, avremo :math:`\mathrm{sen}\,A = \frac{1}{2}[\mathrm{sen}\,45^\circ + \mathrm{sen}\,183^\circ + \mathrm{sen}(-93^\circ)] = \frac{1}{2}(\mathrm{sen}\,45^\circ - \mathrm{sen}\,3^\circ - \mathrm{sen}\,87^\circ)`.
+
+Si ha poi
+
+.. math::
+
+   \begin{array}{r@{}l}
+   -\mathrm{sen}\,3^\circ &= -0{,}0523360 \\
+   -\mathrm{sen}\,87^\circ &= -0{,}9986295 \\
+   \mathrm{sen}\,45^\circ &= \phantom{-}1{-}2928932 \\
+   \hline
+   &\phantom{=} -0{,}3438587
+   \end{array}

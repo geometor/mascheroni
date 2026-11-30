@@ -1,0 +1,33 @@
+:folio: 0135
+:page: 110
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/04-sec-180-kepler-platonic
+:title: Libro XI, §§ 183–184 (Fig. 94)
+:language: it
+:kind: body
+:status: ok
+
+:math:`Aa = MR`, quindi ad :math:`Eb = MS`, quindi a :math:`BL = MT`. Si faccia poi ad :math:`aB = Pp`, quindi ad :math:`MB = Qq = Ss`, quindi ad :math:`Mg = Rr = Tt`. Sarà
+
+============ ============== ===============
+:math:`Bp`   il raggio      il tetraedro
+:math:`Bq`   della sfera,   il cubo
+:math:`gr`   che            l'ottaedro
+:math:`Bs`   comprende      il dodecaedro
+:math:`gt`                  l'icosaedro
+============ ============== ===============
+
+*Dim.* Posto :math:`AB = 1`. si ha :math:`\alpha a = 2\sqrt{2}` (§ 100), :math:`aB = \sqrt{3}`. Si ha poi :math:`\alpha a : aB :: aP : Bp` (§ 93), cioè :math:`2\sqrt{2} : \sqrt{3} :: 1 : Bp`. Sarà dunque :math:`Bp = \frac{1}{2}\sqrt{\frac{3}{2}}`. Quindi ecc. (§ 182).
+
+Si ha pure (§ 93) :math:`\alpha M : \alpha B :: MQ : Bq`, cioè :math:`2 : \sqrt{3} :: 1 : Bq`. Quindi :math:`Bq = \frac{1}{2}\sqrt{3}`.
+
+Parimente si ha :math:`\alpha M : \alpha g :: MR : gr`, cioè :math:`2 : 1 :: \sqrt{2} : gr`; quindi :math:`gr = \frac{1}{2}\sqrt{2}`.
+
+Si ha egualmente :math:`\alpha M : \alpha B :: MS : Bs`. Ma :math:`MS = bE = \frac{1}{2}(\sqrt{5} + 1)` (§ 182), dunque :math:`2 : \sqrt{3} :: \frac{1}{2}(\sqrt{5} + 1) : Bs`. Quindi :math:`Bs = \frac{1}{4}\sqrt{3} \cdot (\sqrt{5} + 1)`.
+
+Si ha finalmente :math:`\alpha M : \alpha g :: MT : gt`. Ma :math:`MT = BL`. È poi :math:`(BL)^2 = (BE)^2 - (EL)^2` (31, lib. III; 47, lib. I), cioè :math:`(BL)^2 = (BE)^2 - (Ab)^2 = 4 - \frac{1}{2}(3 - \sqrt{5})` (§ 182) :math:`= \frac{5 + \sqrt{5}}{2}` Quindi :math:`BL = MT = \sqrt{\frac{5 + \sqrt{5}}{2}}`; e però :math:`2 : 1 :: \sqrt{\frac{5 + \sqrt{5}}{2}} : gt`; e quindi :math:`gt = \frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}}`.
+
+Dunque le distanze :math:`Bp`, :math:`Bq`, :math:`gr`, :math:`Bs`, :math:`gt` saranno rispettivamente i raggi delle sfere, che comprendono i cinque corpi regolari piramide, cubo, ottaedro, dodecaedro, icosaedro.
+
+**184.** *Prob.* Dato

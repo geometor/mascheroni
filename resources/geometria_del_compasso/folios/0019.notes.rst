@@ -1,0 +1,27 @@
+Folio 0019 (Page VI) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0018.rst``): Continues the sentence from the bottom of p. V (``...di sospendere ad / angolo retto...``).
+- **Current Folio** (``0019.rst``): Continues the notice on Mascheroni's 1782 magnetic inclination treatise and presents items 3–4 of his mathematical bibliography (*Sulle curve che servono a delineare le ore ineguali...*, 1784; *Nuove ricerche sull'equilibrio delle volte*, 1785).
+- **Following Folio** (``0020.rst``): Continues the split final word ``se-`` / ``zioni`` onto p. VII.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``VI`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Small Capitals & Italics**: Normalized small-caps ``MASCHERONI`` to ``Mascheroni``; preserved italics for *Sulle curve che servono...*, *Opuscoli scelti sulle scienze e sulle arti*, *Meridiana*, and *Nuove ricerche sull'equilibrio delle volte*.
+- **RST List Escaping**: Escaped ``3\.`` and ``4\.`` so Docutils does not treat continuing numbered catalogue headings as non-ordinal-1 enumerated lists.
+- **Orthography & Punctuation**: Preserved ``— Questa breve nota...``, ``2ª ed.``, ``ab. Scipione Dehe``, ``in-4°``, ``in-16°``, ``tav.``, ``addimostra``, ``il la Hyre``.
+- **Cross-Page Hyphenation**: Ends mid-word with ``se-``, continued by ``zioni`` at the top of ``0020.rst``.

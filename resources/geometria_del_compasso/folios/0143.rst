@@ -1,0 +1,21 @@
+:folio: 0143
+:page: 118
+:book: Libro Undicesimo
+:unit: 11-book-11/05-sec-186-tessellations
+:title: §§ 190–191: Diagonali dell'esagono (fine) e sette esagoni regolari nel cerchio (p. 118)
+:language: it
+:status: ok
+
+samente lo sarà il triangolo :math:`Blq` simile al triangolo :math:`BDd`. Essendo poi il triangolo :math:`CcE` eguale al triangolo :math:`BdD`, per avere i lati eguali a quelli di esso (§ 2) (8, 4, lib. I), ed essendo il lato :math:`BD`, e quindi :math:`lm`, egualmente distante dal lato :math:`cE` che il lato :math:`Cc`, e quindi :math:`ql`, dal lato :math:`dD` (14, lib. III), se si sovrapponga il triangolo :math:`BdD` al triangolo :math:`CcE`, la retta :math:`ql` cascherà sulla retta :math:`lm` e le sarà eguale. Ma è :math:`Bl = lq`. Dunque :math:`Bl = lm`. Istessamente si dimostra, che è :math:`Dm = ml`. Dunque è :math:`Bl = \frac{1}{3}BD = \frac{1}{3}\sqrt{3}` (ponendo il raggio del cerchio :math:`BC = AB = 1`) (§ 2). Istessamente :math:`Cl = \frac{1}{3}\sqrt{3}`. Ma si sono appunto prese :math:`Bl = Cl = aP = \frac{1}{3}\sqrt{3}` (§ 185). Dunque :math:`l` è uno dei punti cercati. Lo stesso si dimostra degli altri punti :math:`m, n, g, p, q`. Dunque ecc.
+
+**191. Prob.** Nel cerchio (fig. 100) di raggio dato :math:`AB` inscrivere sette esagoni regolare, uno dei quali sia concentrico al cerchio, e gli altri siano disposti intorno ad esso.
+
+*Sol.* Si faccia nella circonferenza del cerchio dato ad :math:`AB = BC = CD = DE = Ed`. Quindi a :math:`DB = DV = dV`. Col raggio :math:`CV`, e coi centri :math:`C` ed :math:`A` si segnino due archi, che si taglino in :math:`P`. Collo stesso raggio :math:`PC`, centro :math:`P` si tagli la circonferenza del cerchio dato in :math:`\delta`. Sarà :math:`d\delta` il lato degli esagoni da inscriversi, i quali si inscriveranno facilmente uno presso l'altro. Poichè collo stesso lato :math:`d\delta` preso per raggio, e coi centri :math:`d, \delta` si segnino due archi, che si taglino in :math:`\alpha`. Collo stesso raggio, e col centro :math:`\alpha` si descriva un cerchio, dentro il quale si inscriva un esagono regolare (15, lib. IV) :math:`d\delta mnpq`.
+
+.. picture:: 0143.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0143, 0143.g1)
+
+.. picture:: 0143.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0143, 0143.g1)
+
+Collo stesso raggio, e col centro :math:`A` si descriva un cerchio, che

@@ -1,0 +1,32 @@
+Folio 0028 (Page XV) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0027.rst``): Closed the main text of Fazzari's preface on p. XIV.
+- **Current Folio** (``0028.rst``): Opens the ``NOTE.`` section containing Fazzari's numbered scholarly notes ``(1)``–``(12)``.
+- **Following Folio** (``0029.rst``): Continues note ``(12)`` (``pag. 383), ed ancora...``) and presents notes ``(13)``–``(25)`` on p. XVI.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: Unprinted on the scan (implicitly p. XV, preceding p. ``XVI`` on ``0029.png``).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Typography & Spelling Variants (Preserved)**:
+  - Note (1): ``XCM`` (for *MCM*) in Fiammazzo's title; ``abbate`` in (3); ``in-4`` in (4); ``5. parte`` (raised ordinal dot in print) in (7).
+  - Note (5): ``géometrie`` (missing acute accent on second ``e``).
+  - Note (9): ``uber`` (without umlaut) and ``Geschicte`` (for *Geschichte*).
+  - Note (10): ``proprietés`` (without acute accent on first ``e``).
+  - Note (11): ``publicato`` (single ``b``) and ``Constructionem`` (for *Constructionen*).
+  - Note (12): ``Geométrie``, ``Ecole``, and ``polytecnigne`` (for *polytechnique*).
+- **RST List Escaping**: Leading parentheses ``\(1)``–``\(12)`` are backslash-escaped so Docutils preserves literal numbering across the folio break without list-continuity warnings when note ``(12)`` continues onto ``0029.rst``.
+- **Quotation Marks**: Collapsed repeated line-initial ``«`` in note (2).

@@ -1,0 +1,27 @@
+:folio: 0077
+:page: 52
+:book: La Geometria del Compasso (1901)
+:section: 06-book-06
+:unit: 06-book-06/01-sec-100-roots-1-10
+:title: Libro Sesto — §§ 100–101
+:language: it
+:kind: body
+:status: ok
+
+Dunque :math:`(aV)^2 = 6`; ed :math:`aV = \sqrt{6}`. Confrontando poi i punti :math:`C, B, c, A, V` coi punti :math:`A, p, B, P, Q` della fig. 3, e fatte le sostituzioni nell'equazione :math:`(AQ)^2 = (Ap)^2 + pQ \cdot PQ` (§ 18), si otterrà :math:`(CV)^2 = (CB)^2 + BV \cdot AV = 1 + 3 \cdot 2 = 7`. Quindi :math:`CV = \sqrt{7}`. Essendo pure :math:`Aa = A\alpha` (§ 14); sarà :math:`(a\alpha)^2 = 4(Aa)^2 = 8`. Quindi :math:`a\alpha = \sqrt{8}`. Si ha poi :math:`BV = 3 = \sqrt{9}`. Finalmente essendo :math:`(TV)^2 = (TB)^2 + (BV)^2 = 1 + 9 = 10`; si ha :math:`TV = \sqrt{10}`.
+
+**101.** *Prob.* Per via delle radici trovate nel problema precedente (fig. 44), trovare le altre radici de' numeri interi dal 10 fino al 36.
+
+.. picture:: 0077.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0077, 0077.g1)
+
+.. picture:: 0077.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0077, 0077.g1)
+
+*Sol.* Si sottragga il numero, del quale si vuole la radice, dal numero quadrato prossimamente maggiore, che sarà il 16, o il 25, o il 36. Colla radice del residuo, la quale si troverà nella lista del § 100, presa per raggio, e con un centro :math:`A` si descriva la semicirconferenza :math:`QLR` (§ 64). Colla radice del numero quadrato prossimamente maggiore presa per raggio, la quale si troverà col metodo del § 65, e coi centri :math:`Q` ed :math:`R` si descrivano due archi, che si taglino in :math:`P`. Sarà :math:`AP` la radice cercata.
+
+Per esempio si voglia la radice del 29. Sottratto questo dal 36, lascia di residuo 7. Col raggio :math:`CV = \sqrt{7}` (§ 100) descritta la semicirconferenza :math:`QLR`, e coi centri :math:`Q` ed :math:`R`, e col raggio :math:`= 6` segnati due archi, che si taglino in :math:`P`; sarà :math:`AP = \sqrt{29}`.
+
+*Dim.* Essendo retto l'angolo :math:`PAQ` (§ 83); sarà :math:`(PQ)^2 = (AQ)^2 + (AP)^2` (47, lib. I). Quindi togliendo :math:`(AQ)^2`, si avrà :math:`(PQ)^2 - (AQ)^2 = (AP)^2`. Ora posto :math:`(PQ)^2 = 36` e :math:`(AQ)^2` eguale successivamente ai numeri interi dall'unità fino al 10, si avrà :math:`(AP)^2` eguale successivamente dal 36 in giù fino al 25. Dunque per :math:`AP` si avranno successivamente le radici di questi numeri. La radice poi di 25 è 5, e si ha dal § 65. Posto :math:`(PQ)^2 = 25`, si avranno collo stesso metodo le radici dal 25 in giù fino al 16, e posto :math:`(PQ)^2 = 16`, si avranno le altre dal 16 in giù fino al 10.
+
+Nell'esempio addotto si avrà :math:`(PQ)^2 - (AQ)^2 = 36 - 7 = (AP)^2 = 29`. Quindi :math:`AP = \sqrt{29}`.

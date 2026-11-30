@@ -1,0 +1,11 @@
+:folio: 0091
+:page: 66
+:unit: 08-book-08/02-sec-118-trig-lines
+
+Folio 0091 Notes (p. 66)
+========================
+
+* **Running Header / Page Number:** ``66`` (top left).
+* **Units:** ``08-book-08/02-sec-118-trig-lines`` (continuation of § 119 through § 120 *Sol.* start).
+* **Plates:** ``0091.g1`` (Fig. 56, placed alongside the *Altra Sol.* of § 119).
+* **Philological & Orthographic Notes:** Emended line-break dittography ``al`` / ``al`` to single ``al`` in ``eguale al quadrante = FE`` (§ 119 *Dim.*). Rendered printed baseline multiplication dots (``AV . Ee``, ``2Ee . cos BC``, ``AS . cos BC``) with ``\cdot`` inside ``:math:``. Continuation at foot of page: ``e fatto centro`` passes directly to ``in qualche punto C`` on folio ``0092``.

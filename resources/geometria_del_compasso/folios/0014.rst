@@ -1,0 +1,19 @@
+:folio: 0014
+:page: title
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/01-portrait-title
+:title: Frontespizio (Palermo, 1901)
+:language: it
+:kind: frontmatter
+:status: ok
+
+| **LORENZO MASCHERONI**
+|
+| **La Geometria del Compasso**
+|
+| *(Nuova edizione)*
+|
+| PALERMO
+| PREM. CASA ED. « ERA NOVA »
+| 1901

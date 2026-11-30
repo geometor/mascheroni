@@ -1,0 +1,29 @@
+Folio 0069 (p. 44) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0068.rst``): Conclusion of § 77, §§ 78–80, and opening of § 81.
+- **Current Folio** (``0069.rst``): Completion of § 81 (``04-book-04/04-sec-80-parallels``), followed by ``.. unit-break:: 04-book-04/05-sec-82-tests`` and opening of § 82.
+- **Following Folio** (``0070.rst``): Conclusion of § 82, complete § 83, and opening of § 84.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``44`` (top left corner; omitted from ``0069.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0069.g1``** (``0069.g1.png`` + ``0069.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 30`` beside § 81 *Soluz.*, showing parallel dashed segment :math:`CE` (with intermediate point :math:`D`) above :math:`AB` and reference segment :math:`MN`.
+- **``0069.g2``** (``0069.g2.png`` + ``0069.g2.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 31`` beside § 82 *Sol.*, showing collinear points :math:`A, M, B, C` and symmetric intersection arcs at :math:`D` and :math:`E`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Solution Label**: § 81 uses ``*Soluz.*`` instead of ``*Sol.*``.
+- **Printed Variant (`DB = ED`)**: In § 82 *Sol.*, the 1901 edition prints ``Se sia DB = ED.`` (likely a printer's slip for ``DB = EB``, as printed in *Dim.* immediately below: ``Se è anche DB = EB``); preserved verbatim.
+- **Scan Artifacts**: A small dark smudge appears in the lower-right margin edge.
+- **Folio Boundary**: Ends mid-sentence at ``essere eguale``, continuing on folio ``0070``.

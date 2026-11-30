@@ -1,0 +1,27 @@
+Folio 0027 (Page XIV) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0026.rst``): Narrated the post-1800 transmission of Mascheroni's Paris manuscripts through Giuseppe Mascheroni, Aloisio Fantoni, Vincenzo Barca, and Chiarina Barca-Albani.
+- **Current Folio** (``0027.rst``): Records Oriani's and Riccardi's calls to publish Mascheroni's manuscripts, notes the Crusca inclusion of *La Geometria del Compasso*, thanks Prof. A. Monti for the portrait photograph, and closes Fazzari's essay with his signature.
+- **Following Folio** (``0028.rst``): Contains Fazzari's numbered scholarly footnotes (1)–(13) on p. XV.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``XIV`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Orthography & Printer Forms**: Preserved ``publicati``, ``publicando``, ``publicò`` (single ``b``, alongside ``pubblicate`` with double ``bb`` inside the Riccardi quotation), ``semprepiù``, ``fin'oggi``, ``in-4°``, ``in-8°``, ``co'``, ``fra'``, ``Pria``.
+- **Small Capitals & Signature**: Normalized small-caps ``MASCHERONI`` and ``LORENZO MASCHERONI`` to title case; preserved bold signature ``**Prof. Gaetano Fazzari.**`` (right-aligned in print).
+- **Quotation Marks**: Collapsed repeated line-initial ``«`` in the Oriani and Riccardi quotations.
+- **Inline Footnote Callout**: ``(25)`` preserved inline after the Oriani quotation.

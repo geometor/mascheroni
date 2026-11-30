@@ -1,0 +1,29 @@
+:folio: 0148
+:page: 123
+:book: Libro Duodecimo
+:unit: 12-book-12/01-sec-193-approx-equations
+:title: §§ 202–204: Applicazione della formula (1) alla divisione del cerchio (p. 123)
+:language: it
+:status: ok
+
+**202.** Se si vuole far servire questa equazione (1) alla divisione della circonferenza in quelle parti, che non si possono ottenere con precisione, si introdurrà in luogo di :math:`A` un arco preciso, per esempio la ventesima parte (fig. 12) della circonferenza :math:`= 18^\circ`, supponendo :math:`BZ = 18^\circ`, e si avrà :math:`\cos A' = \cos 27^\circ - \operatorname{sen} 27^\circ - \operatorname{sen} 30^\circ`.
+
+Ora
+
+.. math::
+
+   \begin{aligned}
+   \operatorname{sen} 27^\circ &= 0{,}4539905 \\
+   \operatorname{sen} 30^\circ &= 0{,}5 \\
+   \hline
+   &\phantom{=} 0{,}9539905 \\
+   \cos 27^\circ &= 0{,}8910065 \\
+   \hline
+   \text{Quindi} \quad \cos A' &= -0{,}0629840
+   \end{aligned}
+
+Si trova poi sulle tavole :math:`0{,}0629840 = \operatorname{sen} 3^\circ 36' \frac{1935}{2903}`. Ora essendo :math:`\frac{1935}{2903}` così vicino al valore di :math:`\frac{2}{3}`, che non v'è l'errore nemmeno d'una unità intera nell'ultima cifra del numero 1935, si potrà prendere :math:`0{,}0629840` pel seno di :math:`3^\circ 36' 40''` senza poter decidere colle tavole comuni, se vi sia pure l'errore di un minuto terzo. Quindi l'arco :math:`A'`, che ha questo coseno negativo, sarà :math:`= 93^\circ 36' 40''`, e di quest'arco sarà corda la distanza :math:`aZ` posto :math:`BZ = 18^\circ`. Applicando dunque la distanza :math:`aZ` presa sul compasso per corda alla circonferenza, si determinerà un tal arco :math:`= 93^\circ 36' 40''`, assai prossimamente.
+
+**203.** Per indagare l'errore, che sfugge ai numeri delle tavole comuni, si consideri, che essendo il seno di :math:`18^\circ` eguale alla metà della corda della decima parte della circonferenza, cioè :math:`= \frac{1}{2}Ab = \frac{1}{4}(\sqrt{5} - 1)`, e il coseno di :math:`45^\circ = \frac{1}{2}\sqrt{2}`, l'equazione :math:`\cos A' = 2\operatorname{sen} A \cos 45^\circ - \frac{1}{2}` del § 201 da :math:`\cos A' = \frac{1}{4}\sqrt{2}(\sqrt{5} - 1) - \frac{1}{2} = \frac{1}{4}(\sqrt{10} - \sqrt{2}) - \frac{1}{2} = 0{,}0629839824`. Calcolato poi con più cifre anche il seno di :math:`3^\circ 36' 40''`, si trova :math:`= 0{,}062984061154`. Attenendosi solamente a otto cifre decimali, si trova :math:`\operatorname{sen} 3^\circ 36' 39'' = 0{,}06297921`. La differenza per :math:`1''`, ossia per :math:`60'''` è 485. Se dunque 485 dà :math:`60'''`, 8 darà :math:`\frac{96'''}{97}`; non darà dunque un intero minuto terzo. Dunque l'arco, del quale è corda la distanza :math:`aZ`, non è maggiore di :math:`93^\circ 36' 40''` di un intero minuto terzo.
+
+**204.** Posto tutto ciò, ecco l'uso, che si potrebbe fare di questo valore per la divisione antica del cerchio. Lasciamo stare, (fig. 12) che potrebbe servire a dividere in tre un minuto primo

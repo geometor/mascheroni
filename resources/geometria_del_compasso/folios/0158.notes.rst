@@ -1,0 +1,11 @@
+Folio 0158 (Page 133) — Diplomatic Notes
+========================================
+
+- **Units**: ``12-book-12/02-sec-215-twelve-equations`` (§§ 233–235) → ``.. unit-break:: 12-book-12/03-sec-236-minutes-decimal`` (§ 236).
+- **Running Header**: ``133`` (top right); omitted from ``0158.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Completes the mixed number ``29^\circ 29'`` + ``\frac{2511}{2532}`` from Folio ``0157``.
+  - In ``§ 235``, the internal citations ``(§ 226)`` and ``(§ 227)`` reproduce the 1901 print verbatim.
+  - In ``§ 236 Dim.``, the third line of the stacked addition prints ``-\cos 10^\circ 30' = -1+0167451`` (representing ``-1 + 0{,}0167451 = -0{,}9832549`` with ``0,`` omitted after ``+``); preserved diplomatically as ``-1 + 0167451``.
+- **Cross-Page Continuity**: Ends cleanly at the equation ``\cos 87^\circ 15' = 0{,}047978128520.``; Folio ``0159`` continues ``§ 236 Dim.`` with ``Impiegando sole otto cifre decimali``.

@@ -1,0 +1,28 @@
+{
+  "folio": "0071",
+  "page": "46",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0071.g1.png",
+      "svg_file": "0071.g1.svg",
+      "type": "diagram",
+      "size": [
+        616,
+        392
+      ],
+      "unit": "04-book-04/05-sec-82-tests"
+    },
+    {
+      "id": "g2",
+      "file": "0071.g2.png",
+      "svg_file": "0071.g2.svg",
+      "type": "diagram",
+      "size": [
+        540,
+        452
+      ],
+      "unit": "05-book-05/01-sec-86-third-prop"
+    }
+  ]
+}

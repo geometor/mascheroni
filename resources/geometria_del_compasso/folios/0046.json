@@ -1,0 +1,28 @@
+{
+  "folio": "0046",
+  "page": "17",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0046.g1.png",
+      "svg_file": "0046.g1.svg",
+      "type": "diagram",
+      "size": [
+        424,
+        332
+      ],
+      "unit": "01-book-01/03-sec-15-metric-lemmas"
+    },
+    {
+      "id": "g2",
+      "file": "0046.g2.png",
+      "svg_file": "0046.g2.svg",
+      "type": "diagram",
+      "size": [
+        328,
+        392
+      ],
+      "unit": "01-book-01/04-sec-23-parallelograms"
+    }
+  ]
+}

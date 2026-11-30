@@ -1,0 +1,27 @@
+Folio 0117 (p. 92) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0116.rst``, p. 91): Completion of § 161 *Sol. II.* and opening of *Dim.* II.
+- **Current Folio** (``0117.rst``, p. 92): Completion of § 161 *Dim.* II, and § 162 (*Prob.* and *Sol. I.*, Fig. 80).
+- **Following Folio** (``0118.rst``, p. 93): Continuation of § 162 (*Dim.* I, *Sol. II.*, *Dim.* II) and § 163 (*Prob.*, *Sol.*, and opening of *Dim.*, Fig. 81).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``92`` printed at top left (omitted from ``0117.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Figure on Scan**: Blackboard figure labeled *Fig. 80* appears to the right of § 162 (*Sol. I.*), showing square :math:`ABLF`, semicircle :math:`BFE`, auxiliary arc/circle :math:`QRSN`, and inscribed equilateral triangle :math:`BMN`. Not yet extracted into ``0117.json`` / ``0117.g1.{png,svg}``, so no ``.. picture::`` directive is emitted in ``0117.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Error**: On line 3, the 1901 edition prints ``(De)^2 = (DR)^2 + (eB)^2`` (for ``(eR)^2``, as used immediately in the next clause ``sarà (eR)^2 = (De)^2 - (DR)^2``); preserved verbatim as ``(eB)^2`` in ``0117.rst`` and logged here.
+- **Line-Break Equality Repetition**: Both ``eR = / = \sqrt{3} - 1/2`` (lines 4–5) and ``BE = BQ = ' / = EQ`` (§ 162 *Sol. I.*) repeat ``=`` across the line wrap (with a tiny ink fleck after the first ``=`` in ``BQ =``); collapsed to a single ``=``.
+- **Cross-Page Continuity**: Continues ``Ora`` / ``se coi centri...`` from p. 91 and ends cleanly at the end of § 162 *Sol. I.*

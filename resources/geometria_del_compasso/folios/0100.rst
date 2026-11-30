@@ -1,0 +1,14 @@
+:folio: 0100
+:page: 75
+:book: Libro Nono
+:unit: 09-book-09/03-sec-135-given-side
+:language: it
+:status: transcribed
+
+raggio :math:`BA` si descriva l'arco indefinito :math:`ACL`. In esso si faccia ad :math:`Ab = AH = HP = PL`. Si faccia similmente nella circonferenza :math:`BCD` ad :math:`Ab = BQ = QK = KN`. Coi centri :math:`L` ed :math:`N`, e col raggio :math:`AB` si segnino due archi, che si taglino in :math:`M`. Saranno i punti :math:`A, B, L, M, N` vertici del pentagono regolare cercato.
+
+*Dim.* L'angolo :math:`CBF` (Fig. 61) del pentagono regolare :math:`BCDEF` è misurato dalla metà dell'arco :math:`CDEF` (20, lib. III). Essendo dunque quest'arco eguale a tre quinti della circonferenza; l'angolo :math:`CBF` del pentagono è misurato da tre decimi. Ora gli archi :math:`AHPL, BQKN`, che misurano gli angoli :math:`ABL, BAN`, sono ciascuno tre decimi della circonferenza (§ 41). Sono dunque gli angoli :math:`ABL, BAN` gli angoli del pentagono regolare da costruirsi sopra :math:`AB`. Sono poi anche i tre lati :math:`AB, BL, AN` eguali tra loro, cioè lati di esso pentagono. Confrontando dunque i punti :math:`L, B, A, N` di questa Figura 63 coi punti :math:`C, B, F, E` della Fig. 61, il triangolo :math:`LMN` di questa Figura, avendo i lati eguali rispettivamente ai lati del triangolo :math:`CDE` (Fig. 61), avrà anche gli angoli eguali (8, lib. I), e tutto coinciderà. Dunque ecc.
+
+*Sol. II.* Descritta, come sopra, col raggio :math:`AB`, centro :math:`A` la circonferenza :math:`BDd` (fig. 64), e in essa fatto ad :math:`AB = BC = CD = DE = Ed`; e fatto a :math:`BD = Ba = Ea`; e fatto ad :math:`Aa = Db = db`; col raggio :math:`bE`, e col centro :math:`A` si segni un arco, che passi per :math:`L` ed :math:`M`. Collo stesso raggio :math:`bE`, e col centro :math:`B` si tagli quest'arco in :math:`M` e la circonferenza in :math:`N`. Finalmente collo stesso raggio, e col centro :math:`N` si tagli l'arco :math:`LM` in :math:`L`. Saranno i punti :math:`A, B, L, M, N` vertici del pentagono regolare.
+
+*Dim.* Si ha :math:`(BE)^2 = (bE)^2 + (Bb)^2 + 2Bb \cdot bE` (4, lib. II). Essendo poi l'angolo :math:`BNE` nel semicerchio, si ha (31, lib. III, 47, lib. I) :math:`(BE)^2 = (BN)^2 + (NE)^2`. Confrontando i due valori di :math:`(BE)^2`, nei quali :math:`(bE)^2 = (BN)^2`, risulta :math:`(Bb)^2 + 2Bb \cdot bE = (NE)^2`. Essendo poi :math:`bE = bA + AE = Ab + AB`, si avrà :math:`(Bb)^2 + 2Bb \cdot Ab +`

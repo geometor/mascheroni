@@ -1,0 +1,29 @@
+Folio 0166 (Page 141) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0165.rst``, p. 140): Concludes § 257 on the 0.5-grad arc.
+- **Current Folio** (``0166.rst``, p. 141): Presents §§ 258–260, § 261 (misprinted ``361.``), and begins § 262 (*Prob.* and *Sol.*).
+- **Following Folio** (``0167.rst``, p. 142): Completes the sentence of § 262 (*Sol.*).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-right page number**: ``141`` (omitted from ``0166.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Section Numbering Misprint Preserved**: Section 261 is printed ``361.`` between ``260.`` and ``262.`` in the 1901 edition; preserved verbatim as ``**361.**`` for diplomatic fidelity.
+- **Emended Seconds Symbol**: In § 258 (*Dim.*), both occurrences of ``33° 28' 48'`` print a single prime ``'`` on ``48'``; emended to ``48''``.
+- **Printed Variants Preserved**:
+  - In § 258 (*Dim.*), ``E =`` at line end wraps to ``= 33° 28' ...``; joined cleanly.
+  - In § 259 (*Dim.*), the two numerators ``1738`` and ``1726`` in ``\frac{1738}{2877}`` and ``\frac{1726}{2877}`` are preserved exactly as printed.

@@ -1,0 +1,11 @@
+:folio: 0090
+:page: 65
+:unit: 08-book-08/01-sec-113-angle-copy
+
+Folio 0090 Notes (p. 65)
+========================
+
+* **Running Header / Page Number:** ``65`` (top right).
+* **Units:** Completes ``08-book-08/01-sec-113-angle-copy`` (§ 117 *Dim.* tail, healing ``semi-`` + ``retto`` from folio ``0089``), then switches via ``.. unit-break:: 08-book-08/02-sec-118-trig-lines`` to §§ 118–119.
+* **Plates:** ``0090.g1`` (Fig. 54, placed in § 118) and ``0090.g2`` (Fig. 55, placed in § 119).
+* **Philological & Orthographic Notes:** Emended wrong-sort compositor typo ``Dunqne`` to ``Dunque`` at the end of § 118 *Dim.* Retained ``(AC)^2``, ``(AM)^2``, etc., in modern LaTeX math notation.

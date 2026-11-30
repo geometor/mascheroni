@@ -1,0 +1,11 @@
+:folio: 0097
+:page: 72
+:unit: 09-book-09/02-sec-128-inscribed
+
+Folio 0097 Notes (p. 72)
+========================
+
+* **Running Header / Page Number:** ``72`` (top left).
+* **Units:** ``09-book-09/02-sec-128-inscribed`` (second § 130 *Dim.* [referred to as ``§§ 29 e 131`` in text] through § 132 *Dim.* start).
+* **Plates:** ``0097.g1`` (Fig. 59) and ``0097.g2`` (Fig. 60).
+* **Philological & Orthographic Notes:** Text cites ``(§§ 29 e 131)``, confirming the second ``130.`` on p. 71 was intended as ``131.``. Preserved ``def. 2ª, lib. IV``. Continuation at foot of page: ``perpendicolare`` passes directly to ``al diametro BE`` on folio ``0098``.

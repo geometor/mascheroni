@@ -1,0 +1,29 @@
+Folio 0075 (p. 50) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0074.rst``): *Dim.* of § 93, §§ 94–95, and opening of § 96.
+- **Current Folio** (``0075.rst``): Conclusion of § 96 (``05-book-05/03-sec-96-div-ratio``), followed by ``.. unit-break:: 05-book-05/04-sec-97-golden-section`` (§§ 97–98) and ``.. unit-break:: 05-book-05/05-sec-99-mean-prop`` (§ 99, concluding Book V).
+- **Following Folio** (``0076.rst``): Opening of Book VI (*Libro Sesto*), §§ 100–101.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``50`` (top left corner; omitted from ``0075.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0075.g1``** (``0075.g1.png`` + ``0075.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 41`` beside § 97 *Sol.*, showing circle :math:`BDd` centred at :math:`A` with inscribed vertices :math:`C, D, E` and golden-section point :math:`b` on :math:`AB` (external vertex :math:`a`).
+- **``0075.g2``** (``0075.g2.png`` + ``0075.g2.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 42`` beside § 99 *Sol.*, showing semicircle :math:`HMA` centred at :math:`f`, reflection centre :math:`F`, and perpendicular mean proportional :math:`BM`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Worn Type (`MP :: PN`)**: In line 2 (§ 96 *Dim.*), the second ``::`` in ``MP :: PN`` is printed with faint/missing upper dots resembling ``..``; transcribed as ``::``.
+- **Letter Case in § 99**: The 1901 print uses lowercase ``f`` for the midpoint of ``AH`` (``in f``) and then writes ``Alla BF si aggiunga ... l'eguale BF`` (``BF`` for ``Bf``, reflecting Mascheroni's notation for the reflected midpoint ``F``); preserved verbatim.
+- **Multi-Unit Boundaries**: Three units appear on this folio: ``05-book-05/03-sec-96-div-ratio`` (tail), ``05-book-05/04-sec-97-golden-section`` (at ``**97.**``), and ``05-book-05/05-sec-99-mean-prop`` (at ``**99.**``).
+- **Scan Artifacts**: Small ink fleck below ``BM : CD`` and a small smudge in the lower-right margin.

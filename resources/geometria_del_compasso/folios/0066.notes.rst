@@ -1,0 +1,27 @@
+Folio 0066 (p. 41) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0065.rst``): Opening of Book IV (§§ 71–72).
+- **Current Folio** (``0066.rst``): Continuation and completion of § 72 *Dim.*, complete § 73 (addition of :math:`CD` to :math:`AB`), and § 74 (*Prob.*, *Sol.*, and opening of *Dim.*).
+- **Following Folio** (``0067.rst``): Conclusion of § 74 *Dim.*, § 75, and transition into ``04-book-04/02-sec-76-perpendiculars`` (§§ 76–77).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``41`` (top right corner; omitted from ``0066.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0066.g1``** (``0066.g1.png`` + ``0066.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 25`` placed to the right of § 74 *Sol.*, showing points :math:`A, B, E, M` collinear along a dashed line, arc :math:`LMN` centred at :math:`A`, and segment :math:`CD`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Dittography**: In § 74 *Sol.*, the 1901 edition prints ``che`` at the end of line 7 and ``che si voleva.`` at the start of line 8 (``che che si voleva.``); preserved verbatim.
+- **Fractions**: Printed stacked fractions ``1/2`` rendered as ``:math:`\frac{1}{2} LMN```.
+- **Folio Boundary**: Ends with semicolon ``\frac{1}{2} LMN`;``, continuing onto folio ``0067``.

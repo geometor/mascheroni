@@ -1,0 +1,30 @@
+Folio 0118 (p. 93) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0117.rst``, p. 92): End of § 161 and opening of § 162 (*Prob.* and *Sol. I.*).
+- **Current Folio** (``0118.rst``, p. 93): Completion of § 162 (*Dim.* I, *Sol. II.*, *Dim.* II) and § 163 (*Prob.*, *Sol.*, and opening of *Dim.*, Fig. 81).
+- **Following Folio** (``0119.rst``, p. 94): Completion of § 163 *Dim.* and § 164 (*Prob.*, *Sol. I–III.*, and opening of *Dim.*, Fig. 82).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``93`` printed at top right (omitted from ``0118.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Figure on Scan**: Blackboard figure labeled *Fig. 81* appears to the right of § 163 (*Sol.*), depicting equilateral triangle :math:`PQR` with inscribed regular hexagon :math:`BCDEdc` centered at :math:`A`. Not yet extracted into ``0118.json`` / ``0118.g1.{png,svg}``, so no ``.. picture::`` directive is emitted in ``0118.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Errors & Typography**:
+  - In § 162 *Dim.*, ``(LM)^2 = 7 - -4\sqrt{3}`` shows a doubled/broken minus slug; normalized to ``7 - 4\sqrt{3}``.
+  - In § 163 *Sol.*, ``la distana QR`` is printed without ``z`` (for *distanza*); preserved verbatim as ``distana`` in ``0118.rst``.
+  - Line-break repeated ``=`` signs (``(BQ)^2 = / =``, ``(FN)^2 = / =``, ``BC = / = CD``, ``BM = / = MN``) collapsed to single ``=``.
+  - Citation ``(15, lib. 4)`` uses Arabic ``4`` rather than Roman ``IV``; preserved as printed.
+- **Cross-Page Continuity**: Breaks at the bottom (``Dunque il punto B è``) onto p. 94 (``sulla PQ...``).

@@ -1,0 +1,11 @@
+Folio 0151 (Page 126) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/01-sec-193-approx-equations`` (§§ 210–213).
+- **Running Header**: ``126`` (top left); omitted from ``0151.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-equation from Folio ``0150`` (``\operatorname{sen}^2 54^\circ`` → ``= \frac{6 + 2\sqrt{5}}{16}``; the dittographed ``=`` at the end of page 125 is resolved cleanly at the boundary).
+  - In ``§ 211``, a small stray ink fleck appears beneath the radical sign in ``Ae = \sqrt{2 - \sqrt{2}}``.
+  - Equation ``(6)`` uses a large right-hand curly brace around six stacked terms in the 1901 print; rendered via ``\left\{ \begin{aligned} ... \end{aligned} \right\}``.
+- **Cross-Page Continuity**: Ends with the cross-page hyphenated word ``al-``, continuing on Folio ``0152`` with ``cuni limiti particolari.``.

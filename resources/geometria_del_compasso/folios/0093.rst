@@ -1,0 +1,30 @@
+:folio: 0093
+:page: 68
+:book: Libro Ottavo / Libro Nono
+:unit: 08-book-08/02-sec-118-trig-lines
+:language: it
+:status: transcribed
+
+*Dim.* La :math:`SB` sarà perpendicolare alla :math:`BA` (§ 83); dunque sarà la tangente dell'arco :math:`BC`, e quindi :math:`SA` la secante.
+
+.. unit-break:: 09-book-09/01-sec-124-similar
+
+**LIBRO NONO**
+
+**DELLE FIGURE SIMILI E DEI POLIGONI REGOLARI**
+
+**124.** *Avv.* Quando diremo: *costruire una figura o un poligono*, intendiremo di dire: *trovare tutti que' punti, che bastano a determinare la posizione e la grandezza di quelle rette, che si devono guidare per costruire interamente il poligono.*
+
+**125.** *Prob.* Sopra un dato lato :math:`ab` (fig. 51) costruire un triangolo simile a un dato triangolo :math:`ABC`.
+
+*Sol.* Vedi il § 115.
+
+**126.** *Prob.* Costruire una figura simile ad una data (fig. 58) :math:`ABCEFD`, che abbia un dato rapporto di area con essa.
+
+.. picture:: 0093.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0093, 0093.g1)
+
+.. picture:: 0093.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0093, 0093.g1)
+
+*Sol.* Si voglia per esempio, che la nuova figura abbia due quinti di area della figura data. Con un raggio :math:`AB`, il maggiore che si possa comodamente, si costruisca la figura 43 (§ 100). Presa da essa figura la :math:`Aa = \sqrt{2}` per raggio, e fatto centro in :math:`O` (fig. 58), si descriva il cerchio minore, nella di cui circonferenza è il punto :math:`v`. Presa dalla fig. 43 la :math:`ET = \sqrt{5}` per raggio, collo stesso centro :math:`O` si descriva il cerchio

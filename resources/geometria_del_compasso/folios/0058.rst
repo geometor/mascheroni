@@ -1,0 +1,27 @@
+:folio: 0058
+:page: 33
+:book: Libro Terzo
+:section: Della moltiplicazione e divisione delle distanze in linea retta
+:unit: 03-book-03/02-sec-66-bisection
+:title: Libro Terzo — Bisezione di una distanza (§ 66)
+:language: it
+:kind: body
+:status: ok
+
+:math:`P` e :math:`p`, e collo stesso raggio :math:`PE` si descrivano due archi, che si taglino in :math:`M`. Sarà :math:`M` il punto cercato.
+
+*Dim.* Il punto :math:`M` sarà sulla retta :math:`BE` (§ 13); e sostituendo nell'equazione (§ 19) :math:`pP \cdot pQ = (Ap)^2` le distanze, ossia le rette corrispondenti di questa Figura, ne verrà l'equazione :math:`EM \cdot EB = (PE)^2`. Quindi a cagione di :math:`(PE)^2 = (EC)^2 = 3(AB)^2` (12, lib. XIII) (§ 2), si avrà :math:`2AB \cdot EM = 3(AB)^2`, e dividendo per :math:`AB`; :math:`2EM = 3AB`; ovvero :math:`2AE + 2AM = 3AB`; e tolte le quantità eguali :math:`2AE`, :math:`2AB`, risulta :math:`2AM = AB`.
+
+*Sol. IV.* Descritta la semicirconferenza :math:`BCDE` (§ 64), col centro :math:`B`, e col raggio :math:`BD` (fig. 17) si descriva un arco indefinito :math:`aDp`. Collo stesso raggio :math:`BD`, centro :math:`E` si tagli quest'arco in :math:`a`. Col raggio :math:`Aa`, e col centro :math:`E` si tagli quest'arco :math:`aDp` in :math:`P`, e :math:`p`. Collo stesso raggio :math:`Aa`, e coi centri :math:`P` e :math:`p` si segnino due archi, che si taglino in :math:`M`. Sarà :math:`M` il punto cercato.
+
+.. picture:: 0058.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0058, 0058.g1)
+
+.. picture:: 0058.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0058, 0058.g1)
+
+*Dim.* Il punto :math:`M` sarà sulla retta :math:`BE` (§ 13). Fatte poi le debite sostituzioni nell'equazione :math:`(AQ)^2 = (Ap)^2 + pQ \cdot PQ` (§ 18), si avrà :math:`(PB)^2 = (PE)^2 + EB \cdot MB`; ossia :math:`(BD)^2 = (Aa)^2 + 2AB \cdot MB`; ossia :math:`3(AB)^2` (12, lib. XIII) (§ 2) :math:`= 2(AB)^2` (§ 27) :math:`+ 2AB \cdot MB`. Quindi sottraendo :math:`2(AB)^2`, risulta :math:`AB = 2MB`.
+
+Molte altre soluzioni si possono dare a questo Problema o adoperando nuovi raggi di cerchio, o combinando tra loro le soluzioni date qui sopra; ma stimo superfluo indicarle. Una assai semplice, ma che però in pratica non conduce a molta esattezza, perchè in essa l'intersezione degli archi si fa ad un angolo troppo acuto, è la seguente:
+
+*Sol. V.* Col raggio :math:`AB`, centro :math:`A` (fig. 14) descritta la semicirconferenza :math:`BCDE` (§ 64); col centro :math:`E`, raggio :math:`EB` descritto l'arco indefinito :math:`PBp`; col centro :math:`B`, raggio :math:`BA` tagliando quest'arco in :math:`P` e :math:`p`; con questi centri :math:`P` e :math:`p`, e collo stesso raggio :math:`BA` si descrivano due archi, che si taglino in :math:`M`. Sarà :math:`M` il punto cercato.

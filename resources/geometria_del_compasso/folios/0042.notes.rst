@@ -1,0 +1,27 @@
+Folio 0042 (Page 13) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0041.rst``): Printed page ``12``, ending mid-sentence in § 6 at ``che non``.
+- **Current Folio** (``0042.rst``): Printed page ``13``, completing §§ 6–9 and opening § 10.
+- **Following Folio** (``0043.rst``): Printed page ``14``, continuing mid-sentence from ``la stessa circonferenza`` to ``BCD sono nella stessa...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``13`` (omitted from ``0042.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Orthography**: Preserved 1901 plural forms ``necessarj`` and ``compendj``, as well as ``perchè``, ``poichè``, ``que'``, ``de'``, ``adopreremo``, and ``così`` (small ink speck above ``così`` and ``è``).
+- **Italicization & Math**: In § 10, italic example phrases (*col raggio* :math:`AB`, ...; *si faccia ad* :math:`AB = BC = CD`, *ecc.*) separate prose italics from mathematical point/segment expressions via ``:math:``. Normalized space before colon in ``dire :`` → ``dire:``.
+- **Cross-Folio Break**: Ends mid-sentence at ``stessa circonferenza``, continuing directly onto ``0043.rst``.

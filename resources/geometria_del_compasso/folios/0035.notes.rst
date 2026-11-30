@@ -1,0 +1,27 @@
+Folio 0035 (Page 6) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0034.rst``): Completes the split bold word ``**Com-**`` / ``**passo**`` from the bottom of p. 5.
+- **Current Folio** (``0035.rst``): Concludes ``00-preface/05-mascheroni-preface-i`` (Mascheroni's heuristic discoveries and his 1795 *Giornale Brugnatelli* letter to Annibale Beccaria), then transitions via ``.. unit-break:: 00-preface/06-mascheroni-preface-ii`` at the opening of the survey of the treatise's contents.
+- **Following Folio** (``0036.rst``): Continues the split final word ``pronta-`` / ``mente`` onto p. 7.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``6`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Preface Typography**: Running italic preface prose normalized to roman text; ``**passo**`` retains bold contrast from ``**Geometria del Com-**``; small-caps ``ANNIBALE BECCARIA`` preserved in uppercase; ``Giornale Brugnatelli`` and ``Delitti e delle Pene`` are printed in roman type inside the italic preface.
+- **Unit Boundary**: Inserted ``.. unit-break:: 00-preface/06-mascheroni-preface-ii`` immediately before ``Ora io sono giunto, come si vedrà dal libro, a dividere pronta-`` to match ``docsrc/geometria_del_compasso/00-preface/06-mascheroni-preface-ii/it.rst``.
+- **Orthography**: Preserved ``soddivisione``, ``varj``, ``stromenti``, ``cento venti``.
+- **Cross-Page Hyphenation**: Ends mid-word with ``pronta-``, continued by ``mente`` at the top of ``0036.rst``.

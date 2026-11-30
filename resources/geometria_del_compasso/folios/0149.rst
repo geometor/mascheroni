@@ -1,0 +1,19 @@
+:folio: 0149
+:page: 124
+:book: Libro Duodecimo
+:unit: 12-book-12/01-sec-193-approx-equations
+:title: §§ 204–207: Terza parte del grado e formule (2) e (3) (p. 124)
+:language: it
+:status: ok
+
+in que' cerchj, dove fossero notati i minuti primi, poichè si troverebbero i :math:`40''`, cioè i :math:`\frac{2'}{3}` tra un minuto primo e l'altro seguente, e ciò senza l'errore di un minuto terzo; esso può anche servire a trovare la terza parte di un grado. Poichè essendo l'arco :math:`cBN = 90^\circ` ed :math:`Np = 3^\circ` (§§ 31, 43), se preso :math:`BZ = Kp`, nel qual caso riuscirà l'arco :math:`BZ = 18^\circ` (§ 32), col raggio :math:`aZ`, fatto centro in :math:`c` si descriverà un arco, esso taglierà la circonferenza tra :math:`p` e :math:`P` in un punto distante da :math:`p` di :math:`36' 40''` col piccolo errore calcolato. Si chiami :math:`y` questo punto, e si triplichi per esempio l'arco :math:`Ny = 3^\circ 36' 40''`. Avremo un arco :math:`= 10^\circ 50'` senza l'errore di tre minuti terzi, e se questa triplicazione si è fatta da :math:`N` verso :math:`G`, caderà l'ultima divisione tra :math:`\pi` e :math:`\varphi`. Si chiami :math:`\eta` il punto, dove esso cade, cosicchè :math:`N\eta = 10^\circ 50'`. Si chiami poi :math:`\mu` il punto, che è alla metà dell'arco :math:`\pi\varphi` ottenuto col § 58. Sarà l'arco :math:`\mu\eta = 20'` senza l'errore di tre minuti terzi, cioè si avrà ottenuto un terzo di grado antico con tanta precisione, ch'io non so, se abbiasi per la pratica a desiderarsene una maggiore.
+
+**205.** Noi abbiamo tratto quest'esempio dalla lista di tutti i valori di :math:`\cos A'` calcolati, introducendo nell'equazione (1) in luogo di :math:`A` successivamente :math:`90^\circ, 88^\circ 30', 87^\circ`, e così in seguito fino a :math:`0^\circ`, quindi :math:`-1^\circ 30', -3^\circ` ecc. fino a :math:`-19^\circ 30'` inclusivamente; oltre il qual caso non ha più luogo l'equazione (1) venendo i suoi valori maggiori di 1.
+
+**206.** Ora proseguiremo a trovare le altre equazioni. Ogni distanza del punto :math:`b` dai punti della circonferenza, riuscendo minore del diametro 2, potrà essere corda di un arco. Questo arco, di cui la :math:`bZ` è corda si chiami :math:`B'`; si avrà :math:`\frac{1}{2}bZ = \operatorname{sen} \frac{1}{2}B'`, e chiamando :math:`B` l'arco :math:`BZ`, si avrà :math:`Zz = 2\operatorname{sen} B`, quindi dall'equazione :math:`(B)` del § 197, divisa per 4, risulterà :math:`\operatorname{sen}^2 \frac{1}{2}B' = \frac{1 - \cos B'}{2}` (§ 156) :math:`= \frac{5 - \sqrt{5}}{8} + \operatorname{sen} B \cdot \frac{\sqrt{5} - 1}{4}`. Quindi :math:`\cos B' = 1 - \left(\frac{5 - \sqrt{5}}{4}\right) - \operatorname{sen} B \cdot \frac{\sqrt{5} - 1}{2} = 1 - 2\operatorname{sen}^2 36^\circ - 2\operatorname{sen} B \operatorname{sen} 18^\circ = \cos 72^\circ - \cos(B - 18^\circ) + \cos(B + 18^\circ)` (§§ 156, 159). Si avrà dunque
+
+.. math::
+
+   (2) \quad \cos B' = \operatorname{sen} 18^\circ + \cos(B + 18^\circ) - \cos(B - 18^\circ).
+
+**207.** Parimente se si chiami :math:`E'` l'arco, del quale è corda la :math:`eZ`, ed :math:`E` l'arco :math:`BZ`, si avrà dall'equazione :math:`(E)` (§ 197)

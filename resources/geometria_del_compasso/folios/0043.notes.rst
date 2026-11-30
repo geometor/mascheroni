@@ -1,0 +1,28 @@
+Folio 0043 (Page 14) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0042.rst``): Printed page ``13``, ending mid-sentence in § 10 at ``stessa circonferenza``.
+- **Current Folio** (``0043.rst``): Printed page ``14``, completing §§ 10–13 and opening § 14.
+- **Following Folio** (``0044.rst``): Printed page ``15``, continuing mid-sentence from ``così AB,`` into ``Qq si bipartiranno egualmente...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``14`` (omitted from ``0043.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Unregistered Point Diagram (§ 11)**: An unboxed scatter of labeled points (``A``, ``B``, ``C``, ``D``, ``E``, ``F``, ``G``) is printed in the upper-right margin beside § 11; not registered in ``0043.json``.
+- **``0043.g1``** (``0043.g1.png`` and calibrated vector ``0043.g1.svg``, registered in ``0043.json``): Black-ground woodcut diagram (*Fig. 3*) set beside § 13 *Dim.*, showing collinear points :math:`Q, P, M, p, q` and axis :math:`AB`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Intra-page Hyphenation & Spacing**: Healed ``d' e- / quivoco.`` → ``d'equivoco.``; normalized ``all' angolo`` → ``all'angolo``.
+- **Type Defects**: In § 13 *Dim.*, ``BPQ`` in ``APQ = BPQ`` shows a slightly raised/ink-filled ``P``, and ``punti`` in the penultimate line of § 13 has an ink blotch above ``i`` resembling a circumflex; both transcribed cleanly as ``BPQ`` and ``punti``.
+- **Cross-Folio Break**: Ends mid-sentence at ``così AB,``, continuing onto ``0044.rst``.

@@ -1,0 +1,11 @@
+Folio 0150 (Page 125) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/01-sec-193-approx-equations`` (§§ 207–210).
+- **Running Header**: ``125`` (top right); omitted from ``0150.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0149`` (``(§ 197)`` → ``\operatorname{sen}^2 \frac{1}{2}E' = ...``).
+  - In ``§ 208``, ``coll'ajuto`` preserves the 1901 ``j`` orthography.
+  - At the bottom of page 125, ``\operatorname{sen}^2 54^\circ =`` has a trailing ``=`` repeated at the top of page 126 (Folio ``0151``); the trailing ``=`` is omitted here so cross-folio assembly joins cleanly into ``\operatorname{sen}^2 54^\circ = \frac{6 + 2\sqrt{5}}{16}``.
+- **Cross-Page Continuity**: Ends mid-equation at ``\operatorname{sen}^2 54^\circ``, continuing on Folio ``0151`` with ``= \frac{6 + 2\sqrt{5}}{16}``.

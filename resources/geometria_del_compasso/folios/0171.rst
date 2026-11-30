@@ -1,0 +1,21 @@
+:folio: 0171
+:page: 146
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/04-sec-267-rectification-squaring
+:title: Libro XII §§ 272–273 (p. 146)
+:language: it
+:kind: body
+:status: ok
+
+**272.** Dato (fig. 104) il lato :math:`AB` d'un quadrato, trovare il raggio di un cerchio, che gli sia prossimamente eguale in area.
+
+*Sol.* Col raggio :math:`AB`, centro :math:`A` si descriva la circonferenza :math:`BCFDLPMEd`. Si faccia ad :math:`AB = BC = CD = Ed`. Col centro :math:`B`, e col raggio :math:`BD` si descriva l'arco :math:`dnNDa`. Collo stesso raggio, e col centro :math:`E` si tagli quest'arco in :math:`a`. Si faccia ad :math:`Aa = BF = Db = db`. Quindi ad :math:`AB = Dn = dN`. Col centro :math:`C`, e col raggio :math:`CN` si tagli la circonferenza in :math:`P`. Si faccia ad :math:`Nn = PM`; quindi ad :math:`Fb = CL`. Sarà :math:`LM` il lato cercato.
+
+*Dim.* Se si supponga :math:`AB = 1`, avendo il triangolo :math:`BNd` i lati rispettivamente eguali ai lati del triangolo :math:`BDL` della fig. 103, si avrà :math:`\mathrm{sen}\,\frac{1}{2}dBN = \frac{1}{6}\sqrt{3}`; :math:`\cos\frac{1}{2}dBN = \frac{1}{6}\sqrt{33}` (§ 271). Quindi :math:`\mathrm{sen}\,dBN = 2\,\mathrm{sen}\,\frac{1}{2}dBN \cdot \cos\frac{1}{2}dBN` (§ 155) :math:`= \frac{1}{6}\sqrt{11}`; :math:`\cos dBN = \sqrt{1 - \mathrm{sen}^2 dBN} = \frac{5}{6}`. Essendo poi :math:`CBd` angolo retto (31, lib. III), sarà :math:`\cos CBN = \mathrm{sen}\,dBN = \frac{1}{6}\sqrt{11}`. Ma si ha dalla Trigonometria :math:`(CN)^2 = (BC)^2 + (BN)^2 - 2BC \cdot BN \cdot \cos CBN`. Dunqne -> Dunque :math:`CN = \sqrt{4 - 2\sqrt{3} \cdot \frac{1}{6}\sqrt{11}} = \sqrt{4 - \frac{1}{3}\sqrt{33}} = 1{,}4440025`, che si trova essere corda di :math:`92^\circ\,26'\,\frac{804}{2013} = CP`. Essendo poi :math:`\mathrm{sen}\,NBE = \frac{\frac{1}{2}Nd}{BN} = \mathrm{sen}(CBE - CBN) =` (§ 155) :math:`\mathrm{sen}\,60^\circ\,\cos CBN - \cos 60^\circ \cdot \mathrm{sen}\,CBN = \frac{1}{2}\sqrt{3} \times \frac{1}{6}\sqrt{11} - \frac{1}{2} \cdot \frac{5}{6}`; sarà :math:`Nn = 2BN \times \mathrm{sen}\,NBE = \frac{1}{6}(\sqrt{11} - 5\sqrt{3}) = 0{,}2149367`, che si trova essere corda di :math:`12^\circ\,20'\,\frac{946}{2892} = PM`.
+
+Sarà dunque l'arco :math:`CPM = 104^\circ\,46'\,\frac{4220}{5821}`, dal quale sottratto l'arco :math:`CL`, che è una quinta parte della circonferenza (§ 40) :math:`= 72^\circ`, resterà l'arco :math:`LM = 32^\circ\,46'\,\frac{4220}{5821}`, la corda del quale si trova :math:`= 0{,}5643274`. Ora posto :math:`\pi` il rapporto della circonferenza al diametro, ed :math:`R` il raggio di un cerchio, si ha la sua :math:`\text{area} = \pi R^2`, come è noto. Fatto dunque :math:`\pi R^2 = 1`, che è l'area del quadrato di raggio :math:`AB = 1`, al quale si vuole eguale il cerchio, si avrà :math:`R = \sqrt{\frac{1}{\pi}}`, e :math:`\log R = -\frac{1}{2}\log\pi = -0{,}2485749 = -1 + 0{,}7514251 = \log 0{,}5641896`. Non si commetterà dunque l'errore di :math:`0{,}0002`.
+
+.. unit-break:: 12-book-12/05-sec-273-sphere-cube
+
+**273.** *Prob.* Dato (fig. 105) il raggio :math:`AB` d'una sfera, trovare

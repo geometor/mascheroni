@@ -1,0 +1,27 @@
+Folio 0059 (Page 34) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0058.rst``): Printed page ``33``, concluding § 66 *Sol. V*.
+- **Current Folio** (``0059.rst``): Printed page ``34``, concluding § 66 *Sol. V* *Dim.* (unit ``03-book-03/02-sec-66-bisection``) and continuing after ``.. unit-break:: 03-book-03/03-sec-67-binary`` with § 67 *Sol. I* and the opening of *Dim.*.
+- **Following Folio** (``0060.rst``): Printed page ``35``, healing the cross-page hyphenation ``divi-`` / ``dendo per 2 AB...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``34`` (omitted from ``0059.rst``; small ink speck immediately to its right).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **Unregistered Visual Figure (*Fig. 18*)**: A black-ground woodcut diagram (*Fig. 18*) appears in the right column of ``0059.png`` beside § 67 *Sol. I*; not registered in a ``0059.json`` manifest.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Fractions & Line-Wraps**: Rendered printed ``3/2 (AB)^2`` as ``\frac{3}{2}(AB)^2`` inside ``:math:`` and collapsed wrapped ``+`` in ``+ 2(AP')^2``.
+- **Unit Boundary**: Inserted ``.. unit-break:: 03-book-03/03-sec-67-binary`` immediately before ``**67.**``.
+- **Cross-Folio Break**: Ends mid-word with ``divi-``, preserved with trailing hyphen for assembly healing onto ``0060.rst``.

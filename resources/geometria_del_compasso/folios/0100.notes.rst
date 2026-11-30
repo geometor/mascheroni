@@ -1,0 +1,11 @@
+:folio: 0100
+:page: 75
+:unit: 09-book-09/03-sec-135-given-side
+
+Folio 0100 Notes (p. 75)
+========================
+
+* **Running Header / Page Number:** ``75`` (top right).
+* **Units:** ``09-book-09/03-sec-135-given-side`` (§ 137 *Sol. I.* continuation through *Sol. II.* *Dim.* start).
+* **Plates:** Fig. 64 is printed inline alongside § 137 *Sol. II.* on this page (not registered as a separate plate crop in ``0100.json``).
+* **Philological & Orthographic Notes:** Emended missing initial apostrophe in ``langolo CBF`` (line 8) to ``l'angolo CBF``. Rendered baseline multiplication dots ``2Bb . bE`` and ``2Bb . Ab`` with ``\cdot`` inside ``:math:``. Continuation at foot of page: ``+ 2Bb \cdot Ab +`` passes directly to ``2Bb \cdot AB = (NE)^2`` on folio ``0101``.

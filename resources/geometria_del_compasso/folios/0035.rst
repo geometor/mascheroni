@@ -1,0 +1,19 @@
+:folio: 0035
+:page: 6
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/05-mascheroni-preface-i
+:title: Prefazione dell'Autore (p. 6)
+:language: it
+:kind: frontmatter
+:status: ok
+
+**passo** sotto un punto di vista più favorevole. Cominciai a credere, che avrei fatto molto, se avessi potuto dividere la circonferenza col solo compasso in più parti, che in sei. Quanto più avanti avessi potuto spingere la soddivisione, e quanto più questa fosse stata concorde colla divisione del quadrante in novanta gradi; tanto maggior servizio avrei prestato agli artefici d'astronomia. Avrei procurato loro la precisione geometrica; avrei risparmiato loro il tempo de' tentativi, il doppio genere di divisioni, la necessità di due piani, e l'uso non affatto sicuro, e non geometrico delle scale.
+
+Mi restava solo il timore, che anche trovandosi per avventura questo nuovo metodo, non riuscisse poi complicato, e lungo a segno di non essere più abbastanza opportuno per l'uso. M'accinsi all'opera. Vedendo, che l'applicazione dell'algebra alla geometria non m'assisteva molto in simil genere di ricerche, m'aggirai per altre strade quasi semplicemente geometriche, che io qui indicherei se giovasse; ma siccome io non ho tenuto gran fatto una traccia costante nel mio cammino, e devo molto all'accidente, che dopo varj andirivieni di ripieghi diversi, m'ha presentato, e non sempre così prontamente il risultato ch'io bramava, così non ne dirò nulla. Forse altri potrà speculare un filo in questa dottrina, che conduca per ordine da un problema all'altro, e che se si fosse scoperto da principio, avrebbe facilitata ed abbreviata l'invenzione.
+
+Il primo saggio della mia riuscita l'indirizzai due anni fa con una lettera inserita nel Giornale Brugnatelli all'eccellente artista il cittadino ANNIBALE BECCARIA, allora patrizio milanese, ed ora municipalista e socio dell'istruzione pubblica, il quale all'esser fratello del celeberrimo autore de' Delitti e delle Pene aggiunge la gloria vera e propria d'eseguire, qualor gli piaccia, finissimi stromenti di matematica. Quel mio saggio consisteva nel metodo di dividere la circonferenza in ventiquattro parti coll'aiuto d'un solo punto preso fuori di essa. La costruzione di questa divisione è la più semplice, che si possa sperare, e l'ho ritenuta; l'altra in cento venti, che vi esposi, era troppo complicata; ora ne ho trovata una molto più breve, e tale, che la credo la brevissima. V'aggiunsi una spedita costruzione per avere le radici quadrate dall'uno sino alle dieci, che ho pur qui ritenuta. Gli altri problemi esposti in quella lettera siccome complicati, o di poca approssimazione, qui sono omessi.
+
+.. unit-break:: 00-preface/06-mascheroni-preface-ii
+
+Ora io sono giunto, come si vedrà dal libro, a dividere pronta-

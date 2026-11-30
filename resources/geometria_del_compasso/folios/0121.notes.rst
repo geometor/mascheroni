@@ -1,0 +1,31 @@
+Folio 0121 (p. 96) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0120.rst``, p. 95): End of § 164 and § 165 (*Prob.*, *Sol.*).
+- **Current Folio** (``0121.rst``, p. 96): Completion of § 165 (*Dim.*) and § 166 (*Prob.*, *Sol.*, and opening of *Dim.*).
+- **Following Folio** (``0122.rst``, p. 97): Completion of § 166 *Dim.* and opening of § 167.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``96`` printed at top left (omitted from ``0121.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Variants & Damaged/Faint Type**:
+  - Line 1 prints ``2° AB`` (capital ``A`` for ``aB``, whereas *Dim.* immediately below prints ``aB = ag = \sqrt{3}`` and ``ed aB d'un triplo``); preserved ``AB`` verbatim in ``0121.rst``.
+  - In § 166 *Prob.*, the opening parenthesis before ``Fig. 83)`` is uninked/absent in the scan; supplied ``(Fig. 83)`` for balanced punctuation.
+  - In § 166 *Dim.*, the opening parenthesis in ``Li)^2`` is uninked/faint in the scan; supplied ``(Li)^2``.
+  - Line-break repeated ``=`` signs (``RX = / = XQ``, ``3 - (1 + \sqrt{3}) = / = 2 - \sqrt{3}``) collapsed to single ``=``.
+- **Scan Quality**: The upper nine lines suffer from heavy ink-smear / double-impression in the 1901 print; every word and symbol verified against the parallel mathematical context and faint letterforms.
+- **Cross-Page Continuity**: Breaks at the bottom (``Lo stesso si dimostrerà della``) onto p. 97 (``Ay.``).

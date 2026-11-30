@@ -1,0 +1,41 @@
+:folio: 0115
+:page: 90
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/01-sec-151-trigonometry
+:title: Libro XI, §§ 160–161 (Fig. 79)
+:language: it
+:kind: body
+:status: ok
+
+**160.** Essendo :math:`2\,\mathrm{sen}\,x = \mathrm{corda}\,2x`; sarà (§ 156) :math:`\mathrm{corda}\,2x = 2\sqrt{\frac{1 - \cos 2x}{2}}`; e posto :math:`x` in luogo di :math:`2x`, si avrà
+
+.. math::
+
+   \mathrm{corda}\,x = 2\sqrt{\frac{1 - \cos x}{2}} = \sqrt{2 - 2\cos x}.
+
+Se si chiami :math:`k` la corda, :math:`c` il coseno, :math:`s` il seno, :math:`h` la corda del complemento al quadrante: si avrà
+
+.. math::
+
+   k^2 = 2 - 2c, \quad h^2 = 2 - 2s.
+
+Dalla prima di queste due equazioni si avrà :math:`c = 1 - \frac{1}{2}k^2`, ed essendo :math:`s = \sqrt{1 - c^2} = \sqrt{k^2 - \frac{1}{4}k^4} = k\sqrt{1 - \frac{1}{4}k^2}`; si avrà :math:`h^2 = 2 - 2k\sqrt{1 - \frac{1}{4}k^2}`.
+
+.. unit-break:: 11-book-11/02-sec-161-inscribed-polygons
+
+**161.** *Prob.* In un dato triangolo equilatero :math:`ABC` (fig. 79) inscrivere un quadrato :math:`becd` (§ 124).
+
+*Sol. I.* Se vorremo servirci dei lati dati del triangolo, col centro :math:`A` e col raggio :math:`AB` si descriva il semicerchio :math:`BCDE` (§ 64).
+
+Col centro :math:`E`, col raggio :math:`EC` si descriva un arco, che tagli il dato lato :math:`AB` in :math:`e`. Col centro :math:`A`, e col raggio :math:`Be` si descriva un arco, che tagli lo stesso lato in :math:`b`. Coi centri :math:`b` e :math:`e` e col raggio :math:`eb` si descrivano due archi, che taglino i lati :math:`AC` in :math:`d` e :math:`CB` in :math:`c`. Sarà :math:`becd` il quadrato iscritto.
+
+.. picture:: 0115.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0115, 0115.g1)
+
+.. picture:: 0115.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0115, 0115.g1)
+
+*Dim.* Posto per brevità :math:`AB = 1`, sarà :math:`Ee = EC = BD = \sqrt{3}` (§ 2); quindi :math:`Be = BE - Ee = 2 - \sqrt{3} = Ab`; quindi :math:`be = AB - 2Ab = 2\sqrt{3} - 3 = (2 - \sqrt{3})\sqrt{3} = ec`. Sarà dunque :math:`Be : ec :: (2 - \sqrt{3}) : (2 - \sqrt{3})\sqrt{3} :: 1 : \sqrt{3}`.
+
+Ma se si suppone che la :math:`AB` sia tagliata per metà in :math:`T` dalla perpendicolare :math:`CT`; sarà pure :math:`BT : TC :: \frac{1}{2} : \frac{1}{2}\sqrt{3}` (§ 104); cioè :math:`BT : TC :: 1 : \sqrt{3}`. Dunque la :math:`ec` è parallela alla :math:`TC` (2,

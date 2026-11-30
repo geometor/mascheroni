@@ -1,0 +1,11 @@
+:folio: 0104
+:page: 79
+:unit: 09-book-09/03-sec-135-given-side
+
+Folio 0104 Notes (p. 79)
+========================
+
+* **Running Header / Page Number:** ``79`` (top right).
+* **Units:** ``09-book-09/03-sec-135-given-side`` (§ 139 *Sol. III.* through *Sol. IV.*).
+* **Plates:** Fig. 67 (*Sol. III.*) and Fig. 68 (*Sol. IV.*) appear inline on this scan (not registered as separate plate crops in ``0104.json``).
+* **Philological & Orthographic Notes:** Heals ``semi-`` + ``circonferenza`` from folio ``0103``. Continuation at foot of page: ``ad AB = Bh =`` passes directly to ``hg = gf = fF = FG.`` on folio ``0105``.

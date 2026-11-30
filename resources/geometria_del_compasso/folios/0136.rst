@@ -1,0 +1,38 @@
+:folio: 0136
+:page: 111
+:book: Libro Undicesimo
+:unit: 11-book-11/04-sec-180-kepler-platonic
+:title: § 184: Lati dei cinque corpi regolari inscritti nella sfera (p. 111)
+:language: it
+:status: ok
+
+il raggio :math:`AB` (Fig. 94) della sfera, che comprende i cinque corpi regolari, trovare i lati di essi.
+
+*Sol.* Sia col raggio :math:`AB`, centro :math:`A`, descritto il cerchio massimo della sfera :math:`BDd`, e sia fatto nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed`. Quindi a :math:`BD = Ba = Ea`; quindi ad :math:`Aa = Db = db`.
+
+Si faccia poi nella circonferenza ad :math:`AB = aH`, quindi ad :math:`Aa = EF = Hh`. Col centro :math:`a`, e col raggio :math:`aE` si descriva l'arco :math:`ESQP`. Collo stesso centro :math:`a`, e col raggio :math:`BE` si descriva l'arco :math:`Lstqp`. Collo stesso centro :math:`a`, e col raggio :math:`ah` si descriva l'arco :math:`hT`. Si faccia ad :math:`Aa = EP`; ad :math:`AB = EQ`; ad :math:`Ab = ES`; a :math:`bF = hT`. Quindi si faccia ad :math:`EL = Pp = Qq = Ss`; quindi ad :math:`hL = Tt`. Sarà
+
+.. list-table::
+   :widths: auto
+
+   * - :math:`Lp`
+     - il lato
+     - tetraedro
+   * - :math:`Lq`
+     - del
+     - cubo
+   * - :math:`Aa`
+     -
+     - ottaedro
+   * - :math:`Ls`
+     -
+     - dodecaedro
+   * - :math:`Lt`
+     -
+     - icosaedro
+
+*Dim.* Si ha l'arco :math:`Eh` eguale ad una ottava parte della circonferenza (§ 30); quindi :math:`ah = \sqrt{5}` (§ 186). Essendo poi retto l'angolo :math:`bAF`, lo stesso che :math:`BAF` per essere il punto :math:`b` sulla :math:`AE` (§§. 13, 27), sarà :math:`bF` il lato del pentagono (§ 40), :math:`Ab` il lato del decagono inscritto al cerchio :math:`BDd` (§ 41). Posto dunque :math:`AB = 1`, sarà :math:`Ab = \frac{1}{2}(\sqrt{5} - 1)` (§ 181), :math:`(bF)^2 = (AF)^2 + (Ab)^2 = 1 + \frac{1}{4}(6 - 2\sqrt{5}) = \frac{5 - \sqrt{5}}{2}`; quindi :math:`bF = hT = \sqrt{\frac{5 - \sqrt{5}}{2}}`. Si avrà poi :math:`aE : aL :: EP : Lp` (§ 93), cioè :math:`\sqrt{3} : 2 :: \sqrt{2} : Lp`. Sarà dunque :math:`Lp = 2\sqrt{\frac{2}{3}}`. Ora il rapporto del raggio della sfera al lato del tetraedro contenuto è :math:`\frac{1}{2}\sqrt{\frac{3}{2}} : 1` (§ 182) :math:`:: 1 : 2\sqrt{\frac{2}{3}}`. Posto dunque il raggio :math:`AB` della sfera :math:`= 1`; sarà :math:`Lp` il lato del tetraedro contenuto.
+
+Si avrà pure (§ 93) :math:`aE : aL :: Eq : Lq`, cioè :math:`\sqrt{3} : 2 :: 1 : Lq`; quindi :math:`Lq = 2\sqrt{\frac{1}{3}}`. Ora il rapporto del raggio della sfera al lato del cubo contenuto è :math:`\frac{1}{2}\sqrt{3} : 1` (§ 182) :math:`:: 1 : 2\sqrt{\frac{1}{3}}`. Dunque ecc.
+
+Si avrà parimente :math:`Aa = \sqrt{2}` lato dell'ottaedro. Poichè il

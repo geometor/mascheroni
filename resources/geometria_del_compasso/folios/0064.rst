@@ -1,0 +1,15 @@
+:folio: 0064
+:page: 39
+:book: La Geometria del Compasso (1901)
+:section: 03-book-03
+:unit: 03-book-03/05-sec-69-n-division
+:title: Libro Terzo — §§ 69–70 (continuazione)
+:language: it
+:kind: body
+:status: ok
+
+scriva un arco indeterminato :math:`CBc`. Ora col raggio :math:`BA`, e col centro :math:`B` si descriva la semicirconferenza :math:`cCK` (§ 64). Collo stesso raggio :math:`AB`, e col centro :math:`C` si descriva l'arco :math:`BQ`. Col raggio :math:`CK`, e col centro :math:`B` si tagli quest'arco in :math:`Q`; sarà :math:`BQ` la quinta parte della :math:`BA` posta sulla stessa direzione.
+
+*Dim.* La retta :math:`BK` sarà sulla continuazione della :math:`Bc` (15, lib. IV). Fatte perciò le dovute sostituzioni nel § 22, si avrà :math:`KC \cdot BH = (BC)^2 = (AB)^2`; e quindi (17, lib. VI) :math:`BH : AB :: AB : KC`. Ovvero :math:`BH : AB :: AB : BQ`. Quanto dunque la :math:`BH` sarà maggiore della :math:`AB`, tanto la stessa :math:`AB` sarà maggiore della :math:`BQ`; e se sarà :math:`BH = 5\,AB`, sarà anche :math:`AB = 5\,BQ`. Per l'eguaglianza poi dei lati tra loro nei due triangoli :math:`BKC, BCQ` si avrà l'angolo :math:`KCB = CBQ` (8, lib. I). Ma all'angolo :math:`KCB` è pur eguale l'angolo :math:`CBH` (§ 22). Dunque la :math:`BQ` è sulla direzione della :math:`BH`.
+
+**70.** Si vede chiaramente, che quest'ultimo Problema (§ 69) può molto servire nella pratica per dividere in linee un piede dato, e già diviso in pollici; poichè col metodo di esso essendo :math:`BH` eguale a dodici pollici, riuscirà :math:`BQ` eguale ad una dodicesima del primo pollice :math:`AB`, cioè ad una linea. Nella stessa maniera il metro già diviso in decimetri si potrà suddividere in centimetri. Se sarà già descritta la retta :math:`AB`, sulla quale si ha a trovare il punto :math:`Q`; l'operazione sarà più semplice, poichè senza descrivere col centro :math:`C`, raggio :math:`AB` l'arco :math:`BQ`, basterà tagliare in :math:`Q` la data retta :math:`AB` colle aperture di compasso indicate qui sopra.

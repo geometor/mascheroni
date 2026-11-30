@@ -1,0 +1,21 @@
+:folio: 0027
+:page: XIV
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/03-fazzari-critical-note
+:title: Fazzari sulla Geometrografia e la fortuna dell'opera (p. XIV)
+:language: it
+:kind: frontmatter
+:status: ok
+
+Questi manoscritti furono per invito del Pancaldi, Ministro degli affari esteri della Repubblica Cisalpina, la prima volta esaminati dal celebre astronomo dell'Osservatorio di Milano ab. Barnaba Oriani, il quale faceva voti che venissero publicati i due studi che contengono un *Trattato sulle misure delle Piramidi triangolari* e una *Memoria sulla integrazione di alcune formole per mezzo delle serie convergenti*, poichè « queste opere servirebbero ad illustrare semprepiù il nome d'un uomo che onorò la Patria e l'Italia co' suoi talenti » (25).
+
+Il Ravelli nella sua *Bibliografia* fa l'elenco degli scritti di questa grande raccolta, che comprende « ben 38 volumi autografi, parte in foglio, o in-4° od in-8°, » come pure l'elenco di altri autografi del Mascheroni. Più e più volte furono fatti voti che questi scritti venissero publicati, ma fin'oggi invano, non ostante che l'illustre prof. P. Riccardi nella nota innanzi accennata scrivesse fin dal 1886: « Fra le opere matematiche, ormai secolari, pubblicate da autori italiani, le quali conservano ancora un assoluto merito scientifico e letterario, ed un pregio bibliografico non comune, sono da noverarsi quelle del valentissimo geometra Lorenzo Mascheroni ». Ed anche a noi ci sia permesso ancora una volta di far voti che finalmente sia reso al Mascheroni il meritato tributo di riconoscenza all'opera sua publicando i suoi scritti inediti.
+
+Egli che tanto onorò la patria, ha diritto che i suoi concittadini non lascino in oblio il frutto del suo ingegno.
+
+Parecchie delle opere di matematica del Mascheroni trovansi citate fra' testi di lingua nel Vocabolario della Crusca e fra esse è inclusa anche la *Geometria del Compasso*.
+
+Pria di finire questi appunti sulle opere matematiche del Mascheroni sentiamo il dovere di rendere sentiti ringraziamenti all'illustre Dottore A. Monti, Professore dell'Ateneo di Pavia, il quale non solo ci fornì dei dati bibliografici, ma gentilmente ci mandò una fotografia del Mascheroni, dalla quale è presa l'effigie del matematico bergamasco che vedesi in questa ristampa. Questa fotografia è presa dal ritratto dell'Autore che trovasi in fronte all'elogio di Lui scritto dal march. Ferdinando Landi nel 1804 riprodotto ancora nel volume che il prof. Fiammazzo publicò in occasione del primo centenario della morte di Lorenzo Mascheroni.
+
+**Prof. Gaetano Fazzari.**

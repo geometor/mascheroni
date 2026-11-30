@@ -1,0 +1,39 @@
+:folio: 0086
+:page: 61
+:book: La Geometria del Compasso (1901)
+:section: 07-book-07
+:unit: 07-book-07/01-sec-110-line-circle
+:title: Libro Settimo — §§ 110–112
+:language: it
+:kind: body
+:status: ok
+
+Se il cerchio :math:`EFG` descritto col raggio :math:`AB` (fig. 47) e col centro :math:`V` non tagliasse il cerchio :math:`BCD`; la :math:`LM` non taglierebbe questo stesso cerchio.
+
+.. picture:: 0086.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0086, 0086.g1)
+
+.. picture:: 0086.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0086, 0086.g1)
+
+Poichè se si concepisca la retta :math:`VA`, che tagli i cerchj in :math:`C` ed :math:`F`; divisa per metà la :math:`CF` in :math:`m`; sarà :math:`Vm = mA`. Dunque la :math:`LM` taglierà perpendicolarmente la :math:`VA` in :math:`m` (§ 14) fuori del cerchio :math:`BCD`. Se si piglia un qualunque altro punto :math:`P` nella retta :math:`LM`; nel triangolo rettangolo :math:`Pm` si avrà il lato :math:`PA` maggiore di :math:`mA`, perchè opposto ad un angolo maggiore (32 e 18, lib. I). Sarà dunque molto più fuori del circolo il punto :math:`P` del punto :math:`m`. Dunque in nessun punto la retta :math:`LM` taglierà il circolo :math:`BCD`.
+
+.. unit-break:: 07-book-07/02-sec-111-diametral
+
+**111.** *Prob.* Dato un arco :math:`BCD` descritto col centro :math:`A` (fig. 48); trovare i due punti, dove taglia la circonferenza la retta, che passa per :math:`A` e per un altro punto dato :math:`L`.
+
+.. picture:: 0086.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0086, 0086.g2)
+
+.. picture:: 0086.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0086, 0086.g2)
+
+*Sol.* Col centro :math:`L`, e con un raggio arbitrario :math:`LP` si descriva un arco, che tagli l'arco :math:`BCD` in :math:`P` e :math:`Q`. Si divida l'arco :math:`PQ` per metà im :math:`m` (§ 60). Si determini la semicirconferenza :math:`mDn` (§ 64).. Saranno :math:`m` ed :math:`n` i due punti cercati.
+
+*Dim.* Essendo nella stessa distanza dai due punti :math:`P` e :math:`Q` i tre punti :math:`A, m` ed :math:`L`, saranno nella stessa retta (§ 13). Ma nella retta :math:`mA` si trova anche il punto :math:`n` estremo del diametro :math:`mn` (15, lib. IV), Dunque ecc.
+
+.. unit-break:: 07-book-07/03-sec-112-line-line
+
+**112.** *Prob.* Dati due punti :math:`A, B` d'una retta (fig. 49 e 50), e due punti :math:`C, D` d'un'altra; trovare il punto :math:`S` dove si tagliano.
+
+*Sol.* Coi due punti d'una delle due rette, per esempio coi

@@ -1,0 +1,40 @@
+:folio: 0151
+:page: 126
+:book: Libro Duodecimo
+:unit: 12-book-12/01-sec-193-approx-equations
+:title: §§ 210–213: Formule (5) e (6) e numero dei casi dalle tre equazioni (p. 126)
+:language: it
+:status: ok
+
+:math:`= \frac{6 + 2\sqrt{5}}{16} = \left(\frac{\sqrt{5} + 1}{4}\right)^2`; quindi risulterà :math:`\operatorname{sen} B = \frac{1}{2} - 2\cos B' \operatorname{sen} 54^\circ`, e finalmente (§ 157)
+
+.. math::
+
+   (5) \quad \operatorname{sen} B = \operatorname{sen} 30^\circ - \operatorname{sen}(54^\circ + B') - \operatorname{sen}(54^\circ - B').
+
+**211.** Nella stessa maniera se sia noto l'arco :math:`E'`, di cui è corda la distanza :math:`eZ`, e si cerchi il grado dell'arco :math:`BZ = E`, eguale alla metà dell'arco, di cui è corda :math:`Zz = 2\operatorname{sen} E`, sostituendo nell'equazione :math:`(E)` (§ 197) il valore di :math:`(eZ)^2 = 2 - 2\cos E'`, e gli altri valori di :math:`(eB)^2 = 3 - \sqrt{2}`; :math:`Ae = \sqrt{2 - \sqrt{2}} = 2\operatorname{sen} 22^\circ 30'` (§§ 199, 38), avremo :math:`2\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}} = 2\cos E' + 1 - \sqrt{2}`, e moltiplicando per :math:`\sqrt{2}\sqrt{2 + \sqrt{2}}`, ne verrà
+
+.. math::
+
+   \begin{aligned}
+   4\operatorname{sen} E &= 2\cos E' \cdot \sqrt{2}\sqrt{2 + \sqrt{2}} - (\sqrt{2} - 1)\sqrt{2}\sqrt{2 + \sqrt{2}} \\
+   &= 2\cos E' \cdot \sqrt{2}\sqrt{2 + \sqrt{2}} - (2 - \sqrt{2})\sqrt{2 + \sqrt{2}} \\
+   &= 2\cos E' \cdot \sqrt{2}\sqrt{2 + \sqrt{2}} - \sqrt{2}\sqrt{2 - \sqrt{2}}
+   \end{aligned}
+
+e dividendo per 4, e considerando, che è :math:`\sqrt{2 + \sqrt{2}} = 2\operatorname{sen} 67^\circ 30'` (§ 37), :math:`\sqrt{2} = 2\operatorname{sen} 45^\circ`, si avrà (§§ 157, 158, 159) :math:`\operatorname{sen} E = 2\cos E' \operatorname{sen} 67^\circ 30' \operatorname{sen} 45^\circ - \operatorname{sen} 22^\circ 30' \operatorname{sen} 45^\circ`; ossia :math:`\operatorname{sen} E = \cos E' [\cos(67^\circ 30' - 45^\circ) - \cos(67^\circ 30' + 45^\circ)] - \operatorname{sen} 22^\circ 30' \cdot \operatorname{sen} 45^\circ`, ossia :math:`\operatorname{sen} E = \cos E' \cos 22^\circ 30' + \cos E' \operatorname{sen} 22^\circ 30' - \operatorname{sen} 22^\circ 30' \operatorname{sen} 45^\circ` ossia finalmente
+
+.. math::
+
+   (6) \quad \operatorname{sen} E = \frac{1}{2} \left\{ \begin{aligned}
+   &\cos(E' + 22^\circ 30') \\
+   + &\operatorname{sen}(E' + 22^\circ 30') \\
+   + &\operatorname{sen} 22^\circ 30' \\
+   + &\cos(E' - 22^\circ 30') \\
+   - &\operatorname{sen}(E' - 22^\circ 30') \\
+   - &\cos 22^\circ 30'
+   \end{aligned} \right\}
+
+**212.** Così dalle tre equazioni :math:`(A), (B)` ed :math:`(E)` ne abbiamo ricavate sei, per mezzo delle quali da archi dati possiamo ricavare nuovi archi coll'ajuto dei soli tre punti :math:`a, b` ed :math:`e` e insieme le nuove loro corde.
+
+**213.** Potendo essere infiniti gli archi dati, sono ancora infiniti i casi di ciascuna di queste equazioni. Ma se non ci vogliamo prevalere che degli archi, che si possono trovare per mezzo degli stessi tre punti :math:`a, b` ed :math:`e`, essi sarebbero 120 per ogni equazione, quando per alcuna di esse non vi fossero al-

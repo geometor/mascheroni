@@ -1,0 +1,11 @@
+:folio: 0110
+:page: 85
+:unit: 10-book-10/02-sec-146-polygon-centers
+
+Folio 0110 Notes (p. 85)
+========================
+
+* **Running Header / Page Number:** ``85`` (top right).
+* **Units:** ``10-book-10/02-sec-146-polygon-centers`` (§ 147 conclusion through § 149 start).
+* **Plates:** ``0110.g1`` (Fig. 74, placed in § 148).
+* **Philological & Orthographic Notes:** Left edge of scan is tightly cropped across lines 2–37; restored clipped initial characters from visible word tails: ``[m]ostra``, ``[co]l``, ``[qu]e``, ``[cir]coscrivere``, ``[ce]rchio``, ``[di]``, ``[ne]i``, ``[è]``, ``[alt]ri``, ``[tr]o``, ``[de]scriva``, ``[B]CDE``, ``[e]``, ``[du]e``, ``[L]A``, ``[ra]ggio``, ``[tic]i``, ``[du]e``, ``[Sa]rà``, ``[me]desimo``, ``[de]l``, ``[ce]rchio``, ``[pu]nti``, ``[ce]ntro``, ``[si]``, ``[tan]gente``, ``[(16], lib. I)``, ``[ad]``, ``[pe]r``, ``[col]``, ``[pe]r``. Emended compositor typo ``ciscoscrítto`` to ``circoscritto`` in § 148 *Dim.* Preserved printed citations ``del § 14.`` (for § 143) and ``(16, lib. I)`` (for 16, lib. III). Continuation at foot of page: ``inscrivere`` passes directly to ``il cerchio`` on folio ``0111``.

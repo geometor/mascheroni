@@ -1,0 +1,17 @@
+{
+  "folio": "0067",
+  "page": "42",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0067.g1.png",
+      "svg_file": "0067.g1.svg",
+      "type": "diagram",
+      "size": [
+        400,
+        376
+      ],
+      "unit": "04-book-04/02-sec-76-perpendiculars"
+    }
+  ]
+}

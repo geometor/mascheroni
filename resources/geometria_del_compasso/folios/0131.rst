@@ -1,0 +1,23 @@
+:folio: 0131
+:page: 106
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/03-sec-170-ovals-tangents
+:title: Libro XI, §§ 178–180 (Fig. 90)
+:language: it
+:kind: body
+:status: ok
+
+conferenza in :math:`P` e :math:`p`. Collo stesso raggio :math:`pB`, e coi centri :math:`p` e :math:`P` si segnino due archi, che si taglino in :math:`Q`. Sarà :math:`AQ` una quinta parte della :math:`AB` posta sulla sua direzione.
+
+*Dim.* Se si supponga un punto :math:`u` sulla direzione della :math:`AE`, e sia :math:`Au = Aa`, sarà per gli angoli retti :math:`aAu`, :math:`\alpha Au`, :math:`(au)^2 = 2(aA)^2 = 2(\alpha A)^2 = (\alpha u)^2 = 4 = (BE)^2`; quindi :math:`au = \alpha u = BE = an`. Essendo poi eguali gli angoli :math:`gAB`, :math:`gA\alpha` semiretti entrambi (§ 30), saranno eguali tra loro gli angoli :math:`gAa`, :math:`gAu`, ciascuno eguale a tre semiretti. Quindi nei due triangoli :math:`gAa`, :math:`gAu`, aventi un angolo eguale compreso fra lati eguali, sarà anche eguale il terzo lato :math:`ga` al terzo :math:`gu` (4, lib. I); quindi un cerchio descritto col centro :math:`g`, raggio :math:`ga` passerà per :math:`u`, e sarà concentrico al cerchio :math:`An\alpha`. Si ha poi :math:`ga = \sqrt{5}` (§ 104), ed essendo :math:`an = u\alpha`, si ha (§ 93) :math:`ga : gA :: au : n\alpha`, cioè :math:`\sqrt{5} : 1 :: 2 : n\alpha`. Dunque sarà :math:`n\alpha = \frac{2}{\sqrt{5}}`.
+
+Quindi anche ciascun lato del rombo :math:`PBpQ = n\alpha = \frac{2}{\sqrt{5}}`. Quindi se si confrontino i punti :math:`P`, :math:`B`, :math:`p`, :math:`Q`, :math:`A` di questa figura 90 coi punti :math:`A`; :math:`p`, :math:`B`, :math:`P`, :math:`Q` della figura 3, si avrà, per la figura 90, :math:`BQ \cdot BA = (BP)^2` (§ 19), cioè :math:`BQ = \frac{4}{5}`. Quiudi :math:`AQ`, che è nella stessa retta (§ 13) :math:`= \frac{1}{5}`.
+
+**179.** Questo Problema, che ha una soluzione abbastanza semplice, non doveva essere omesso in grazia della divisione decimale, che si eseguisce dividendo in due, quindi in cinque, o viceversa. Serve ancora al seguente
+
+.. unit-break:: 11-book-11/04-sec-180-kepler-platonic
+
+**180.** *Prob.* Descrivere (fig. 90) un triangolo rettangolo i di cui lati siano in proporzione aritmetica.
+
+*Sol.* Fatta la costruzione della soluzione precedente (§ 178),

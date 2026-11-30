@@ -1,0 +1,28 @@
+Folio 0114 (p. 89) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0113.rst``, p. 88): Completion of § 153 and opening of § 154.
+- **Current Folio** (``0114.rst``, p. 89): Completion of § 154 and trigonometric auxiliary lemmas §§ 155–159.
+- **Following Folio** (``0115.rst``, p. 90): Chord identities (§ 160) and unit transition to § 161 (inscribing a square in an equilateral triangle, Fig. 79).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``89`` printed at top right (omitted from ``0114.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Trigonometric Notation**: Preserved Italian ``sen`` via ``\mathrm{sen}`` in LaTeX math blocks matching the 1901 printed text.
+- **Typography**: In § 157, the printed dot between ``\mathrm{sen}\frac{p+q}{2}`` and ``\cos\frac{p-q}{2}`` sits slightly low like a comma smudge; rendered cleanly as ``\cdot``.
+- **Line-End Hyphenation**: Mid-page breaks ``sus- / sidio`` and ``e- / quazioni`` rejoined cleanly.
+- **Cross-Page Continuity**: Completes § 154 from p. 88 and ends cleanly at the end of § 159.

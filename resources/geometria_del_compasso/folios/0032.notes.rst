@@ -1,0 +1,27 @@
+Folio 0032 (Page 3) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0031.png``): Blank verso of the dedication (p. 2, skipped as ``blank``).
+- **Current Folio** (``0032.rst``): Opening page (unnumbered p. 3) of Mascheroni's *Prefazione* (*Prefazione dell'Autore*).
+- **Following Folio** (``0033.rst``): Continues the split final word ``av-`` / ``ventura`` onto p. 4.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- None printed (implicitly p. 3, preceding p. ``4`` on ``0033.png``).
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Rule**: Short centered horizontal rule with a central dot/diamond beneath ``PREFAZIONE``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Preface Typography**: In the 1901 edition, the running prose of the *Prefazione* (pp. 3–9) is set throughout in italic type; normalized to standard roman text while preserving bold contrast for ``**Geometria del Compasso**``.
+- **Orthography**: Preserved 1797/1901 spellings ``stromenti``, ``spezie``, ``maravigliosi``, ``sagrifizj``, ``sieno``, ``demarcazione``, ``se-parata`` (joined across internal line wrap).
+- **Minor Ink Wear**: Faint ``a`` in ``matematico`` (line 17).
+- **Cross-Page Hyphenation**: Ends mid-word with ``av-``, continued by ``ventura`` at the top of ``0033.rst``.

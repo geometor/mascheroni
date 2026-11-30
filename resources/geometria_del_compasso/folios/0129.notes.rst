@@ -1,0 +1,26 @@
+Folio 0129 (p. 104) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0128.rst``, p. 103): Completion of § 174, § 175, and opening of § 176.
+- **Current Folio** (``0129.rst``, p. 104): Continuation of § 176 (*Sol.* and opening of *Dim.*, Fig. 89).
+- **Following Folio** (``0130.rst``, p. 105): Completion of § 176 *Dim.* and §§ 177–178.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``104`` printed at top left (omitted from ``0129.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Figure on Scan**: Blackboard figure labeled *Fig. 89* appears in the upper right beside § 176 *Sol.* (heavily darkened in the 1901 print, showing regular tetrahedron :math:`SABC` with base medians/center :math:`T` and points :math:`m, n`). Not yet extracted into ``0129.json`` / ``0129.g1.{png,svg}``, so no ``.. picture::`` directive is emitted in ``0129.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Scan Legibility**: In line 6 of *Sol.*, ``semicirconferenza`` is slightly broken/faint at the tops of letters but completely legible in context; in *Dim.*, fraction ``\frac{1}{6}\sqrt{3}`` has a very small ``6`` denominator verified algebraically (``\frac{1}{3} \cdot \frac{1}{2}\sqrt{3} = \frac{1}{6}\sqrt{3}``).
+- **Cross-Page Continuity**: Completes ``Proble- / ma`` from p. 103 and ends with cross-page hyphenated ``es-`` continuing onto p. 105 (``sendo``).

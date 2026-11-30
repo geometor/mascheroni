@@ -1,0 +1,10 @@
+Folio 0159 (Page 134) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/03-sec-236-minutes-decimal`` (§§ 236–240).
+- **Running Header**: ``134`` (top left); omitted from ``0159.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues ``§ 236 Dim.`` from Folio ``0158``.
+  - In ``§ 236 Dim.``, ``\frac{105}{146}`` has a slightly smudged ``6`` in the denominator (verified arithmetically: ``7 \times 60 / 584 = 105 / 146``), and ``87^\circ 15`` omits the prime ``'`` in the 1901 print; preserved verbatim.
+- **Cross-Page Continuity**: Ends mid-sentence at ``ne verrà``, continuing on Folio ``0160``.

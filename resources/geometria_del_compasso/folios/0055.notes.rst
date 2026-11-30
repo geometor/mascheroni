@@ -1,0 +1,27 @@
+Folio 0055 (Page 26) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0054.rst``): Printed page ``25``, ending in § 43 at ``Si``.
+- **Current Folio** (``0055.rst``): Printed page ``26``, completing §§ 43–44 (unit ``02-book-02/04-sec-40-pentagon``) and continuing after ``.. unit-break:: 02-book-02/05-sec-45-golden-arc`` with §§ 45–46.
+- **Following Folio** (``0056.rst``): Printed page ``27``, opening cleanly with § 47.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-left printed page number: ``26`` (omitted from ``0055.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Inking & Greek Labels (§ 43 *Dim.*)**: The upper-half stereotype/plate impression on p. 26 shows heavy ink spread and occasional faint glyphs (e.g. ``O\varphi``, ``+`` in ``O\rho + \rho\omega + \omega\varphi``, ``P\pi``, ``\pi\varphi``); all Greek labels ``\pi, \rho, \omega, \varphi`` were cross-checked directly against the 36°-step geometry of Fig. 12.
+- **Displayed Multiplication (§ 45)**: Formatted the 4-line aligned identity and horizontal product bar as an ``aligned`` ``.. math::`` block preserving ``sarà`` on the product line.
+- **Unit Boundary**: Inserted ``.. unit-break:: 02-book-02/05-sec-45-golden-arc`` immediately before ``**45.**``.

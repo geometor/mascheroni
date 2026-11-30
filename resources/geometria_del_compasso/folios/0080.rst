@@ -1,0 +1,25 @@
+:folio: 0080
+:page: 55
+:book: La Geometria del Compasso (1901)
+:section: 06-book-06
+:unit: 06-book-06/02-sec-104-half-roots
+:title: Libro Sesto — § 104 (continuazione)
+:language: it
+:kind: body
+:status: ok
+
+gione, colla quale si è dimostrato, che il punto :math:`R` è alla metà della :math:`AE`; sarà :math:`AT = RE`, quindi confrontandosi i punti di questa fig. 45, :math:`Q, T, q, E, R` coi punti :math:`A, q, B, Q, P` della fig. 3, il punto :math:`A` della fig. 45 sarà il punto :math:`p` della fig. 3. Dunque dall'equazione del § 16, :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + Pp \cdot PQ` si ricaverà per questa fig. 45 l'equazione :math:`(QE)^2 = (RQ)^2 + (RE)^2 + AR \cdot RE`; ossia sostituendo i valori numerici :math:`1 = (RQ)^2 + \frac{1}{4} + \frac{1}{4}`. Quindi :math:`(RQ)^2 = \frac{1}{4} \cdot 2`; :math:`RQ = \frac{1}{2}\sqrt{2}`.
+
+Confrontando i punti :math:`D, A, d, E` di questa figura 45, coi punti :math:`P, A, p, B` della fig. 3, resterà dimostrato dal § 14, che le due :math:`AE, Dd` si taglino vicendevolmente in due parti eguali. Ma la :math:`AE` è tagliata in due parti eguali in :math:`R`; dunque anche la :math:`Dd`. Ma :math:`Dd = BD = \sqrt{3}` (§ 2). Dnnque :math:`RD = \frac{1}{2}\sqrt{3}`.
+
+Si ritenga, che la :math:`DRd` è anche perpendicolare alla :math:`AE` (§ 14).
+
+Si ha poi :math:`RP = 1`. Dunque :math:`RP = \frac{1}{2}\sqrt{4}`.
+
+Essendo retto l'angolo :math:`FAR` (§ 27); si ha :math:`(RF)^2 = (FA)^2 + (AR)^2 = 1 + \frac{1}{4} = \frac{5}{4}`. Dunque :math:`RF = \frac{1}{2}\sqrt{5}`.
+
+Essendo la base :math:`BAE` del triangolo :math:`BME` tagliata per metà della retta :math:`AM`; si avrà pel § 26, :math:`(BM)^2 + (EM)^2 = 2(AB)^2 + 2(AM)^2`; cioè :math:`(Aa)^2 + (BD)^2 = 2(AB)^2 + 2(AM)^2`; cioè :math:`2 + 3 = 2 + 2(AM)^2`. Quindi :math:`6 = 4(AM)^2`; :math:`\sqrt{6} = 2AM`; :math:`AM = \frac{1}{2}\sqrt{6}`.
+
+Essendosi confrontati qui sopra i punti :math:`Q, T, q, E, R, A` di questa Fig. 45 coi punti :math:`A, q, B, Q, P, p` della Fig. 3, risulterà dal § 13 essere in questa Fig. 45 :math:`AQ = Aq = QR = Rq`. Per le stesse ragioni risulterà essere eguali tra loro, ed a queste quattro le quattro :math:`AP, Ap, PT, Tp`. Avendo dunque i due triangoli isosceli :math:`PTA, QAR` tutti i lati eguali tra loro; sarà l'angolo :math:`PAT = QRA` (8, lib. I), ed essendo :math:`TAR` retta, sarà :math:`PA` parallela a :math:`QR` (29, lib. I). Quindi anche :math:`PQ` eguale e parallela alla :math:`AR` (33, lib. 1).
+
+Ma :math:`Qq` è perpendicolare alla :math:`AR` (§ 14). Dunque anche alla :math:`PQ` (27, lib. I). Si hanno poi nei due triangoli :math:`PAT, RAq` i due angoli :math:`PAT, RAq` eguali (8, lib. I), e :math:`TAR` retta. Dunque essendo eguali a due retti i due angoli :math:`PAT, PAR` (13, lib. I),

@@ -31,7 +31,4 @@ La Geometria del Compasso
    | **Traduzione francese (1798):** *Géométrie du compas*, trad. :person:`A.-M. Carette <carette>`, Parigi, Duprat
    | **Testimone archivistico (1901):** *Nuova edizione*, a cura di :person:`Gaetano Fazzari <fazzari>`, Palermo, Prem. Casa Ed. «Era Nova» (181 fogli, Libri I–XII, §§ 1–280, 108 figure)
 
-Questa edizione digitale dello Scriptorium GEOMETOR raccoglie integralmente tutti i **dodici Libri** (§§ 1–280) e l'**Indice** originale del testimone centenario di Palermo (1901), ripartiti in **55 unità atomiche sincronizzate** su quattro tracce (*English · Italian · Summary · Notes*), con 85 tavole archivistiche ad alta risoluzione (300 DPI) e 16 diagrammi vettoriali calibrati interattivi.
-
-.. picture:: /_static/figures/fig_mascheroni_midpoint.svg
-   :alt: Bisezione d'una distanza al solo compasso (Libro III, § 66, Sol. V)
+Questa edizione digitale dello Scriptorium GEOMETOR raccoglie integralmente tutti i **dodici Libri** (§§ 1–280) e l'**Indice** originale del testimone centenario di Palermo (1901), ripartiti in **55 unità atomiche sincronizzate** su quattro tracce (*English · Italian · Summary · Notes*), con 85 tavole archivistiche ad alta risoluzione (300 DPI) e 85 diagrammi vettoriali calibrati interattivi.

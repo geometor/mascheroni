@@ -1,0 +1,17 @@
+:folio: 0144
+:page: 119
+:book: Libro Undicesimo
+:unit: 11-book-11/05-sec-186-tessellations
+:title: §§ 191–192: Sette esagoni regolari (fine) e riepilogo degli elementi della Geometria del Compasso (p. 119)
+:language: it
+:status: ok
+
+passerà per :math:`np`. In esso si descriva l'esagono, che ha per uno dei lati :math:`pn`. Sopra i lati di questo esagono si descrivano gli altri esagoni, come si è fatto da prima sul lato :math:`d\delta`, e sarà fatto quanto volevasi.
+
+*Dim.* Posto per brevità :math:`AB = 1`; sarà :math:`CP = CV = \sqrt{7}` (§ 100) :math:`= AP`. Sarà poi :math:`AP : A\delta :: A\delta : \delta d` (§ 86); cioè :math:`\sqrt{7} : 1 :: 1 : \delta d`; quindi :math:`\delta d = \sqrt{\frac{1}{7}}`.
+
+Si suppongano per un momento inscritti gli esagoni cercati, e sia l'incognita :math:`d\delta` lato di essi :math:`= x`; si divida essa per metà in :math:`v`, e si guidi la :math:`Av`, che le sarà perpendicolare (§ 83), e passerà per :math:`\alpha` centro dell'esagono, di cui è lato :math:`d\delta`, tagliando pure per metà in :math:`\mu` il lato :math:`pn` dell'esagono centrale. Essendo nel triangolo equilatero :math:`Apn`, :math:`pn : A\mu :: 1 : \frac{1}{2}\sqrt{3}` (§ 104); si avrà :math:`x : A\mu :: 1 : \frac{1}{2}\sqrt{3}`, quindi :math:`A\mu = \frac{1}{2}x\sqrt{3}`, e quindi :math:`Av = 3A\mu = \frac{3}{2}x\sqrt{3}`; è poi :math:`dv = \frac{1}{2}x`. Essendo poi :math:`1 = (Ad)^2 = (Av)^2 + (dv)^2`; sarà :math:`1 = \frac{27}{4}x^2 + \frac{1}{4}x^2 = 7x^2`; quindi :math:`x^2 = \frac{1}{7}`, ed :math:`x = \sqrt{\frac{1}{7}}`, della quale grandezza si è appunto determinata la :math:`d\delta` nella Soluzione del Problema, come si è dimostrato qui sopra. Dunque ecc.
+
+Questo Problema si trova in *Pappo*, lib. VIII, Prob. 15, Prop. 19, sciolto colla riga e col compasso non più semplicemente di così. Egli vi ha pure aggiunta una costruzione meccanica.
+
+**192.** Noi crediamo di avere omai adempito quanto abbiamo promesso ai §§ 6 e 7. E quanto al primo punto abbiamo già dati tutti gli elementi della *Geometria del Compasso*; cioè tutti que' Problemi, che bastano a potere col solo compasso senza la riga trovare tutti que' punti, che si possono trovare col compasso e colla riga insieme. Per dimostrar questo (§ 71) si osservi: primo, che per via della Geometria Elementare i punti d'un Problema si trovano o colla sezione degli archi fra loro, e questa è tutta cosa propria della Geometria del compasso, o colle sezioni degli archi e delle rette, o delle rette fra loro, e tutto questo articolo vien ad essere compreso dal Libro Settimo § 110 e seguenti. Una retta poi qualunque, che sia necessaria alla Soluzione d'un Problema, viene determinata dalla grandezza e dalla posizione. Per rapporto alla grandezza abbiamo insegnato ad ingrandire, diminuire, dividere qualunque grandezza finita in qualunque numero di parti nel Libro Terzo § 64

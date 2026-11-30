@@ -1,0 +1,27 @@
+Folio 0048 (Page 19) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0047.rst``): Printed page ``18``, concluding *Libro Primo* (§ 26).
+- **Current Folio** (``0048.rst``): Printed page ``19``, opening *Libro Secondo: Della divisione della circonferenza e degli archi del cerchio* with § 27.
+- **Following Folio** (``0049.rst``): Printed page ``20``, continuing mid-equation from ``Sarà dc =`` into ``cB = BA``.
+
+Running Headers & Pagination
+----------------------------
+
+- No running header or printed page number appears on p. 19 (drop-head opening of *Libro Secondo*).
+- No printer's signature appears in the lower margin.
+
+Graphics & Ornaments
+--------------------
+
+- **``0048.g1``** (``0048.g1.png`` and calibrated vector ``0048.g1.svg``, registered in ``0048.json``): Large octagonal black-ground woodcut diagram (*Fig. 9*) centered below § 27's enunciation, illustrating the 24-point circle division constructed from external point :math:`a`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Typography**: Centered uppercase display heading ``LIBRO SECONDO`` followed by two-line uppercase subheading ``DELLA DIVISIONE DELLA CIRCONFERENZA / E DEGLI ARCHI DEL CERCHIO.``; transcribed as bold blocks.
+- **Printer's Typo Preserved**: In § 27 *Sol.*, ``di faccia`` is printed in 1901 for *si faccia*; preserved verbatim in ``0048.rst``.
+- **Cross-Folio Break**: Ends mid-equation at ``Sarà dc =``, continuing directly onto ``0049.rst``.

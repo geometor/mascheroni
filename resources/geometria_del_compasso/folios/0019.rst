@@ -1,0 +1,23 @@
+:folio: 0019
+:page: VI
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/02-fazzari-biography
+:title: Lorenzo Mascheroni e le sue opere matematiche (p. VI)
+:language: it
+:kind: frontmatter
+:status: ok
+
+angolo retto l'ago calamitato all'estremo inferiore di una verga verticale di rame e in modo che possa facilissimamente oscillare per la diversa inclinazione magnetica in diversi luoghi, o nello stesso luogo in diversi tempi. Disposto allora l'ago nel meridiano magnetico del luogo, esso non si mantiene orizzontale, ma un suo estremo s'inclinerà verso il nord e con le sue oscillazioni descriverà una curva trascendente, le cui ordinate, come il Mascheroni dimostra, sono proporzionali alla forza magnetica. Egli descrive la natura della curva, che molta analogia presenta con la concoide di Nicomede e coll'epicicloide di Giovanni Bernoulli, ne studia i punti singolari, dà la regola per tracciare le tangenti e ne determina la quadratura.
+
+3\. *Sulle curve che servono a delineare le ore ineguali degli antichi nelle superficie piane.*
+
+— Questa breve nota fu la prima volta inserita nel vol. VII degli *Opuscoli scelti sulle scienze e sulle arti* (Milano, 1784) e poi ripubblicata nella 2ª ed. dell'opera seguente.
+
+In essa dimostrò esatta l'osservazione anche fatta dall'ab. Scipione Dehe, che le ore ineguali dei Giudei e dei Romani non debbano essere segnate su superficie piane da rette; e ad illustrare ciò incise una *Meridiana* sopra un disco di ottone, oggi posseduta dalla Biblioteca civica di Bergamo, ove sono tracciate le linee orarie dei diversi sistemi antichi.
+
+4\. *Nuove ricerche sull'equilibrio delle volte.*
+
+Quest'opera, che viene generalmente ritenuta la principale e per la quale ben presto l'Autore salì in fama di valente geometra, fu stampata la prima volta in Bergamo nel 1785 (in-4°, con 13 tav.) e poi coll'elogio del March. Ferdinando Landi a Milano nel 1829 (in-16°, con 5 tav.)
+
+In essa Egli si addimostra non solo maestro della Meccanica e della Geometria degli antichi, ma anche del Calcolo infinitesimale; e quantunque l'argomento era già stato trattato da valenti matematici come Giacomo Bernoulli, il Gregory, il la Hyre, il Lorgna, pure Egli si mantiene originale e aggiunge nuove ed importanti verità sull'argomento. Considerando che la materia non si può ritenere perfettamente rigida ed ugualmente dura, e che quindi il sottarco non è una vera curva di equilibrio, trasferisce questa nella linea che passa pei centri di gravità di tutti i cunei componenti la volta, studia la superficie d'equilibrio, luogo di queste linee nelle diverse se-

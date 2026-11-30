@@ -1,0 +1,39 @@
+:folio: 0158
+:page: 133
+:book: Libro Duodecimo
+:unit: 12-book-12/02-sec-215-twelve-equations
+:title: §§ 233–236: Arco di un grado (fine), mezzo grado e quarto di grado (p. 133)
+:language: it
+:status: ok
+
+:math:`\frac{2511}{2532}` cioè :math:`= 29^\circ 30'` senza l'errore di mezzo secondo. Si trova poi nelle divisioni del § 58 l'arco di :math:`28^\circ 30' = \frac{19}{240}` della circonferenza. Dunque si avrà la differenza de' due archi eguale a :math:`1^\circ` coll'approssimazione voluta.
+
+*Dim.* Se nell'equazione (7) si ponga :math:`B = 10^\circ 30'`, risulterà in fine del calcolo :math:`\operatorname{sen} A = 0{,}4924215 = \operatorname{sen} 29^\circ 29' \frac{2511}{2532}`. Mancherà dunque la differenza degli archi dal valore di un grado di :math:`29'''`.
+
+**234.** Questa seconda Soluzione è meno prossima della prima di 5 minuti terzi, ma le sezioni degli archi si fanno in questa ad un angolo più vicino al retto.
+
+**235.** Avendosi l'arco di :math:`1^\circ 30'` (§ 226), ed essendosi trovato l'arco di :math:`1^\circ` (§ 227), si avrà per sottrazione anche l'arco di :math:`30'`, ossia il mezzo grado, e quindi si avrà modo di dividere tutta la circonferenza in mezzi gradi senza accumulare errori, e senza che alcun punto sia lontano dal suo vero sito di mezzo secondo.
+
+.. unit-break:: 12-book-12/03-sec-236-minutes-decimal
+
+**236. Prob.** Trovare l'arco di un quarto di grado, ossia di :math:`15'`, senza l'errore di un minuto terzo.
+
+*Sol.* Sia l'arco :math:`Bz = -12^\circ`, la distanza :math:`ez` sarà eguale alla corda di :math:`87^\circ 15'`. Se dunque si piglierà sul compasso, e fatto centro in :math:`B` si taglierà l'arco :math:`BF` in un punto :math:`Z'`, sarà l'arco :math:`BZ' = 87^\circ 15'`. Si ha poi dalle divisioni del § 42 l'arco di :math:`87^\circ = \frac{29}{120}` della circonferenza. Si avrà dunque la differenza de' due archi :math:`= 15'`
+
+*Dim.* Se nell'equazione (3) (§ 207) :math:`\cos E' = \operatorname{sen} 45^\circ - \operatorname{sen} 30^\circ + \cos(E - 22^\circ 30') - \cos(E + 22^\circ 30')` si ponga :math:`E = -12^\circ`, si avrà
+
+.. math::
+
+   \begin{aligned}
+   \operatorname{sen} 45^\circ - \operatorname{sen} 30^\circ &= 0{,}2071068 \\
+   \cos(-34^\circ 30') &= 0{,}8241262 \\
+   -\cos 10^\circ 30' &= -1 + 0167451 \\
+   \hline
+   \cos E' &= 0{,}0479781
+   \end{aligned}
+
+Ora nelle tavole, che dànno i seni naturali con sette cifre, si trova :math:`0{,}0479781 = \cos 87^\circ 15'` senza alcuna varietà nemmeno nell'ultima cifra. Impiegando poi più decimali si trova
+
+.. math::
+
+   \cos E' = 0{,}0479780622; \quad \cos 87^\circ 15' = 0{,}047978128520.

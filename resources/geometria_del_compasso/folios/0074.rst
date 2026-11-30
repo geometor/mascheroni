@@ -1,0 +1,31 @@
+:folio: 0074
+:page: 49
+:book: La Geometria del Compasso (1901)
+:section: 05-book-05
+:unit: 05-book-05/02-sec-93-fourth-prop
+:title: Libro Quinto — §§ 93–96
+:language: it
+:kind: body
+:status: ok
+
+*Dim.* A cagione dei lati eguali tra loro nei due triangoli :math:`COE, BOD` si avrà l'angolo :math:`COE = BOD` (8, lib. I). E tolto da entrambi (o aggiunto) l'angolo :math:`BOE`, si avrà l'angolo :math:`COB = EOD`. Sarà dunque anche la somma degli angoli :math:`OCB, OBC` eguale alla somma degli angoli :math:`OED, ODE` (32, lib. I). Ma i due triangoli :math:`COB, EOD` sono isosceli. Saranno dunque le due semisomme, ossia gli angoli alla base, eguali (5, lib. I). Quindi i triangoli saranno simili (4, lib. VI), e si avrà :math:`CO : DO :: CB : DE`; ossia :math:`PQ : RS :: TV : DE`.
+
+**94.** *Avv. I.* Gioverà prendere il raggio arbitrario :math:`BD` in guisa che l'angolo :math:`BDO` riesca vicino al retto (§ 9), il che si può fare ad occhio.
+
+**95.** *Avv. II.* Se la terza distanza :math:`TV` non si potesse collocare come corda in :math:`BC`, il che avverrà, quando la :math:`TV` sarà maggiore di due volte la :math:`PQ`; converrà duplicare le due distanze :math:`PQ, RS` (§ 64), e con esse così duplicate descrivere i due cerchj :math:`BC, DE`, e fare tutto il resto come sopra (§ 93). Se ciò nemmeno bastasse, converrebbe triplicarle ecc. Gioverà pure duplicarle, o triplicarle ecc., quando la :math:`TV` si potesse bensì applicare per corda al primo cerchio, ma essa fosse quasi eguale al diametro di quello; e ciò per ischivare le sezioni ad angoli acuti, e ottenerne delle altre più vicine all'angolo retto.
+
+Ciò resta dimostrato dall'essere :math:`PQ : RS :: 2PQ : 2RS :: 3PQ : 3RS` ecc. Quindi avendosi fatto come :math:`2PQ` a :math:`2RS`, ovvero come :math:`3PQ` a :math:`3RS` ecc., così :math:`BC` a :math:`DE`, sarà sempre come :math:`PQ` ad :math:`RS`; così :math:`BC` a :math:`DE`; cioè come :math:`PQ` ad :math:`RS`, così :math:`TV` a :math:`DE` (4, lib. V).
+
+.. unit-break:: 05-book-05/03-sec-96-div-ratio
+
+**96.** *Prob.* Dividere la :math:`MN` in :math:`P` in parti proporzionali alle due distanze date :math:`PQ, RS` (fig. 40).
+
+.. picture:: 0074.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0074, 0074.g1)
+
+.. picture:: 0074.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0074, 0074.g1)
+
+*Sol.* Alla :math:`PQ` si aggiunga in linea retta la :math:`QV` eguale alla :math:`RS` (§ 73). Alle tre :math:`PV, MN, PQ` si trovi la quarta proporzionale (§ 93), la quale si collochi sulla :math:`MN` in :math:`MP`, il che si fa sottraendola dalla :math:`MN` (§ 72). Sarà fatto.
+
+*Dim.* Essendo :math:`PV : MN :: PQ : MP`, sarà ancora :math:`PV : MN :: QV : PN` (5, lib. V). Sarà dunque :math:`PQ :`

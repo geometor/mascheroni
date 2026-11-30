@@ -1,0 +1,27 @@
+Folio 0083 (p. 58) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0082.rst``): Continuation of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{15}`–:math:`\frac{1}{2}\sqrt{21}`).
+- **Current Folio** (``0083.rst``): Conclusion of § 104 *Dim.* (:math:`\frac{1}{2}\sqrt{22}`–:math:`\frac{1}{2}\sqrt{25}`), complete §§ 105–106, and opening of § 107.
+- **Following Folio** (``0084.rst``): Conclusion of § 107, followed by ``.. unit-break:: 06-book-06/03-sec-108-precision-roots`` (§§ 108–109).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``58`` (top left corner; omitted from ``0083.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None on this folio.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printed Ordinal Order**: In § 107, the text prints ``la prima = \sqrt{1}, la terza = \sqrt{2}, la seconda = \sqrt{3}`` (carrying the traditional wording from the 1797 edition); preserved verbatim.
+- **Scan Artifacts**: Dark ink blotch in the lower-left margin and a soft grey scanning shadow along the bottom-left edge.
+- **Folio Boundary**: Ends mid-sentence at ``trovate 25``, continuing as ``radici successive`` on folio ``0084``.

@@ -1,0 +1,26 @@
+:folio: 0108
+:page: 83
+:book: Libro Decimo
+:unit: 10-book-10/01-sec-143-napoleon
+:language: it
+:status: transcribed
+
+que i triangoli isosceli :math:`MAE, AOB`, avendo i lati proporzionali, sono equiangoli tra loro (5, lib. VI), ed è l'angolo :math:`OAB = AME = AEM`. Ma l'angolo :math:`MAB` esterno è eguale ai due interni, eguali tra loro, presi insieme :math:`AME, AEM` nel triangolo :math:`AEM` (32, lib. I). Dunque sarà eguale all'angolo :math:`OAB` preso due volte; ossia sarà :math:`OAB = OAM`. Ma sono ancora nei due triangoli :math:`OAB, OAM` eguali tra loro i lati :math:`AB, AM`, ed il lato :math:`OA` è comune; cioè i due triangoli hanno un angolo eguale compreso fra lati eguali; dunque (4, lib. I) sarà anche il terzo lato :math:`OB` d'un triangolo eguale al terzo lato :math:`OM` dell'altro. Dunque le tre :math:`OB, OA, OM` sono eguali, e però :math:`O` è il centro, che si cercava del circolo :math:`MAB` (9, lib. III).
+
+**144.** Qualora s'è trovato il valore della :math:`QB` terza proporzionale alle due :math:`LA, AQ`, ossia alle due :math:`EM, EA`, che è il valore del raggio del cerchio, di cui si cerca il centro, basterà prendere due punti ad arbitrio nella circonferenza del cerchio, e fatto centro in essi, con questo raggio segnare due archi, che si taglino. La loro sezione sarà il centro del cerchio.
+
+**145.** Sarà utile in pratica, per ottenere sezioni ad angoli meno acuti, scegliere ad occhio un raggio :math:`AB`, che s'accosti al valore del raggio del cerchio che si cerca.
+
+.. unit-break:: 10-book-10/02-sec-146-polygon-centers
+
+**146.** *Prob.* Ad un triangolo equilatero (fig. 72) dato circoscrivere ed inscrivere un cerchio.
+
+*Sol.* Siano i vertici del triangolo dato :math:`A, B` ed :math:`M`. Col raggio :math:`AM`, e col centro :math:`A` si segni l'arco :math:`MDE`, e si faccia ad :math:`AM = MD = DE`. Col raggio :math:`BD` e coi centri :math:`B` ed :math:`A` si segnino due archi, che si taglino in :math:`L`. Collo stesso raggio :math:`LA`, e col centro :math:`L` si tagli l'arco :math:`DE` in :math:`Q`. Col raggio :math:`QE`, e con due vertici del triangolo, per esempio :math:`A` e :math:`B`, presi per centri si segnino due archi, che si taglino in :math:`O`. Collo stesso raggio :math:`OA`, e col centro :math:`O` si descriva un cerchio. Esso sarà circoscritto al triangolo.
+
+.. picture:: 0108.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0108, 0108.g1)
+
+.. picture:: 0108.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0108, 0108.g1)
+
+Si divida per metà la :math:`QE` in :math:`m` (§ 66). Col raggio :math:`Qm` e collo stesso centro :math:`O` si descriva un altro cerchio. Esso sarà inscritto al triangolo.

@@ -1,0 +1,17 @@
+{
+  "folio": "0074",
+  "page": "49",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0074.g1.png",
+      "svg_file": "0074.g1.svg",
+      "type": "diagram",
+      "size": [
+        472,
+        376
+      ],
+      "unit": "05-book-05/03-sec-96-div-ratio"
+    }
+  ]
+}

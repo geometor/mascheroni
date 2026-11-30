@@ -1,0 +1,36 @@
+:folio: 0090
+:page: 65
+:book: Libro Ottavo
+:unit: 08-book-08/01-sec-113-angle-copy
+:language: it
+:status: transcribed
+
+retto, sarà :math:`BAF` minore o maggiore di un retto; quindi :math:`BF` minore o maggiore di :math:`FE` (24, lib. I).
+
+.. unit-break:: 08-book-08/02-sec-118-trig-lines
+
+**118.** *Prob.* Dividere per metà l'angolo :math:`BAC` (fig. 54) dato pei tre soli punti :math:`B, A, C` nei quali :math:`A` è disugualmente lontano da :math:`B` e da :math:`C`.
+
+*Sol.* Col centro :math:`A`, raggio :math:`AB` sia descritto l'arco :math:`BMD`. Si faccia a :math:`CB = CD`. Si divida l'arco :math:`BMD` per metà in :math:`M` (§ 60). Si divida l'arco :math:`BM` per metà in :math:`N`. Sarà l'angolo :math:`BAN` la metà dell'angolo :math:`BAC`.
+
+.. picture:: 0090.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0090, 0090.g1)
+
+.. picture:: 0090.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0090, 0090.g1)
+
+*Dim.* Essendo l'angolo :math:`BAD` duplo di :math:`BAC` (§ 116) e duplo parimente di :math:`BAM` (33, lib. VI); sarà l'angolo :math:`BAC` lo stesso che :math:`BAM`. Ma l'angolo :math:`BAN` è la metà di :math:`BAM`. Dunque ecc.
+
+**119.** *Prob.* Dato l'arco :math:`BC` (fig. 55) descritto col centro :math:`A`, trovare il suo seno, il coseno, la tangente e la secante.
+
+*Sol.* Nella circonferenza descritta col raggio :math:`AB` si faccia a :math:`BC = Bc`. Si divida per metà la :math:`Cc` in :math:`M` (§ 66). Sarà :math:`CM` il seno, :math:`MA` il coseno.
+
+.. picture:: 0090.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0090, 0090.g2)
+
+.. picture:: 0090.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0090, 0090.g2)
+
+Col centro :math:`M`, raggio :math:`MA` si descriva un arco, che tagli, se può, la circonferenza in :math:`D` e :math:`d`. Si determini la semicirconferenza :math:`dD\delta` (§ 64). Per lo stesso § si aggiunga alla :math:`BA` la sua eguale :math:`BV`. Coi centri :math:`A` e :math:`V`, e col raggio :math:`D\delta` si descrivano due archi, che si taglino in :math:`S`. Sarà :math:`BS` la tangente, :math:`SA` la secante.
+
+*Dim.* La :math:`BA` taglia la :math:`Cc` ad angoli retti per metà in :math:`M` (§ 14). Dunque :math:`CM` è il seno, :math:`MA` è il coseno dell'arco :math:`BC`. La :math:`SB` è perpendicolare alla :math:`AB` (§ 83). La :math:`D\delta` è terza proporzionale alle due :math:`AM, AC` (§ 87); quindi anche la sua eguale :math:`AS`. Dunque nei due triangoli rettangoli :math:`AMC, ABS` si ha la proporzione :math:`AM : AC :: AB : AS`, ed invertendo (4, lib. V) :math:`AC : AM :: AS : AB`. Quindi (35, lib. V) :math:`(AC)^2 : (AM)^2 :: (AS)^2 : (AB)^2`. E sostituendo ad :math:`(AC)^2` e ad :math:`(AS)^2` i loro valori tratti dalla 47, lib. I, si avrà :math:`(AM)^2 + (MC)^2 : (AM)^2 :: (AB)^2 + (BS)^2 : (AB)^2`.

@@ -1,0 +1,11 @@
+Folio 0149 (Page 124) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/01-sec-193-approx-equations`` (§§ 204–207).
+- **Running Header**: ``124`` (top left); omitted from ``0149.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0148`` (``un minuto primo`` → ``in que' cerchj``).
+  - Archaic orthography ``cerchj`` and ``caderà`` preserved verbatim.
+  - In ``§ 206``, ``di cui la bZ è corda si chiami B';`` omits a comma after ``corda`` in print; preserved verbatim.
+- **Cross-Page Continuity**: Ends mid-sentence at ``dall'equazione (E) (§ 197)``, continuing on Folio ``0150`` with ``\operatorname{sen}^2 \frac{1}{2}E' = ...``.

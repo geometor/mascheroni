@@ -1,0 +1,29 @@
+Folio 0127 (p. 102) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0126.rst``, p. 101): Continuation of § 172 (*Soluz.* and start of *Dim.*, Fig. 86).
+- **Current Folio** (``0127.rst``, p. 102): Completion of § 172 *Dim.*, § 173 (multi-arc spiral, Fig. 87), and opening of § 174 (*Prob.* and start of *Sol.*).
+- **Following Folio** (``0128.rst``, p. 103): Completion of § 174 (Fig. 88), § 175, and opening of § 176.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``102`` printed at top left (omitted from ``0127.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Figure on Scan**: Blackboard figure labeled *Fig. 87* appears to the right of § 173 (*Sol.*), depicting the semicircular spiral :math:`BLEMFNGPH` and companion spiral :math:`blef...` about centers :math:`A` and :math:`B`. Not yet extracted into ``0127.json`` / ``0127.g1.{png,svg}``, so no ``.. picture::`` directive is emitted in ``0127.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Damaged/Defective Type**:
+  - Line 1 prints ``4(PR)^1`` where the exponent ``2`` has a broken loop resembling ``1``; restored mathematically as ``4(PR)^2``.
+  - In § 174 *Sol.*, ``l a`` (``la semicirconferenza``) broke with a damaged ``l`` resembling ``1`` at the start of line 2 (``1 a``); restored as ``la``.
+  - Line-break repeated ``=`` signs (``Em = / = AE``, ``RM = / = 1``, ``AB = / = EP``) collapsed to single ``=``.
+- **Cross-Page Continuity**: Completes § 172 *Dim.* from p. 101 and ends cleanly at the bottom of § 174 *Sol.* (``... = HI = IK.``).

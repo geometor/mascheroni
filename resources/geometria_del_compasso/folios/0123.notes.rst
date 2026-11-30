@@ -1,0 +1,26 @@
+Folio 0123 (p. 98) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0122.rst``, p. 97): End of § 166 and opening of § 167.
+- **Current Folio** (``0123.rst``, p. 98): Completion of § 167 and § 168 (*Prob.*, *Sol.*, and opening of *Dim.*, Fig. 84).
+- **Following Folio** (``0124.rst``, p. 99): Completion of § 168, § 169, and unit transition to § 170.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``98`` printed at top left (omitted from ``0123.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **Unextracted Figure on Scan**: Cruciform-top blackboard figure labeled *Fig. 84* (belonging to § 169) is inserted mid-sentence within § 168 *Prob.* (between ``che`` and ``tocchi esteriormente...``), showing four mutually tangent circles centered at :math:`Q, R, S, T` inscribed in the circle centered at :math:`A`. Not yet extracted into ``0123.json`` / ``0123.g1.{png,svg}``, so no ``.. picture::`` directive is emitted in ``0123.rst``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Page Continuity**: Continues ``com- / passo`` from p. 97 and ends with cross-page hyphenated ``propor-`` continuing onto p. 99 (``zionale``).
+- **Text Flow**: Kept the interrupted sentence of § 168 *Prob.* unbroken despite the visual insertion of Fig. 84 after ``che``.

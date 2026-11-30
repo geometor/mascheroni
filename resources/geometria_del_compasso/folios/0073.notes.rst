@@ -1,0 +1,28 @@
+Folio 0073 (p. 48) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0072.rst``): *Sol.* and *Dim.* of § 87, §§ 88–89, and opening of § 90 (ending ``col rag-``).
+- **Current Folio** (``0073.rst``): Completion of § 90, complete §§ 91–92 (``05-book-05/01-sec-86-third-prop``), followed by ``.. unit-break:: 05-book-05/02-sec-93-fourth-prop`` and § 93 (*Prob.* and *Sol.*).
+- **Following Folio** (``0074.rst``): *Dim.* of § 93, §§ 94–95, and transition to ``05-book-05/03-sec-96-div-ratio`` (§ 96).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``48`` (top left corner; omitted from ``0073.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0073.g1``** (``0073.g1.png`` + ``0073.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 39`` beside § 93 *Sol.*, showing concentric circles :math:`BC` and :math:`DE` around :math:`O` with segments :math:`PQ, RS, TV`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphenation**: Opens mid-word with ``gio`` completing ``col rag- / gio`` from folio ``0072``.
+- **Omitted Rubric & Typography**: Section ``**93.**`` omits ``*Prob.*``; in *Sol.*, ``un prossimo punto E.`` sets ``E`` in Roman type rather than italic, and ``cerchj`` retains the 1901 ``j`` orthography.
+- **Multi-Unit Boundary**: Transitions via ``.. unit-break:: 05-book-05/02-sec-93-fourth-prop`` immediately before ``**93.**``.
+- **Scan Artifacts**: A small ink blot appears right after ``arco,`` in § 93 *Sol.*, and a large soft shadow/smudge covers the lower-left blank margin below the text column.

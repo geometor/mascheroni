@@ -1,0 +1,27 @@
+Folio 0060 (Page 35) — Transcription & Diplomatic Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0059.rst``): Printed page ``34``, ending mid-word in § 67 *Sol. I* *Dim.* with ``e divi-``.
+- **Current Folio** (``0060.rst``): Printed page ``35``, healing ``divi-dendo`` and continuing § 67 through *Sol. II*, *Sol. III*, and the opening of *Sol. III* *Dim.*.
+- **Following Folio** (``0061.rst``): Printed page ``36``, continuing mid-sentence from ``si`` into ``avrà Qq . BE = ...``.
+
+Running Headers & Pagination
+----------------------------
+
+- Top-right printed page number: ``35`` (omitted from ``0060.rst``).
+- No running header or printer's signature appears on this page.
+
+Graphics & Ornaments
+--------------------
+
+- **``0060.g1``** (``0060.g1.png`` and calibrated vector ``0060.g1.svg``, registered in ``0060.json``): Black-ground woodcut diagram (*Fig. 19*) set in the right column alongside § 67 *Sol. III*.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Citation Variant Preserved**: In *Sol. II* *Dim.*, ``(12, lib. III)`` is printed instead of *lib. XIII*; preserved verbatim.
+- **Type Wear & Fractions**: Faint/worn numerals in ``9/8`` (``\frac{9}{8} AB = EO``) and small ink specks above ``(§ 26)`` (l. 4) and ``2(AQ')^2`` (l. 5); all fractions standardized to ``\frac{a}{b}`` inside ``:math:``.
+- **Cross-Folio Break**: Ends mid-sentence at ``si``, continuing onto ``0061.rst``.

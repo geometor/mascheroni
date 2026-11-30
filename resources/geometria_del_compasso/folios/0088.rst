@@ -1,0 +1,26 @@
+:folio: 0088
+:page: 63
+:book: Libro Settimo / Libro Ottavo
+:unit: 07-book-07/03-sec-112-line-line
+:language: it
+:status: transcribed
+
+lati e l'angolo compreso eguale, sarà il terzo lato :math:`cd` eguale al terzo :math:`CD` (4, lib. I). Ma :math:`CD = d\delta`. Dunque il triangolo :math:`cd\delta` è isoscele. È poi isoscele anche il triangolo :math:`cCS`, e si ha la proporzione: la :math:`c\delta` alla :math:`CD`, ovvero alla :math:`d\delta`, come la :math:`Cc` alla :math:`CS`; onde viene ancora :math:`c\delta : cd :: cC : cS`. Dunque i due triangoli :math:`c\delta d, cCS` hanno gli angoli eguali tra loro (5, lib. VI). Quindi essendo l'angolo :math:`c\delta d = cCS`; sarà la :math:`CS` parallela alla :math:`\delta d` (29, lib. I), alla quale essendo pur parallela la :math:`CD`, sarà in essa il punto :math:`S`. Dunque ecc.
+
+.. unit-break:: 08-book-08/01-sec-113-angle-copy
+
+**LIBRO OTTAVO**
+
+**DELLA COSTRUZIONE, MOLTIPLICAZIONE E DIVISIONE DEGLI ANGOLI E DELLE LINEE TRIGONOMETRICHE**
+
+**113.** *Avv.* Quando noi diremo: *costruire un angolo* :math:`abc` *col compasso* (fig. 51), intendiremo di dire: *trovare col compasso tre punti* :math:`a, b, c`; *ovvero dato, alcuno di essi, trovare gli altri in guisa che volendo poi guidare per due di essi* :math:`a, b` *una retta, e per uno di essi due* :math:`b` *e pel terzo* :math:`c` *un'altra retta; si abbia un angolo* :math:`abc` *della quantità che si vuole.* Benchè l'angolo :math:`abc` non sia veramente costrutto, se non quando si sono guidate attualmente le rette :math:`ab, bc`, per tirare le quali non può bastare il compasso solo; non ostante per brevità adopreremo spesso la prima frase, intendendo, che equivalga nel sentimento alla seconda.
+
+.. picture:: 0088.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0088, 0088.g1)
+
+.. picture:: 0088.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0088, 0088.g1)
+
+**114.** *Prob.* Essendo dato un angolo :math:`ABC` per via dei tre punti :math:`A, B, C` (fig. 51), e dati due altri punti :math:`b` ed :math:`a`; trovare un punto :math:`c`, cosicchè l'angolo :math:`abc` sia eguale ad :math:`ABC`.
+
+*Sol.* Trovata (§ 93) una quarta proporzionale alle tre distanze :math:`AB, ab, BC`, con questa presa per raggio, e col centro :math:`b` si descriva un arco, che passi per :math:`c`. Trovata pure una quarta proporzionale alle tre :math:`AB, ab, AC`, con essa per raggio, e col

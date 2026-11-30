@@ -1,0 +1,15 @@
+Folio 0152 (Page 127) — Diplomatic Notes
+========================================
+
+- **Units**: ``12-book-12/01-sec-193-approx-equations`` (§§ 213–214) → ``.. unit-break:: 12-book-12/02-sec-215-twelve-equations`` (§§ 215–217).
+- **Running Header**: ``127`` (top right); omitted from ``0152.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Completes the cross-page hyphenated word ``al-`` + ``cuni`` from Folio ``0151``.
+  - In ``§ 213``, ``la circonferenza in 240 parti eguali`` omits the verb ``dividere`` in the 1901 print; preserved verbatim.
+  - In ``§ 214``:
+
+    - ``in luogo A'`` omits ``di`` in print; preserved verbatim.
+    - ``ed è = \sqrt{2} - 1 = 2 \operatorname{sen} 45^\circ - 1/2 = 0,91421356 = \cos 23^\circ 54'+`` compresses the cosine step (``\cos A' = 1 - \frac{1}{2}a^2 = \sqrt{2} - \frac{1}{2} = 0,91421356``) directly into the chain; ``0,9142I356`` uses an uppercase ``I`` sort for ``1`` in the 1901 type (transcribed as ``0{,}91421356``).
+    - ``29^\circ 30'`` in the series ``25^\circ 30', 27^\circ, 29^\circ 30'`` is a 1901 print typo for ``28^\circ 30'``; preserved verbatim.
+- **Cross-Page Continuity**: Ends mid-sentence at ``ricaveremo dalle``, continuing on Folio ``0153`` with ``tre equazioni (A), (B) ed (E)``.

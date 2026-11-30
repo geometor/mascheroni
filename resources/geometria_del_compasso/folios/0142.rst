@@ -1,0 +1,15 @@
+:folio: 0142
+:page: 117
+:book: Libro Undicesimo
+:unit: 11-book-11/05-sec-186-tessellations
+:title: §§ 189–190: Proprietà del punto b e intersezione delle diagonali dell'esagono (p. 117)
+:language: it
+:status: ok
+
+46), e la determinazione fatta per esso della :math:`bF` lato del pentagono inscritto al cerchio di raggio :math:`AB` (§ 40), e della :math:`bA` lato del decagono inscritto allo stesso cerchio (§ 41); si ha ancora :math:`Bb` raggio del cerchio circoscritto ai sei pentagoni, che si possono inscrivere al maggior cerchio di raggio :math:`AB`, come nel presente Problema. Difatti posto il raggio :math:`AB = 1`, si ha :math:`Ab = \frac{1}{2}(\sqrt{5} - 1)` (§ 181); essendo poi :math:`(BE)^2 = (BQ)^2 + (QE)^2` (31, lib. III) :math:`= (BQ)^2 + (Ab)^2`; ne verrà :math:`BQ = \sqrt{\frac{5 + \sqrt{5}}{2}}`. Si ha poi :math:`\beta Q = BP = bF = \sqrt{\frac{5 - \sqrt{5}}{2}}` (§ 182). Quindi :math:`BQ : \beta Q :: BQ \cdot \beta Q : (\beta Q)^2 :: \sqrt{5} : \frac{5 - \sqrt{5}}{2} :: 1 : \frac{1}{2}(\sqrt{5} - 1) :: BA : bA`. Quindi :math:`BQ : BQ - \beta Q :: BA : BA - bA`, cioè :math:`BQ : B\beta :: BA : Bb`. Saranno dunque le due diagonali dei pentagoni :math:`BPQRS, Bm\beta sl` tra loro come :math:`BA : bA`. Essendo dunque :math:`BA` raggio del primo pentagono; sarà :math:`Bb` raggio del secondo (20, lib. VI).
+
+**190. Prob.** Dati (fig. 99) i vertici di un esagono regolare :math:`BCDEdc`; trovare i punti :math:`l, m, n, g, p, q`, nei quali si tagliano le sue diagonali, che non passano pel centro.
+
+*Sol.* Si faccia a :math:`BD = Ba = Ea`; quindi a :math:`BC = BA = CA = B\alpha`; ad :math:`aA = a\alpha`; ad :math:`\alpha B = \alpha P = AP`. Ora col raggio :math:`aP`, e coi centri :math:`B, C` si segnino due archi, che si taglino in :math:`l`; coi centri :math:`C, D` altri due, che si taglino in :math:`m`, e così via via. Saranno questi i punti cercati.
+
+*Dim.* Si supponga, che le diagonali indicate si taglino in :math:`l, m, n, g, p, q`. Essendo l'angolo :math:`BDc = DcE` (29, lib. III), sarà :math:`BD` parallela a :math:`cE` (29, lib. I). Sarà dunque il triangolo :math:`Clm` simile al triangolo :math:`CcE` (2, 5, lib. VI), e però equilatero. Istes-

@@ -1,0 +1,25 @@
+Folio 0013 (Frontispiece) — Transcription & Diplomatic Notes
+============================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0012.png``): Blank front flyleaf verso (non-content).
+- **Current Folio** (``0013.rst``): Unnumbered portrait frontispiece of the 1901 Palermo Centenary Edition (*Nuova edizione*, ed. Gaetano Fazzari), bearing a circular profile medallion portrait of Lorenzo Mascheroni facing left, followed by the caption ``Lorenzo Mascheroni / (1750-1800)``.
+- **Following Folio** (``0014.rst``): Centenary Title Page (Palermo, *Prem. Casa Ed. «Era Nova»*, 1901).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- None (unnumbered frontispiece plate).
+
+Graphics & Ornaments
+--------------------
+
+- **``0013.g1``** (``0013.g1.png``, registered in ``0013.json``, 688 x 684 px): Circular halftone/engraved medallion portrait of Lorenzo Mascheroni in left profile; no SVG vectorization (portrait ornament).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Caption Typography**: ``Lorenzo Mascheroni`` is printed in bold display lettering with decorative uncial-like capitals ``L`` and ``M``, followed on a second centered line by ``(1750-1800)`` in italic parentheses and numerals separated by a hyphen (``-``).
+- **Scan Artifacts**: A few tiny ink specks appear in the upper and right margins, with a thin vertical scanning edge line along the far right margin.

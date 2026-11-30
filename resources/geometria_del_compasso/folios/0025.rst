@@ -1,0 +1,15 @@
+:folio: 0025
+:page: XII
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/03-fazzari-critical-note
+:title: Fazzari sulla Geometrografia e la fortuna dell'opera (p. XII)
+:language: it
+:kind: frontmatter
+:status: ok
+
+matematica dal 1789 al 1808, pur essendo parco lodatore degli stranieri, accennando l'opera del Mascheroni così si esprime: « La Geometria antica non ammetteva nelle sue dimostrazioni se non quello che può eseguirsi mediante la riga ed il compasso. Mascheroni più severo ancora volle escludere la riga. Vi è certamente da rimanere grandemente meravigliati del gran numero di nuove ed acutissime proposizioni ch'Egli ha saputo trovare in un argomento apparentemente esaurito. I suoi principali teoremi erano stati portati in Francia col Trattato di Campoformio dal vincitore e pacificatore dell'Italia. Nacque nei dotti francesi il desiderio di conoscere per intero l'opera di Mascheroni e ben tosto ne fu publicata la traduzione ».
+
+La traduzione francese fu fatta, come abbiamo innanzi accennato, dal Carette e publicata a Parigi la prima volta nel 1798 ed una seconda volta nel 1825. Anche in Germania se ne fece una traduzione tedesca dal Güson, publicata a Berlino nel 1825.
+
+La bibliografia della *Geometria del compasso* non è punto ricca. Oltre le due edizioni della traduzione francese e l'edizione della traduzione tedesca dell'opera del Mascheroni, abbiamo alcuni rimaneggiamenti dell'opera medesima (20) e due note l'una del Dubouis nel *Journal de Math.* (t. XXII, 1892) e l'altra del professore G. Cesàro nelle *Mémoires de la société royale des sciences di Liège*, nelle quali si dimostra la possibilità di risolvere i problemi elementari col solo compasso, ignorando l'opera del Mascheroni. Abbiamo poi un breve studio dell'Adler (21), il quale dimostra lo stesso mediante il principio della trasformazione per raggi vettori reciproci. Un'applicazione degna di nota del metodo di Mascheroni è la divisione della circonferenza in 17 parti eguali ottenuta recentemente dal Gérard (22) col solo compasso, divisione che già il Klein diceva *certamente possibile* (23). Non si può quindi dire che « le ricerche compiute dall'autore della *Geometria del compasso*, abbiano gran che fornito ai geometri occasione di spingersi a studi ulteriori sull'argomento. È un male, perchè questo genere di ricerche non solo potrebbe condurre a risultati interessanti come curiosità scientifica, ma potrebbe anche rendere un buon servizio nel campo didattico » (24). Forse a ciò avrà contribuito la rarità dell'edizione dell'opera del Mascheroni, ed è perciò che siamo stati spinti a ripubblicarla.

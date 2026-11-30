@@ -1,0 +1,12 @@
+Folio 0156 (Page 131) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/02-sec-215-twelve-equations`` (§§ 228–231).
+- **Running Header**: ``131`` (top right); omitted from ``0156.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0155`` (``avremo`` → ``\operatorname{sen} B = ...``).
+  - Denominators ``4`` and ``2`` in line 1 of ``§ 228`` are slightly smudged in the 1901 print; clearly ``\frac{3 + \sqrt{5}}{4}`` and ``\frac{\sqrt{5} + 1}{2}``.
+  - Period before ``(§ 210);`` retained as printed.
+  - In ``§ 230``, equation ``(12)`` exhibits stray ink specks near ``+ \operatorname{sen} 58^\circ 30' + \cos 58^\circ 30'`` and broken/faintly inked outer curly braces around the four-line sub-block; rendered cleanly with ``\left\{ \begin{aligned} ... \end{aligned} \right\}``.
+- **Cross-Page Continuity**: Ends mid-sentence at ``si trovi a prima giunta prossimo``, continuing on Folio ``0157`` with ``a ciò, che si cerca``.

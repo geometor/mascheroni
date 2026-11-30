@@ -1,0 +1,20 @@
+:folio: 0094
+:page: 69
+:book: Libro Nono
+:unit: 09-book-09/01-sec-124-similar
+:language: it
+:status: transcribed
+
+maggiore, nella di cui circonferenza è il punto :math:`V`, il quale si marchi in tal luogo per rapporto al punto :math:`v`, che la :math:`Vv` riesca press'a poco tangente al cerchio interno in :math:`v`.
+
+Si supponga divisa la figura data in tanti triangoli :math:`ABC, ACD, CDE, EDF`, immaginandovi delle rette :math:`AC, CD` ecc.
+
+Si pongano dei numeri :math:`1, 2, 3, 4, 5`, ecc. alle distanze :math:`AB, AC, BC, CD`, ecc., che misurano i lati di questi triangoli.
+
+Si applichino queste distanze :math:`1, 2, 3` ecc. successivamente come corde a tanti archi successivi del cerchio :math:`V`, cioè la :math:`AB` da :math:`V` in :math:`1`; la :math:`AC` da :math:`1` in :math:`2`; la :math:`BC` da :math:`2` in :math:`3`, ecc. fino in fine; il che si fa prendendo la distanza :math:`AB` per raggio, e fatto centro in :math:`V`, tagliando questa stessa circonferenza con un arco in :math:`1`, ecc.
+
+Colla distanza :math:`Vv` presa per raggio si faccia centro successivamente nei punti :math:`1, 2, 3, 4`, ecc., e si descrivano degli archi, che taglino successivamente la circonferenza minore in :math:`1, 2, 3, 4`, ecc. fino in fine.
+
+Le corde del cerchio interno, ossia le distanze da :math:`v` ad :math:`1`, da :math:`1` a :math:`2`, da :math:`2` a :math:`3`, da :math:`3` a :math:`4`, ecc. saranno i lati :math:`ab, ac, bc, cd`, ecc. della nuova figura, la quale si costruirà triangolo per triangolo. Colla distanza da :math:`v` in :math:`1` si marcheranno i due punti :math:`ab`. Coi centri :math:`a` e :math:`b`, e colle distanze seconda e terza prese dal cerchio interno (la seconda è dall':math:`1` al :math:`2`; la terza dal :math:`2` al :math:`3`) si segneranno due archi, che si taglino in :math:`c`. Coi centri :math:`c` ed :math:`a`, e colle distanze quarta e quinta prese dal cerchio interno (la quarta è dal :math:`3` al :math:`4`, la quinta dal :math:`4` al :math:`5`) si segneranno due archi, che si taglino in :math:`d`. Nella stessa maniera si troveranno i punti :math:`e` ed :math:`f`, e sarà costruita la figura.
+
+*Dim.* Le corde del cerchio interno stanno alle rispettive corde del cerchio esterno, come sta il raggio :math:`Ov` al raggio :math:`OV` (§ 93), cioè come :math:`\sqrt{2}` sta a :math:`\sqrt{5}`. Dunque nella stessa ragione stanno tutti i lati dei triangoli della figura :math:`abcefd` ai rispettivi lati dei triangoli della figura :math:`ABCEFD`. Dunque i triangoli delle due figure sono tra loro equiangoli e simili (5, lib. VI, def. 1ª). Dunque le due stesse figure poligone sono simili (20, lib. VI), ed essendo la proporzione, ossia ragione delle aree dei poligoni duplicata della ragione dei lati (ivi); sarà l'area del poligono :math:`abcefd` all'area :math:`ABCEFD` come 2 a 5. Sarà dunque

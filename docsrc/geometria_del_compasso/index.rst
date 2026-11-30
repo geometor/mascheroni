@@ -40,9 +40,6 @@ The Geometry of the Compass
 
    — :person:`Gaetano Fazzari <fazzari>`, *Prefazione storica* (:cite:`fazzari-1901`, p. XI)
 
-.. picture:: /_static/figures/fig_mascheroni_midpoint.svg
-   :alt: Mascheroni segment bisection without straightedge (Book III, § 66, Sol. V)
-
 ----
 
 Table of Contents
@@ -60,5 +57,10 @@ Scholarly Apparatus
 * :doc:`Bibliography </bibliography>` — Primary archival witnesses, Carette's 1798 translation, Fazzari's 1901 centenary edition, and Mohr's 1672 *Euclides Danicus*.
 * :doc:`Glossary </glossary>` — Italian, French, and English operational and structural terms in compass-only geometry.
 * :doc:`About This Edition </about/index>` — Methodological architecture of the GEOMETOR Digital Scriptorium edition.
+
+.. toctree::
+   :maxdepth: 1
+   :hidden:
+   :caption: Title Pages
 
    title-it

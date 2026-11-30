@@ -1,0 +1,17 @@
+{
+  "folio": "0134",
+  "page": "109",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0134.g1.png",
+      "svg_file": "0134.g1.svg",
+      "type": "diagram",
+      "size": [
+        816,
+        724
+      ],
+      "unit": "11-book-11/04-sec-180-kepler-platonic"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+:folio: 0098
+:page: 73
+:unit: 09-book-09/02-sec-128-inscribed
+
+Folio 0098 Notes (p. 73)
+========================
+
+* **Running Header / Page Number:** ``73`` (top right).
+* **Units:** ``09-book-09/02-sec-128-inscribed`` (§ 132 conclusion through § 134 *Sol.*).
+* **Plates:** ``0098.g1`` (Fig. 61, placed in § 133) and ``0098.g2`` (Fig. 62, placed in § 134).
+* **Philological & Orthographic Notes:** Preserved absence of ``Prob.`` rubric in ``133.`` and printed form ``dell'inscritto`` in § 134 *Sol.* Cross-page hyphenation at foot of page: ``descri-`` continues as ``vano`` on folio ``0099``.

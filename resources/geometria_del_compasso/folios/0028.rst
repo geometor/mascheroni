@@ -1,0 +1,36 @@
+:folio: 0028
+:page: XV
+:book: La Geometria del Compasso (1901)
+:section: 00-preface
+:unit: 00-preface/03-fazzari-critical-note
+:title: Fazzari sulla Geometrografia e la fortuna dell'opera — Note (p. XV)
+:language: it
+:kind: frontmatter
+:status: ok
+
+NOTE.
+-----
+
+\(1) Alcuni biografi, fra' quali il Savioli ed il Mangili pongono la nascita del M. il 14 maggio e il 14 marzo, mentre essa avvenne il 13 maggio. Vedi Fiammazzo, *Nel XIV luglio XCM Primo centenario della morte di Lorenzo Mascheroni* [Bergamo 1900, pag. 78].
+
+\(2) Il Mascheroni stesso così più tardi scriveva al riguardo: « le filosofie si giudicavano, non so perchè, piuttosto perniciose che altro: quindi parcamente si volevano insegnate in questi ultimi anni: e so che per usare una vecchia macchina elettrica... il lettore doveva ogni volta che l'avesse voluta adoperare, presentare una supplica a' suoi superiori. Si era fatta legge al mio tempo che assolutamente non s'insegnassero le sezioni coniche. Si era ingiunto di spiegare sempre in latino fino gli elementi di Euclide » [Fiammazzo, l. c., pag. 83].
+
+\(3) *Bibliografia mascheroniana ossia catalogo bibliografico delle opere a stampa dell'abbate Lorenzo Mascheroni con un elenco dei suoi manoscritti per Giuseppe Ravelli* [Bergamo, 1881, pag. 81-84].
+
+\(4) Christiani Wolfii— *Elementa Matheseos universae*; editio secunda veronensi-Veronae Haeredum Marci Moroni, 1788-1798, vol. 5, in-4.
+
+\(5) Così la giudica lo Chasles in una nota a pag. 214 della sua *Aperçu historique sur l'origine et le développement des méthodes en géometrie.*
+
+\(6) Nell'opera *De subtilitate* [Basilea, 1553], lib. XV, pag. 434-440.
+
+\(7) Nel *General trattato di numeri e misure* (Venezia, 1560), 5. parte, libro III.
+
+\(8) Nel suo trattato: *Resolutio omnium Euclidis problematum aliorumque ad hoc necessario inventorum, una tantum modo circini data apertura* (Venezia, 1553).
+
+\(9) Cantor, *Vorlesungen uber Geschicte der Mathematik* [2. Auf., vol. I., 1894, pag. 421 e 700].
+
+\(10) Nel suo *Traité des proprietés projectives des figures* [Parigi, 1822].
+
+\(11) Nel suo celebre volumetto publicato la prima volta nel 1833, *Die geometrischen Constructionem, ausgeführt mittelst der geraden Linie und eines festen Kreises* (Gesammelte Werke, Berlino, 1881).
+
+\(12) *Geométrie de la règle* (*Correspondance sur l'Ecole polytecnigne*, t. II,

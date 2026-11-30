@@ -1,0 +1,27 @@
+:folio: 0163
+:page: 138
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/03-sec-236-minutes-decimal
+:title: Libro XII §§ 249–251 (p. 138)
+:language: it
+:kind: body
+:status: ok
+
+**249.** *Prob.* Trovare l'arco di :math:`5''`, ossia d'una duodecima di minuto primo, senza l'errore sensibile alle tavole comuni e minore di :math:`2'''`.
+
+*Sol. I.* Sia l'arco :math:`BZ = 4^\circ\,30'`. Si prenda sul compasso per raggio la distanza :math:`eZ`, e fatto centro in :math:`a` si segni un arco, che tagli la circonferenza in un altro punto :math:`Z'`. Sarà l'arco :math:`BZ' = 32^\circ\,51'\,5''` senza l'errore indicato.
+
+*Dim.* Se nell'equazione (9) si ponga :math:`E = 4^\circ\,30'`, risulterà :math:`\log\mathrm{sen}\,A = 9{,}7343692`; ora :math:`\log\mathrm{sen}\,32^\circ\,51' = 9{,}7343529`; e la differenza è 163; la differenza poi nelle tavole per dieci minuti è 326 doppia in punto di 163. Dunque ecc.
+
+Calcolato l'errore con tavole più copiose risulta minore di :math:`2'''`.
+
+*Sol. II.* Sia l'arco :math:`BZ = 31^\circ\,30'`. Si prenda sul compasso per raggio la distanza :math:`eZ`, e col centro :math:`a` si tagli la circonferenza in un altro punto :math:`Z'`. Sarà l'arco :math:`BZ' = 51^\circ\,30'\,55''` col difetto minore di un minuto terzo.
+
+*Dim.* Se nell'equazione (9) si ponga :math:`E = 31^\circ\,30'`, risulterà per via delle tavole comuni :math:`\log\mathrm{sen}\,A = 9{,}8936365 = \log\mathrm{sen}\,51^\circ\,30'\,50''\,\frac{84}{167}`. Il qual rotto :math:`\frac{84}{167}` riferendosi a :math:`10''` darà :math:`5''` coll'eccesso minore di :math:`1'''`. Sarà dunque :math:`A = 51^\circ\,30'\,55''`, il qual arco sottratto da :math:`51^\circ\,31'` lascerà :math:`5''` col difetto indicato.
+
+Ma è tempo di passare a dimostrare qual uso si possa fare delle dodici equazioni poste sopra volendo dividere la circonferenza del cerchio alla nuova maniera de' Francesi.
+
+**250.** Secondo questa maniera la circonferenza vien divisa in 400 gradi, acciocchè il quadrante, che è fondamento di tutta la trigonometria, resti diviso in 100 gradi. Ogni grado vien diviso in 100 minuti primi, ogni minuto primo in 100 secondi, e così via via. La natura delle decimali dispensa, se un vuole, dal nominar gradi, minuti, o secondi, intendendosi abbastanza la natura del rotto dal posto delle decimali.
+
+**251.** Quindi ne viene, che nove gradi antichi vagliano 10 gradi moderni, ossia è :math:`9^\circ = 0{,}10`, che :math:`54' = 0{,}01`; che :math:`27' = 0{,}005`; che :math:`5'\,24'' = 0{,}001`; che :math:`32''\,24''' = 0{,}0001`; cioè che un grado moderno vale 54 minuti primi antichi, che un minuto moderno vale :math:`32''\,24'''` dell'antica divisione, ecc.

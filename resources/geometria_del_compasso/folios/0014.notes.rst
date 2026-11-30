@@ -1,0 +1,27 @@
+Folio 0014 (Title Page) — Transcription & Diplomatic Notes
+==========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0013.rst``): Unnumbered portrait frontispiece of Lorenzo Mascheroni.
+- **Current Folio** (``0014.rst``): Unnumbered 1901 Palermo Centenary Title Page (*La Geometria del Compasso — Nuova edizione*).
+- **Following Folio** (``0015.png``): Title verso bearing Harvard Library acquisition stamp ``FEB 10 1903`` / ``Farrar fund`` (skipped as ``archive_boilerplate``).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- None (unnumbered title page).
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Rule & Fleuron**: Below ``LORENZO MASCHERONI``, a centered horizontal rule broken by a small symmetrical scroll fleuron.
+- **Publisher Monogram**: Centered between ``(Nuova edizione)`` and ``PALERMO``, an intertwined ornamental monogram device of the publisher (*Prem. Casa Ed. «Era Nova»*); not extracted as a standalone plate in ``0014.json``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Display Typography**: ``LORENZO MASCHERONI`` in wide-set capitals; ``La Geometria del Compasso`` in tall condensed bold title type; ``(Nuova edizione)`` in bold sans-serif; imprint ``PALERMO / PREM. CASA ED. « ERA NOVA » / 1901`` in graded Roman capitals and small capitals.
+- **Guillemets Spacing**: Spaces inside the guillemets (``« ERA NOVA »``) match the printed 1901 title page.
+- **Scan Artifacts**: Small ink smudge/ring above left of ``LORENZO`` and faint vertical scan edge line on the upper right.

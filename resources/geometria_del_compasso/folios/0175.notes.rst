@@ -1,0 +1,27 @@
+Folio 0175 (Page 150) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0174.rst``, p. 149): Presents § 277 (*Prob.*, *Sol.*, summary table, and Fig. 108).
+- **Current Folio** (``0175.rst``, p. 150): Presents the main body of § 277 (*Dim.*) for the triple, quadruple, quintuple, sextuple, and septuple cube constructions, breaking at ``alla corda dell'arco``.
+- **Following Folio** (``0176.rst``, p. 151): Concludes § 277 (*Dim.*) and closes Book XII with §§ 278–280.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-left page number**: ``150`` (omitted from ``0175.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Citation Typo in Paragraph 2**: ``(§ 29, 30)`` prints a singular ``§`` before two section numbers in the 1901 edition; preserved verbatim.
+- **Numerical Variant**: In paragraph 1, :math:`C\delta = 1{,}4440033` (cf. :math:`1{,}4440025` for :math:`CN` in § 272 on p. 146); preserved verbatim.
+- **Line-Broken Fractions**: Fractions with dotted horizontal rules in the 1901 print (e.g., ``\frac{2427}{2454}``, ``\frac{1725}{2375}``) are rendered as standard LaTeX ``\frac{...}{...}``.

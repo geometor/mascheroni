@@ -1,0 +1,24 @@
+:folio: 0091
+:page: 66
+:book: Libro Ottavo
+:unit: 08-book-08/02-sec-118-trig-lines
+:language: it
+:status: transcribed
+
+Quindi (17, lib. V) :math:`(MC)^2 : (AM)^2 :: (BS)^2 : (AB)^2`. Quindi (34, lib. V) :math:`MC : AM :: BS : AB`. Quindi anche i lati :math:`MC, BS` sono proporzionali. Si avrà dunque l'angolo :math:`MCA` lo stesso che :math:`BSA` (5, lib. VI). Quindi i punti :math:`A, C, S` saranno nella stessa retta, e :math:`BS` sarà la tangente ed :math:`AS` la secante dell'arco :math:`BC`.
+
+Se il cerchio descritto col centro :math:`M`, raggio :math:`MA`, non tagliasse la circonferenza, o la tagliasse ad angoli troppo acuti, converrebbe ricorrere al § 89 o ai §§ 90 e 91.
+
+*Altra Sol. per aver la tangente e la secante.* Si determini la semicirconferenza :math:`BCE` (fig. 56) (§ 64). Col raggio :math:`BC`, centro :math:`E` si tagli questa in :math:`Q`. Col raggio :math:`CQ`, e coi centri :math:`A` e :math:`B` si segnino due archi, che si taglino in :math:`V`. Collo stesso raggio :math:`CQ`, centro :math:`V` si tagli la circonferenza in :math:`e`. Col raggio :math:`Ee`, e coi centri :math:`A` e :math:`B` si segnino due archi, che si taglino in :math:`m`. Collo stesso raggio :math:`Ee`, centro :math:`m` si descriva la semicirconferenza :math:`ABS` (§ 64). Sarà :math:`SB` la tangente, :math:`SA` la secante.
+
+.. picture:: 0091.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0091, 0091.g1)
+
+.. picture:: 0091.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0091, 0091.g1)
+
+*Dim.* Se sia l'arco :math:`BCF` eguale al quadrante :math:`= FE`; per essere :math:`BC = QE`; sarà anche :math:`CF = FQ`. Sarà poi per le definizioni trigonometriche il seno dell'arco :math:`CF` la stessa cosa, che il coseno dell'arco :math:`BC`. La corda poi dell'arco :math:`CFQ`, doppio dell'arco :math:`CF`, sarà doppia del seno dell'arco :math:`CF`, ossia del coseno dell'arco :math:`BC`. Questa corda è :math:`CQ = AV`. Si ha poi (§ 22) :math:`AV \cdot Ee = (AB)^2`. Per essere poi retta la :math:`AmS` (§ 64) :math:`= 2Ee` e :math:`AV = 2\cos BC`; si avrà :math:`2Ee \cdot \cos BC = (AB)^2 = AS \cdot \cos BC`. Quindi :math:`\cos BC : AB :: AB : AS` (17, lib. VI). Sarà dunque :math:`AS` terza proporzionale al coseno ed al raggio; e però sarà eguale alla secante, secondo le dimostrazioni trigonometriche. È poi retto l'angolo :math:`ABS` (31, lib. III). Sarà dunque :math:`AS` la secante nella sua posizione, e quindi :math:`BS` la tangente.
+
+**120.** *Prob.* Dato il seno :math:`mn` (fig. 57) d'un arco d'un raggio dato :math:`AB`, trovare quest'arco.
+
+*Sol.* Descritto il cerchio :math:`CcK` col raggio :math:`AB`, si trovi una dupla della :math:`mn` (§ 64). Con essa presa per raggio, e fatto centro

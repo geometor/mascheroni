@@ -1,0 +1,11 @@
+:folio: 0111
+:page: 86
+:unit: 10-book-10/02-sec-146-polygon-centers
+
+Folio 0111 Notes (p. 86)
+========================
+
+* **Running Header / Page Number:** ``86`` (top left).
+* **Units:** Completes ``10-book-10/02-sec-146-polygon-centers`` (§ 149 tail), switches via ``.. unit-break:: 10-book-10/03-sec-150-three-points`` to § 150, then switches via ``.. unit-break:: 11-book-11/01-sec-151-trigonometry`` to **LIBRO UNDECIMO — PROBLEMI VARJ** (§ 151 start).
+* **Plates:** ``0111.g1`` (Fig. 75, placed in § 150) and ``0111.g2`` (Fig. 76, placed in § 151 before the final incomplete paragraph).
+* **Philological & Orthographic Notes:** Emended turned-letter typo ``nn`` to ``un`` in ``con un raggio arbitrario`` (§ 150 *Sol.*). Minor ink blotting on ``taglino`` / ``ed`` in § 150 and ``campo`` / ``esprimerà l'area`` in § 151; all letters remain legible. Continuation at foot of page: ``trovato,`` passes directly to folio ``0112``.

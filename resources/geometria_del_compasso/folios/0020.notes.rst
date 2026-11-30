@@ -1,0 +1,28 @@
+Folio 0020 (Page VII) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0019.rst``): Completes the split word ``se-`` / ``zioni`` from the bottom of p. VI.
+- **Current Folio** (``0020.rst``): Concludes item 4 (Bossut's letter), presents item 5 (Mascheroni's 1787 appendix to Bossut and *Metodo di misurare i poligoni piani*, with his response to L'Huilier), and opens item 6 (*Adnotationes ad calculum integralem Euleri*).
+- **Following Folio** (``0021.rst``): Continues the italicized title ``*Ad notationes ... in quibus non-*`` / ``*nulla problemata...*`` onto p. VIII.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``VII`` at top right (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Quotation Marks**: In the 1901 print, both the French quotation from Bossut and the Italian quotation from Mascheroni carry repeated opening guillemets (``«``) at the beginning of each wrapped line; collapsed to single opening ``«`` and closing ``»`` delimiters when unwrapping paragraphs.
+- **French & Historical Orthography**: Preserved ``très-intéressantes``, ``paroissez``, and the printed acute accent ``á`` (``sagacité á manier``, ``destiné á``) in the Bossut quotation, as well as ``leggère``, ``traccie``, ``poichè``, ``formole``, ``edifizi``, and ``Non ostante`` in the Italian prose.
+- **Small Capitals & Spacing**: Normalized small-caps ``MASCHERONI`` to ``Mascheroni``; preserved the printed space in ``Ad notationes`` (contrast ``Adnotationum`` in item 7 on ``0021.rst``).
+- **RST List Escaping**: Escaped ``5\.`` and ``6\.``.
+- **Cross-Page Hyphenation**: Ends mid-word inside italics with ``non-*``, continued by ``*nulla`` at the top of ``0021.rst``.

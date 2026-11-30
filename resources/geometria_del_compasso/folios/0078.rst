@@ -1,0 +1,37 @@
+:folio: 0078
+:page: 53
+:book: La Geometria del Compasso (1901)
+:section: 06-book-06
+:unit: 06-book-06/01-sec-100-roots-1-10
+:title: Libro Sesto — §§ 102–104
+:language: it
+:kind: body
+:status: ok
+
+**102.** *Prob.* Trovare le radici di tutti i numeri interi.
+
+*Sol.* È chiaro, che adoperando lo stesso metodo del § 101 colle radici acquistate, con esso si potranno avere altre radici di numeri superiori, e con queste altre, e così successivamente sino in infinito. Abbiamo già dunque il modo di ottenere le radici di tutti i numeri interi.
+
+**103.** *Prob.* Trovare la radice di qualunque numero rotto.
+
+*Sol.* Si trovi la radice del denominatore (§ 102), poi quella del numeratore. Si faccia come la prima radice alla seconda, così l'unità ad una quarta proporzionale (§ 93). Sarà questa la radice cercata.
+
+*Dim.* Poichè se il denominatore sia :math:`d`; il numeratore sia :math:`n`; se si farà :math:`\sqrt{d} : \sqrt{n} :: 1 : \text{quarta proporzionale}`; sarà questa quarta :math:`= \frac{\sqrt{n}}{\sqrt{d}}`. Ma :math:`\frac{\sqrt{n}}{\sqrt{d}} = \sqrt{\frac{n}{d}}`. Dunque ecc.
+
+.. unit-break:: 06-book-06/02-sec-104-half-roots
+
+**104.** *Prob.* Trovare (fig. 45) facilmente la metà delle radici dei numeri interi dall'uno fino al venticinque.
+
+.. picture:: 0078.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0078, 0078.g1)
+
+.. picture:: 0078.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0078, 0078.g1)
+
+*Sol.* Preso il raggio :math:`AB` eguale ad uno, col centro :math:`A` si descriva il cerchio :math:`BDd`, e nella sua circonferenza si faccia ad :math:`AB = BC = CD = DE = Ed`.
+
+Col centro :math:`B`, e col raggio :math:`BD` si descriva un arco, che passi pei punti :math:`a, N, D, d, n, \alpha`.
+
+Collo stesso raggio, e col centro :math:`E` si descriva un arco, che passi pei punti :math:`a, M, C, m, \alpha`.
+
+Col raggio :math:`Aa`, e col centro :math:`B` si descriva un arco, che passi pei punti :math:`M, F, Q, q, m`.

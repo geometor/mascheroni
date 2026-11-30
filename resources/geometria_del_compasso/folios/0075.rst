@@ -1,0 +1,41 @@
+:folio: 0075
+:page: 50
+:book: La Geometria del Compasso (1901)
+:section: 05-book-05
+:unit: 05-book-05/03-sec-96-div-ratio
+:title: Libro Quinto — §§ 96–99
+:language: it
+:kind: body
+:status: ok
+
+:math:`MP :: QV : PN`. Quindi (16, lib. V) :math:`PQ : QV :: MP : PN`; ossia :math:`PQ : RS :: MP :: PN`.
+
+.. unit-break:: 05-book-05/04-sec-97-golden-section
+
+**97.** *Prob.* Dividere la :math:`AB` (fig. 41) in estrema e media ragione.
+
+.. picture:: 0075.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0075, 0075.g1)
+
+.. picture:: 0075.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0075, 0075.g1)
+
+*Sol.* Col centro :math:`A`, raggio :math:`AB` si descriva il cerchio :math:`BDd`. Si faccia nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed`. Si faccia a :math:`BD = Ba = Ea`. Si faccia ad :math:`Aa = Db = db`. Sarà la :math:`AB` divisa in :math:`b` in estrema, e media ragione, e si avrà :math:`BA : Ab :: Ab : bB`.
+
+*Dim.* Vedi il § 46.
+
+**98.** Anche quest'ultimo problema (§ 97) è uno di quelli, i quali si sciolgono molto più semplicemente col solo compasso, che col compasso e colla riga insieme, come si può vedere confrontando questa soluzione colle soluzioni geometriche conosciute. La dimostrazione tuttavia riesce più complicata.
+
+.. unit-break:: 05-book-05/05-sec-99-mean-prop
+
+**99.** *Prob.* Tra le due distanze date :math:`AB` e :math:`CD` (fig. 42) trovare la media proporzionale.
+
+.. picture:: 0075.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0075, 0075.g2)
+
+.. picture:: 0075.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0075, 0075.g2)
+
+*Sol.* Sulla :math:`AB` si aggiunga ad essa la :math:`CD` da :math:`B` in :math:`H` (§ 73). Si divida per metà la :math:`AH` in :math:`f` (§ 66). Alla :math:`BF` si aggiunga in linea retta l'eguale :math:`BF` (§ 64). Coi centri :math:`F, f`, e col raggio :math:`fA` si descrivano due cerchj, che si taglino in :math:`M`. Sarà :math:`BM` la media proporzionale.
+
+*Dim.* Essendo i punti :math:`f, B, F` sulla stessa retta :math:`HA`, ed essendo eguali rispettivamente i lati dei due triangoli :math:`MBf, MBF`, sarà l'angolo :math:`MBf = MBF` (8, lib. I), e però entrambi retti (13, lib. I). Sarà dunque la :math:`MB` perpendicolare al diametro :math:`HA` del semicerchio :math:`HMA`. Quindi (13, lib. VI) :math:`AB : BM :: BM : BH`, ossia :math:`AB : BM :: BM : CD`.

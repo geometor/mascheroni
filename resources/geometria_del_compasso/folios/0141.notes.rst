@@ -1,0 +1,11 @@
+Folio 0141 (Page 116) — Diplomatic Notes
+========================================
+
+- **Unit**: ``11-book-11/05-sec-186-tessellations`` (§§ 188–189).
+- **Running Header**: ``116`` (top left); omitted from ``0141.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0140`` (``Si`` → ``faccia nella circonferenza``).
+  - In ``§ 188 Sol.``, ``che si taglino c.`` omits the preposition ``in`` before ``c`` in the 1901 print (cf. ``che si taglino in d.`` immediately following); preserved verbatim.
+  - Both ``uguali`` (line 17) and ``eguali`` (passim) appear in the 1901 print; preserved verbatim.
+- **Cross-Page Continuity**: Ends mid-reference at ``(§§ 45,``, continuing on Folio ``0142`` with ``46),``.

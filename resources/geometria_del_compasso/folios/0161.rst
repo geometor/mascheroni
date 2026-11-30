@@ -1,0 +1,30 @@
+:folio: 0161
+:page: 136
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/03-sec-236-minutes-decimal
+:title: Libro XII §§ 244–245 (p. 136)
+:language: it
+:kind: body
+:status: ok
+
+Sottraendo ora quest'arco dall'arco di :math:`15'` mancante meno di :math:`1'''` (§ 236), avremo l'arco di :math:`3'` coll'errore di un minuto terzo appena. Con questo si potrà dividere in cinque parti ogni arco di :math:`15'`, e resterà divisa tutta la circonferenza di tre in tre minuti primi coll'errore minore di sei minuti terzi per conto di quest'ultima divisione, il quale errore, se si porrà sul verso contrario all'errore di tre minuti terzi al più, che si commette sulla divisione di :math:`15'` in :math:`15'` (§ 236), diverrà anche minore. Quindi impiegando l'arco di :math:`1'` mancante meno di :math:`4'''` (§ 241) a dividere ogni arco di :math:`3'`, non si verrà mai a commettere un errore di :math:`10'''`, e si avrà divisa tutta la circonferenza in gradi, e minuti primi.
+
+Si potrebbero anche combinare questi, o altri archi cavati dalle dodici equazioni superiori, in guisa che si venisse a commettere minore errore, e noi impiegheremmo in questo alquanti Problemi, se per una parte questa divisione del cerchio in :math:`360^\circ` non dovesse antiquarsi, e se per l'altra credessimo, che gli artefici, che ancora la volessero usare, trovassero opportune per la pratica tali ricerche. Non vogliamo però ommettere i seguenti Problemi, supponendo adesso, che si sia diviso il cerchio intero in gradi antichi e minuti, che per semplicità supporremo esatti.
+
+**245.** *Prob.* Trovare l'arco di :math:`20''`, ossia un terzo di minuto, crescente di :math:`1'''` appena.
+
+*Sol. I.* Pel § 202 si trova l'arco di :math:`40''` crescente meno di un minuto terzo. Quindi anche l'arco di :math:`20''` complemento al :math:`1'` mancante meno di un minuto terzo.
+
+*Sol. II.* Presa sul compasso la corda dell'arco :math:`61^\circ\,30'` come raggio, e fatto centro in :math:`e` si descriva un arco, che tagli la circonferenza in :math:`Z`. Sarà l'arco :math:`BZ = 20^\circ\,39'\,40''` crescente di un minuto terzo appena. Quindi sottraendo quest'arco dall'arco :math:`20^\circ\,40'`, si avrà l'arco di :math:`20''` mancante appena di :math:`1'''`.
+
+*Dim.* Se nell'equazione (6) si ponga :math:`E = 61^\circ\,30'`, adoperando tavole più copiose di seni, si avrà
+
+.. math::
+
+   \begin{aligned}
+   \mathrm{sen}\,BZ = \mathrm{sen}\,E &= 0{,}35283991;\text{ si ha poi} \\
+   \mathrm{sen}\,20^\circ\,39'\,40'' &= 0{,}35283984 \\
+   \text{Ora }\log 0{,}3528399 &= 9{,}5475777 \\
+   \log\mathrm{sen}\,20^\circ\,39'\,40'' &= 9{,}5475776
+   \end{aligned}

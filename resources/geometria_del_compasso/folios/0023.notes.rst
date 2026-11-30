@@ -1,0 +1,27 @@
+Folio 0023 (Page X) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0022.rst``): Completes the split word ``ita-`` / ``liani`` from p. IX, crossing into unit ``00-preface/03-fazzari-critical-note``.
+- **Current Folio** (``0023.rst``): Surveys fixed-compass and straightedge-only geometry (Cardano, Tartaglia, Benedetti, Pappus, Abū 'l-Wafā', Poncelet, Steiner, Brianchon, Schooten, Lambert, Servois, Coatpont) before returning to Mascheroni's *Geometria del Compasso*.
+- **Following Folio** (``0024.rst``): Continues the sentence ending ``facendo uso del solo compasso, tutti`` onto p. XI.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``X`` at top left (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Italics & Small Capitals**: Preserved printed italics for *Collezione matematica*, *Libro di costruzioni geometriche*, *Geometria della riga*, *misurare distanze, tracciare parallele*, *Geometria proiettiva*, *retta*, *Nouvelle correspondance mathématique*, *règle*, *lame*, and *Geometria della riga piatta*; normalized small-caps ``MASCHERONI`` to ``Mascheroni``.
+- **Quotation Marks & Accents**: Collapsed repeated line-initial ``«`` in the Coatpont French quotation; preserved the printed accent variation ``paralléles`` vs. ``parallèles`` and ``Abû 'l Wafâ``, ``studî``.
+- **Orthography**: Preserved ``publicato`` (single ``b``), ``Pria``, ``1°``, ``2°``, ``istrumenti``.
+- **Inline Footnote Callouts**: ``(9)``–``(17)`` preserved inline.

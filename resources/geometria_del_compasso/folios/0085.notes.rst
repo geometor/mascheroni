@@ -1,0 +1,31 @@
+Folio 0085 (p. 60) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0084.rst``): Conclusion of § 107, § 108, and opening of § 109 (ending ``trian-``).
+- **Current Folio** (``0085.rst``): Conclusion of § 109 (``06-book-06/03-sec-108-precision-roots``, ending Book VI), followed by ``.. unit-break:: 07-book-07/01-sec-110-line-circle``, Book VII heading (*LIBRO SETTIMO — DELLA INTERSEZIONE DELLE RETTE COGLI ARCHI DI CERCHIO E TRA LORO*), and § 110 (*Prob.*, *Sol.*, and first paragraph of *Dim.*).
+- **Following Folio** (``0086.rst``): Conclusion of § 110 *Dim.*, ``07-book-07/02-sec-111-diametral`` (§ 111), and opening of ``07-book-07/03-sec-112-line-line`` (§ 112).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``60`` (top left corner; omitted from ``0085.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0085.g1``** (``0085.g1.png`` + ``0085.g1.svg``): Chalkboard-style white-on-black diagram labelled ``Fig. 46`` beside § 110 *Sol.*, showing given arc :math:`BCD` centred at :math:`A` and reflected arc :math:`EFG` centred at :math:`V`, intersecting at :math:`P` and :math:`Q`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Folio Hyphenation**: Opens mid-word with ``golo`` completing ``trian- / golo`` from folio ``0084``.
+- **Inking & Type Defects**:
+  - The top paragraph of p. 60 suffers from heavy ink spread / broken impressions in the 1901 scan; every equation was verified against Apollonius's theorem (§ 26) and the preceding step on folio ``0084`` (``2 + (LR)^2 = 2(TL)^2``).
+  - In ``110.``, ``*Prob.*`` is omitted, and the parentheses around ``fig. 46`` are very faint/broken (transcribed as ``(fig. 46)``).
+  - In § 110 *Sol.* line 1, ``qunti`` is printed with a turned ``p`` (``q``) for ``punti``; preserved verbatim.
+- **Multi-Unit Boundary**: Transitions via ``.. unit-break:: 07-book-07/01-sec-110-line-circle`` immediately before ``**LIBRO SETTIMO**``.
+- **Scan Artifacts**: Tiny ink marks near the bottom-left and bottom-right corners.

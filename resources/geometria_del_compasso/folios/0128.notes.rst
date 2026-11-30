@@ -1,0 +1,29 @@
+Folio 0128 (p. 103) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0127.rst``, p. 102): Completion of § 172, § 173, and opening of § 174.
+- **Current Folio** (``0128.rst``, p. 103): Completion of § 174 (*Sol.* and *Dim.*, Fig. 88), § 175 (fourth-root remarks and prospective treatise note), and § 176 (*Prob.* and start of *Sol.*).
+- **Following Folio** (``0129.rst``, p. 104): Continuation of § 176 (*Sol.* and opening of *Dim.*, Fig. 89).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``103`` printed at top right (omitted from ``0128.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0128.g1``** (``0128.g1.png``, ``0128.g1.svg``, 708 x 468 px): Blackboard figure labeled *Fig. 88* illustrating the compass construction of :math:`\sqrt{\sqrt{2}}` (:math:`LM`) and :math:`\sqrt{\sqrt{3}}` (:math:`QR`) on semicircle :math:`BCDE` centered at :math:`A`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Type/Ink Artifacts**:
+  - Line 1 shows a stray dash/ink speck between ``H`` and ``si`` (``H-si``); omitted in ``0128.rst``.
+  - In § 175, ``più`` and ``di`` show minor accent/ink specks (``pîù``, ``dí``); normalized to ``più`` and ``di``.
+  - Line-break repeated ``=`` in ``(HE)^2 = / = 4(AP)^2`` collapsed to single ``=``.
+- **Cross-Page Continuity**: Continues § 174 *Sol.* from p. 102 and ends with cross-page hyphenated ``Proble-`` continuing onto p. 104 (``ma``).

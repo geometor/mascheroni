@@ -1,0 +1,19 @@
+:folio: 0121
+:page: 96
+:book: La Geometria del Compasso (1901)
+:section: 11-book-11
+:unit: 11-book-11/02-sec-161-inscribed-polygons
+:title: Libro XI, §§ 165–166
+:language: it
+:kind: body
+:status: ok
+
+Sarà: 1° :math:`af`, ovvero :math:`aA` il lato dell'ottagono doppio: 2° :math:`AB`, ovvero :math:`ag` il lato dell'ottagono triplo.
+
+*Dim.* Se si supponga essere :math:`AB = 1`, sarà :math:`aA = af = \sqrt{2}` (§ 139); :math:`aB = ag = \sqrt{3}` (§ 2). Ma le aree delle figure simili sono in ragione duplicata dei lati omologi (20, lib. VI). Dunque sarà :math:`aA` lato d'un ottagono doppio, ed :math:`aB` d'un triplo.
+
+**166.** *Prob.* In un cerchio di raggio dato :math:`AB` (Fig. 83) inscrivere tre cerchj, che lo tocchino, e si tocchino tra loro.
+
+*Sol.* Nella circonferenza del cerchio dato si faccia ad :math:`AB = BC = CD = DE = Ed = dc`. Col raggio :math:`BD`, e col centro :math:`B` si descriva un arco, che passi per :math:`a`, :math:`p`, ed :math:`\alpha`. Collo stesso raggio :math:`BD`, e col centro :math:`E` si tagli quest'arco in :math:`a` ed :math:`\alpha`. Collo stesso raggio, e coi centri :math:`C`, :math:`c` si descrivano due archi, che si taglino in :math:`V`; e coi centri :math:`D` e :math:`d` due altri archi, che si taglino in :math:`v`. Collo stesso raggio, e coi centri :math:`V`, :math:`v` si descrivano due archi, che passino per :math:`m` ed :math:`n`. Col raggio :math:`AB`, e coi centri :math:`a` ed :math:`\alpha` si tagli la circonferenza del cerchio dato in :math:`G`, :math:`H`, ed in :math:`g`, :math:`h`. Si faccia in essa circonferenza allo stesso raggio :math:`AB = GL = HI = gl = hi`. Si faccia ad :math:`Aa = BF`, ad :math:`IL = LY = IY = ly = iy`. Ad :math:`Yy = Fm = Fn`. A :math:`Dn = Dp`. Col centro :math:`A`, e col raggio :math:`mn` si descriva il cerchio :math:`PSRXQT`, e preso nella sua circonferenza un punto arbitrario :math:`P`, si faccia a :math:`PA = PS = SR = RX = XQ = QT`. Finalmente coi centri :math:`P`, :math:`Q`, :math:`R`, e col raggio :math:`pn` si descrivano tre cerchj. Saranno questi i cercati.
+
+*Dim.* Essendo la :math:`IL` corda d'una duodecima parte della circonferenza (§ 32), sarà :math:`IL = \sqrt{2 - \sqrt{3}}` (§ 160). Ed essendo il quadrato del diametro :math:`(Li)^2 = (IL)^2 + (Ii)^2` (47, lib. I, 31 lib. III); si avrà :math:`4 = 2 - \sqrt{3} + (Ii)^2`: quindi :math:`(Ii)^2 = 2 + \sqrt{3}`, ed :math:`Ii = \sqrt{2 + \sqrt{3}}`. Si avrà poi (§ 20) :math:`(aI)^2 = (aB)^2 - Ii \cdot Aa = 3 - \sqrt{4 + 2\sqrt{3}} = 3 - (1 + \sqrt{3}) = 2 - \sqrt{3}`. Quindi :math:`aI = IL = \sqrt{2 - \sqrt{3}}`. Per le stesse ragioni sarà :math:`aL = LI`; quindi sarà :math:`aIYL` un rombo, e si avrà :math:`(aY)^2 = 4(aI)^2 - (IL)^2 = 3(IL)^2` (§ 139). Quindi :math:`aY = IL \cdot \sqrt{3}`. Ma essendo i punti :math:`I` ed :math:`L` egualmente lontani da :math:`A`; saranno i tre punti :math:`a`, :math:`Y`, :math:`A` nella stessa retta (§ 13). Quindi :math:`AY = Aa - aY = \sqrt{2} - \sqrt{6 - 3\sqrt{3}} = \sqrt{2} - \left(3\sqrt{\frac{1}{2}} - \sqrt{\frac{3}{2}}\right) = \sqrt{\frac{3}{2}} - \sqrt{\frac{1}{2}} = IL`. Lo stesso si dimostrerà della

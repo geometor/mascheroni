@@ -1,0 +1,28 @@
+Folio 0160 (Page 135) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0159.rst``, p. 134): Closes § 240 (*Dim.*), ending mid-sentence/formula right before the evaluation of :math:`\mathrm{sen}\,B`.
+- **Current Folio** (``0160.rst``, p. 135): Concludes § 240, then presents §§ 241–244 (immediate construction of :math:`1'` and :math:`9'`, and combination of sexagesimal arc-minute divisions).
+- **Following Folio** (``0161.rst``, p. 136): Continues § 244 (*Sottraendo ora quest'arco dall'arco di 15'...*).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-right page number**: ``135`` (omitted from ``0160.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Typo Preserved**: In § 242 (*Sol.*), ``distanza bz coma raggio`` is printed ``coma`` (for *come*) in the 1901 witness and preserved verbatim.
+- **Line-Broken Formula**: The opening formula ``sen B = ...`` wraps ``B =`` onto the second line as ``Bz = -40° 6'``; joined cleanly in inline ``:math:``.
+- **Typographic Spacing**: Justification spaces after apostrophes (``l' arco``, ``l' errore``) are normalized to standard Italian (``l'arco``, ``l'errore``).
+- **Scan Artifacts**: A stray ink speck appears beside ``13'''`` in line 12 of § 244; ignored.

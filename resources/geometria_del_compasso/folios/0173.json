@@ -1,0 +1,17 @@
+{
+  "folio": "0173",
+  "page": "148",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0173.g1.png",
+      "svg_file": "0173.g1.svg",
+      "type": "diagram",
+      "size": [
+        556,
+        632
+      ],
+      "unit": "12-book-12/05-sec-273-sphere-cube"
+    }
+  ]
+}

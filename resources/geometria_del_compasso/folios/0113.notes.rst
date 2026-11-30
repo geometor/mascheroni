@@ -1,0 +1,28 @@
+Folio 0113 (p. 88) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0112.rst``, p. 87): Opening of § 153 (*Prob.* and start of *Sol.*).
+- **Current Folio** (``0113.rst``, p. 88): Completion of § 153 (*Sol.* and *Dim.*, Fig. 78) and opening of § 154.
+- **Following Folio** (``0114.rst``, p. 89): Completion of § 154 and trigonometric lemmas §§ 155–159.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``88`` printed at top left (omitted from ``0113.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0113.g1``** (``0113.g1.png``, ``0113.g1.svg``, 616 x 564 px): Blackboard figure labeled *Fig. 78* depicting pyramid :math:`SABC` in perspective with perpendiculars :math:`S\delta`, :math:`\delta d`, :math:`S\varepsilon`, :math:`\varepsilon e`, and :math:`SP`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Word-Spacing Emendation**: On line 3 of *Dim.*, the 1901 edition prints ``perpendicolarea`` without a space before ``a``; normalized to ``perpendicolare a``.
+- **Greek Letters**: Transcribed printed Greek points ``\delta`` and ``\varepsilon`` inside ``:math:`` roles as printed.
+- **Cross-Page Continuity**: Continues § 153 *Sol.* from p. 87 and breaks mid-clause at the bottom (``Ma poichè in seguito ciò non si potrebbe``) onto p. 89.
+- **Scan Artifacts**: Dark ink smudge/printer block artifact in the lower margin below the final line.

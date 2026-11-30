@@ -1,0 +1,28 @@
+Folio 0171 (Page 146) — Transcription & Diplomatic Notes
+========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0170.rst``, p. 145): Completes § 271 and displays Fig. 104 (``0170.g1``) illustrating § 272.
+- **Current Folio** (``0171.rst``, p. 146): Presents § 272 (finding the radius of a circle equal in area to a given square), then inserts ``.. unit-break:: 12-book-12/05-sec-273-sphere-cube`` at **273.**, opening § 273 (*Prob.*).
+- **Following Folio** (``0172.rst``, p. 147): Completes § 273 and presents § 274 (with Fig. 105 and Fig. 106).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Top-left page number**: ``146`` (omitted from ``0171.rst``).
+- No running header text.
+
+Graphics & Ornaments
+--------------------
+
+- None on this folio (Fig. 104 referenced by § 272 is printed on preceding folio ``0170``).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Printer Typos & Variants Preserved**:
+  - In § 272 (*Dim.*), ``\frac{1}{6}(\sqrt{11} - 5\sqrt{3}) = 0,2149367`` omits the factor ``3`` before ``\sqrt{11}`` (from :math:`2 \cdot BN \cdot \mathrm{sen}\,NBE = 2\sqrt{3}(\frac{1}{12}\sqrt{33} - \frac{5}{12}) = \frac{1}{6}(3\sqrt{11} - 5\sqrt{3}) = 0{,}2149367`); preserved verbatim as printed and noted here.
+  - Section ``272.`` has no ``*Prob.*`` label in the 1901 edition.
+- **Unit Boundary**: ``.. unit-break:: 12-book-12/05-sec-273-sphere-cube`` is placed immediately before ``**273.**``.

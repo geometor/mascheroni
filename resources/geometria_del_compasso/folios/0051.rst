@@ -1,0 +1,35 @@
+:folio: 0051
+:page: 22
+:book: Libro Secondo
+:section: Della divisione della circonferenza e degli archi del cerchio
+:unit: 02-book-02/03-sec-36-chords-48
+:title: Libro Secondo — Lemmi sulle corde e divisione in 48 parti (§§ 36–38)
+:language: it
+:kind: body
+:status: ok
+
+poi l'arco :math:`BG` un'ottava parte della circonferenza; sarà il quadrato della sua corda :math:`BG`, ossia :math:`(BG)^2 = 2 - \sqrt{2}` (fig. 10).
+
+.. picture:: 0051.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0051, 0051.g1)
+
+.. picture:: 0051.g1.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0051, 0051.g1)
+
+*Dim.* Sul diametro :math:`BE` si cali la perpendicolare :math:`GP`. Nel triangolo rettangolo :math:`GPA` a cagione dell'angolo semiretto :math:`GAP` sarà semiretto ancora :math:`AGP` (32, lib. I). Saranno dunque eguali i lati :math:`GP`, :math:`PA` (6, lib. I). È poi :math:`(AG)^2 = (PG)^2 + (AP)^2` (47, lib. I). Dunque :math:`(AG)^2 = 2(AP)^2`; quindi :math:`2(AG)^2 = 4(AP)^2`, ossia :math:`2 = (2AP)^2`, e quindi :math:`\sqrt{2} = 2AP`; :math:`AP = \frac{1}{2}\sqrt{2}`; :math:`BP = AB - AP = 1 - \frac{1}{2}\sqrt{2}`. Si ha poi, essendo retto l'angolo :math:`BGE` (31, lib. III), :math:`BP : BG :: BG : BE` (8, 4, lib. VI); quindi (17, lib. VI) :math:`(GB)^2 = BP \cdot BE = 2BP`. Dunque :math:`(BG)^2 = 2 - \sqrt{2}`.
+
+**37.** *Lemma.* Stanti le stesse cose del § 36, sarà il quadrato della :math:`GE` corda di tre ottave parti della circonferenza, ossia :math:`(GE)^2 = 2 + \sqrt{2}`.
+
+*Dim.* Poichè sarà :math:`(BE)^2 = (GE)^2 + (BG)^2` (47, lib. I). Ma :math:`(BE)^2 = 4`; :math:`(BG)^2 = 2 - \sqrt{2}` (§ 36). Dunque :math:`4 = (GE)^2 + 2 - \sqrt{2}`, e togliendo 2, aggiungendo :math:`\sqrt{2}`, si avrà :math:`2 + \sqrt{2} = (GE)^2`.
+
+**38.** *Prob.* Essendosi già divisa la circonferenza in ventiquattro parti (§ 32) eguali; suddividerla in quarantotto.
+
+*Sol.* Si faccia ad :math:`aN = Be = Ee` (§ 11) compasso 4°; ad :math:`AB = e\mu = e\nu` compasso 1°. Saranno :math:`K\mu`, :math:`\mu N`, :math:`M\nu`, :math:`\nu O` (fig. 11) quarantottesime parti della circonferenza.
+
+.. picture:: 0051.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0051, 0051.g2)
+
+.. picture:: 0051.g2.png
+   :alt: Figura archivistica (Palermo 1901, Folio 0051, 0051.g2)
+
+*Dim.* Se si concepiscono guidate le rette :math:`Aa`, :math:`Nn`, :math:`aN`, :math:`aB` (§ 12); essendo retto

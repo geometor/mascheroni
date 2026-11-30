@@ -1,0 +1,29 @@
+:folio: 0165
+:page: 140
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/03-sec-236-minutes-decimal
+:title: Libro XII §§ 254–257 (p. 140)
+:language: it
+:kind: body
+:status: ok
+
+.. math::
+
+   \begin{aligned}
+   &\phantom{=\ } -0{,}1719293 \\
+   \text{Si ha poi}\quad\mathrm{sen}\,9^\circ\,57' &= 0{,}1719291 \\
+   \mathrm{sen}\,9^\circ\,58' &= 0{,}1722156
+   \end{aligned}
+
+Abbiamo dunque l'arco :math:`Bz = A = 9^\circ\,57'` col solo eccesso di :math:`\frac{2}{2865}` di un minuto primo della vecchia divisione, cioè senza l'eccesso di :math:`4'''`, e quindi senza l'errore di un sesto di minuto secondo della nuova divisione.
+
+**255.** Si potrebbe con tavole alquanto più ampie delle comuni indagare più precisamente un tale errore. In qualunque modo egli è così piccolo, che anche accumulandolo due o tre volte non riuscirebbe sensibile nemmeno nei maggiori quadranti. Ora non ci sarà di bisogno d'accumularlo più di due volte nella divisione di essi. Poichè si ha già con precisione geometrica l'arco di :math:`0{,}05` (§ 252). Se in questo si segnano due divisioni di un grado cominciando dai due estremi, e venendo sul verso contrario, si avranno segnati su quest'arco quattro punti, che ne daranno la divisione in cinque gradi, e ciascuno di questi punti non sarà lontano dalla sua vera posizione di sei interi minuti terzi della divisione vecchia, ossia di un terzo di minuto secondo della nuova.
+
+**256.** In vigore di questo Problema si supporrà ora divisa la circonferenza nei 400 gradi della nuova divisione.
+
+**257.** *Prob.* Trovare l'arco di un nuovo mezzo grado senza l'eccesso di sette minuti terzi della divisione vecchia, ossia di un terzo di minuto secondo della nuova.
+
+*Sol.* Si prenda sul compasso la distanza del punto :math:`b` dal punto :math:`K`, e con questo raggio :math:`bK` fatto centro in :math:`e` si segni un arco, che tagli la circonferenza in un punto :math:`z`. Sarà l'arco :math:`Bz = -4^\circ\,21'` coll'eccesso minore di :math:`7'''`. Si sottragga da esso un arco di :math:`3^\circ = Np` (§ 43). Si avrà di residuo :math:`1^\circ\,21'`, cioè un grado e mezzo della nuova divisione, colla corda del quale presa per raggio, e facendo centro in tutti i punti dei gradi (§ 256) si potranno dividere per metà tutti gli stessi gradi.
+
+*Dim.* Se nell'equazione (12) s'introduca :math:`B = BK = 15^\circ` (§ 32): risulterà :math:`E = -4^\circ\,21'\,\frac{5}{2901}`. Dunque ecc. (§ 243).

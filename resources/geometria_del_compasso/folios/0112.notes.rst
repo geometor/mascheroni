@@ -1,0 +1,27 @@
+Folio 0112 (p. 87) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0111.rst``, p. 86): Opening of Book XI (*Libro Undecimo — Problemi Varj*), § 151 (triangular field area and beginning of quadrilateral field problem).
+- **Current Folio** (``0112.rst``, p. 87): Continuation and demonstration of § 151; § 152 (polygonal field subdivision); § 153 (*Prob.* and opening of *Sol.* for the altitude and foot of the perpendicular of a tetrahedral pyramid, Fig. 77).
+- **Following Folio** (``0113.rst``, p. 88): Continuation of § 153 (*Sol.* and *Dim.*, Fig. 78) and opening of § 154.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``87`` printed at top right (omitted from ``0112.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0112.g1``** (``0112.g1.png``, ``0112.g1.svg``, 644 x 916 px): Blackboard figure labeled *Fig. 77* illustrating the unfolded triangular faces of a tetrahedral pyramid around base :math:`ABC` (points :math:`A, B, C, D, E, F, P, d, e, m, p, \delta, \varepsilon`).
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Page Continuity**: Opens mid-sentence from p. 86 (``come qui sopra, il punto a, ...``) and ends mid-sentence (``... che passi per e e d.``) continuing onto p. 88.
+- **Line-End Hyphenation**: Mid-page line breaks ``quadrila- / tero``, ``ma- / niere``, ``tetra- / edra`` (printed ``tetrae- / dra``) rejoined cleanly.
+- **Scan Artifacts**: Scattered ink specks around the top line (``il punto a``) and right margin; light stray ink marks near the figure border.

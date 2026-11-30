@@ -1,0 +1,11 @@
+Folio 0142 (Page 117) — Diplomatic Notes
+========================================
+
+- **Unit**: ``11-book-11/05-sec-186-tessellations`` (§§ 189–190).
+- **Running Header**: ``117`` (top right); omitted from ``0142.rst``.
+- **Signature**: None printed.
+- **Printed Figure (Not Extracted as Plate)**: Chalkboard ``Fig. 99`` appears in the right column alongside ``§ 190 Prob.`` and ``Sol.`` (regular hexagon ``BCDEdc`` with non-diametral diagonals intersecting at ``l, m, n, g, p, q`` and auxiliary points ``\alpha, a, P``). No ``0142.json`` / ``0142.g1`` plate files are registered for this folio.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-reference from Folio ``0141`` (``(§§ 45,`` → ``46),``).
+  - Across lines 6–7, ``si ha Ab =`` is followed by ``= 1/2(\sqrt{5} - 1)`` (dittographed ``=`` across the line break); normalized to a single ``Ab = \frac{1}{2}(\sqrt{5} - 1)``.
+- **Cross-Page Continuity**: Ends with the cross-page hyphenated word ``Istes-``, continuing on Folio ``0143`` with ``samente``.

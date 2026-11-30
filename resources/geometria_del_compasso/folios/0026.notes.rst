@@ -1,0 +1,27 @@
+Folio 0026 (Page XIII) — Transcription & Diplomatic Notes
+=========================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0025.rst``): Closes the discussion of *La Geometria del compasso* and its reception.
+- **Current Folio** (``0026.rst``): Continues the numbered catalogue of Mascheroni's mathematical works with items 12 (*Notizie generali del nuovo sistema dei pesi e misure...*, 1798) and 13 (*Spiegazione popolare... dell'anno Republicano*, 1802), followed by the provenance of Mascheroni's Paris manuscripts.
+- **Following Folio** (``0027.rst``): Continues the account of Mascheroni's unpublished manuscripts and concludes Fazzari's preface on p. XIV.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``XIII`` at top right (no running header).
+
+Graphics & Ornaments
+--------------------
+
+- **Typographic Asterism**: Centered triangular three-asterisk divider separating item 13 from the manuscript provenance paragraph, represented as ``* * *``.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Orthography & Printer Forms**: Preserved ``publicò`` (single ``b``), ``Republicano`` (single ``b``, contrasted with ``Repubblica`` in the same sentence), ``D.r`` (for *Dottor*), ``in-8°``, ``lunghezze``.
+- **French Quotation**: Collapsed repeated line-initial ``«``; preserved the 1901 accent forms ``à rendre``, ``familieres`` (unaccented), ``á mon avis``, ``très-utile á``, and ``honneur á``.
+- **Small Capitals & Italics**: Normalized small-caps ``MASCHERONI`` to ``Mascheroni``; preserved printed italics for titles.
+- **RST List Escaping**: Escaped ``12\.`` and ``13\.``.

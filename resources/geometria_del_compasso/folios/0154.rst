@@ -1,0 +1,48 @@
+:folio: 0154
+:page: 129
+:book: Libro Duodecimo
+:unit: 12-book-12/02-sec-215-twelve-equations
+:title: §§ 220–224: Equazioni (8), (9) e preparazione logaritmica [9] (p. 129)
+:language: it
+:status: ok
+
+zioni de' §§ 156 e seguenti, risulterà in fine
+
+.. math::
+
+   \begin{aligned}
+   (8) \quad \operatorname{sen} B = 1 + \operatorname{sen} 18^\circ &- \operatorname{sen}(A + 9^\circ) + \cos(A + 9^\circ) - \operatorname{sen}(A - 9^\circ) \\
+   &- \cos(A - 9^\circ).
+   \end{aligned}
+
+**221.** In questa equazione (8) non si potranno impiegare per :math:`A` quegli archi :math:`BZ`, che dànno una distanza :math:`aZ` maggiore di :math:`bF`.
+
+**222.** Ora se nell'equazione :math:`(A)` (§ 197) si faccia :math:`Zz = 2\operatorname{sen} A`, e nell'equazione :math:`(E)` un'altra :math:`Zz = 2\operatorname{sen} E`; facendo inoltre in queste due equazioni :math:`(aZ)^2 = (eZ)^2`, si avrà dopo le sostituzioni dei valori (§ 199) :math:`3 - 2\operatorname{sen} A \cdot \sqrt{2} = 3 - \sqrt{2} - 2\operatorname{sen} E \cdot \sqrt{2 - \sqrt{2}}`; :math:`\operatorname{sen} A = \frac{1}{2} + 2\operatorname{sen} E \cdot \frac{\sqrt{2 - \sqrt{2}}}{2} \cdot \sqrt{\frac{1}{2}} = \frac{1}{2} + 2\operatorname{sen} E \operatorname{sen} 22^\circ 30' \operatorname{sen} 45^\circ = \frac{1}{2} + \operatorname{sen} E \cos 22^\circ 30' - \operatorname{sen} E \operatorname{sen} 22^\circ 30'` (§ 159). Quindi finalmente (§§ 157 e 158).
+
+.. math::
+
+   (9) \quad \operatorname{sen} A = \frac{1}{2} \left\{ \begin{aligned}
+   + &\operatorname{sen}(E + 22^\circ 30') \\
+   + &\cos(E + 22^\circ 30') \\
+   + &\operatorname{sen}(E - 22^\circ 30') \\
+   - &\cos(E - 22^\circ 30')
+   \end{aligned} \right\}
+
+**223.** Quest'equazione nona si può anche preparare in altro modo, perchè il calcolo riesca più facile per mezzo de' seni, e coseni artificiali, i quali si sogliono trovare nelle tavole più facilmente di dieci in dieci secondi. Perchè essendo (§ 222)
+
+.. math::
+
+   \begin{aligned}
+   \operatorname{sen} A &= \frac{1}{2} + 2\operatorname{sen} E \cdot \frac{\sqrt{2 - \sqrt{2}}}{2} \cdot \sqrt{\frac{1}{2}} = \left(\frac{1}{\sqrt{4 - 2\sqrt{2}}} + \operatorname{sen} E\right) \frac{\sqrt{4 - 2\sqrt{2}}}{2} = \\
+   &\left(\frac{\sqrt{2 + \sqrt{2}}}{2} + \operatorname{sen} E\right) \frac{\sqrt{2 - \sqrt{2}}}{2} : \sqrt{\frac{1}{2}} = (\operatorname{sen} 67^\circ 30' + \operatorname{sen} E) \frac{\operatorname{sen} 22^\circ 30'}{\operatorname{sen} 45^\circ}
+   \end{aligned}
+
+(§ 37). E facendo :math:`67^\circ 30' - p`; :math:`E = q`; si avrà
+
+.. math::
+
+   [9] \quad \operatorname{sen} A = \frac{\operatorname{sen} \frac{67^\circ 30' + E}{2} \cos \frac{67^\circ 30' - E}{2}}{\cos 22^\circ 30'}
+
+La quale equazione sarà facile da calcolare per via de' logaritmi dei seni e de' coseni.
+
+**224.** Se dunque prenderemo sul compasso una distanza del punto :math:`e` da qualche punto :math:`Z` estremo di un arco conosciuto :math:`BZ = E`, e la porteremo da :math:`a` a qualche altro punto :math:`Z'` della circonferenza; conosceremo il nuovo arco :math:`BZ' = A` per via dell'equazione (9), ovvero della [9]. Queste avranno i loro limiti,

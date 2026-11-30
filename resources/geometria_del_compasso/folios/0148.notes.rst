@@ -1,0 +1,10 @@
+Folio 0148 (Page 123) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/01-sec-193-approx-equations`` (§§ 202–204).
+- **Running Header**: ``123`` (top right); omitted from ``0148.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - In ``§ 202``, the stacked trigonometric subtraction is formatted as a clean ``.. math::`` ``aligned`` array with ``\hline`` rules matching the 1901 layout.
+  - In ``§ 203``, ``del § 201 da cos A'`` lacks the grave accent on ``dà`` in the 1901 print, and the numerical value ``= 0,0629839824`` omits the negative sign (though ``\frac{1}{4}(\sqrt{10} - \sqrt{2}) - \frac{1}{2} \approx -0.0629839824``); both preserved verbatim.
+- **Cross-Page Continuity**: Ends mid-sentence at ``a dividere in tre un minuto primo``, continuing on Folio ``0149`` with ``in que' cerchj``.

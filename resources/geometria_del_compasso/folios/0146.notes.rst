@@ -1,0 +1,11 @@
+Folio 0146 (Page 121) — Diplomatic Notes
+========================================
+
+- **Unit**: ``12-book-12/01-sec-193-approx-equations`` (§§ 193–197).
+- **Running Header**: ``121`` (top right); omitted from ``0146.rst``.
+- **Signature**: None printed.
+- **Diplomatic & Typography Observations**:
+  - Continues mid-sentence from Folio ``0145`` (``con altre linee,`` → ``lasciano certo in pratica``).
+  - Archaic orthography ``esempj``, ``ajuto``, ``varj``, ``venghiamo`` preserved verbatim.
+  - In ``§ 196``, ``La più semplice classe e quella`` prints ``e`` without grave accent (for ``è``); preserved verbatim.
+- **Cross-Page Continuity**: Ends with the cross-page hyphenated word ``qua-``, continuing on Folio ``0147`` with ``lunque``.

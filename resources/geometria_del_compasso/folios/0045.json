@@ -1,0 +1,17 @@
+{
+  "folio": "0045",
+  "page": "16",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0045.g1.png",
+      "svg_file": "0045.g1.svg",
+      "type": "diagram",
+      "size": [
+        628,
+        728
+      ],
+      "unit": "01-book-01/03-sec-15-metric-lemmas"
+    }
+  ]
+}

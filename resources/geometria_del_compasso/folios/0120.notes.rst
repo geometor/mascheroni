@@ -1,0 +1,27 @@
+Folio 0120 (p. 95) — Transcription & Diplomatic Notes
+=====================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0119.rst``, p. 94): § 163 (cont.) and § 164 (*Prob.*, *Sol. I–III.*, start of *Dim.*).
+- **Current Folio** (``0120.rst``, p. 95): Completion of § 164 *Dim.*, plate ``0120.g1`` (Fig. 83), and § 165 (*Prob.* and *Sol.*).
+- **Following Folio** (``0121.rst``, p. 96): Completion of § 165 (*Dim.*) and § 166 (*Prob.*, *Sol.*, and opening of *Dim.*).
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``95`` printed at top right (omitted from ``0120.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- **``0120.g1``** (``0120.g1.png``, ``0120.g1.svg``, 1348 x 980 px): Cruciform blackboard figure labeled *Fig. 83* (belonging to § 166, printed here at the center of p. 95) showing the circle with three mutually tangent inscribed circles centered at :math:`P, Q, R` and construction points :math:`A, B, C, D, E, F, G, H, I, L, S, T, V, X, Y, a, c, d, f, g, h, i, l, m, n, p, q, r, v, y, \alpha`.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Slipped Marginal Slug**: In the final line of § 165 *Sol.*, the word ``centro`` dropped out of the line after ``fatto`` and was printed slightly skewed in the left margin opposite ``in F ed H...``; restored in logical reading order (``fatto centro in F ed H``).
+- **Line-Break Equality Repetition**: In § 164 *Dim.*, ``de = / = Ld \times \sqrt{2}`` repeats ``=`` across the line wrap; collapsed to a single ``=``.
+- **Cross-Page Continuity**: Completes § 164 *Dim.* from p. 94 and ends cleanly at the conclusion of § 165 *Sol.*

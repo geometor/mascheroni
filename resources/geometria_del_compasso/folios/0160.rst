@@ -1,0 +1,29 @@
+:folio: 0160
+:page: 135
+:book: La Geometria del Compasso (1901)
+:section: 12-book-12
+:unit: 12-book-12/03-sec-236-minutes-decimal
+:title: Libro XII §§ 241–244 (p. 135)
+:language: it
+:kind: body
+:status: ok
+
+:math:`\mathrm{sen}\,B = -0{,}6441228 = \mathrm{sen}\left(-40^\circ\,5'\,\frac{2217}{2225}\right)`. Sarà dunque l'arco :math:`B = Bz = -40^\circ\,6'` col difetto di :math:`12'''`.
+
+**241.** Sottraendo dall'arco di :math:`6'` (§ 240) l'arco di :math:`5'` (§ 239), rimarrà l'arco di :math:`1'` coll'errore di pochi minuti terzi. Ma si può trovare quest'arco immediatamente col seguente
+
+**242.** *Prob.* Trovare immediatamente l'arco di :math:`1'` senza l'errore di 22 minuti terzi.
+
+*Sol.* Sia l'arco :math:`Bz = -27^\circ`. Si prenda sul compasso la distanza :math:`bz` coma raggio, e fatto centro in :math:`e` si tagli la circonferenza in :math:`Z`. Sarà l'arco :math:`BZ = 29^\circ\,59'` coll'eccesso di 10 minuti terzi. Essendo dunque l'arco :math:`BN = 30^\circ` (§ 31) sarà l'arco :math:`ZN = 1'` mancante di :math:`10'''`.
+
+*Dim.* Se nell'equazione (12) si ponga :math:`B = -27^\circ`, si avrà :math:`\mathrm{sen}\,E = 0{,}4997496 = \mathrm{sen}\,29^\circ\,59'\,\frac{15}{2519}`. Dunque ecc.
+
+**243.** *Prob.* Trovare l'arco di :math:`9'` senza l'errore di 7 minuti terzi.
+
+*Sol.* Colla distanza :math:`bK` presa per raggio, e col centro :math:`e` si segni un arco, che tagli la circonferenza in :math:`z`. Sarà l'arco :math:`Bz = -4^\circ\,21'` coll'eccesso di 6 minuti terzi che sottratto da :math:`-4^\circ\,30'` lascia :math:`9'` senza l'errore indicato.
+
+*Dim.* Se nell'equazione (12) si faccia :math:`B = 15^\circ = BK` (§ 32), si avrà :math:`\mathrm{sen}\,E = -0{,}0758494 = \mathrm{sen}\left(-4^\circ\,21'\,\frac{5}{2901}\right)`. Sarà dunque l'arco :math:`Bz = -4^\circ\,21'\,0''\,6'''`.
+
+Questo Problema servirà ancora alla nuova divisione del cerchio, come vedremo (§ 257).
+
+**244.** L'arco di :math:`15'` mancante meno di un minuto terzo (§ 236), quello di :math:`10'` crescente meno di :math:`10'''` (§ 238), quello di :math:`6'` mancante meno di :math:`13'''` (§ 240), quello di :math:`1'` mancante meno di :math:`22'''` (§ 242), quello di :math:`9'` mancante meno di :math:`7'''` (§ 243) si potranno combinare in modo per addizione o sottrazione senza accumulare molto gli errori, che in fine risulti tutta la circonferenza divisa in gradi e minuti primi senza l'errore che di pochissimi minuti terzi. Poichè raddoppiando per esempio l'arco di :math:`9'`, avremo un arco di :math:`18'` mancante meno di :math:`14'''`, dal quale sottraendo l'arco di :math:`6'` mancante meno di :math:`13'''` avremo l'arco di :math:`12'` mancante di circa un minuto terzo.

@@ -1,0 +1,19 @@
+:folio: 0152
+:page: 127
+:book: Libro Duodecimo
+:unit: 12-book-12/01-sec-193-approx-equations
+:title: §§ 213–217: Limiti delle equazioni (4)–(6) e preparazione delle dodici equazioni (p. 127)
+:language: it
+:status: ok
+
+cuni limiti particolari. Difatti potendosi per via di quei tre punti la circonferenza in 240 parti eguali (§ 57), e per conseguenza la semicirconferenza in 120, saranno 60 i punti :math:`Z` e 60 i :math:`z`, che presi insieme determinerebbero 120 casi per ogni equazione. Ma alcuna di esse avrà dei limiti particolari.
+
+**214.** Per esempio s'io volessi prendere sul compasso la corda :math:`3^\circ`, cioè della centoventesima parte della circonferenza (§ 42), e collocando la punta del compasso in :math:`a` segnare un arco, esso non potrebbe tagliare la circonferenza in alcun punto :math:`Z`, essendo questa corda minore della distanza :math:`aF = \sqrt{2} - 1`. Non si potrà dunque nell'equazione (4) introdurre in luogo :math:`A'` l'arco di :math:`3^\circ`, e se ciò si volesse fare, ne verrebbe un valore maggiore dell'unità, cioè assurdo per :math:`\operatorname{sen} A`. Per vedere, quale sia il primo arco, che si potrà introdurre in luogo di :math:`A'` tra gli archi della serie :math:`1^\circ 30', 3^\circ, 4^\circ 30'`, ecc., si osservi di che arco sia corda la distanza :math:`aF`, che è la minima del punto :math:`a` dal cerchio, ed è :math:`= \sqrt{2} - 1 = 2\operatorname{sen} 45^\circ - \frac{1}{2} = 0{,}91421356 = \cos 23^\circ 54'+`. Dunque il primo arco, che si possa adoperare di quelli, che si trovano per via dei tre punti :math:`a, b` ed :math:`e`, sarà l'arco di :math:`24^\circ`. Dietro ad esso poi si potranno adoperare tutti gli altri in serie :math:`25^\circ 30', 27^\circ, 29^\circ 30'`, ecc. sino al :math:`180^\circ`; poichè le corde di tutti questi possono essere distanze dal punto :math:`a` da qualche punto :math:`Z`, ovvero :math:`z` della circonferenza.
+
+.. unit-break:: 12-book-12/02-sec-215-twelve-equations
+
+**215.** Più limitate sono le equazioni (5) e (6). Poichè nella (5) non si possono impiegare archi :math:`B'`, che abbiano la corda minore di :math:`bf`, nè maggiore di :math:`bF`; egualmente nella (6) sono esclusi tutti gli archi :math:`E'` di corda minore di :math:`eF` e maggiore di :math:`ef`.
+
+**216.** Vedremo in seguito i casi, nei quali riescano utili alcuni di questi valori per la divisione del cerchio, o per qualche altro Problema, che non si possa sciogliere se non per approssimazione, scegliendo quelli da tutta la lista calcolata, che dànno maggior avvicinamento al vero valore che si cerca, e nello stesso tempo si sciolgono con sezioni di archi meno lontane dall'angolo retto.
+
+**217.** Intanto per ottenere tutti i vantaggi possibili dai tre punti :math:`a, b` ed :math:`e` senza introdurre punti nuovi, ricaveremo dalle

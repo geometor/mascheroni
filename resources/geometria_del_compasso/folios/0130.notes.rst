@@ -1,0 +1,27 @@
+Folio 0130 (p. 105) — Transcription & Diplomatic Notes
+======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio** (``0129.rst``, p. 104): Continuation of § 176 (*Sol.* and start of *Dim.*).
+- **Current Folio** (``0130.rst``, p. 105): Completion of § 176 *Dim.*, § 177 (edge of regular tetrahedron from its altitude), and opening of § 178 (*Prob.* and start of *Sol.*, division into five equal parts without a quintuple).
+- **Following Folio** (``0131.rst``, p. 106): Completion of § 178 (Fig. 90), § 179, and unit transition to § 180.
+
+Printed Running Header & Page Number
+------------------------------------
+
+- **Page Number**: ``105`` printed at top right (omitted from ``0130.rst``).
+- **Running Header**: None.
+
+Graphics & Ornaments
+--------------------
+
+- None.
+
+Diplomatic & Editorial Decisions
+--------------------------------
+
+- **Cross-Reference**: In the third paragraph of § 176 *Dim.*, the 1901 edition prints ``(§ 173)`` (for § 174); preserved verbatim as ``(§ 173)``.
+- **Type & Ink Artifacts**: Minor ink specks above ``Sarà`` in § 177 *Sol.* and after ``\sqrt{3/2}`` in § 177 *Dim.*
+- **Cross-Page Continuity**: Completes ``es- / sendo`` from p. 104 and ends with cross-page hyphenated ``cir-`` continuing onto p. 106 (``conferenza``).
