@@ -4,6 +4,7 @@
 :nav_title: §§ 6–14: Notation & Symmetry
 :breadcrumb_title: §§ 6–14: Notation & Symmetry
 :folio: 0042
+:folios: 0042, 0043, 0044
 :page: 13
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,18 +27,6 @@ Paired Visual Assets
 --------------------
 
 * ``0043.g1.png`` — Archival Fig. 2 (folio 0043, p. 14): Equidistant symmetry and perpendicular bisector criterion
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0042
-   :page: 13
-
-.. folio:: 0043
-   :page: 14
-
-.. folio:: 0044
-   :page: 15
 
 ----
 

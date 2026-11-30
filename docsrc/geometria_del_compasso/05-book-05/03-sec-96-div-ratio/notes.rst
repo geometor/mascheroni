@@ -4,6 +4,7 @@
 :nav_title: § 96: Proportional Division
 :breadcrumb_title: § 96: Proportional Division
 :folio: 0074
+:folios: 0074
 :page: 49
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -25,12 +26,6 @@ Paired Visual Assets
 --------------------
 
 * ``0074.g1.png`` — Archival Fig. 40 (folio 0074, p. 49): Dividing segment PQ in the ratio MP : PN
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0074
-   :page: 49
 
 ----
 

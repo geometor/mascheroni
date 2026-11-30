@@ -11,7 +11,9 @@
         532,
         520
       ],
-      "unit": "10-book-10/03-sec-150-three-points"
+      "unit": "10-book-10/03-sec-150-three-points",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         540,
         652
       ],
-      "unit": "11-book-11/01-sec-151-trigonometry"
+      "unit": "11-book-11/01-sec-151-trigonometry",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

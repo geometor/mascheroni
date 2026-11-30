@@ -30,7 +30,7 @@ FOLIOS_DIR = REPO_ROOT / "resources" / "geometria_del_compasso" / "folios"
 
 def test_version_and_cli() -> None:
     """Verify initial semantic version and clean zero-argument CLI execution."""
-    assert __version__ == "0.2.0"
+    assert __version__ == "0.2.1"
     assert run([]) == 0
 
 
@@ -212,7 +212,12 @@ def test_codex_leaf_partitioning_and_folio_coverage() -> None:
             idx_text = (leaf_dir / "index.rst").read_text(encoding="utf-8")
             m = re.search(r"^:folio:\s*(\d{4})\s*$", idx_text, re.MULTILINE)
             assert m, f"Missing frontmatter :folio: badge in {leaf_dir / 'index.rst'}"
-            assert ".. folio::" in idx_text, f"Missing .. folio:: directive in {leaf_dir}"
+            assert re.search(r"^:folios:\s*\d{4}", idx_text, re.MULTILINE), (
+                f"Missing frontmatter :folios: list in {leaf_dir / 'index.rst'}"
+            )
+            assert ".. folio::" not in idx_text, (
+                f"Inline .. folio:: should live in :folios: frontmatter in {leaf_dir / 'index.rst'}"
+            )
             leaf_start_folios.append(int(m.group(1)))
 
     assert len(leaf_start_folios) == 55
@@ -222,8 +227,16 @@ def test_codex_leaf_partitioning_and_folio_coverage() -> None:
             f"{leaf_start_folios[i - 1]} -> {leaf_start_folios[i]}"
         )
 
-    all_codex_text = "\n".join(p.read_text(encoding="utf-8") for p in CODEX_DIR.rglob("*.rst"))
-    linked_folios = set(re.findall(r"\.\.\s+folio::\s+(\d{4})", all_codex_text))
+    linked_folios: set[str] = set()
+    for rst in CODEX_DIR.rglob("*.rst"):
+        text = rst.read_text(encoding="utf-8")
+        assert ".. folio::" not in text, f"Unexpected inline .. folio:: in {rst}"
+        for m_single in re.finditer(r"^:folio:\s*(\d{4})\s*$", text, re.MULTILINE):
+            linked_folios.add(m_single.group(1))
+        for m_list in re.finditer(r"^:folios:\s*(.+)$", text, re.MULTILINE):
+            for tok in re.split(r"[\s,]+", m_list.group(1).strip()):
+                if re.fullmatch(r"\d{4}", tok):
+                    linked_folios.add(tok)
     tracked_scans = {p.stem for p in FOLIOS_DIR.glob("[0-9][0-9][0-9][0-9].png")}
     assert len(tracked_scans) == 181
     assert tracked_scans.issubset(linked_folios), (
@@ -232,11 +245,20 @@ def test_codex_leaf_partitioning_and_folio_coverage() -> None:
 
 
 def test_zero_orphaned_plates_and_clean_directives() -> None:
-    """Verify zero orphaned plates and zero forbidden directives/options across the codex."""
+    """Verify curated portrait PNG, vector-only diagrams, and zero forbidden directives."""
+    from PIL import Image
+
     pngs = list(CODEX_DIR.rglob("*.png"))
     svgs = list(CODEX_DIR.rglob("*.svg"))
-    assert len(pngs) >= 85
-    assert len(svgs) >= 16
+    assert [p.name for p in pngs] == ["0013.g1.png"]
+    assert len(svgs) == 85
+    res_crops = list(FOLIOS_DIR.glob("[0-9][0-9][0-9][0-9].g*.png"))
+    assert len(res_crops) == 85
+
+    with Image.open(pngs[0]) as im:
+        assert im.mode == "RGBA"
+        assert im.getpixel((0, 0))[3] == 0
+        assert im.getpixel((im.width // 2, im.height // 2))[3] == 255
 
     for asset in pngs + svgs:
         en_idx = (asset.parent / "index.rst").read_text(encoding="utf-8")

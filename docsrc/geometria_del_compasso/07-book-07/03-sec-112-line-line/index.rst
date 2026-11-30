@@ -4,6 +4,7 @@
 :nav_title: § 112: Line–Line & Inversion
 :breadcrumb_title: § 112: Line–Line & Inversion
 :folio: 0086
+:folios: 0086, 0087, 0088
 :page: 61
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,17 +14,9 @@
 § 112: Intersection of Two Virtual Lines & Circular Inversion
 =============================================================
 
-.. folio:: 0086
-   :page: 61
-
 **112. Problem.** Given two points :math:`A, B` of one straight line (figs. 49 and 50), and two points :math:`C, D` of another; to find the point :math:`S` where they intersect.
 
-*Solution.* With the two points of one of the two lines, for example with
-
-.. folio:: 0087
-   :page: 62
-
-points :math:`A` and :math:`B` taken as centers, and with the respective distances of these points :math:`AC, AD; BC, BD` from the two points of the other line :math:`C, D` taken as radii, describe four arcs, two of which intersect at :math:`C` and :math:`c`, and two at :math:`D` and :math:`d`.
+*Solution.* With the two points of one of the two lines, for example with points :math:`A` and :math:`B` taken as centers, and with the respective distances of these points :math:`AC, AD; BC, BD` from the two points of the other line :math:`C, D` taken as radii, describe four arcs, two of which intersect at :math:`C` and :math:`c`, and two at :math:`D` and :math:`d`.
 
 Find the fourth point :math:`\delta` of the parallelogram :math:`CDd\delta` by making :math:`Dd = C\delta` and :math:`DC = d\delta` (§ 11).
 
@@ -37,21 +30,11 @@ Then in Figure 50 the angle :math:`cBd`, which is the difference of the two :mat
 .. picture:: 0087.g1.svg
    :alt: Calibrated 5-layer vector diagram of Book VII § 112 & Adler (1890): compass-only circular inversion OP·OP' = R² (5C₁ + 3C₃)
 
-.. picture:: 0087.g1.png
-   :alt: Archival Fig. 49 (folio 0087, p. 62): Mascheroni's intersection of two virtual lines via reflection and fourth proportional
-
 .. picture:: 0087.g2.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VII § 112 Note (Fig. 50): Conic Projection & Line Intersection
 
-.. picture:: 0087.g2.png
-   :alt: Archival Fig. 50 (folio 0087, p. 62): Companion case of line–line intersection
-
-.. folio:: 0088
-   :page: 63
-
 sides and the included angle equal, the third side :math:`cd` will be equal to the third :math:`CD` (I.4). But :math:`CD = d\delta`. Hence the triangle :math:`cd\delta` is isosceles. Also isosceles is the triangle :math:`cCS`, and we have the proportion: :math:`c\delta` to :math:`CD`, or to :math:`d\delta`, as :math:`Cc` to :math:`CS`; whence again :math:`c\delta : cd :: cC : cS`.
 Therefore the two triangles :math:`c\delta d, cCS` have their angles equal to one another (VI.5). Hence since angle :math:`c\delta d = cCS`, :math:`CS` will be parallel to :math:`\delta d` (I.29), to which :math:`CD` being likewise parallel, point :math:`S` will lie on it. Therefore, etc.
-
 
 .. toctree::
    :hidden:

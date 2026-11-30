@@ -4,6 +4,7 @@
 :nav_title: §§ 215–235: Twelve Equations
 :breadcrumb_title: §§ 215–235: Twelve Equations
 :folio: 0152
+:folios: 0152, 0153, 0154, 0155, 0156, 0157, 0158
 :page: 127
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -20,30 +21,6 @@ Witness & Folio Provenance
 * **Folio Span:** ``0152``–``0158`` (printed pp. ``127``–``133``)
 
 Folios ``0152``–``0158`` correspond to printed pages ``127``–``133`` (:cite:`fazzari-1901`).
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0152
-   :page: 127
-
-.. folio:: 0153
-   :page: 128
-
-.. folio:: 0154
-   :page: 129
-
-.. folio:: 0155
-   :page: 130
-
-.. folio:: 0156
-   :page: 131
-
-.. folio:: 0157
-   :page: 132
-
-.. folio:: 0158
-   :page: 133
 
 ----
 

@@ -4,6 +4,7 @@
 :nav_title: §§ 97–98: Golden Section
 :breadcrumb_title: §§ 97–98: Golden Section
 :folio: 0075
+:folios: 0075
 :page: 50
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 =========================================
 §§ 97–98: Golden Section by Compass Alone
 =========================================
-
-.. folio:: 0075
-   :page: 50
 
 **97.** *Prob.* To divide :math:`AB` (fig. 41) in extreme and mean ratio.
 
@@ -26,11 +24,7 @@ Make :math:`BD = Ba = Ea`. Make :math:`Aa = Db = db`. Then :math:`AB` will be di
 .. picture:: 0075.g1.svg
    :alt: Calibrated 5-layer vector diagram of Book V § 97 (Fig. 41): Golden Section Ab = φ⁻¹·AB
 
-.. picture:: 0075.g1.png
-   :alt: Archival Fig. 41 (folio 0075, p. 50): Compass-only division of AB in extreme and mean ratio
-
 **98.** This last problem (§ 97) is also one of those which are solved far more simply with the compass alone than with compass and straightedge together, as may be seen by comparing this solution with the known geometric solutions. Its demonstration, however, turns out to be more complicated.
-
 
 .. toctree::
    :hidden:

@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0013
+:folios: 0013, 0014
 :title: Ritratto e Frontespizio (Palermo, 1901)
 :nav_title: Portrait & Title Page
 :breadcrumb_title: Portrait & Title Page
@@ -13,17 +14,11 @@
 Ritratto e Frontespizio (Palermo, 1901)
 =======================================
 
-.. folio:: 0013
-   :page: p. frontispiece
-
 .. picture:: 0013.g1.png
    :alt: Ritratto di Lorenzo Mascheroni (1750–1800), frontespizio dell'edizione centenaria (Palermo, 1901)
 
 | **Lorenzo Mascheroni**
 | (1750-1800)
-
-.. folio:: 0014
-   :page: p. title
 
 | **LORENZO MASCHERONI**
 |

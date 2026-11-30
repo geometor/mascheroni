@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0088
+:folios: 0088, 0089, 0090
 :title: §§ 113–117: Trasporto, moltiplicazione e verifica degli angoli (Fig. 51–53)
 :nav_title: §§ 113–117: Angle Operations
 :breadcrumb_title: §§ 113–117: Angle Operations
@@ -13,9 +14,6 @@
 §§ 113–117: Trasporto, moltiplicazione e verifica degli angoli (Fig. 51–53)
 ===========================================================================
 
-.. folio:: 0088
-   :page: p. 63
-
 **LIBRO OTTAVO**
 
 **DELLA COSTRUZIONE, MOLTIPLICAZIONE E DIVISIONE DEGLI ANGOLI E DELLE LINEE TRIGONOMETRICHE**
@@ -25,15 +23,9 @@
 .. picture:: 0088.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0088, 0088.g1)
 
-.. picture:: 0088.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0088, 0088.g1)
-
 **114.** *Prob.* Essendo dato un angolo :math:`ABC` per via dei tre punti :math:`A, B, C` (fig. 51), e dati due altri punti :math:`b` ed :math:`a`; trovare un punto :math:`c`, cosicchè l'angolo :math:`abc` sia eguale ad :math:`ABC`.
 
 *Sol.* Trovata (§ 93) una quarta proporzionale alle tre distanze :math:`AB, ab, BC`, con questa presa per raggio, e col centro :math:`b` si descriva un arco, che passi per :math:`c`. Trovata pure una quarta proporzionale alle tre :math:`AB, ab, AC`, con essa per raggio, e col centro :math:`a` si descriva un altro arco, che tagli il primo in :math:`c`. Sarà l'angolo :math:`abc = ABC`.
-
-.. folio:: 0089
-   :page: p. 64
 
 *Dim.* Poichè i due triangoli :math:`ABC, abc` hanno i lati proporzionali, avranno eguali gli angoli opposti ai lati proporzionali (5, lib. VI).
 
@@ -52,9 +44,6 @@ Per quadruplicarlo si poteva ancora fare a :math:`BD = DF`.
 .. picture:: 0089.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0089, 0089.g1)
 
-.. picture:: 0089.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0089, 0089.g1)
-
 *Dim.* Avendo i triangoli :math:`BAC, CAD, DAE, EAF`, ecc. tutti i lati rispettivamente eguali, saranno eguali gli angoli :math:`BAC, CAD, DAE, EAF`, ecc. (8, lib. I). Dunque ecc. Quindi essendo l'angolo :math:`BAD = DAF`, sarà anche :math:`BD = DF` (4, lib. I).
 
 **117.** *Prob.* Esaminare se l'angolo :math:`BAG` (fig. 53) dato per via dei tre punti :math:`B, A, G` sia semiretto.
@@ -64,10 +53,4 @@ Per quadruplicarlo si poteva ancora fare a :math:`BD = DF`.
 .. picture:: 0089.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0089, 0089.g2)
 
-.. picture:: 0089.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0089, 0089.g2)
-
 *Dim.* Poichè l'angolo :math:`BAF` è duplo dell'angolo :math:`BAG` (§ 116); se l'angolo :math:`BAG` è semiretto, sarà retto :math:`BAF`; quindi :math:`BF = FE` (§ 83). Altrimenti se :math:`BAG` è minore o maggiore di un semiretto, sarà :math:`BAF` minore o maggiore di un retto; quindi :math:`BF` minore o maggiore di :math:`FE` (24, lib. I).
-
-.. folio:: 0090
-   :page: p. 65

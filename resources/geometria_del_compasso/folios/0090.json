@@ -11,7 +11,9 @@
         336,
         356
       ],
-      "unit": "08-book-08/02-sec-118-trig-lines"
+      "unit": "08-book-08/02-sec-118-trig-lines",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         632,
         412
       ],
-      "unit": "08-book-08/02-sec-118-trig-lines"
+      "unit": "08-book-08/02-sec-118-trig-lines",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

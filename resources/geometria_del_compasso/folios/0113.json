@@ -11,7 +11,9 @@
         616,
         564
       ],
-      "unit": "11-book-11/01-sec-151-trigonometry"
+      "unit": "11-book-11/01-sec-151-trigonometry",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

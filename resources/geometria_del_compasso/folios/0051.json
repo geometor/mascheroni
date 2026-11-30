@@ -11,7 +11,9 @@
         448,
         312
       ],
-      "unit": "02-book-02/03-sec-36-chords-48"
+      "unit": "02-book-02/03-sec-36-chords-48",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         716,
         808
       ],
-      "unit": "02-book-02/03-sec-36-chords-48"
+      "unit": "02-book-02/03-sec-36-chords-48",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

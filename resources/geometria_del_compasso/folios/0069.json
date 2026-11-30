@@ -11,7 +11,9 @@
         720,
         408
       ],
-      "unit": "04-book-04/04-sec-80-parallels"
+      "unit": "04-book-04/04-sec-80-parallels",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         592,
         472
       ],
-      "unit": "04-book-04/05-sec-82-tests"
+      "unit": "04-book-04/05-sec-82-tests",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

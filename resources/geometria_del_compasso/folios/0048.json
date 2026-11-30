@@ -11,7 +11,9 @@
         916,
         1064
       ],
-      "unit": "02-book-02/01-sec-27-quadrisection"
+      "unit": "02-book-02/01-sec-27-quadrisection",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

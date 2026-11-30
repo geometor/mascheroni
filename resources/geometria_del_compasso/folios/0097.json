@@ -11,7 +11,9 @@
         732,
         696
       ],
-      "unit": "09-book-09/02-sec-128-inscribed"
+      "unit": "09-book-09/02-sec-128-inscribed",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         488,
         536
       ],
-      "unit": "09-book-09/02-sec-128-inscribed"
+      "unit": "09-book-09/02-sec-128-inscribed",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

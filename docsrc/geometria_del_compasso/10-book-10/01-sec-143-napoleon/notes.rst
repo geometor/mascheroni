@@ -4,6 +4,7 @@
 :nav_title: §§ 143–145: Napoleon's Problem
 :breadcrumb_title: §§ 143–145: Napoleon's Problem
 :folio: 0107
+:folios: 0107, 0108
 :page: 82
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -28,15 +29,6 @@ Paired Visual Assets
 
 * ``0107.g1.svg`` — Calibrated 5-layer vector diagram of Book X § 143 (Fig. 71): Mascheroni's exact third-proportional construction of center O
 * ``0107.g1.png`` — Archival Fig. 71 (folio 0107, p. 82): Mascheroni's authentic compass-only center of a given circle
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0107
-   :page: 82
-
-.. folio:: 0108
-   :page: 83
 
 ----
 

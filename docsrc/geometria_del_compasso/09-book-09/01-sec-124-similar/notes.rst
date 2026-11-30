@@ -4,6 +4,7 @@
 :nav_title: §§ 124–127: Similar Figures
 :breadcrumb_title: §§ 124–127: Similar Figures
 :folio: 0093
+:folios: 0093, 0094, 0095
 :page: 68
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -25,18 +26,6 @@ Paired Visual Assets
 --------------------
 
 * ``0093.g1.png`` — Archival Fig. 58 (folio 0093, p. 68): Scaling a polygon to a prescribed area ratio via concentric circles
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0093
-   :page: 68
-
-.. folio:: 0094
-   :page: 69
-
-.. folio:: 0095
-   :page: 70
 
 ----
 

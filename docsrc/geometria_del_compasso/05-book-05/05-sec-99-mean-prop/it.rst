@@ -2,6 +2,7 @@
 :layout: book
 :order: 5
 :folio: 0075
+:folios: 0075
 :title: § 99: Trovare la media proporzionale tra due distanze (Fig. 42)
 :nav_title: § 99: Mean Proportional
 :breadcrumb_title: § 99: Mean Proportional
@@ -13,16 +14,10 @@
 § 99: Trovare la media proporzionale tra due distanze (Fig. 42)
 ===============================================================
 
-.. folio:: 0075
-   :page: p. 50
-
 **99.** *Prob.* Tra le due distanze date :math:`AB` e :math:`CD` (fig. 42) trovare la media proporzionale.
 
 .. picture:: 0075.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0075, 0075.g2)
-
-.. picture:: 0075.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0075, 0075.g2)
 
 *Sol.* Sulla :math:`AB` si aggiunga ad essa la :math:`CD` da :math:`B` in :math:`H` (§ 73). Si divida per metà la :math:`AH` in :math:`f` (§ 66). Alla :math:`BF` si aggiunga in linea retta l'eguale :math:`BF` (§ 64). Coi centri :math:`F, f`, e col raggio :math:`fA` si descrivano due cerchj, che si taglino in :math:`M`. Sarà :math:`BM` la media proporzionale.
 

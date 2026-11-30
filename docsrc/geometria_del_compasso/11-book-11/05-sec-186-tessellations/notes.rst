@@ -4,6 +4,7 @@
 :nav_title: §§ 186–192: Circle Packings
 :breadcrumb_title: §§ 186–192: Circle Packings
 :folio: 0138
+:folios: 0138, 0139, 0140, 0141, 0142, 0143, 0144
 :page: 113
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -26,30 +27,6 @@ Paired Visual Assets
 
 * ``0138.g1.png`` — Archival Fig. 96 (folio 0138, p. 113): Greek cross of five equal squares inscribed in a circle (§ 186)
 * ``0143.g1.png`` — Archival Fig. 100 (folio 0143, p. 118): Flower of seven equal regular hexagons inscribed in a circle (§ 191)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0138
-   :page: 113
-
-.. folio:: 0139
-   :page: 114
-
-.. folio:: 0140
-   :page: 115
-
-.. folio:: 0141
-   :page: 116
-
-.. folio:: 0142
-   :page: 117
-
-.. folio:: 0143
-   :page: 118
-
-.. folio:: 0144
-   :page: 119
 
 ----
 

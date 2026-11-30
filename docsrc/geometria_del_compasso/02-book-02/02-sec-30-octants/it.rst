@@ -2,6 +2,7 @@
 :layout: book
 :order: 2
 :folio: 0049
+:folios: 0049, 0050
 :title: §§ 30–35: Divisione in 8, 12 e 24 parti eguali
 :nav_title: §§ 30–35: 8, 12, 24 Parts
 :breadcrumb_title: §§ 30–35: 8, 12, 24 Parts
@@ -13,9 +14,6 @@
 §§ 30–35: Divisione in 8, 12 e 24 parti eguali
 ==============================================
 
-.. folio:: 0049
-   :page: p. 20
-
 **30.** *Prob.* Dividere una circonferenza in otto parti eguali.
 
 *Sol.* Stanti le cose come al § 27. (fig. 9), si faccia ad :math:`AB = aG = aH` compasso 1°, ad :math:`Aa = Gg = Hh` compasso 3°; sarà anche ad :math:`Aa = gh`; e la circonferenza sarà divisa in otto parti eguali ne' punti :math:`B`, :math:`G`, :math:`F`, :math:`H`, :math:`E`, :math:`h`, :math:`f`, :math:`g`.
@@ -25,9 +23,6 @@
 **31.** *Prob.* Dividere la circonferenza in dodici parti eguali.
 
 *Sol.* Stanti le cose come nel § 27 (fig. 9), si faccia ad :math:`AB` :math:`= FN = Nn = FO = Oo`. Sarà la circonferenza divisa in dodici parti eguali ne' punti :math:`B`, :math:`N`, :math:`C`, :math:`F`, :math:`D`, :math:`O`, :math:`E`, :math:`o`, :math:`d`, :math:`f`, :math:`c`, :math:`n`.
-
-.. folio:: 0050
-   :page: p. 21
 
 *Dim.* Poichè tolti via gli archi eguali :math:`BC`, :math:`DE` dagli eguali :math:`BF`, :math:`FE`; gli archi, che rimangono :math:`CF`, :math:`FD` saranno eguali. Essendo dunque :math:`CD` la sesta parte della circonferenza (§ 29); sarà :math:`CF` la sua metà, cioè la duodecima. Sarà ancora :math:`CF = CN` a cagione di :math:`FN = CD`; così pure :math:`CN = NB` a cagione di :math:`FN = CB`. E nella stessa guisa si dimostrerà, che tutte le altre sono duodecime parti della circonferenza.
 

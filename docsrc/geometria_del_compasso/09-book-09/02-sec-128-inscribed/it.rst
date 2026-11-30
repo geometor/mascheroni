@@ -2,6 +2,7 @@
 :layout: book
 :order: 2
 :folio: 0095
+:folios: 0095, 0096, 0097, 0098, 0099
 :title: §§ 128–134: Poligoni regolari inscritti e circoscritti al cerchio (Fig. 59–62)
 :nav_title: §§ 128–134: Inscribed & Circumscribed
 :breadcrumb_title: §§ 128–134: Inscribed & Circumscribed
@@ -13,9 +14,6 @@
 §§ 128–134: Poligoni regolari inscritti e circoscritti al cerchio (Fig. 59–62)
 ==============================================================================
 
-.. folio:: 0095
-   :page: p. 70
-
 **128.** *Prob.* Iscrivere ad un cerchio dato un poligono regolare tra quelli, che si possono iscrivere ad esso col compasso e colla riga.
 
 *Sol.* Si divida la circonferenza in un numero di parti eguali al numero de' lati del poligono, che si vuole (§§ 27, 29, 30, 31, 32, 38, 40, 41, 42, 53, 57, 60, 63). I punti della divisione saranno i vertici del poligono regolare cercato (§ 124), e le corde degli archi saranno i lati.
@@ -23,9 +21,6 @@
 *Dim.* Tutti i lati sono eguali, perchè sono corde di archi eguali. Anche gli angoli sono eguali, poichè essendo alla circonferenza insistono ad un egual numero di archi eguali (21, lib. III). Dunque si ha un poligono regolare del numero che si voleva di lati iscritto al cerchio (def. 1ª, lib. III).
 
 **129.** Essendo 240 le parti (§ 57), nelle quali con tre punti soli presi fuori della circonferenza si può dividere essa circonferenza con sei aperture di compasso al più (§ 59); tanti saranno i poligoni regolari, che con questi tre punti, e sei aperture di compasso si potranno iscrivere al cerchio, quanti sono i diversi numeri, che dividono esattamente il 240. Ora questi numeri sono i seguenti 2, 3, 4, 5, 6, 8, 10, 12, 15, 16, 20, 24, 30, 40, 48, 60, 80, 120, 240. Dunque omettendo il 2, si potrà iscrivere un poligono regolare di 3 lati, di 4 lati, di 5, di 6, di 8, di 10, ecc., fino al poligono di 240 lati.
-
-.. folio:: 0096
-   :page: p. 71
 
 **130.** Se il numero dei lati del poligono che si vuole, si trova essere uno di quelli, pei quali si è divisa la circonferenza ai §§ 27, 30 e seguenti, per esempio il 12, si divida la circonferenza in 12 parti eguali (§ 31); i due punti estremi di ciascuna di queste saranno ai vertici degli angoli del poligono che si vuole iscrivere; ossia, ciò che è lo stesso, le corde di questi archi saranno i lati del poligono.
 
@@ -37,16 +32,10 @@ Se il numero dei lati del poligono che si vuole, non si trovasse espressamente n
 
 I tre punti :math:`L, M, N` saranno i vertici del triangolo equilatero circoscritto al cerchio.
 
-.. folio:: 0097
-   :page: p. 72
-
 *Dim.* Il triangolo :math:`BDd` è equilatero iscritto al cerchio (§§ 29 e 131). Ai lati di questo hanno eguali i lati i triangoli :math:`DLB, NDd, dBM`; dunque saranno eguali i loro angoli (8, lib. I). Perciò i tre angoli :math:`NDd, dDB, BDL` saranno eguali ai tre angoli del triangolo iscritto, cioè a due retti (32, lib. I). Quindi la :math:`NDL` sarà retta (14, lib. I). Lo stesso si dimostrerà delle altre due :math:`LBM, NdM`. Saranno poi ciascuna di esse dupla del lato :math:`BD`, dunque eguali tra loro. Dunque il triangolo :math:`LMN` è equilatero. Essendo poi gli angoli :math:`NDd, DLB` eguali, sarà la :math:`Dd` parallela alla :math:`LB` (29, lib. I), ossia alla :math:`LM`. Ora i punti :math:`N, A, B` sono in una retta perpendicolare alla :math:`Dd` (§§ 13 e 14). Dunque la :math:`AB` è perpendicolare anche alla :math:`LM` (27, lib. I). Dunque la :math:`LM` è tangente del cerchio (16, lib. III). Lo stesso si dimostrerà delle due :math:`NL, NM`. Dunque il triangolo :math:`NLM` è equilatero circoscritto al cerchio (def. 2ª, lib. IV).
 
 .. picture:: 0097.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0097, 0097.g1)
-
-.. picture:: 0097.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0097, 0097.g1)
 
 **132.** *Prob.* Ad un dato cerchio (fig. 60) circoscrivere un quadrato.
 
@@ -55,13 +44,7 @@ I tre punti :math:`L, M, N` saranno i vertici del triangolo equilatero circoscri
 .. picture:: 0097.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0097, 0097.g2)
 
-.. picture:: 0097.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0097, 0097.g2)
-
 *Dim.* L'angolo :math:`TBA` è retto (§ 100). Nella stessa guisa si dimostra essere retto l'angolo :math:`SBA`. Dunque :math:`TBS` è una retta (14, lib. I) perpendicolare al diametro :math:`BE`, e però tangente al cerchio (16, lib. III). Lo stesso si dimostra delle altre :math:`TFV, VER, RfS`. Avendo poi il triangolo :math:`BFT` i lati eguali rispettivamente ai lati del triangolo :math:`BFA`; sarà l'angolo :math:`BTF = BAF` (8, lib. I); quindi retto (§ 27). Lo stesso si dimostra degli altri angoli :math:`V, R, S`. Dunque ecc.
-
-.. folio:: 0098
-   :page: p. 73
 
 **133.** Ad un dato cerchio circoscrivere un pentagono regolare.
 
@@ -70,9 +53,6 @@ I tre punti :math:`L, M, N` saranno i vertici del triangolo equilatero circoscri
 .. picture:: 0098.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0098, 0098.g1)
 
-.. picture:: 0098.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0098, 0098.g1)
-
 Per dimostrazione di questo Problema servirà la dimostrazione del seguente.
 
 **134.** *Prob.* Dati i vertici d'un poligono regolare iscritto al cerchio (fig. 62); trovare i vertici d'un simile poligono regolare circoscritto.
@@ -80,12 +60,6 @@ Per dimostrazione di questo Problema servirà la dimostrazione del seguente.
 .. picture:: 0098.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0098, 0098.g2)
 
-.. picture:: 0098.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0098, 0098.g2)
-
 *Sol.* Sieno i punti :math:`B, C, D, E`, ecc. vertici del poligono iscritto al cerchio. Con uno di essi :math:`C` preso per centro, e colla distanza di due d'essi :math:`CB` presa per raggio si descriva la semicirconferenza :math:`BDP` (§ 64). Coi centri :math:`B` e :math:`C`, e col raggio :math:`BD` si segnino due archi, che si taglino in :math:`V`. (Nel caso del pentagono (fig. 61) il punto :math:`V` coincide col punto :math:`E`). Con questo stesso raggio :math:`BD`, e col centro :math:`V` si tagli la circonferenza :math:`BDP` in :math:`p`. Col raggio :math:`Pp`, e coi centri :math:`B, C, D, E`, ecc. vertici dell'inscritto si descrivano degli archi, che si taglino nei punti :math:`b, c, d, e`, ecc. Questi saranno i vertici del poligono regolare circoscritto.
-
-.. folio:: 0099
-   :page: p. 74
 
 *Dim.* Pel § 22 si ha :math:`pP \cdot VC = (CD)^2`, cioè :math:`cC \cdot BD = (BC)^2`. Quindi (17, lib. VI) :math:`BD : BC :: BC : Cc`. Ma :math:`BC = CD` e :math:`Bc = cC`. Dunque nei due triangoli isosceli :math:`BCD, BcC` tutti i lati saranno proporzionali. Dunque (5, lib. VI) sarà l'angolo :math:`cCB = CBD`. Quindi le due :math:`cC, BD` saranno parallele (28, lib. I). Nella stessa guisa si proverà, che alla stessa :math:`BD` è parallela anche la :math:`Cd`. Saranno dunque i punti :math:`c, C, d` nella stessa retta. Ma per essere :math:`BC = CD`, il raggio :math:`AC` è perpendicolare alla :math:`BD` (§ 14). Dunque anche alla :math:`cd` (29, lib. I). Dunque la :math:`cd` è tangente (16, lib. III) alla sua metà in :math:`C`. Lo stesso si dimostra della :math:`de = cd` nella sua metà in :math:`D`, e così delle altre. Saranno poi queste tante di numero, quanti sono i punti :math:`B, C, D, E`, ecc. Dunque ecc. (def. 2ª, lib. IV).

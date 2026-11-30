@@ -4,6 +4,7 @@
 :nav_title: §§ 45–63: Golden Ratio & Arc Bisection
 :breadcrumb_title: §§ 45–63: Golden Ratio & Arc Bisection
 :folio: 0055
+:folios: 0055, 0056
 :page: 26
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 =============================================================
 §§ 45–63: Golden Ratio Proof, 240-Part Circle & Arc Bisection
 =============================================================
-
-.. folio:: 0055
-   :page: 26
 
 **45.** Since by § 40
 
@@ -28,9 +26,6 @@
 that is, :math:`Fb \cdot Ab = (FA)^2`; hence :math:`Fb` will be divided at :math:`A` in extreme and mean ratio (VI.30).
 
 **46.** Hence :math:`Fb \cdot Ab = (FA + Ab) \cdot Ab = (fA)^2 = (fA + Ab) \cdot Ab = fA \cdot Ab + (Ab)^2 = fA \cdot (fA - fb) + (Ab)^2 = (fA)^2 - fA \cdot fb + (Ab)^2`. Since therefore :math:`(fA)^2 = (fA)^2 - fA \cdot fb + (Ab)^2`, subtracting :math:`(fA)^2` and adding :math:`fA \cdot fb`, we obtain :math:`fA \cdot fb = (Ab)^2`. Therefore :math:`Af` is also divided at :math:`b` in extreme and mean ratio.
-
-.. folio:: 0056
-   :page: 27
 
 **47.** If with center :math:`f` and radius :math:`bA` we cut the circumference at :math:`T`, we shall have :math:`Tf = Tb = bA`. For :math:`fA \cdot fb = (Ab)^2` (§ 46) :math:`= (Tf)^2`. Hence (VI.17) :math:`fA : fT :: fT : fb`. Therefore the two triangles :math:`fAT, fbT`, which have the common angle at :math:`f`, will have the sides about it proportional, and so (VI.6) will be similar. Thus triangle :math:`fbT` will also be isosceles, and :math:`Tb = Tf`.
 
@@ -54,7 +49,6 @@ Therefore :math:`(Tt)^2 = 3(Ab)^2 - (fA)^2 + 2(fA)^2 - 2(Ab)^2 = (fA)^2 + (Ab)^2
 **53.** *Prob.* To divide the circumference into twenty parts, that is, to find a twentieth part of it.
 
 *[Physical lacuna in the digitized 1901 witness: printed pp. 28–31 are missing between folios 0056 and 0057.]*
-
 
 .. toctree::
    :hidden:

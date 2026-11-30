@@ -9,6 +9,7 @@
 :author: Lorenzo Mascheroni
 :year: 1797
 :folio: 0014
+:folios: 0014
 :page: title
 :tracks: English: index | Italian: title-it
 
@@ -19,9 +20,6 @@ La Geometria del Compasso
 =========================
 
 .. rubric:: :person:`Lorenzo Mascheroni <mascheroni>` — Edizione centenaria a cura di :person:`Gaetano Fazzari <fazzari>` (Palermo, 1901)
-
-.. folio:: 0014
-   :page: title
 
 .. container:: title-page
 

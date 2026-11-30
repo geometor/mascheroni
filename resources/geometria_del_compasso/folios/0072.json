@@ -11,7 +11,9 @@
         496,
         524
       ],
-      "unit": "05-book-05/01-sec-86-third-prop"
+      "unit": "05-book-05/01-sec-86-third-prop",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         456,
         636
       ],
-      "unit": "05-book-05/01-sec-86-third-prop"
+      "unit": "05-book-05/01-sec-86-third-prop",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g3",
@@ -33,7 +37,9 @@
         468,
         892
       ],
-      "unit": "05-book-05/01-sec-86-third-prop"
+      "unit": "05-book-05/01-sec-86-third-prop",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

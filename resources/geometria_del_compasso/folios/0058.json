@@ -11,7 +11,9 @@
         444,
         552
       ],
-      "unit": "03-book-03/02-sec-66-bisection"
+      "unit": "03-book-03/02-sec-66-bisection",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

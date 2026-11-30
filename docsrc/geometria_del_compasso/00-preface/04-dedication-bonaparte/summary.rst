@@ -4,6 +4,7 @@
 :nav_title: Dedication to Bonaparte
 :breadcrumb_title: Dedication to Bonaparte
 :folio: 0030
+:folios: 0030
 :page: 1
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,8 +14,5 @@
 =================================
 Dedication to Bonaparte — Summary
 =================================
-
-.. folio:: 0030
-   :page: 1
 
 Mascheroni's poetic dedication *A Bonaparte l'italico* (p. 1, folio ``0030``; verso blank ``0031``), linking *La Geometria del Compasso* to Napoleon's 1797 Italian campaign.

@@ -2,6 +2,7 @@
 :layout: book
 :order: 2
 :folio: 0090
+:folios: 0090, 0091, 0092, 0093
 :title: §§ 118–123: Bisezione dell'angolo e linee trigonometriche (Fig. 54–57)
 :nav_title: §§ 118–123: Sine, Cosine, Tangent
 :breadcrumb_title: §§ 118–123: Sine, Cosine, Tangent
@@ -13,18 +14,12 @@
 §§ 118–123: Bisezione dell'angolo e linee trigonometriche (Fig. 54–57)
 ======================================================================
 
-.. folio:: 0090
-   :page: p. 65
-
 **118.** *Prob.* Dividere per metà l'angolo :math:`BAC` (fig. 54) dato pei tre soli punti :math:`B, A, C` nei quali :math:`A` è disugualmente lontano da :math:`B` e da :math:`C`.
 
 *Sol.* Col centro :math:`A`, raggio :math:`AB` sia descritto l'arco :math:`BMD`. Si faccia a :math:`CB = CD`. Si divida l'arco :math:`BMD` per metà in :math:`M` (§ 60). Si divida l'arco :math:`BM` per metà in :math:`N`. Sarà l'angolo :math:`BAN` la metà dell'angolo :math:`BAC`.
 
 .. picture:: 0090.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0090, 0090.g1)
-
-.. picture:: 0090.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0090, 0090.g1)
 
 *Dim.* Essendo l'angolo :math:`BAD` duplo di :math:`BAC` (§ 116) e duplo parimente di :math:`BAM` (33, lib. VI); sarà l'angolo :math:`BAC` lo stesso che :math:`BAM`. Ma l'angolo :math:`BAN` è la metà di :math:`BAM`. Dunque ecc.
 
@@ -35,15 +30,9 @@
 .. picture:: 0090.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0090, 0090.g2)
 
-.. picture:: 0090.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0090, 0090.g2)
-
 Col centro :math:`M`, raggio :math:`MA` si descriva un arco, che tagli, se può, la circonferenza in :math:`D` e :math:`d`. Si determini la semicirconferenza :math:`dD\delta` (§ 64). Per lo stesso § si aggiunga alla :math:`BA` la sua eguale :math:`BV`. Coi centri :math:`A` e :math:`V`, e col raggio :math:`D\delta` si descrivano due archi, che si taglino in :math:`S`. Sarà :math:`BS` la tangente, :math:`SA` la secante.
 
 *Dim.* La :math:`BA` taglia la :math:`Cc` ad angoli retti per metà in :math:`M` (§ 14). Dunque :math:`CM` è il seno, :math:`MA` è il coseno dell'arco :math:`BC`. La :math:`SB` è perpendicolare alla :math:`AB` (§ 83). La :math:`D\delta` è terza proporzionale alle due :math:`AM, AC` (§ 87); quindi anche la sua eguale :math:`AS`. Dunque nei due triangoli rettangoli :math:`AMC, ABS` si ha la proporzione :math:`AM : AC :: AB : AS`, ed invertendo (4, lib. V) :math:`AC : AM :: AS : AB`. Quindi (35, lib. V) :math:`(AC)^2 : (AM)^2 :: (AS)^2 : (AB)^2`. E sostituendo ad :math:`(AC)^2` e ad :math:`(AS)^2` i loro valori tratti dalla 47, lib. I, si avrà :math:`(AM)^2 + (MC)^2 : (AM)^2 :: (AB)^2 + (BS)^2 : (AB)^2`.
-
-.. folio:: 0091
-   :page: p. 66
 
 Quindi (17, lib. V) :math:`(MC)^2 : (AM)^2 :: (BS)^2 : (AB)^2`. Quindi (34, lib. V) :math:`MC : AM :: BS : AB`. Quindi anche i lati :math:`MC, BS` sono proporzionali. Si avrà dunque l'angolo :math:`MCA` lo stesso che :math:`BSA` (5, lib. VI). Quindi i punti :math:`A, C, S` saranno nella stessa retta, e :math:`BS` sarà la tangente ed :math:`AS` la secante dell'arco :math:`BC`.
 
@@ -54,25 +43,16 @@ Se il cerchio descritto col centro :math:`M`, raggio :math:`MA`, non tagliasse l
 .. picture:: 0091.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0091, 0091.g1)
 
-.. picture:: 0091.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0091, 0091.g1)
-
 *Dim.* Se sia l'arco :math:`BCF` eguale al quadrante :math:`= FE`; per essere :math:`BC = QE`; sarà anche :math:`CF = FQ`. Sarà poi per le definizioni trigonometriche il seno dell'arco :math:`CF` la stessa cosa, che il coseno dell'arco :math:`BC`. La corda poi dell'arco :math:`CFQ`, doppio dell'arco :math:`CF`, sarà doppia del seno dell'arco :math:`CF`, ossia del coseno dell'arco :math:`BC`. Questa corda è :math:`CQ = AV`. Si ha poi (§ 22) :math:`AV \cdot Ee = (AB)^2`. Per essere poi retta la :math:`AmS` (§ 64) :math:`= 2Ee` e :math:`AV = 2\cos BC`; si avrà :math:`2Ee \cdot \cos BC = (AB)^2 = AS \cdot \cos BC`. Quindi :math:`\cos BC : AB :: AB : AS` (17, lib. VI). Sarà dunque :math:`AS` terza proporzionale al coseno ed al raggio; e però sarà eguale alla secante, secondo le dimostrazioni trigonometriche. È poi retto l'angolo :math:`ABS` (31, lib. III). Sarà dunque :math:`AS` la secante nella sua posizione, e quindi :math:`BS` la tangente.
 
 **120.** *Prob.* Dato il seno :math:`mn` (fig. 57) d'un arco d'un raggio dato :math:`AB`, trovare quest'arco.
 
 *Sol.* Descritto il cerchio :math:`CcK` col raggio :math:`AB`, si trovi una dupla della :math:`mn` (§ 64). Con essa presa per raggio, e fatto centro in qualche punto :math:`C` della circonferenza si descriva un arco, che la tagli in :math:`c`. Si divida l'arco :math:`Cc` per metà in :math:`B` (§ 60). Sarà :math:`BC` l'arco cercato.
 
-.. folio:: 0092
-   :page: p. 67
-
 *Dim.* Il seno dell'arco :math:`BC` per la definizione trigonometrica è la metà della corda dell'arco doppio di :math:`BC`. Dunque ecc.
 
 .. picture:: 0092.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0092, 0092.g1)
-
-.. picture:: 0092.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0092, 0092.g1)
 
 **121.** *Prob.* Dato il coseno :math:`ma` (fig. 57) d'un arco di un raggio dato :math:`AB`, trovare quest'arco.
 
@@ -89,8 +69,5 @@ Questa Soluzione non ha bisogno di dimostrazione.
 **123.** *Prob.* Data la secante :math:`sa` di un arco di raggio dato :math:`AB` (fig. 55), trovare quest'arco.
 
 *Sol.* Descritta col raggio :math:`AB` la circonferenza :math:`BC\delta`, e posta sulla :math:`AB` l'eguale :math:`BV` (§ 64), coi centri :math:`A` e :math:`V`, e col raggio :math:`sa` si descrivano due archi, che si taglino in :math:`S`. Si trovi il punto :math:`C`, dove la :math:`SA` taglia la circonferenza (§ 111). Sarà :math:`BC` l'arco cercato.
-
-.. folio:: 0093
-   :page: p. 68
 
 *Dim.* La :math:`SB` sarà perpendicolare alla :math:`BA` (§ 83); dunque sarà la tangente dell'arco :math:`BC`, e quindi :math:`SA` la secante.

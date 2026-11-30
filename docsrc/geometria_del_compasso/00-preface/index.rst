@@ -6,6 +6,7 @@
 :nav_title: Preface
 :breadcrumb_title: Preface
 :folio: 0013
+:folios: 0013
 :page: frontispiece
 
 .. _mascheroni-prefazione-en:
@@ -19,9 +20,6 @@ Preface & Dedication to Bonaparte
 =================================
 
 .. rubric:: *Prefazione e Dedica a Bonaparte*
-
-.. folio:: 0013
-   :page: frontispiece
 
 .. collection::
    :sort: order

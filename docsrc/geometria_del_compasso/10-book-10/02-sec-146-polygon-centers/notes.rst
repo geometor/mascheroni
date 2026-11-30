@@ -4,6 +4,7 @@
 :nav_title: §§ 146–149: Polygon Centers
 :breadcrumb_title: §§ 146–149: Polygon Centers
 :folio: 0108
+:folios: 0108, 0109, 0110
 :page: 83
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -27,18 +28,6 @@ Paired Visual Assets
 * ``0108.g1.png`` — Archival Fig. 72 (folio 0108, p. 83): Circumscribing and inscribing circles to an equilateral triangle (§ 146)
 * ``0109.g1.png`` — Archival Fig. 73 (folio 0109, p. 84): Circumscribing and inscribing circles to a square (§ 147)
 * ``0110.g1.png`` — Archival Fig. 74 (folio 0110, p. 85): Circumscribing and inscribing circles to any regular polygon (§ 148)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0108
-   :page: 83
-
-.. folio:: 0109
-   :page: 84
-
-.. folio:: 0110
-   :page: 85
 
 ----
 

@@ -4,6 +4,7 @@
 :nav_title: Archival Indice
 :breadcrumb_title: Archival Indice
 :folio: 0177
+:folios: 0177, 0178, 0179, 0180, 0181
 :page: 152
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -20,24 +21,6 @@ Witness & Folio Provenance
 * **Folio Span:** ``0177``–``0181`` (printed pp. ``152``–``endpaper-4``)
 
 Folio ``0177`` prints the original *Indice* listing exact page starts for all twelve books (confirming that Book III originally opened on printed p. 31 inside the 4-page Harvard scan lacuna pp. 28–31). Folios ``0178``–``0181`` are the blank back endpapers of the bound volume.
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0177
-   :page: 152
-
-.. folio:: 0178
-   :page: endpaper-1
-
-.. folio:: 0179
-   :page: endpaper-2
-
-.. folio:: 0180
-   :page: endpaper-3
-
-.. folio:: 0181
-   :page: endpaper-4
 
 ----
 

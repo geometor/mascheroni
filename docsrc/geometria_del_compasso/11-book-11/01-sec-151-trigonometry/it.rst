@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0111
+:folios: 0111, 0112, 0113, 0114, 0115
 :title: §§ 151–160: Dimostrazioni geometriche delle identità trigonometriche (Fig. 76–78)
 :nav_title: §§ 151–160: Trig Identities
 :breadcrumb_title: §§ 151–160: Trig Identities
@@ -12,9 +13,6 @@
 
 §§ 151–160: Dimostrazioni geometriche delle identità trigonometriche (Fig. 76–78)
 =================================================================================
-
-.. folio:: 0111
-   :page: p. 86
 
 **LIBRO UNDECIMO**
 
@@ -27,13 +25,7 @@
 .. picture:: 0111.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0111, 0111.g2)
 
-.. picture:: 0111.g2.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0111, 0111.g2)
-
 Se si voglia l'area del campo quadrilatero :math:`ABCD`, trovato, come qui sopra, il punto :math:`a`, si faccia a :math:`BC = Bc`, a :math:`DC = Dc`. Si trovino sulla scala le due distanze :math:`Aa`, :math:`Cc`, e sia per esempio :math:`Aa = 7`, :math:`Cc = 5`. Per la loro somma :math:`= 12` si moltiplichi la :math:`BD` trovata sulla scala per esempio :math:`= 8`. Del prodotto :math:`96` si pigli la quarta parte :math:`24`. Questo numero esprimerà l'area del quadrilatero :math:`ABCD`.
-
-.. folio:: 0112
-   :page: p. 87
 
 *Dim.* La :math:`Aa` è doppia della perpendicolare, che da :math:`A` cade sopra la :math:`BD` (§ 14). Ma l'area del triangolo :math:`ABD` è eguale alla metà dell'area d'un parallelogrammo, che ha per base la :math:`BD`, e per altezza questa perpendicolare (41, lib. I). Dunque è eguale alla quarta parte del prodotto della :math:`Aa` nella :math:`BD`. Egualmente l'area del triangolo :math:`BCD` è eguale alla quarta parte del prodotto della :math:`Cc` nella :math:`BD`. Dunque l'area del quadrilatero :math:`ABCD` è eguale alla quarta parte della somma delle due parallele :math:`Aa`, :math:`Cc` nella loro perpendicolare :math:`BD`.
 
@@ -46,13 +38,7 @@ Se si voglia l'area del campo quadrilatero :math:`ABCD`, trovato, come qui sopra
 .. picture:: 0112.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0112, 0112.g1)
 
-.. picture:: 0112.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0112, 0112.g1)
-
 Col centro :math:`C` e col raggio :math:`CD = CE` si descriva un arco, che passi per :math:`e` e :math:`d`.
-
-.. folio:: 0113
-   :page: p. 88
 
 Col centro :math:`B` e col raggio :math:`BD` si descriva un arco, che tagli il primo in :math:`d`. Col centro :math:`A` e col raggio :math:`AE` si segni un arco, che tagli il primo in :math:`e`.
 
@@ -65,15 +51,9 @@ Si divida per metà la :math:`CE` in :math:`m` (§ 66). Col raggio :math:`mC`, c
 .. picture:: 0113.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0113, 0113.g1)
 
-.. picture:: 0113.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0113, 0113.g1)
-
 Essendo poi i due triangoli :math:`CPS`, (fig. 78,) :math:`CpE` (fig. 77) rettangoli in :math:`P` e :math:`p` il primo per supposizione e il secondo per la 31, lib. III, ed essendo :math:`CS` la stessa :math:`CE` e la :math:`CP = Cp`; sarà ancora :math:`PS = pE`. Poichè (Fig. 78) :math:`(CS)^2 - (CP)^2 = (PS)^2` (47, lib. I). Egualmente (Fig. 77) :math:`(CE)^2 - (Cp)^2 = (pE)^2`. Ma :math:`(CS)^2 - (CP)^2 = (CE)^2 - (Cp)^2`. Dunque :math:`(PS)^2 = (pE)^2`. Quindi :math:`PS = pE`. È dunque :math:`pE` l'altezza della piramide.
 
 **154.** Fin qui nelle Dimostrazioni non ci siamo dipartiti dagli Elementi di Euclide. Ma poichè in seguito ciò non si potrebbe più fare ogni volta senza troppa prolissità; porremo qui in sussidio alcune equazioni, che si trovano dimostrate in tutti i trattati di Trigonometria Piana.
-
-.. folio:: 0114
-   :page: p. 89
 
 **155.** Se in un cerchio descritto col raggio :math:`= 1` sieno :math:`x` ed :math:`y` due archi qualunque; si avrà:
 
@@ -121,9 +101,6 @@ e quindi :math:`\cos p + \cos q = 2\cos\frac{p + q}{2}\cos\frac{p - q}{2}`.
    \mathrm{sen}\,x \cdot \mathrm{sen}\,y = \frac{\cos\,(x - y) - \cos\,(x + y)}{2},
 
 e quindi :math:`\cos q - \cos p = 2\,\mathrm{sen}\,\frac{p + q}{2} \cdot \mathrm{sen}\,\frac{p - q}{2}`.
-
-.. folio:: 0115
-   :page: p. 90
 
 **160.** Essendo :math:`2\,\mathrm{sen}\,x = \mathrm{corda}\,2x`; sarà (§ 156) :math:`\mathrm{corda}\,2x = 2\sqrt{\frac{1 - \cos 2x}{2}}`; e posto :math:`x` in luogo di :math:`2x`, si avrà
 

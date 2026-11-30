@@ -6,6 +6,7 @@
 :nav_title: Book II: Circle Division
 :breadcrumb_title: Book II: Circle Division
 :folio: 0048
+:folios: 0048
 :page: 19
 
 .. _mascheroni-libro-2-en:
@@ -18,9 +19,6 @@ Book II: Division of the Circumference
 ======================================
 
 .. rubric:: *Libro Secondo: Della divisione della circonferenza e degli archi del cerchio (§§ 27–63)*
-
-.. folio:: 0048
-   :page: 19
 
 .. collection::
    :sort: order

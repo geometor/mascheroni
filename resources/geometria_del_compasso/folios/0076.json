@@ -11,7 +11,9 @@
         420,
         528
       ],
-      "unit": "06-book-06/01-sec-100-roots-1-10"
+      "unit": "06-book-06/01-sec-100-roots-1-10",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

@@ -11,7 +11,9 @@
         696,
         276
       ],
-      "unit": "08-book-08/01-sec-113-angle-copy"
+      "unit": "08-book-08/01-sec-113-angle-copy",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

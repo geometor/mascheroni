@@ -4,6 +4,7 @@
 :nav_title: §§ 135–142: Polygons on a Side
 :breadcrumb_title: §§ 135–142: Polygons on a Side
 :folio: 0099
+:folios: 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106
 :page: 74
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 ============================================
 §§ 135–142: Regular Polygons on a Given Side
 ============================================
-
-.. folio:: 0099
-   :page: 74
 
 **135.** *Prob. Upon a given side* :math:`AE` *to construct an equilateral triangle (Fig. 1).*
 
@@ -31,15 +29,7 @@
 .. picture:: 0099.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book IX § 135 (Fig. 63): Regular Pentagon on Given Side AB
 
-.. picture:: 0099.g1.png
-   :alt: Archival Fig. 63 (folio 0099, p. 74): Regular pentagon constructed on a given side AB (§ 137)
-
-*Sol. I.* With radius :math:`AB`, center :math:`A`, let the circumference :math:`BCDEd` be described, and let :math:`AB = BC = CD = DE = Ed` be made. Let :math:`BD = Ba = Ea` be made. Then let :math:`Aa = Db = db` be made. With center :math:`B`,
-
-.. folio:: 0100
-   :page: 75
-
-radius :math:`BA`, let the indefinite arc :math:`ACL` be described. Upon it let :math:`Ab = AH = HP = PL` be made. Likewise in the circumference :math:`BCD` let :math:`Ab = BQ = QK = KN` be made. With centers :math:`L` and :math:`N`, and radius :math:`AB`, let two arcs be struck cutting each other at :math:`M`. Points :math:`A, B, L, M, N` will be the vertices of the regular pentagon sought.
+*Sol. I.* With radius :math:`AB`, center :math:`A`, let the circumference :math:`BCDEd` be described, and let :math:`AB = BC = CD = DE = Ed` be made. Let :math:`BD = Ba = Ea` be made. Then let :math:`Aa = Db = db` be made. With center :math:`B`, radius :math:`BA`, let the indefinite arc :math:`ACL` be described. Upon it let :math:`Ab = AH = HP = PL` be made. Likewise in the circumference :math:`BCD` let :math:`Ab = BQ = QK = KN` be made. With centers :math:`L` and :math:`N`, and radius :math:`AB`, let two arcs be struck cutting each other at :math:`M`. Points :math:`A, B, L, M, N` will be the vertices of the regular pentagon sought.
 
 *Dem.* Angle :math:`CBF` (Fig. 61) of the regular pentagon :math:`BCDEF` is measured by half of arc :math:`CDEF` (III.20). Since therefore this arc is equal to three fifths of the circumference, angle :math:`CBF` of the pentagon is measured by three tenths. Now arcs :math:`AHPL`, :math:`BQKN`, which measure angles :math:`ABL`, :math:`BAN`, are each three tenths of the circumference (§ 41).
 Therefore angles :math:`ABL`, :math:`BAN` are the angles of the regular pentagon to be constructed upon :math:`AB`. Moreover the three sides :math:`AB, BL, AN` are also equal to one another, that is, sides of that pentagon.
@@ -49,12 +39,7 @@ Comparing then points :math:`L, B, A, N` of this Figure 63 with points :math:`C,
 With the same radius :math:`bE`, and center :math:`B`, let this arc be cut at :math:`M` and the circumference at :math:`N`. Finally with the same radius, and center :math:`N`, let arc :math:`LM` be cut at :math:`L`. Points :math:`A, B, L, M, N` will be the vertices of the regular pentagon.
 
 *Dem.* We have :math:`(BE)^2 = (bE)^2 + (Bb)^2 + 2Bb \cdot bE` (II.4). Then angle :math:`BNE` being in the semicircle, we have (III.31, I.47) :math:`(BE)^2 = (BN)^2 + (NE)^2`. Comparing the two values of :math:`(BE)^2`, in which :math:`(bE)^2 = (BN)^2`, there results :math:`(Bb)^2 + 2Bb \cdot bE = (NE)^2`.
-Since moreover :math:`bE = bA + AE = Ab + AB`, we shall have :math:`(Bb)^2 + 2Bb \cdot Ab +`
-
-.. folio:: 0101
-   :page: 76
-
-:math:`2Bb \cdot AB = (NE)^2`. But :math:`2Bb \cdot AB = 2(Ab)^2` (§ 46). Therefore :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 + (Ab)^2 = (NE)^2`. But :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 = (AB)^2`. Therefore :math:`(AB)^2 + (Ab)^2 = (NE)^2`.
+Since moreover :math:`bE = bA + AE = Ab + AB`, we shall have :math:`(Bb)^2 + 2Bb \cdot Ab +` :math:`2Bb \cdot AB = (NE)^2`. But :math:`2Bb \cdot AB = 2(Ab)^2` (§ 46). Therefore :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 + (Ab)^2 = (NE)^2`. But :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 = (AB)^2`. Therefore :math:`(AB)^2 + (Ab)^2 = (NE)^2`.
 Therefore :math:`NE` will be the side of the pentagon inscribed in circle :math:`BDd` (§ 50) (XIII.10); hence arc :math:`NE` being equal to two tenths of the circumference, arc :math:`BCN` will be equal to three tenths, and angle :math:`BAN` will be the angle of the regular pentagon.
 Moreover :math:`BN` being subtended by the two sides :math:`BA, AN` of the regular pentagon, it will be the side of the isosceles triangle which has :math:`AB` for base and each of the angles at the base double the angle at the vertex (IV.11). Therefore points :math:`L` and :math:`M` will also be vertices of the regular pentagon.
 
@@ -62,9 +47,6 @@ Moreover :math:`BN` being subtended by the two sides :math:`BA, AN` of the regul
 
 .. picture:: 0101.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book IX § 137 (Fig. 65): Regular Hexagon on Given Side
-
-.. picture:: 0101.g1.png
-   :alt: Archival Fig. 65 (folio 0101, p. 76): Regular hexagon constructed on a given side AB (§ 138)
 
 *Sol.* With radius :math:`AB`, and centers :math:`A` and :math:`B`, let two arcs be struck cutting each other at :math:`O`.
 With the same radius, and center :math:`O`, let a circle be described, and in its circumference let :math:`AB = BC = CD = DE = EF` be made. :math:`ABCDEF` will be the regular hexagon sought.
@@ -76,16 +58,8 @@ For the Demonstration see IV.15.
 .. picture:: 0101.g2.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book IX § 138 (Fig. 66): Regular Octagon on Given Side AB
 
-.. picture:: 0101.g2.png
-   :alt: Archival Fig. 66 (folio 0101, p. 76): Regular octagon constructed on a given side AB (§ 139)
-
 *Sol. I.* With radius :math:`AB`, and centers :math:`A` and :math:`B`, let the two semicircles :math:`BCDE`, :math:`ACde` be described (§ 64). Let :math:`CE = Ea = Ba = A\alpha = e\alpha` be made.
-With radius :math:`AB`, center :math:`a`, let arc :math:`DE` be cut at :math:`H`. With the same radius, and center :math:`\alpha`, let arc :math:`de` be cut at :math:`h`. With the same radius, and centers :math:`H` and :math:`h`, let two arcs be struck passing through :math:`G` and :math:`g`. With
-
-.. folio:: 0102
-   :page: 77
-
-radius :math:`Ba`, and centers :math:`a` and :math:`\alpha`, let these arcs be cut at :math:`g` and :math:`G`. With radius :math:`AB`, and centers :math:`G` and :math:`g`, let two arcs be struck passing through :math:`F` and :math:`f`.
+With radius :math:`AB`, center :math:`a`, let arc :math:`DE` be cut at :math:`H`. With the same radius, and center :math:`\alpha`, let arc :math:`de` be cut at :math:`h`. With the same radius, and centers :math:`H` and :math:`h`, let two arcs be struck passing through :math:`G` and :math:`g`. With radius :math:`Ba`, and centers :math:`a` and :math:`\alpha`, let these arcs be cut at :math:`g` and :math:`G`. With radius :math:`AB`, and centers :math:`G` and :math:`g`, let two arcs be struck passing through :math:`F` and :math:`f`.
 With radius :math:`Aa`, and centers :math:`a` and :math:`\alpha`, let these two arcs be cut at :math:`f` and :math:`F`. Points :math:`A, B, h, g, f, F, G, H` will be the vertices of the regular octagon constructed upon side :math:`AB`.
 
 *Dem.* Sides :math:`AB, Bh, hg, gf, AH, HG, GF` are all equal by construction. Now if a regular octagon inscribed in the circle be considered, it will be found that each of its angles at the circumference has for base an arc equal to six eighths of it, and therefore is measured by three eighths (III.20).
@@ -96,12 +70,7 @@ therefore angle :math:`Bha`, which together with angle :math:`haH` equals two ri
 Hence the whole angle :math:`ghB` will have for measure :math:`\frac{3}{8}` of the circumference, and will be an angle of the octagon. Likewise so will angle :math:`AHG`. Moreover angle :math:`hga = hBa`. And the two triangles :math:`gfa`, :math:`ABa` likewise having their angles equal to one another, angle :math:`fga = ABa` (I.8).
 Hence angle :math:`hgf` is composed of two angles equal respectively to two which compose angle :math:`hBA`. It will therefore be equal to it, and hence will be an angle of the octagon. Likewise so will angle :math:`HGF`. Points :math:`f` and :math:`F` will also be vertices of the octagon like all the rest.
 
-*Sol. II.* With radius :math:`AB`, and centers :math:`A` and :math:`B`, having described as above the two semicircles :math:`BCDE`, :math:`ACde`, and made :math:`CE = Ea = Ba = A\alpha = e\alpha`; again with radius :math:`AB`, and center :math:`a`, let an arc be struck cutting arc :math:`DE` at :math:`H`, and passing through :math:`F`. With the
-
-.. folio:: 0103
-   :page: 78
-
-same radius, center :math:`\alpha`, let an arc be struck cutting arc :math:`de` at :math:`h`, and passing through :math:`f`. With radius :math:`aA`, center :math:`a`, let an arc be struck passing through :math:`f`. With the same radius, center :math:`\alpha`, let an arc be struck passing through :math:`F`.
+*Sol. II.* With radius :math:`AB`, and centers :math:`A` and :math:`B`, having described as above the two semicircles :math:`BCDE`, :math:`ACde`, and made :math:`CE = Ea = Ba = A\alpha = e\alpha`; again with radius :math:`AB`, and center :math:`a`, let an arc be struck cutting arc :math:`DE` at :math:`H`, and passing through :math:`F`. With the same radius, center :math:`\alpha`, let an arc be struck cutting arc :math:`de` at :math:`h`, and passing through :math:`f`. With radius :math:`aA`, center :math:`a`, let an arc be struck passing through :math:`f`. With the same radius, center :math:`\alpha`, let an arc be struck passing through :math:`F`.
 With radius :math:`AB`, and centers :math:`H` and :math:`F`; :math:`h` and :math:`f`, let arcs be struck cutting each other at :math:`G`, and :math:`g`.
 
 *Dem.* Since by the demonstration of Solution I, :math:`AB, a\alpha` are parallel and equal to each other, as are the two :math:`aA, \alpha B`, which make right angles with them;
@@ -115,12 +84,7 @@ If we quadruple both members of the equation (§ 15) :math:`(QM)^2 = (AQ)^2 - (A
 whence follows for every rhombus the theorem: *the square on one diagonal of the rhombus equals four squares on one of its sides, less the square on the other diagonal.* Therefore in the rhombus :math:`FaHG` we shall have :math:`(aG)^2 = 4(Fa)^2 - (FH)^2`.
 But angle :math:`FGH = HAB`, and the sides containing those two angles being equal, :math:`FH = BH` also results (I.4). We shall therefore have :math:`(aG)^2 = 4(AB)^2 - (BH)^2 = (BE)^2 - (BH)^2`. But :math:`(BE)^2 = (BH)^2 + (HE)^2` (III.31, I.47). Therefore :math:`(aG)^2 = (HE)^2`, and hence :math:`aG = HE`.
 
-*Sol. III.* With radius :math:`AB`, and center :math:`A`, having described the
-
-.. folio:: 0104
-   :page: 79
-
-semicircle :math:`BCDE` (§ 64) (fig. 67), and made :math:`BD = Ba = Ea`; with radius :math:`AB`, center :math:`a`, let an arc be struck cutting arc :math:`DE` at :math:`H`, and passing through :math:`F`.
+*Sol. III.* With radius :math:`AB`, and center :math:`A`, having described the semicircle :math:`BCDE` (§ 64) (fig. 67), and made :math:`BD = Ba = Ea`; with radius :math:`AB`, center :math:`a`, let an arc be struck cutting arc :math:`DE` at :math:`H`, and passing through :math:`F`.
 With radius :math:`aA`, center :math:`a`, let an arc be struck passing through :math:`f`. With radius :math:`aB`, center :math:`a`, let an arc be struck passing through :math:`g`.
 With radius :math:`BH`, center :math:`a`, let an arc be struck passing through :math:`h`. With radius :math:`HE`, center :math:`a`, let an arc be struck passing through :math:`G`. Let :math:`AB = Bh = hg = gf = fF = FG` be made. :math:`FG = GH`, etc. will also follow.
 
@@ -129,12 +93,7 @@ Therefore they will also have equal angles (I.8). And being similarly placed in 
 
 *Sol. IV.* With radius :math:`AB`, and center :math:`A` (fig. 68), having described the semicircle :math:`BCDE` by making therein :math:`AB = BC = CD = DE`, and made :math:`BD = Ba = Ea`, and with radius :math:`AB`, center :math:`a` having cut the semicircle at :math:`H`,
 with radius :math:`EH`, and centers :math:`E` and :math:`A`, let two arcs be struck cutting each other at :math:`P`. With the same radius :math:`PA`, center :math:`P`, let the semicircle be cut at :math:`Q`. With radius :math:`BQ`, and centers :math:`B` and :math:`H`, let two arcs be struck cutting each other at :math:`O`.
-Now with center :math:`O`, and the same radius :math:`OH`, let a circle be described, which will pass through :math:`A`. In its circumference let
-
-.. folio:: 0105
-   :page: 80
-
-:math:`AB = Bh = hg = gf = fF = FG` be made. Points :math:`A, B, h, g, f`, etc. will be the vertices of the octagon.
+Now with center :math:`O`, and the same radius :math:`OH`, let a circle be described, which will pass through :math:`A`. In its circumference let :math:`AB = Bh = hg = gf = fF = FG` be made. Points :math:`A, B, h, g, f`, etc. will be the vertices of the octagon.
 
 *Dem.* Since :math:`QP = AP = EP`, and likewise :math:`QA = AE = AB`, and :math:`AB` is on the continuation of :math:`AE` (VI.15), we shall have (§ 22) :math:`BQ \cdot AP = (AQ)^2`. Hence :math:`AP : AQ :: AQ : BQ` (VI.17), or :math:`HE : AE :: AB : BO`.
 But :math:`HE` is a side of the octagon inscribed in the circle of radius :math:`AE`. Therefore :math:`AB` also will be a side of the octagon inscribed in the circle of radius :math:`BO`.
@@ -144,18 +103,12 @@ But :math:`HE` is a side of the octagon inscribed in the circle of radius :math:
 .. picture:: 0105.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book IX § 141 (Fig. 69): Regular Decagon on Given Side AB
 
-.. picture:: 0105.g1.png
-   :alt: Archival Fig. 69 (folio 0105, p. 80): Regular decagon constructed on a given side AB (§ 140)
-
 *Sol.* With center :math:`A`, and radius :math:`AB`, let circle :math:`BDd` be described. In its circumference let :math:`AB = BC = CD = DE = Ed` be made. Let :math:`BD = Ba = Ea` be made. Then let :math:`Aa = Db = db` be made.
 Now with radius :math:`bE`, and centers :math:`A` and :math:`B`, let two arcs be described cutting each other at :math:`V`. With the same radius :math:`bE`, and center :math:`V`, let circle :math:`BLMNOPQRSA` be described, and let :math:`AB = BL = LM = MN = NO = OP = PQ = QR = RS` be made.
 Point :math:`S` will be in the intersection of the two circumferences, and we shall have at points :math:`A, B, L, M`, etc. the ten vertices of the regular decagon sought.
 
 *Dem.* :math:`bE` is a side of the isosceles triangle which, having :math:`AB` for base, has the angles at the base each double the angle at the vertex (§ 137). Therefore in triangle :math:`VAB` angle :math:`BVA` will be equal to one fifth of two right angles (I.32).
 Therefore arc :math:`BA`, which measures it, will be equal to one tenth of the circumference, as will be the other arcs :math:`BL, LM, MN`, etc. Therefore the polygon :math:`ABLMNOPQRS` will be a regular decagon inscribed in the circle of center :math:`V` and constructed upon side :math:`AB`.
-
-.. folio:: 0106
-   :page: 81
 
 **141.** *Prob. Upon a given side* :math:`AB` *to construct any regular polygon (fig. 69) among those which can be inscribed in a circle (§ 128).*
 

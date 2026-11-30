@@ -2,6 +2,7 @@
 :layout: book
 :order: 2
 :folio: 0073
+:folios: 0073, 0074
 :title: §§ 93–95: Quarta proporzionale per cerchi concentrici (Fig. 39)
 :nav_title: §§ 93–95: Fourth Proportional
 :breadcrumb_title: §§ 93–95: Fourth Proportional
@@ -13,21 +14,12 @@
 §§ 93–95: Quarta proporzionale per cerchi concentrici (Fig. 39)
 ===============================================================
 
-.. folio:: 0073
-   :page: p. 48
-
 **93.** Trovare la quarta proporzionale alle tre distanze :math:`PQ, RS, TV` (fig. 39).
 
 .. picture:: 0073.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0073, 0073.g1)
 
-.. picture:: 0073.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0073, 0073.g1)
-
 *Sol.* Con un medesimo centro :math:`O`, e colle due prime distanze prese per raggi si descrivano due cerchj, cioè col raggio :math:`PQ` il cerchio :math:`BC`, e col raggio :math:`RS` il cerchio :math:`DE`. Colla terza distanza :math:`TV` presa per raggio, e fatto centro in qualche punto :math:`B` della prima circonferenza, si segni un arco, che la tagli in :math:`C`. Con un raggio arbitrario fatto centro in :math:`B` si segni un arco, che tagli la seconda circonferenza in :math:`D`. Collo stesso raggio :math:`BD` fatto centro in :math:`C` si tagli la stessa circonferenza in un prossimo punto :math:`E`. Sarà :math:`DE` la quarta proporzionale.
-
-.. folio:: 0074
-   :page: p. 49
 
 *Dim.* A cagione dei lati eguali tra loro nei due triangoli :math:`COE, BOD` si avrà l'angolo :math:`COE = BOD` (8, lib. I). E tolto da entrambi (o aggiunto) l'angolo :math:`BOE`, si avrà l'angolo :math:`COB = EOD`. Sarà dunque anche la somma degli angoli :math:`OCB, OBC` eguale alla somma degli angoli :math:`OED, ODE` (32, lib. I). Ma i due triangoli :math:`COB, EOD` sono isosceli. Saranno dunque le due semisomme, ossia gli angoli alla base, eguali (5, lib. I). Quindi i triangoli saranno simili (4, lib. VI), e si avrà :math:`CO : DO :: CB : DE`; ossia :math:`PQ : RS :: TV : DE`.
 

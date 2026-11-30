@@ -4,6 +4,7 @@
 :nav_title: §§ 267–272: Rectification & √π
 :breadcrumb_title: §§ 267–272: Rectification & √π
 :folio: 0168
+:folios: 0168, 0169, 0170, 0171
 :page: 143
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -29,21 +30,6 @@ Paired Visual Assets
 * ``0169.g1.png`` — Archival Fig. 102 (folio 0169, p. 144): Constructing the 1-radian arc ≈ 57° 17' 43" (§ 269)
 * ``0169.g2.png`` — Archival Fig. 103 (folio 0169, p. 144): Compass squaring of the circle — side √π ≈ 1.77266 (§ 270)
 * ``0170.g1.png`` — Archival Fig. 104 (folio 0170, p. 145): Alternative chord proof for circle squaring (§ 271)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0168
-   :page: 143
-
-.. folio:: 0169
-   :page: 144
-
-.. folio:: 0170
-   :page: 145
-
-.. folio:: 0171
-   :page: 146
 
 ----
 

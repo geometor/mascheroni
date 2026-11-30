@@ -2,6 +2,7 @@
 :layout: book
 :order: 1
 :folio: 0093
+:folios: 0093, 0094, 0095
 :title: §§ 124–127: Costruzione di figure simili in data ragione di aree (Fig. 58)
 :nav_title: §§ 124–127: Similar Figures
 :breadcrumb_title: §§ 124–127: Similar Figures
@@ -12,9 +13,6 @@
 
 §§ 124–127: Costruzione di figure simili in data ragione di aree (Fig. 58)
 ==========================================================================
-
-.. folio:: 0093
-   :page: p. 68
 
 **LIBRO NONO**
 
@@ -31,13 +29,7 @@
 .. picture:: 0093.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0093, 0093.g1)
 
-.. picture:: 0093.g1.png
-   :alt: Figura archivistica (Palermo 1901, Folio 0093, 0093.g1)
-
 *Sol.* Si voglia per esempio, che la nuova figura abbia due quinti di area della figura data. Con un raggio :math:`AB`, il maggiore che si possa comodamente, si costruisca la figura 43 (§ 100). Presa da essa figura la :math:`Aa = \sqrt{2}` per raggio, e fatto centro in :math:`O` (fig. 58), si descriva il cerchio minore, nella di cui circonferenza è il punto :math:`v`. Presa dalla fig. 43 la :math:`ET = \sqrt{5}` per raggio, collo stesso centro :math:`O` si descriva il cerchio maggiore, nella di cui circonferenza è il punto :math:`V`, il quale si marchi in tal luogo per rapporto al punto :math:`v`, che la :math:`Vv` riesca press'a poco tangente al cerchio interno in :math:`v`.
-
-.. folio:: 0094
-   :page: p. 69
 
 Si supponga divisa la figura data in tanti triangoli :math:`ABC, ACD, CDE, EDF`, immaginandovi delle rette :math:`AC, CD` ecc.
 
@@ -50,9 +42,6 @@ Colla distanza :math:`Vv` presa per raggio si faccia centro successivamente nei 
 Le corde del cerchio interno, ossia le distanze da :math:`v` ad :math:`1`, da :math:`1` a :math:`2`, da :math:`2` a :math:`3`, da :math:`3` a :math:`4`, ecc. saranno i lati :math:`ab, ac, bc, cd`, ecc. della nuova figura, la quale si costruirà triangolo per triangolo. Colla distanza da :math:`v` in :math:`1` si marcheranno i due punti :math:`ab`. Coi centri :math:`a` e :math:`b`, e colle distanze seconda e terza prese dal cerchio interno (la seconda è dall':math:`1` al :math:`2`; la terza dal :math:`2` al :math:`3`) si segneranno due archi, che si taglino in :math:`c`. Coi centri :math:`c` ed :math:`a`, e colle distanze quarta e quinta prese dal cerchio interno (la quarta è dal :math:`3` al :math:`4`, la quinta dal :math:`4` al :math:`5`) si segneranno due archi, che si taglino in :math:`d`. Nella stessa maniera si troveranno i punti :math:`e` ed :math:`f`, e sarà costruita la figura.
 
 *Dim.* Le corde del cerchio interno stanno alle rispettive corde del cerchio esterno, come sta il raggio :math:`Ov` al raggio :math:`OV` (§ 93), cioè come :math:`\sqrt{2}` sta a :math:`\sqrt{5}`. Dunque nella stessa ragione stanno tutti i lati dei triangoli della figura :math:`abcefd` ai rispettivi lati dei triangoli della figura :math:`ABCEFD`. Dunque i triangoli delle due figure sono tra loro equiangoli e simili (5, lib. VI, def. 1ª). Dunque le due stesse figure poligone sono simili (20, lib. VI), ed essendo la proporzione, ossia ragione delle aree dei poligoni duplicata della ragione dei lati (ivi); sarà l'area del poligono :math:`abcefd` all'area :math:`ABCEFD` come 2 a 5. Sarà dunque l'area della figura minore eguale a due quinti della maggiore.
-
-.. folio:: 0095
-   :page: p. 70
 
 Da quest'esempio si vede cosa si dovrà fare, qualunque altro sia il rapporto, nel quale si voglia, che l'area della figura da costruirsi sia alla data. Si descriveranno due circonferenze :math:`v` e :math:`V`, i raggi delle quali staranno tra loro nel rapporto delle radici dei numeri, che formano il rapporto delle aree. Nella circonferenza, che corrisponde alla figura data, si porranno successivamente per corde i lati dei triangoli, nei quali si suppone divisa la figura data. Per via di queste col metodo indicato si troveranno delle corde proporzionali nell'altra circonferenza. Queste saranno i rispettivi lati dei triangoli della nuova figura.
 

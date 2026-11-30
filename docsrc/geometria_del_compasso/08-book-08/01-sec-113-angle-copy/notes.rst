@@ -4,6 +4,7 @@
 :nav_title: §§ 113–117: Angle Operations
 :breadcrumb_title: §§ 113–117: Angle Operations
 :folio: 0088
+:folios: 0088, 0089
 :page: 63
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -27,15 +28,6 @@ Paired Visual Assets
 * ``0088.g1.png`` — Archival Fig. 51 (folio 0088, p. 63): Copying an angle BAC given only by three points (§§ 113–115)
 * ``0089.g1.png`` — Archival Fig. 52 (folio 0089, p. 64): Doubling, tripling, and quadrupling a given angle (§ 116)
 * ``0089.g2.png`` — Archival Fig. 53 (folio 0089, p. 64): Testing whether an angle BAG is half a right angle (§ 117)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0088
-   :page: 63
-
-.. folio:: 0089
-   :page: 64
 
 ----
 

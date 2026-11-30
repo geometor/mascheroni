@@ -4,6 +4,7 @@
 :nav_title: §§ 30–35: 8, 12, 24 Parts
 :breadcrumb_title: §§ 30–35: 8, 12, 24 Parts
 :folio: 0049
+:folios: 0049, 0050
 :page: 20
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 ===========================================
 §§ 30–35: Division into 8, 12, and 24 Parts
 ===========================================
-
-.. folio:: 0049
-   :page: 20
 
 **30.** *Prob.* To divide a circumference into eight equal parts.
 
@@ -25,12 +23,7 @@ Thus also the arc :math:`GF = BG`. But by construction :math:`Gg = BF` (III.26).
 
 **31.** *Prob.* To divide the circumference into twelve equal parts.
 
-*Sol.* Remaining as in § 27 (fig. 9), let :math:`AB`
-
-.. folio:: 0050
-   :page: 21
-
-:math:`= FN = Nn = FO = Oo.` The circumference will be divided into twelve equal parts at the points :math:`B, N, C, F, D, O, E, o, d, f, c, n`.
+*Sol.* Remaining as in § 27 (fig. 9), let :math:`AB` :math:`= FN = Nn = FO = Oo.` The circumference will be divided into twelve equal parts at the points :math:`B, N, C, F, D, O, E, o, d, f, c, n`.
 
 *Dem.* Since taking away the equal arcs :math:`BC, DE` from the equal arcs :math:`BF, FE`, the remaining arcs :math:`CF, FD` will be equal. Since :math:`CD` is the sixth part of the circumference (§ 29), :math:`CF` will be its half, namely the twelfth. Also :math:`CF = CN` because :math:`FN = CD`; likewise :math:`CN = NB` because :math:`FN = CB`.
 And in the same manner it will be demonstrated that all the others are twelfth parts of the circumference.
@@ -48,7 +41,6 @@ Hence :math:`FL` will also be a twenty-fourth and half of :math:`FD` (§ 31). In
 Now we have found a point :math:`a` such that it alone suffices to divide the circumference into twenty-four equal parts with the compass alone. Which is at once more expeditious and convenient, and leads to a practical division much more accurate than the ancient one.
 
 **35.** The series of openings of the three compasses that suffice for this division may seem elegant: since the opening of the first is found to be :math:`= \sqrt{1}`, of the second :math:`= \sqrt{2}`, of the third :math:`= \sqrt{3}`.
-
 
 .. toctree::
    :hidden:

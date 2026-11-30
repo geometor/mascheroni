@@ -4,6 +4,7 @@
 :nav_title: §§ 64–65: Collinear Doubling
 :breadcrumb_title: §§ 64–65: Collinear Doubling
 :folio: 0057
+:folios: 0057
 :page: 32
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -14,14 +15,10 @@
 §§ 64–65: Collinear Doubling & Integer Multiples
 ================================================
 
-.. folio:: 0057
-   :page: 32
-
 *[Physical lacuna in the digitized 1901 witness: the opening of Book Three and §§ 64–65 stood on printed p. 31, which is absent from the digitized Harvard copy between folios 0056 and 0057. For the mathematical reconstruction, see the Summary and Notes tracks.]*
 
 .. picture:: 0057.g1.svg
    :alt: Calibrated 5-layer vector diagram of Book III § 64: collinear doubling BE = 2·AB via three hexagon steps
-
 
 .. toctree::
    :hidden:

@@ -4,6 +4,7 @@
 :nav_title: Dedication to Bonaparte
 :breadcrumb_title: Dedication to Bonaparte
 :folio: 0030
+:folios: 0030
 :page: 1
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,9 +14,6 @@
 =======================
 Dedication to Bonaparte
 =======================
-
-.. folio:: 0030
-   :page: 1
 
 **TO BONAPARTE THE ITALIC**
 

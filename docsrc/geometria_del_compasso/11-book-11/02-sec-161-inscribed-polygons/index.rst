@@ -4,6 +4,7 @@
 :nav_title: §§ 161–169: Inscribed Polygons
 :breadcrumb_title: §§ 161–169: Inscribed Polygons
 :folio: 0115
+:folios: 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124
 :page: 90
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 ======================================================
 §§ 161–169: Inscribed Squares, Octagons & Area Scaling
 ======================================================
-
-.. folio:: 0115
-   :page: 90
 
 **161.** *Problem. In a given equilateral triangle* :math:`ABC` *(fig. 79), to inscribe a square* :math:`becd` *(§ 124).*
 
@@ -25,15 +23,9 @@ With center :math:`E` and radius :math:`EC`, describe an arc cutting the given s
 .. picture:: 0115.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XI § 161 (Fig. 79): Square Inscribed in Triangle
 
-.. picture:: 0115.g1.png
-   :alt: Archival Fig. 79 (folio 0115, p. 90): Inscribing a square inside an equilateral triangle (§ 161)
-
 *Demonstration.* Putting for brevity :math:`AB = 1`, we shall have :math:`Ee = EC = BD = \sqrt{3}` (§ 2); hence :math:`Be = BE - Ee = 2 - \sqrt{3} = Ab`; hence :math:`be = AB - 2Ab = 2\sqrt{3} - 3 = (2 - \sqrt{3})\sqrt{3} = ec`. Therefore :math:`Be : ec :: (2 - \sqrt{3}) : (2 - \sqrt{3})\sqrt{3} :: 1 : \sqrt{3}`.
 
 But if :math:`AB` be supposed bisected at :math:`T` by the perpendicular :math:`CT`, we shall also have :math:`BT : TC :: \frac{1}{2} : \frac{1}{2}\sqrt{3}` (§ 104); that is, :math:`BT : TC :: 1 : \sqrt{3}`.
-
-.. folio:: 0116
-   :page: 91
 
 Therefore :math:`ec` is parallel to :math:`TC` (2, Book VI), and hence perpendicular to :math:`AB` (27, Book I). The same will be demonstrated for :math:`db`. Hence :math:`becd` is the inscribed square.
 
@@ -51,9 +43,6 @@ Or, having completed circle :math:`BCDE\delta` and made :math:`AB = E\delta`, wi
 from equation :math:`(AQ)^2 = (RQ)^2 - AS \cdot pQ` (§ 20) there will result for figure 9 the equation :math:`(aK)^2 = (Ba)^2 - Kk \cdot Aa`. Now :math:`Kk` is the chord of a twelfth part of the circumference. To find its value, supposing for brevity :math:`AB = 1`, we have the sine of :math:`BN = Kk = AX` (fig. 12) :math:`= \frac{1}{2}`, and twice its cosine, namely :math:`2NX = NO = BD = \sqrt{3}`:
 hence if in the equation (§ 160) :math:`\mathrm{chord}\,x = \sqrt{2 - 2\cos x}` we substitute in place of :math:`x` the arc :math:`Kk`, and in place of :math:`2\cos x`, :math:`\sqrt{3}`, we shall have the line :math:`Kk = \sqrt{2 - \sqrt{3}} = \sqrt{\frac{3}{2}} - \sqrt{\frac{1}{2}}`. Hence :math:`(aK)^2 = 3 - \left(\sqrt{\frac{3}{2}} - \sqrt{\frac{1}{2}}\right)\sqrt{2}` (§ 27) :math:`= 3 - (\sqrt{3} - 1) = 4 - \sqrt{3}`.
 
-.. folio:: 0117
-   :page: 92
-
 Now if with centers :math:`D` and :math:`\delta` and radius :math:`aK` we mark two arcs intersecting at :math:`e`, point :math:`e` will lie on line :math:`BE` (§ 13), which will bisect :math:`D\delta` at point :math:`R` at right angles (§ 14), making :math:`RD = \frac{1}{2}\sqrt{3}` (§ 104).
 Therefore since :math:`(De)^2 = (DR)^2 + (eR)^2` (47, Book I), we shall have :math:`(eR)^2 = (De)^2 - (DR)^2 = 4 - \sqrt{3} - \frac{3}{4} = \frac{13 - 4\sqrt{3}}{4}`, and hence :math:`eR = \sqrt{3} - \frac{1}{2}` and :math:`eE = \sqrt{3}`. Therefore, by the demonstration of Solution I, point :math:`e` is one of the vertices of the square.
 It will likewise be the same if it is found with centers :math:`D` and :math:`E` and the two radii :math:`aK` and :math:`BD`, as in the first part of this Solution II. Moreover, since the two triangles :math:`CAb`, :math:`CBe` have their sides equal to each other, angle :math:`CBe = CAb` (8, Book I) :math:`= CBA`. Hence point :math:`b` will lie on :math:`BA`, and will be another vertex of the square.
@@ -63,9 +52,6 @@ Finally, since in this Solution lines :math:`Cb`, :math:`Ce` are the same in pos
 
 *Solution I.* With center :math:`A` and radius :math:`AB`, describe the semicircle :math:`BFE`, making :math:`FB = FE`; make also :math:`BE = BQ = EQ`.
 If we wish to make use of the intersections of the given sides of the square, with center :math:`F` and radius :math:`FQ` describe an arc cutting two sides of the square at points :math:`M` and :math:`N`; points :math:`B`, :math:`M`, :math:`N` will be the vertices of the triangle sought.
-
-.. folio:: 0118
-   :page: 93
 
 *Demonstration.* Since angle :math:`QAB` is right (§ 83), we shall have :math:`(BQ)^2 = (AB)^2 + (AQ)^2` (47, Book I),
 and taking for brevity :math:`AB = 1`, we shall have :math:`4 = 1 + (AQ)^2`; hence :math:`AQ = \sqrt{3}`; :math:`FQ = AQ - AF = \sqrt{3} - 1 = FM = FN`. Therefore :math:`(FM)^2 = (FN)^2 = 4 - 2\sqrt{3}`, and thus :math:`(MN)^2 = (FM)^2 + (FN)^2 = 8 - 4\sqrt{3}`. Since moreover :math:`LM = LF - FM = 1 - (\sqrt{3} - 1) = 2 - \sqrt{3}`, we shall have :math:`(LM)^2 = 7 - 4\sqrt{3}`. Hence :math:`(BM)^2 = (BL)^2 + (LM)^2 = 8 - 4\sqrt{3} = (MN)^2`. Likewise :math:`(BN)^2 = (MN)^2` is shown. Therefore :math:`BM = MN = BN`.
@@ -79,9 +65,6 @@ and taking for brevity :math:`AB = 1`, we shall have :math:`4 = 1 + (AQ)^2`; hen
 *Solution.* Divide distance :math:`QR` into three equal parts at points :math:`c` and :math:`d` (§ 68). With centers :math:`c` and :math:`d` and radius :math:`cd`, mark two arcs intersecting at :math:`A`. With the same radius and center :math:`A`, describe a circle, and make on its circumference :math:`dc = cB = BC = CD = DE`. Points :math:`B`, :math:`C`, :math:`D`, :math:`E`, :math:`d`, :math:`c` will be the vertices of the inscribed hexagon.
 
 *Demonstration.* Triangle :math:`BcQ` has sides :math:`Bc`, :math:`Qc` equal to sides :math:`Ad`, :math:`cd` of triangle :math:`Adc`, and the contained angle equal by the parallelism of :math:`Bc`, :math:`Ad` (27, Book I). Therefore it is equal to it in every respect (4, Book I), and angle :math:`cQB = dcA = cQP`.
-
-.. folio:: 0119
-   :page: 94
 
 Hence point :math:`B` lies on :math:`PQ`.
 Likewise it is demonstrated that the other points :math:`C`, :math:`D`, :math:`E` lie on the sides of the proposed triangle. Hence, etc.
@@ -98,9 +81,6 @@ With the same radius and center :math:`L`, describe an arc passing through :math
 
 *Demonstration.* Supposing for brevity that :math:`AB = 1`, we shall have :math:`AM = \frac{1}{2}\sqrt{6}` (§ 104); :math:`AQ = \frac{1}{2}\sqrt{2}`. Hence :math:`(Ad)^2 = (AM)^2 = \frac{6}{4} = 1 + \frac{1}{2} = (AB)^2 + (Bd)^2`, since :math:`(Bd)^2 = (AQ)^2 = \frac{1}{2}`. Therefore angle :math:`ABd` will be right (48, Book I), and hence point :math:`d` will lie on :math:`BL`.
 
-.. folio:: 0120
-   :page: 95
-
 Likewise it will be shown that all the other points lie on the sides of the proposed square. We shall then have :math:`Ld = BL - Bd = 1 - \frac{1}{2}\sqrt{2} = Le`, and :math:`(de)^2 = (Ld)^2 + (Le)^2` (47, Book I) :math:`= 2(Ld)^2`, and hence :math:`de = Ld \times \sqrt{2} = \sqrt{2} - 1`. But we have :math:`cd = BL - Ld - Bc = BL - 2Ld = 1 - 2 + \sqrt{2} = \sqrt{2} - 1`.
 
 Therefore :math:`cd = de`. Likewise it will be shown that all the sides of the octagon are equal to one another. Since moreover triangles :math:`Lde`, :math:`Bbc`, :math:`Aah`, :math:`Ffg` are equal to one another in every respect (4, Book I), their angles at points :math:`a`, :math:`b`, :math:`c`, :math:`d`, :math:`e`, :math:`f`, :math:`g`, :math:`h` will be equal; hence their supplements to two right angles, that is, the angles of the octagon, will also be equal (13, Book I).
@@ -108,15 +88,9 @@ Therefore :math:`cd = de`. Likewise it will be shown that all the sides of the o
 .. picture:: 0120.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XI § 167 (Fig. 83): Three Tangent Circles in a Circle
 
-.. picture:: 0120.g1.png
-   :alt: Archival Fig. 83 (folio 0120, p. 95): Master multi-circle figure for octagon doubling and tripling (§ 165)
-
 **165.** *Problem. Given a regular octagon* :math:`ABhgfEGH` *(fig. 66), to find easily: 1st, the side of a regular octagon double in area; 2nd, the side of a triple octagon.*
 
 *Solution.* With side :math:`AB` of the given octagon taken as radius, and center at :math:`F` and :math:`H`, describe two arcs intersecting at :math:`a`.
-
-.. folio:: 0121
-   :page: 96
 
 There will be: 1st, :math:`af`, or :math:`aA`, the side of the double octagon; 2nd, :math:`aB`, or :math:`ag`, the side of the triple octagon.
 
@@ -133,9 +107,6 @@ With center :math:`A` and radius :math:`mn`, describe circle :math:`PSRXQT`, and
 We shall then have (§ 20) :math:`(aI)^2 = (aB)^2 - Ii \cdot Aa = 3 - \sqrt{4 + 2\sqrt{3}} = 3 - (1 + \sqrt{3}) = 2 - \sqrt{3}`. Hence :math:`aI = IL = \sqrt{2 - \sqrt{3}}`. By the same reasoning :math:`aL = LI`; hence :math:`aIYL` will be a rhombus, and we shall have :math:`(aY)^2 = 4(aI)^2 - (IL)^2 = 3(IL)^2` (§ 139). Hence :math:`aY = IL \cdot \sqrt{3}`.
 But since points :math:`I` and :math:`L` are equally distant from :math:`A`, the three points :math:`a`, :math:`Y`, :math:`A` will lie on the same straight line (§ 13). Hence :math:`AY = Aa - aY = \sqrt{2} - \sqrt{6 - 3\sqrt{3}} = \sqrt{2} - \left(3\sqrt{\frac{1}{2}} - \sqrt{\frac{3}{2}}\right) = \sqrt{\frac{3}{2}} - \sqrt{\frac{1}{2}} = IL`.
 
-.. folio:: 0122
-   :page: 97
-
 The same will be shown for :math:`Ay`.
 Moreover, since point :math:`y` lies on :math:`a\alpha`, that is, on :math:`aA` (§ 13), we shall have :math:`Yy = 2AY`. Now points :math:`V`, :math:`B`, :math:`A`, :math:`E`, :math:`v` lie on the same straight line (§ 13). If it be supposed for a moment that points :math:`m`, :math:`n` lie on the same straight line, we shall have :math:`Am = AV - Vm = 2 - \sqrt{3}`.
 For if points :math:`C`, :math:`c`, :math:`V`, :math:`B`, :math:`A`, :math:`E` be compared with points :math:`A`, :math:`B`, :math:`Q`, :math:`P`, :math:`p`, :math:`q` of Fig. 3, we shall have in this Figure 83, :math:`VB = AE` (§ 14), and hence :math:`AV = 2`. Moreover :math:`Vm = \sqrt{3}`. Likewise :math:`An = 2 - \sqrt{3}` will be demonstrated. Hence :math:`(Fm)^2 = (Am)^2 + (AF)^2` (47, Book I) :math:`= 7 - 4\sqrt{3} + 1 = 4(2 - \sqrt{3})`.
@@ -148,18 +119,12 @@ we shall have :math:`Ar = 4 - 3 = 1 = AB`. Therefore point :math:`r` will lie eq
 
 **167.** This Problem is solved elegantly by Thomas Simpson (*Select. Exercises Etc. Geometrical Problems*, Prob. 13) with circle and straightedge.
 
-.. folio:: 0123
-   :page: 98
-
 From our construction it appears that it can be solved even more briefly with straightedge and compass than Simpson does, if, having drawn the straight line :math:`Vav`
 and made on it :math:`AB = BV = Ev`, we make :math:`BD = Vm = Bv = vm`, describe with center :math:`A` and radius :math:`mn` the circle :math:`PQR`, and do the rest as in the preceding Solution.
 
 **168.** *Problem. With center* :math:`A` *(fig. 83), to describe a circle touching externally the three circles inscribed by the preceding Problem (§ 166) in a given circle.*
 
 *Solution.* Seek a third proportional to the two lines :math:`AB`, :math:`Am` (§ 86). With this taken as radius and center :math:`A`, describe a circle. It will be the one sought.
-
-.. folio:: 0124
-   :page: 99
 
 *Demonstration.* Since :math:`AB = 1`, :math:`Am = 2 - \sqrt{3}`, the third proportional will be :math:`= 7 - 4\sqrt{3}`.
 Now if from radius :math:`Ar = 1` we subtract the diameter :math:`qr` of the circle described with center :math:`R`, that is, if we subtract :math:`2np = 4\sqrt{3} - 6`, we shall obtain precisely :math:`7 - 4\sqrt{3}`. Therefore a circle described with center :math:`A` and that third proportional will touch this inscribed circle at point :math:`q` (12, Book III), and will likewise touch the other two circles.
@@ -175,7 +140,6 @@ Hence :math:`2(AT)^2 = 2(aP)^2 = (TQ)^2 = 2(2 - \sqrt{2})^2`, and :math:`TQ = (2
 Therefore the distance between the two centers :math:`T` and :math:`Q` equals the sum of the radii of the two circles described with these centers. Hence they touch each other at the midpoint of :math:`TQ` at :math:`p`.
 The same will be proved of any other two. Then let :math:`r` be the point where :math:`AR` produced cuts the circle described with center :math:`R`; we shall have :math:`Ar = AR + Rr = aP + aF = PF = 1 = AB`. Therefore point :math:`r` will lie on the circumference of the given circle.
 Hence :math:`Ar`, passing through the two centers :math:`A` and :math:`R`, will be perpendicular to the tangent of both at point :math:`r`; hence they will touch each other (13 and 16, Book III). The same is demonstrated of the others.
-
 
 .. toctree::
    :hidden:

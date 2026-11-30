@@ -11,7 +11,9 @@
         704,
         708
       ],
-      "unit": "11-book-11/04-sec-180-kepler-platonic"
+      "unit": "11-book-11/04-sec-180-kepler-platonic",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

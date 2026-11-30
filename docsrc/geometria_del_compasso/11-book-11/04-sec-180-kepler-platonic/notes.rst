@@ -4,6 +4,7 @@
 :nav_title: §§ 180–185: Kepler & Platonic Solids
 :breadcrumb_title: §§ 180–185: Kepler & Platonic Solids
 :folio: 0131
+:folios: 0131, 0132, 0133, 0134, 0135, 0136, 0137
 :page: 106
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -27,30 +28,6 @@ Paired Visual Assets
 * ``0132.g1.svg`` — Calibrated 5-layer vector diagram of Book XI § 181 (Fig. 91): Kepler Golden Right Triangle BE : BN :: BN : NE = √φ
 * ``0132.g1.png`` — Archival Fig. 91 (folio 0132, p. 107): Right triangle BNE whose sides are in geometric progression (§ 181)
 * ``0134.g1.png`` — Archival Fig. 93 (folio 0134, p. 109): Compass construction of Platonic polyhedron sphere radii (§§ 182–185)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0131
-   :page: 106
-
-.. folio:: 0132
-   :page: 107
-
-.. folio:: 0133
-   :page: 108
-
-.. folio:: 0134
-   :page: 109
-
-.. folio:: 0135
-   :page: 110
-
-.. folio:: 0136
-   :page: 111
-
-.. folio:: 0137
-   :page: 112
 
 ----
 

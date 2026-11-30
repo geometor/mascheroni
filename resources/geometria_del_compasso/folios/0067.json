@@ -11,7 +11,9 @@
         400,
         376
       ],
-      "unit": "04-book-04/02-sec-76-perpendiculars"
+      "unit": "04-book-04/02-sec-76-perpendiculars",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

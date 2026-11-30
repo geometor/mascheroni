@@ -4,6 +4,7 @@
 :nav_title: §§ 6–14: Notation & Symmetry
 :breadcrumb_title: §§ 6–14: Notation & Symmetry
 :folio: 0042
+:folios: 0042
 :page: 13
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,8 +14,5 @@
 =====================================================
 §§ 6–14: Compass Notation & Symmetry Lemmas — Summary
 =====================================================
-
-.. folio:: 0042
-   :page: 13
 
 Compass shorthand (§§ 6–10) and the two structural workhorses of the treatise: equidistant-locus collinearity (§ 13) and perpendicular bisection by symmetric pairs (§ 14).

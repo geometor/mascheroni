@@ -4,6 +4,7 @@
 :nav_title: § 67: Binary Subdivision
 :breadcrumb_title: § 67: Binary Subdivision
 :folio: 0059
+:folios: 0059, 0060, 0061
 :page: 34
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -13,9 +14,6 @@
 =================================
 § 67: Repeated Binary Subdivision
 =================================
-
-.. folio:: 0059
-   :page: 34
 
 **67.** *Prob.* To continue subdividing into two equal parts by the simplest construction (fig. 18), :math:`AM` at :math:`N`, :math:`AN` at :math:`O`, etc., to infinity.
 
@@ -29,12 +27,7 @@ Make :math:`AQ' = BR' = Br' = r'O = R'O`. Point :math:`O` will be at the midpoin
 Continuing by the same method, :math:`AO` would be divided into two equal parts, etc., to infinity.
 
 *Dem.* Imagine a straight line :math:`P'A`, which bisects the base :math:`BE` of triangle :math:`P'BE` (§ 12). We shall have :math:`(BP')^2 + (P'E)^2 = 2(AB)^2 + 2(AP')^2` (§ 26). Hence substituting the values of :math:`BP' = AB` and :math:`P'E = 2\,AB`, and subtracting :math:`2(AB)^2`, we obtain :math:`3(AB)^2 = 2(AP')^2`, and dividing by :math:`2`, :math:`(AP')^2 = (BQ')^2 = \frac{3}{2}(AB)^2`.
-Then since :math:`N` lies on straight line :math:`BE` (§ 13), the isosceles triangle :math:`Q'BN` will be similar to the isosceles triangle :math:`Q'BE` by the common angle at :math:`B` (I.5 and 32; VI.4). Hence :math:`(BQ')^2 = BN \cdot BE` (VI.17). Comparing the two values of :math:`(BQ')^2`, we have :math:`\frac{3}{2}(AB)^2 = BN \cdot BE = 2\,BN \cdot AB`,
-
-.. folio:: 0060
-   :page: 35
-
-and dividing by :math:`2\,AB`, we obtain :math:`\frac{3}{4}AB = BN`. Therefore :math:`AN = \frac{1}{4}AB`.
+Then since :math:`N` lies on straight line :math:`BE` (§ 13), the isosceles triangle :math:`Q'BN` will be similar to the isosceles triangle :math:`Q'BE` by the common angle at :math:`B` (I.5 and 32; VI.4). Hence :math:`(BQ')^2 = BN \cdot BE` (VI.17). Comparing the two values of :math:`(BQ')^2`, we have :math:`\frac{3}{2}(AB)^2 = BN \cdot BE = 2\,BN \cdot AB`, and dividing by :math:`2\,AB`, we obtain :math:`\frac{3}{4}AB = BN`. Therefore :math:`AN = \frac{1}{4}AB`.
 
 Likewise we shall have :math:`(BQ')^2 + (Q'E)^2 = 2(AB)^2 + 2(AQ')^2` (§ 26), hence :math:`\frac{3}{2}(AB)^2 + 4(AB)^2 = 2(AB)^2 + 2(AQ')^2`, and reducing, :math:`\frac{7}{4}(AB)^2 = (AQ')^2 = (BR')^2`. But :math:`(BR')^2 = BO \cdot BE = 2\,AB \cdot BO`. Therefore :math:`\frac{7}{4}(AB)^2 = 2\,AB \cdot BO`, and hence :math:`\frac{7}{8}AB = BO`; and :math:`AO = \frac{1}{8}AB`; etc.
 
@@ -49,24 +42,15 @@ Reasoning by the same method, we shall have :math:`(QE)^2 + (QB)^2 = 2(AB)^2 + 2
 .. picture:: 0060.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book III § 67 (Fig. 19): Binary Subdivision of a Segment
 
-.. picture:: 0060.g1.png
-   :alt: Archival Fig. 19 (folio 0060, p. 35): Repeated binary subdivision into 2^k equal parts
-
 Now make :math:`AP = BQ = QN = Eq`. Make also :math:`Qq = EN`. Point :math:`N` will be at the midpoint of :math:`AM`. Likewise make :math:`AQ = BR = RO = Er`. Make also :math:`Rr = EO`. Point :math:`O` will be at the midpoint of :math:`AN`. Etc.
 
-*Dem.* Making the due substitutions in Fig. 5 (§ 23),
-
-.. folio:: 0061
-   :page: 36
-
-we shall have :math:`Qq \cdot BE = (BE)^2 - (BQ)^2`. But :math:`BE = 2\,AB`; and :math:`(BQ)^2 = \frac{3}{2}(AB)^2` (see the demonstration of Sol. I). Therefore :math:`2\,Qq \cdot AB = 4(AB)^2 - \frac{3}{2}(AB)^2`, and dividing by :math:`2\,AB` and reducing, we have :math:`Qq = \frac{5}{4}AB`.
+*Dem.* Making the due substitutions in Fig. 5 (§ 23), we shall have :math:`Qq \cdot BE = (BE)^2 - (BQ)^2`. But :math:`BE = 2\,AB`; and :math:`(BQ)^2 = \frac{3}{2}(AB)^2` (see the demonstration of Sol. I). Therefore :math:`2\,Qq \cdot AB = 4(AB)^2 - \frac{3}{2}(AB)^2`, and dividing by :math:`2\,AB` and reducing, we have :math:`Qq = \frac{5}{4}AB`.
 Therefore also :math:`EN = \frac{5}{4}AB`. Hence, :math:`AB` being the same in both Figures 18 and 19, the sides of the two triangles :math:`Q'NE` (Fig. 18) and :math:`QNE` (Fig. 19) will also be the same. Thus superposing the three points :math:`B, Q, E` of Fig. 19 upon the three :math:`B, Q', E` of 18, the points :math:`N` of the two Figures will also coincide. Therefore etc.
 
 Likewise making the due substitutions in Fig. 5 (§ 23), we have :math:`Rr \cdot BE = (BE)^2 - (BR)^2`. But :math:`(BR)^2 = \frac{7}{4}(AB)^2` (Dem. of Sol. I); therefore :math:`Rr \cdot BE = (BE)^2 - \frac{7}{4}(AB)^2`. Or substituting :math:`2\,AB` for :math:`BE`: :math:`2\,AB \cdot Rr = 4(AB)^2 - \frac{7}{4}(AB)^2`. Dividing by :math:`2\,AB` and reducing gives :math:`Rr = \frac{9}{8}AB = OE`.
 Therefore, the points :math:`E, R, B` of this Fig. 19 coinciding with the points :math:`E, R', B` of Fig. 18, and here :math:`RO` and :math:`EO` being respectively equal to :math:`R'O, EO` of Fig. 18, point :math:`O` will also coincide. Hence :math:`O` will be at the midpoint of :math:`AN`. In the same manner it would be demonstrated thereafter to infinity.
 
 Other ways of finding the same points could be used; but we shall pass to other divisions of :math:`AB` into a different number of parts.
-
 
 .. toctree::
    :hidden:

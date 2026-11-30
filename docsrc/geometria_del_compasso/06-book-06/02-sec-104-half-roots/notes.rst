@@ -4,6 +4,7 @@
 :nav_title: §§ 104–107: Half-Roots
 :breadcrumb_title: §§ 104–107: Half-Roots
 :folio: 0078
+:folios: 0078, 0079, 0080, 0081, 0082
 :page: 53
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -25,24 +26,6 @@ Paired Visual Assets
 --------------------
 
 * ``0078.g1.png`` — Archival Fig. 45 (folio 0078, p. 53): Compact compass lattice producing all 25 half-roots ½√1–½√25
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0078
-   :page: 53
-
-.. folio:: 0079
-   :page: 54
-
-.. folio:: 0080
-   :page: 55
-
-.. folio:: 0081
-   :page: 56
-
-.. folio:: 0082
-   :page: 57
 
 ----
 

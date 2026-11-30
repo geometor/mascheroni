@@ -11,7 +11,9 @@
         616,
         392
       ],
-      "unit": "04-book-04/05-sec-82-tests"
+      "unit": "04-book-04/05-sec-82-tests",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         540,
         452
       ],
-      "unit": "05-book-05/01-sec-86-third-prop"
+      "unit": "05-book-05/01-sec-86-third-prop",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

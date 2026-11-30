@@ -4,6 +4,7 @@
 :nav_title: §§ 118–123: Sine, Cosine, Tangent
 :breadcrumb_title: §§ 118–123: Sine, Cosine, Tangent
 :folio: 0090
+:folios: 0090, 0091, 0092, 0093
 :page: 65
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -28,21 +29,6 @@ Paired Visual Assets
 * ``0090.g2.png`` — Archival Fig. 55 (folio 0090, p. 65): Constructing sine, cosine, tangent, and secant of arc BC (§ 119)
 * ``0091.g1.png`` — Archival Fig. 56 (folio 0091, p. 66): Finding an arc from its given sine (§ 120)
 * ``0092.g1.png`` — Archival Fig. 57 (folio 0092, p. 67): Finding an arc from its given cosine (§ 121)
-
-Tracked Archival Folios
------------------------
-
-.. folio:: 0090
-   :page: 65
-
-.. folio:: 0091
-   :page: 66
-
-.. folio:: 0092
-   :page: 67
-
-.. folio:: 0093
-   :page: 68
 
 ----
 

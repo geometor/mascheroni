@@ -4,6 +4,7 @@
 :nav_title: §§ 113–117: Angle Operations
 :breadcrumb_title: §§ 113–117: Angle Operations
 :folio: 0088
+:folios: 0088, 0089, 0090
 :page: 63
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,9 +13,6 @@
 =================================================
 §§ 113–117: Copying, Multiplying & Testing Angles
 =================================================
-
-.. folio:: 0088
-   :page: 63
 
 **BOOK EIGHT**
 
@@ -27,18 +25,10 @@ Although the angle :math:`abc` is not truly constructed until the straight lines
 .. picture:: 0088.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VIII § 113 (Fig. 51): Copying an Angle by Compass
 
-.. picture:: 0088.g1.png
-   :alt: Archival Fig. 51 (folio 0088, p. 63): Copying an angle BAC given only by three points (§§ 113–115)
-
 **114. Problem.** Given an angle :math:`ABC` by means of the three points :math:`A, B, C` (fig. 51), and given two other points :math:`b` and :math:`a`; to find a point :math:`c` such that the angle :math:`abc` shall be equal to :math:`ABC`.
 
 *Solution.* Having found (§ 93) a fourth proportional to the three distances :math:`AB, ab, BC`, with this taken as radius and with center :math:`b` describe an arc passing through :math:`c`.
-Having also found a fourth proportional to the three :math:`AB, ab, AC`, with this taken as radius and with
-
-.. folio:: 0089
-   :page: 64
-
-center :math:`a` describe another arc cutting the first at :math:`c`. Then angle :math:`abc = ABC`.
+Having also found a fourth proportional to the three :math:`AB, ab, AC`, with this taken as radius and with center :math:`a` describe another arc cutting the first at :math:`c`. Then angle :math:`abc = ABC`.
 
 *Demonstration.* Since the two triangles :math:`ABC, abc` have their sides proportional, they will have the angles opposite to proportional sides equal (VI.5).
 
@@ -59,9 +49,6 @@ To quadruple it, one could also make :math:`BD = DF`.
 .. picture:: 0089.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VIII § 114 (Fig. 52): Angle Transfer on Concentric Arcs
 
-.. picture:: 0089.g1.png
-   :alt: Archival Fig. 52 (folio 0089, p. 64): Doubling, tripling, and quadrupling a given angle (§ 116)
-
 **117. Problem.** To examine whether the angle :math:`BAG` (fig. 53), given by means of the three points :math:`B, A, G`, is half a right angle.
 
 *Solution.* With radius :math:`AB` and center :math:`A` describe the semicircumference :math:`BFE` (§ 64). Make :math:`GB = GF` (§ 10). If :math:`BF = FE`, angle :math:`BAG` will be half a right angle.
@@ -72,14 +59,7 @@ If :math:`BF` is less or greater than :math:`FE`, angle :math:`BAG` will be less
 .. picture:: 0089.g2.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VIII § 115 (Fig. 53): Angle Addition on Semicircle
 
-.. picture:: 0089.g2.png
-   :alt: Archival Fig. 53 (folio 0089, p. 64): Testing whether an angle BAG is half a right angle (§ 117)
-
-.. folio:: 0090
-   :page: 65
-
 right angle, :math:`BAF` will be less or greater than a right angle; hence :math:`BF` less or greater than :math:`FE` (I.24).
-
 
 .. toctree::
    :hidden:

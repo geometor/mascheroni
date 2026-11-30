@@ -11,7 +11,9 @@
         652,
         536
       ],
-      "unit": "07-book-07/03-sec-112-line-line"
+      "unit": "07-book-07/03-sec-112-line-line",
+      "publish_png": false,
+      "invert_png": true
     },
     {
       "id": "g2",
@@ -22,7 +24,9 @@
         504,
         696
       ],
-      "unit": "07-book-07/03-sec-112-line-line"
+      "unit": "07-book-07/03-sec-112-line-line",
+      "publish_png": false,
+      "invert_png": true
     }
   ]
 }

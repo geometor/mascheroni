@@ -4,6 +4,7 @@
 :nav_title: §§ 93–95: Fourth Proportional
 :breadcrumb_title: §§ 93–95: Fourth Proportional
 :folio: 0073
+:folios: 0073
 :page: 48
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
@@ -12,8 +13,5 @@
 ==================================================
 §§ 93–95: Concentric Fourth Proportional — Summary
 ==================================================
-
-.. folio:: 0073
-   :page: 48
 
 Concentric 4-circle fourth proportional (§§ 93–95, Fig. 39, :math:`S = 14`, exact model ``geometor.mascheroni.concentric_fourth_proportional``) — simpler than Euclid VI.12.
