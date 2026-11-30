@@ -10,11 +10,16 @@
 Euclides Danicus, Bestaende udi Too Deele
 =========================================
 
-* **Author:** :person:`Georg Mohr <mohr>`
-* **Title:** *Euclides Danicus, Bestaende udi Too Deele*
-* **Locus:** Parts I–II, 36 pp. (republished with German translation by :person:`J. Hjelmslev <hjelmslev>`, Copenhagen: Høst & Søn, 1928)
-* **Year:** 1672
-* **Publisher:** Jacob van Velsen, Amsterdam
+**Author:** :person:`Georg Mohr <mohr>`
+
+**Title:** *Euclides Danicus, Bestaende udi Too Deele*
+
+**Locus:** Parts I–II, 36 pp. (republished with German translation by :person:`J. Hjelmslev <hjelmslev>`, Copenhagen: Høst & Søn, 1928)
+
+**Year:** 1672
+
+**Publisher:** Jacob van Velsen, Amsterdam
+
 * **Note:** Earliest complete proof of compass-only Euclidean constructibility, anticipating Mascheroni by 125 years.
 
 .. citation-formats::

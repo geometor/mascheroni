@@ -10,11 +10,16 @@
 La Geometria del Compasso: Nuova edizione con prefazione e note
 ===============================================================
 
-* **Author:** :person:`Lorenzo Mascheroni <mascheroni>` (ed. :person:`Gaetano Fazzari <fazzari>`)
-* **Title:** *La Geometria del Compasso: Nuova edizione con prefazione e note*
-* **Locus:** Prefazione storica pp. v–xvi; Testo pp. 1–152
-* **Year:** 1901
-* **Publisher:** Casa Editrice 'Era Nova', Palermo
+**Author:** :person:`Lorenzo Mascheroni <mascheroni>` (ed. :person:`Gaetano Fazzari <fazzari>`)
+
+**Title:** *La Geometria del Compasso: Nuova edizione con prefazione e note*
+
+**Locus:** Prefazione storica pp. v–xvi; Testo pp. 1–152
+
+**Year:** 1901
+
+**Publisher:** Casa Editrice 'Era Nova', Palermo
+
 * **Note:** Centenary critical Italian edition whose historical preface (p. xi) explicitly evaluates Mascheroni's constructions through Lemoine's *Géométrographie*.
 
 ----
