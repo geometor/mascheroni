@@ -77,4 +77,4 @@ Reference & Project
    demos/index
    modules/index
    log/index
-   concordance
+   concordance/index

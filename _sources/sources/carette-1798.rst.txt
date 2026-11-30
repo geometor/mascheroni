@@ -9,11 +9,16 @@
 Géométrie du compas, par L. Mascheroni
 ======================================
 
-* **Author:** :person:`Lorenzo Mascheroni <mascheroni>` (trans. :person:`Antoine-Michel Carette <carette>`)
-* **Title:** *Géométrie du compas, par L. Mascheroni*
-* **Locus:** xvi + 263 pp., 14 folding plates
-* **Year:** 1798 (An VI)
-* **Publisher:** Duprat, Libraire pour les Mathématiques, Paris
+**Author:** :person:`Lorenzo Mascheroni <mascheroni>` (trans. :person:`Antoine-Michel Carette <carette>`)
+
+**Title:** *Géométrie du compas, par L. Mascheroni*
+
+**Locus:** xvi + 263 pp., 14 folding plates
+
+**Year:** 1798 (An VI)
+
+**Publisher:** Duprat, Libraire pour les Mathématiques, Paris
+
 * **Note:** Authoritative French translation through which Lemoine, Poncelet, and European geometers cited Mascheroni's problem numbering and compass-only proofs.
 
 .. citation-formats::

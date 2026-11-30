@@ -12,11 +12,16 @@
 The Thirteen Books of Euclid's Elements
 =======================================
 
-* **Author:** :person:`Euclid <euclid>` (trans. Sir Thomas L. Heath)
-* **Title:** *The Thirteen Books of Euclid's Elements*
-* **Locus:** 3 vols. (Books I–XIII); GEOMETOR Digital Scriptorium Edition
-* **Year:** 1908 / 1926
-* **Publisher:** Cambridge University Press
+**Author:** :person:`Euclid <euclid>` (trans. Sir Thomas L. Heath)
+
+**Title:** *The Thirteen Books of Euclid's Elements*
+
+**Locus:** 3 vols. (Books I–XIII); GEOMETOR Digital Scriptorium Edition
+
+**Year:** 1908 / 1926
+
+**Publisher:** Cambridge University Press
+
 * **Note:** Definitive English philological edition providing the axiomatic propositions benchmarked against compass-only constructions.
 
 .. citation-formats::

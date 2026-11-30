@@ -101,22 +101,97 @@
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/hilbert-1899": {
+      "id": "concordance/hilbert-1899",
+      "docname": "concordance/hilbert-1899",
+      "type": "reference",
+      "title": "Hilbert 1899",
+      "url": "https://geometor.github.io/mascheroni/concordance/hilbert-1899.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "David Hilbert (1899) — Grundlagen der Geometrie Author: David Hilbert Title: Grundlagen der Geometrie Locus: Siebentes Kapitel: Die geometrischen Konstruktionen auf Grund der Axiome I–IV (§§ 36–39) Year: 1899…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "Hilbert 1899",
+      "facets": {
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/mascheroni/concordance.html",
+      "url": "https://geometor.github.io/mascheroni/concordance/",
       "kicker": "GEOMETOR • mascheroni",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following mascheroni.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "mascheroni-concordance",
-        "cite-lemoine-1902",
-        "cite-steiner-1833",
-        "cite-hilbert-1899"
+        "mascheroni-concordance"
+      ]
+    },
+    "concordance/lemoine-1902": {
+      "id": "concordance/lemoine-1902",
+      "docname": "concordance/lemoine-1902",
+      "type": "reference",
+      "title": "Lemoine 1902",
+      "url": "https://geometor.github.io/mascheroni/concordance/lemoine-1902.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Émile Lemoine (1902) — Géométrographie, ou Art des constructions géométriques Author: Émile Lemoine Title: Géométrographie, ou Art des constructions géométriques Locus: Collection Scientia, Série…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "Lemoine 1902",
+      "facets": {
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "lemoine_1902"
+      },
+      "labels": [
+        "cite-lemoine-1902"
+      ]
+    },
+    "concordance/steiner-1833": {
+      "id": "concordance/steiner-1833",
+      "docname": "concordance/steiner-1833",
+      "type": "reference",
+      "title": "Steiner 1833",
+      "url": "https://geometor.github.io/mascheroni/concordance/steiner-1833.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Jakob Steiner (1833) — Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises Author: Jakob Steiner Title: Die geometrischen Constructionen, ausgeführt mittelst der…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "Steiner 1833",
+      "facets": {
+        "year": "1833",
+        "year_sort": 1833,
+        "year_display": "1833",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "steiner_1833"
+      },
+      "labels": [
+        "cite-steiner-1833"
       ]
     },
     "connect": {
@@ -6123,6 +6198,9 @@
           "Italian"
         ]
       },
+      "bib": {
+        "citation_key": "mascheroni_1797_compasso"
+      },
       "labels": [
         "source-mascheroni-1797-compasso"
       ]
@@ -6158,10 +6236,10 @@
     "cite-euclid-heath": "bibliography/euclid-heath",
     "bibliography": "bibliography/index",
     "cite-mohr-1672": "bibliography/mohr-1672",
-    "mascheroni-concordance": "concordance",
-    "cite-lemoine-1902": "concordance",
-    "cite-steiner-1833": "concordance",
-    "cite-hilbert-1899": "concordance",
+    "cite-hilbert-1899": "concordance/hilbert-1899",
+    "mascheroni-concordance": "concordance/index",
+    "cite-lemoine-1902": "concordance/lemoine-1902",
+    "cite-steiner-1833": "concordance/steiner-1833",
     "connect": "connect",
     "mascheroni-00-preface-01-portrait-title-en": "geometria_del_compasso/00-preface/01-portrait-title/index",
     "mascheroni-00-preface-01-portrait-title-it": "geometria_del_compasso/00-preface/01-portrait-title/it",
