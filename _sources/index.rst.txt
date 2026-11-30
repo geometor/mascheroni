@@ -52,7 +52,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Lorenzo Mascheroni, Georg Mohr, Gaetano Fazzari, Antoine-Michel Carette, and Napoléon Bonaparte
-      * :doc:`Bibliography <bibliography>` — 1797 Pavia, 1798 Paris, and 1901 Palermo primary witnesses
+      * :doc:`Bibliography </bibliography/index>` — 1797 Pavia, 1798 Paris, and 1901 Palermo primary witnesses
       * :doc:`Glossary <glossary>` — Italian, French, and English operational terms in compass-only geometry
 
    .. container:: home-col
@@ -70,10 +70,11 @@ Reference & Project
 
    geometria_del_compasso/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    about/index
    usage/index
    demos/index
    modules/index
    log/index
+   concordance

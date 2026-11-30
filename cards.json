@@ -23,28 +23,70 @@
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "About"
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/euclid-heath": {
+      "id": "bibliography/euclid-heath",
+      "docname": "bibliography/euclid-heath",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/mascheroni/bibliography/euclid-heath.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Author: Euclid (trans. Sir Thomas L. Heath) Title: The Thirteen Books of Euclid’s Elements Locus: 3 vols. (Books I–XIII); GEOMETOR Digital Scriptorium Edition Year: 1908 / 1926 Publisher: Cambridge University…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "Euclid (trans. Sir Thomas L. Heath)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "euclid_heath"
+      },
+      "labels": [
+        "cite-euclid-heath"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/mascheroni/bibliography.html",
+      "url": "https://geometor.github.io/mascheroni/bibliography/",
       "kicker": "GEOMETOR • mascheroni",
-      "description": "Author: Lorenzo Mascheroni",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1800).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-mascheroni-1797",
-        "cite-carette-1798",
-        "cite-fazzari-1901",
-        "cite-mohr-1672",
-        "cite-adler-1890",
-        "cite-lemoine-1902",
-        "cite-steiner-1833",
-        "cite-euclid-heath",
-        "cite-hilbert-1899"
+        "bibliography"
+      ]
+    },
+    "bibliography/mohr-1672": {
+      "id": "bibliography/mohr-1672",
+      "docname": "bibliography/mohr-1672",
+      "type": "reference",
+      "title": "Euclides Danicus, Bestaende udi Too Deele",
+      "url": "https://geometor.github.io/mascheroni/bibliography/mohr-1672.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Author: Georg Mohr Title: Euclides Danicus, Bestaende udi Too Deele Locus: Parts I–II, 36 pp. (republished with German translation by J. Hjelmslev, Copenhagen: Høst & Søn, 1928) Year: 1672 Publisher: Jacob van…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "Euclides Danicus, Bestaende udi Too Deele",
+      "facets": {
+        "author": "Georg Mohr",
+        "year": "1672",
+        "year_sort": 1672,
+        "year_display": "1672",
+        "edition_year": "1928"
+      },
+      "bib": {
+        "citation_key": "mohr_1672"
+      },
+      "labels": [
+        "cite-mohr-1672"
       ]
     },
     "changelog": {
@@ -58,6 +100,24 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "changelog"
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/mascheroni/concordance.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following mascheroni.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "mascheroni-concordance",
+        "cite-lemoine-1902",
+        "cite-steiner-1833",
+        "cite-hilbert-1899"
+      ]
     },
     "connect": {
       "id": "connect",
@@ -5929,6 +5989,79 @@
         "person-steiner"
       ]
     },
+    "sources/adler-1890": {
+      "id": "sources/adler-1890",
+      "docname": "sources/adler-1890",
+      "type": "source_record",
+      "title": "Zur Theorie der Mascheronischen Constructionen",
+      "url": "https://geometor.github.io/mascheroni/sources/adler-1890.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Author: August Adler Title: Zur Theorie der Mascheronischen Constructionen Locus: Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Math.-Naturwiss. Classe, Bd. 99, Abt. IIa, pp. 910–916…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "Zur Theorie der Mascheronischen Constructionen",
+      "facets": {
+        "author": "August Adler",
+        "year": "1890",
+        "year_sort": 1890,
+        "year_display": "1890",
+        "edition_year": "1906"
+      },
+      "bib": {
+        "citation_key": "adler_1890"
+      },
+      "labels": [
+        "cite-adler-1890"
+      ]
+    },
+    "sources/carette-1798": {
+      "id": "sources/carette-1798",
+      "docname": "sources/carette-1798",
+      "type": "source_record",
+      "title": "Géométrie du compas, par L. Mascheroni",
+      "url": "https://geometor.github.io/mascheroni/sources/carette-1798.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Author: Lorenzo Mascheroni (trans. Antoine-Michel Carette) Title: Géométrie du compas, par L. Mascheroni Locus: xvi + 263 pp., 14 folding plates Year: 1798 (An VI) Publisher: Duprat, Libraire pour les…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "Géométrie du compas, par L. Mascheroni",
+      "facets": {
+        "author": "Lorenzo Mascheroni (trans. Antoine-Michel Carette)",
+        "year": "1798",
+        "year_sort": 1798,
+        "year_display": "1798"
+      },
+      "bib": {
+        "citation_key": "carette_1798"
+      },
+      "labels": [
+        "cite-carette-1798"
+      ]
+    },
+    "sources/fazzari-1901": {
+      "id": "sources/fazzari-1901",
+      "docname": "sources/fazzari-1901",
+      "type": "source_record",
+      "title": "La Geometria del Compasso: Nuova edizione con prefazione e note",
+      "url": "https://geometor.github.io/mascheroni/sources/fazzari-1901.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Author: Lorenzo Mascheroni (ed. Gaetano Fazzari) Title: La Geometria del Compasso: Nuova edizione con prefazione e note Locus: Prefazione storica pp. v–xvi; Testo pp. 1–152 Year: 1901 Publisher: Casa Editrice…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "La Geometria del Compasso: Nuova edizione con prefazione e note",
+      "facets": {
+        "author": "Lorenzo Mascheroni (ed. Gaetano Fazzari)",
+        "year": "1901",
+        "year_sort": 1901,
+        "year_display": "1901"
+      },
+      "bib": {
+        "citation_key": "fazzari_1901"
+      },
+      "labels": [
+        "cite-fazzari-1901"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -5941,6 +6074,31 @@
       "image_alt": "Sources",
       "labels": [
         "sources"
+      ]
+    },
+    "sources/mascheroni-1797": {
+      "id": "sources/mascheroni-1797",
+      "docname": "sources/mascheroni-1797",
+      "type": "source_record",
+      "title": "La Geometria del Compasso",
+      "url": "https://geometor.github.io/mascheroni/sources/mascheroni-1797.html",
+      "kicker": "GEOMETOR • mascheroni",
+      "description": "Author: Lorenzo Mascheroni Title: La Geometria del Compasso Locus: Libri I–XII, §§ 1–280, pp. 1–151, 14 folding plates (1797) / 108 inline figures (1901) Year: 1797 (Anno V della Repubblica Francese) Publisher…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
+      "image_alt": "La Geometria del Compasso",
+      "facets": {
+        "author": "Lorenzo Mascheroni",
+        "year": "1797",
+        "year_sort": 1797,
+        "year_display": "1797",
+        "edition_year": "1901"
+      },
+      "bib": {
+        "citation_key": "mascheroni_1797"
+      },
+      "labels": [
+        "cite-mascheroni-1797"
       ]
     },
     "sources/mascheroni-1797-compasso": {
@@ -5997,16 +6155,13 @@
     }
   },
   "labels": {
-    "bibliography": "bibliography",
-    "cite-mascheroni-1797": "bibliography",
-    "cite-carette-1798": "bibliography",
-    "cite-fazzari-1901": "bibliography",
-    "cite-mohr-1672": "bibliography",
-    "cite-adler-1890": "bibliography",
-    "cite-lemoine-1902": "bibliography",
-    "cite-steiner-1833": "bibliography",
-    "cite-euclid-heath": "bibliography",
-    "cite-hilbert-1899": "bibliography",
+    "cite-euclid-heath": "bibliography/euclid-heath",
+    "bibliography": "bibliography/index",
+    "cite-mohr-1672": "bibliography/mohr-1672",
+    "mascheroni-concordance": "concordance",
+    "cite-lemoine-1902": "concordance",
+    "cite-steiner-1833": "concordance",
+    "cite-hilbert-1899": "concordance",
     "connect": "connect",
     "mascheroni-00-preface-01-portrait-title-en": "geometria_del_compasso/00-preface/01-portrait-title/index",
     "mascheroni-00-preface-01-portrait-title-it": "geometria_del_compasso/00-preface/01-portrait-title/it",
@@ -6357,7 +6512,11 @@
     "person-mascheroni": "people/mascheroni",
     "person-mohr": "people/mohr",
     "person-steiner": "people/steiner",
+    "cite-adler-1890": "sources/adler-1890",
+    "cite-carette-1798": "sources/carette-1798",
+    "cite-fazzari-1901": "sources/fazzari-1901",
     "sources": "sources/index",
+    "cite-mascheroni-1797": "sources/mascheroni-1797",
     "source-mascheroni-1797-compasso": "sources/mascheroni-1797-compasso",
     "usage": "usage/index"
   }
