@@ -1,13 +1,15 @@
 :order: 4
 :layout: book
 :type: chapter
-:excerpt: Linear arithmetic along an un-drawn straight line (§§ 64–70, pp. 31–39, folios ``0057``–``0064``): collinear doubling and integer multiples (§§ 64–65), five compass-only solutions for segment bisection (§ 66), binary subdivision (§ 67), exact trisection (§ 68), and division into arbitrary *n* equal parts (§§ 69–70).
 :title: Book III: Multiplication & Division of Straight Distances
 :nav_title: Book III: Linear Distances
 :breadcrumb_title: Book III: Linear Distances
 :folio: 0057
 :folios: 0057
 :page: 32
+:excerpt: Linear arithmetic along an un-drawn straight line (§§ 64–70): collinear doubling and integer multiples, five compass-only segment bisection solutions, binary subdivision, exact trisection, and general n-part division.
+:card_image: 02-sec-66-bisection/0058.g1.svg
+:media_style: vector
 
 .. _mascheroni-libro-3-en:
 .. _mascheroni-libro-3-it:

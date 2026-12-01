@@ -7,6 +7,7 @@
 :folios: 0084, 0085
 :page: 58
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Refines the half-root lattice for practical drafting precision (§§ 108–109), replacing shallow acute arc crossings with near-orthogonal intersections verified by Book I metric identities.
 
 .. _mascheroni-06-book-06-03-sec-108-precision-roots-en:
 

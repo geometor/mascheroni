@@ -7,6 +7,7 @@
 :folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
 :page: III
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Gaetano Fazzari's biographical sketch of Lorenzo Mascheroni (1750–1800), tracing his Bergamo origins, Pavia professorship, Adnotationes on Euler's integral calculus, and path to the 1797 Geometry of the Compass.
 
 .. _mascheroni-00-preface-02-fazzari-biography-en:
 .. _mascheroni-prefazione-fazzari-en:

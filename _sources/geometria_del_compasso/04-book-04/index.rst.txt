@@ -1,13 +1,15 @@
 :order: 5
 :layout: book
 :type: chapter
-:excerpt: Affine and orthogonal constructions by compass alone (§§ 71–85, pp. 40–46, folios ``0065``–``0071``): adding and subtracting arbitrary distances collinearly (§§ 71–75), erecting and dropping perpendiculars (§§ 76–79), constructing parallels in two circles (§§ 80–81), and pure compass tests for collinearity, orthogonality, and parallelism (§§ 82–85).
 :title: Book IV: Addition, Perpendiculars & Parallels
 :nav_title: Book IV: Perpendiculars & Parallels
 :breadcrumb_title: Book IV: Perpendiculars & Parallels
 :folio: 0065
 :folios: 0065
 :page: 40
+:excerpt: Affine and orthogonal constructions by compass alone (§§ 71–85): collinear addition and subtraction of distances, erecting and dropping perpendiculars, two-circle parallels, and pure compass tests for collinearity, orthogonality, and parallelism.
+:card_image: 04-sec-80-parallels/0068.g3.svg
+:media_style: vector
 
 .. _mascheroni-libro-4-en:
 .. _mascheroni-libro-4-it:

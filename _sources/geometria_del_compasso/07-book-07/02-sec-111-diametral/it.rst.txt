@@ -21,4 +21,4 @@
 
 *Sol.* Col centro :math:`L`, e con un raggio arbitrario :math:`LP` si descriva un arco, che tagli l'arco :math:`BCD` in :math:`P` e :math:`Q`. Si divida l'arco :math:`PQ` per metà im :math:`m` (§ 60). Si determini la semicirconferenza :math:`mDn` (§ 64).. Saranno :math:`m` ed :math:`n` i due punti cercati.
 
-*Dim.* Essendo nella stessa distanza dai due punti :math:`P` e :math:`Q` i tre punti :math:`A, m` ed :math:`L`, saranno nella stessa retta (§ 13). Ma nella retta :math:`mA` si trova anche il punto :math:`n` estremo del diametro :math:`mn` (15, lib. IV), Dunque ecc.
+*Dim.* Essendo nella stessa distanza dai due punti :math:`P` e :math:`Q` i tre punti :math:`A, m` ed :math:`L`, saranno nella stessa retta (§ 13). Ma nella retta :math:`mA` si trova anche il punto :math:`n` estremo del diametro :math:`mn` (:ref:`15, lib. IV <euclid:iv.15>`), Dunque ecc.

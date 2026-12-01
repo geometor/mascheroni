@@ -27,7 +27,7 @@
 
 *Sol.* Trovata (§ 93) una quarta proporzionale alle tre distanze :math:`AB, ab, BC`, con questa presa per raggio, e col centro :math:`b` si descriva un arco, che passi per :math:`c`. Trovata pure una quarta proporzionale alle tre :math:`AB, ab, AC`, con essa per raggio, e col centro :math:`a` si descriva un altro arco, che tagli il primo in :math:`c`. Sarà l'angolo :math:`abc = ABC`.
 
-*Dim.* Poichè i due triangoli :math:`ABC, abc` hanno i lati proporzionali, avranno eguali gli angoli opposti ai lati proporzionali (5, lib. VI).
+*Dim.* Poichè i due triangoli :math:`ABC, abc` hanno i lati proporzionali, avranno eguali gli angoli opposti ai lati proporzionali (:ref:`5, lib. VI <euclid:vi.5>`).
 
 **115.** Servirà adunque la soluzione del Problema precedente (§ 114) a sciogliere anche il problema: Dati i tre punti (fig. 51) :math:`A, B, C` estremi agli angoli di un triangolo, e due :math:`a, b` estremi di un altro, trovare il terzo estremo :math:`c` in guisa, che il triangolo :math:`abc` riesca simile al triangolo :math:`ABC`.
 
@@ -44,7 +44,7 @@ Per quadruplicarlo si poteva ancora fare a :math:`BD = DF`.
 .. picture:: 0089.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0089, 0089.g1)
 
-*Dim.* Avendo i triangoli :math:`BAC, CAD, DAE, EAF`, ecc. tutti i lati rispettivamente eguali, saranno eguali gli angoli :math:`BAC, CAD, DAE, EAF`, ecc. (8, lib. I). Dunque ecc. Quindi essendo l'angolo :math:`BAD = DAF`, sarà anche :math:`BD = DF` (4, lib. I).
+*Dim.* Avendo i triangoli :math:`BAC, CAD, DAE, EAF`, ecc. tutti i lati rispettivamente eguali, saranno eguali gli angoli :math:`BAC, CAD, DAE, EAF`, ecc. (:ref:`8, lib. I <euclid:i.8>`). Dunque ecc. Quindi essendo l'angolo :math:`BAD = DAF`, sarà anche :math:`BD = DF` (:ref:`4, lib. I <euclid:i.4>`).
 
 **117.** *Prob.* Esaminare se l'angolo :math:`BAG` (fig. 53) dato per via dei tre punti :math:`B, A, G` sia semiretto.
 
@@ -53,4 +53,4 @@ Per quadruplicarlo si poteva ancora fare a :math:`BD = DF`.
 .. picture:: 0089.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0089, 0089.g2)
 
-*Dim.* Poichè l'angolo :math:`BAF` è duplo dell'angolo :math:`BAG` (§ 116); se l'angolo :math:`BAG` è semiretto, sarà retto :math:`BAF`; quindi :math:`BF = FE` (§ 83). Altrimenti se :math:`BAG` è minore o maggiore di un semiretto, sarà :math:`BAF` minore o maggiore di un retto; quindi :math:`BF` minore o maggiore di :math:`FE` (24, lib. I).
+*Dim.* Poichè l'angolo :math:`BAF` è duplo dell'angolo :math:`BAG` (§ 116); se l'angolo :math:`BAG` è semiretto, sarà retto :math:`BAF`; quindi :math:`BF = FE` (§ 83). Altrimenti se :math:`BAG` è minore o maggiore di un semiretto, sarà :math:`BAF` minore o maggiore di un retto; quindi :math:`BF` minore o maggiore di :math:`FE` (:ref:`24, lib. I <euclid:i.24>`).

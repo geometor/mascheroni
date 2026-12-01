@@ -7,6 +7,7 @@
 :folios: 0075
 :page: 50
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Divides any given segment in extreme and mean ratio (the Golden Section) by compass alone (§§ 97–98), pairing Mascheroni's construction with Euclid II.11 and VI.30.
 
 .. _mascheroni-05-book-05-04-sec-97-golden-section-en:
 

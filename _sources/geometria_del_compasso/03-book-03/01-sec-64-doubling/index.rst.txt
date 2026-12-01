@@ -7,6 +7,7 @@
 :folios: 0057
 :page: 32
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Doubles a straight distance collinearly (§ 64) in four circles via three hexagon-chord steps around a circle, and iterates the operation to construct arbitrary integer multiples (§ 65).
 
 .. _mascheroni-03-book-03-01-sec-64-doubling-en:
 .. _mascheroni-libro-3-sec-64-en:

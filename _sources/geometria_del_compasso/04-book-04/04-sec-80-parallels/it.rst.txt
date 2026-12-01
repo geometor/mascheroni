@@ -21,7 +21,7 @@
 
 *Sol.* Si faccia a :math:`CA = BD` (§ 11); :math:`BA = CD`. Sarà :math:`D` il punto cercato.
 
-*Dim.* Nei due triangoli :math:`CDB, CAB`, che hanno i tre lati eguali fra loro, l'angolo :math:`DCB` è eguale all'angolo :math:`CBA` (8, lib. I). Dunque :math:`CD` è parallela ad :math:`AB` (28, lib. I).
+*Dim.* Nei due triangoli :math:`CDB, CAB`, che hanno i tre lati eguali fra loro, l'angolo :math:`DCB` è eguale all'angolo :math:`CBA` (:ref:`8, lib. I <euclid:i.8>`). Dunque :math:`CD` è parallela ad :math:`AB` (:ref:`28, lib. I <euclid:i.28>`).
 
 **81.** *Prob.* Dati due punti :math:`A`, e :math:`B` d'una retta, e nn punto :math:`C` fuori di essa; collocare a questo punto :math:`C` una distanza :math:`CE`; (fig. 30); cosicchè la retta :math:`CE` sia parallela alla :math:`AB`, e sia eguale ad una data :math:`MN`.
 

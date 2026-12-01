@@ -7,6 +7,7 @@
 :folios: 0013, 0014
 :page: frontispiece
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Bibliographical frontmatter of the 1901 Palermo centenary witness (folios 0001–0015), featuring Harvard Library binding leaves, the frontispiece medallion portrait of Lorenzo Mascheroni, and Fazzari's centenary title page.
 
 .. _mascheroni-00-preface-01-portrait-title-en:
 

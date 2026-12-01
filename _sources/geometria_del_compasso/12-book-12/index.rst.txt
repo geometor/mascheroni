@@ -1,13 +1,15 @@
 :order: 13
 :layout: book
 :type: chapter
-:excerpt: Mascheroni's tour de force of applied precision geometry (§§ 193–280, pp. 120–151, folios ``0145``–``0176``): twelve chord equations for dividing circles into sexagesimal degrees, arc-minutes, and French 400-grad decimal divisions (§§ 193–266), followed by astonishingly accurate compass solutions to the classic transcendental and cubic problems — rectifying the quadrant (:math:`\pi/2`), squaring the circle (:math:`\sqrt{\pi}`), cubing the sphere, and duplicating through octuplicating the cube (:math:`\sqrt[3]{2}` to :math:`\sqrt[3]{8}`, reaching two-millionths accuracy in § 276 Sol. II!).
 :title: Book XII: Problems by Approximation
 :nav_title: Book XII: Approximations
 :breadcrumb_title: Book XII: Approximations
 :folio: 0145
 :folios: 0145
 :page: 120
+:excerpt: Applied precision geometry by compass alone (§§ 193–280): twelve chord equations for sexagesimal and 400-grad decimal circle graduation, plus ultra-accurate circle rectification, squaring, sphere cubature, and Delian cube duplication.
+:card_image: 05-sec-273-sphere-cube/0172.g1.svg
+:media_style: vector
 
 .. _mascheroni-libro-12-en:
 .. _mascheroni-libro-12-it:

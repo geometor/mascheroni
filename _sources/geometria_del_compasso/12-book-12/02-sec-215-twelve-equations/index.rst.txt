@@ -7,6 +7,7 @@
 :folios: 0152, 0153, 0154, 0155, 0156, 0157, 0158
 :page: 127
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Assembles Mascheroni's complete system of twelve logarithm-ready chord equations (§§ 215–235) governing both sexagesimal and centesimal circular instrument graduation.
 
 .. _mascheroni-12-book-12-02-sec-215-twelve-equations-en:
 

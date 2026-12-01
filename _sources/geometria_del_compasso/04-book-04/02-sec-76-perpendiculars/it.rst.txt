@@ -22,7 +22,7 @@
 
 *Sol.* Col centro :math:`B`, e colla distanza :math:`CD` per raggio si descriva un cerchio :math:`FEHG`. Col centro :math:`A`, e colla distanza :math:`AB` per raggio si descriva un arco, che tagli il cerchio in :math:`F` ed :math:`E`. Si determini la semicirconferenza :math:`FEG` (§ 64). Si divida in due egualmente l'arco :math:`GE` in :math:`H` (60). Sarà :math:`H` il punto cercato.
 
-*Dim.* Per la simiglianza de' due triangoli :math:`GEB, EBA` (§ 22) sarà l'angolo :math:`GEB = EBA`, e quindi :math:`GE` parallela a :math:`BA` (28, lib. I). Ma :math:`BH`, che divide in due egualmente l'angolo :math:`GBE`, è perpendicolare alla corda :math:`GE` (9, 11, 12 lib. I). Dunque anche alla :math:`BA` (28, lib. I). Ma è in oltre :math:`BH = CD`. Dunque :math:`H` è il punto cercato.
+*Dim.* Per la simiglianza de' due triangoli :math:`GEB, EBA` (§ 22) sarà l'angolo :math:`GEB = EBA`, e quindi :math:`GE` parallela a :math:`BA` (:ref:`28, lib. I <euclid:i.28>`). Ma :math:`BH`, che divide in due egualmente l'angolo :math:`GBE`, è perpendicolare alla corda :math:`GE` (:ref:`9 <euclid:i.9>`, :ref:`11 <euclid:i.11>`, :ref:`12 lib. I <euclid:i.12>`). Dunque anche alla :math:`BA` (:ref:`28, lib. I <euclid:i.28>`). Ma è in oltre :math:`BH = CD`. Dunque :math:`H` è il punto cercato.
 
 Se la :math:`AB` fosse troppo minore della :math:`CD`; si duplichi, o si triplichi ecc. (§ 64, 65).
 
@@ -33,4 +33,4 @@ Se la :math:`AB` fosse troppo minore della :math:`CD`; si duplichi, o si triplic
 .. picture:: 0068.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0068, 0068.g1)
 
-*Dim.* L'angolo :math:`DAB` è nel semicerchio. Dunque è retto (31, lib. III).
+*Dim.* L'angolo :math:`DAB` è nel semicerchio. Dunque è retto (:ref:`31, lib. III <euclid:iii.31>`).

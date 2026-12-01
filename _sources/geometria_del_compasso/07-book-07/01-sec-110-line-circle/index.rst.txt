@@ -7,6 +7,7 @@
 :folios: 0085, 0086
 :page: 60
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Finds the intersection points of a virtual straight line with a given circle when the line avoids the center (§ 110) in just three compass arcs by reflecting the circle's center across the line.
 
 .. _mascheroni-07-book-07-01-sec-110-line-circle-en:
 
@@ -29,7 +30,7 @@
 
 If the circle :math:`EFG` described with radius :math:`AB` (fig. 47) and center :math:`V` should not cut the circle :math:`BCD`, :math:`LM` would not cut this same circle.
 For if we conceive the straight line :math:`VA` cutting the circles at :math:`C` and :math:`F`, and :math:`CF` bisected at :math:`m`, we shall have :math:`Vm = mA`. Therefore :math:`LM` will cut :math:`VA` perpendicularly at :math:`m` (§ 14) outside the circle :math:`BCD`.
-If any other point :math:`P` is taken on the straight line :math:`LM`, in the right triangle :math:`PmA` the side :math:`PA` will be greater than :math:`mA`, because opposite to a greater angle (I.32 and 18). Therefore point :math:`P` will lie much further outside the circle than point :math:`m`. Hence at no point will the straight line :math:`LM` cut the circle :math:`BCD`.
+If any other point :math:`P` is taken on the straight line :math:`LM`, in the right triangle :math:`PmA` the side :math:`PA` will be greater than :math:`mA`, because opposite to a greater angle (:ref:`I.32 <euclid:i.32>` and :ref:`18 <euclid:i.18>`). Therefore point :math:`P` will lie much further outside the circle than point :math:`m`. Hence at no point will the straight line :math:`LM` cut the circle :math:`BCD`.
 
 .. picture:: 0086.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VII § 110 (Fig. 47): Line–Circle Intersection (Reflected Circle)

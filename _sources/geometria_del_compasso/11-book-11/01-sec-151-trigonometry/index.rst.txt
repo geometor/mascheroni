@@ -7,6 +7,7 @@
 :folios: 0111, 0112, 0113, 0114, 0115
 :page: 86
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Develops synthetic compass proofs of trigonometric sum, difference, half-angle, and chord identities (§§ 151–160) preparing the metrical constructions of Books XI and XII.
 
 .. _mascheroni-11-book-11-01-sec-151-trigonometry-en:
 
@@ -26,7 +27,7 @@ and suppose them to be, for example, :math:`Aa = 7`, :math:`BD = 8`. Multiply th
 
 If the area of the quadrilateral field :math:`ABCD` is desired, having found point :math:`a` as above, make :math:`BC = Bc`, :math:`DC = Dc`. Find on the scale the two distances :math:`Aa`, :math:`Cc`, and let them be, for example, :math:`Aa = 7`, :math:`Cc = 5`. By their sum :math:`= 12` multiply :math:`BD`, found on the scale, for example :math:`= 8`. Of the product :math:`96` take the fourth part :math:`24`. This number will express the area of quadrilateral :math:`ABCD`.
 
-*Demonstration.* :math:`Aa` is double the perpendicular falling from :math:`A` onto :math:`BD` (§ 14). But the area of triangle :math:`ABD` equals half the area of a parallelogram having :math:`BD` as base and this perpendicular as altitude (41, Book I). Hence it equals one-fourth the product of :math:`Aa` into :math:`BD`.
+*Demonstration.* :math:`Aa` is double the perpendicular falling from :math:`A` onto :math:`BD` (§ 14). But the area of triangle :math:`ABD` equals half the area of a parallelogram having :math:`BD` as base and this perpendicular as altitude (:ref:`41, Book I <euclid:i.41>`). Hence it equals one-fourth the product of :math:`Aa` into :math:`BD`.
 Likewise the area of triangle :math:`BCD` equals one-fourth the product of :math:`Cc` into :math:`BD`. Therefore the area of quadrilateral :math:`ABCD` equals one-fourth the product of the sum of the two parallels :math:`Aa`, :math:`Cc` into their perpendicular :math:`BD`.
 
 **152.** This problem may serve to measure the area of an entire plan of a polygonal field, dividing it into so many quadrilaterals and triangles by imagining straight lines therein. Other ways of reducing it to trapezoids might also be proposed, yet these may easily be gathered, whenever useful, from the method by which this problem has been solved.
@@ -44,12 +45,12 @@ Find the point :math:`P` where the two lines :math:`Dd`, :math:`Ee` intersect (�
 
 Bisect :math:`CE` at :math:`m` (§ 66). With radius :math:`mC` and center :math:`m`, describe the semicircle :math:`CpE`. Make :math:`CP = Cp`. :math:`Ep` will be the altitude of the pyramid.
 
-*Demonstration.* If in pyramid :math:`SABC` (fig. 78), which has triangle :math:`ABC` for base and :math:`S` for vertex, we draw in triangle :math:`SCB` the line :math:`S\delta` perpendicular to :math:`CB`, and in the plane of base :math:`ACB` from point :math:`\delta` erect the perpendicular :math:`\delta d`; point :math:`P`, where the perpendicular :math:`SP` from the vertex falls, will lie in it (11, Book XI).
+*Demonstration.* If in pyramid :math:`SABC` (fig. 78), which has triangle :math:`ABC` for base and :math:`S` for vertex, we draw in triangle :math:`SCB` the line :math:`S\delta` perpendicular to :math:`CB`, and in the plane of base :math:`ACB` from point :math:`\delta` erect the perpendicular :math:`\delta d`; point :math:`P`, where the perpendicular :math:`SP` from the vertex falls, will lie in it (:ref:`11, Book XI <euclid:xi.11>`).
 Likewise, if from point :math:`S` in plane :math:`SAC` we draw :math:`S\varepsilon` perpendicular to :math:`AC`, and from :math:`\varepsilon` in the plane of base :math:`ACB` we draw :math:`\varepsilon e` perpendicular to the same :math:`AC`, point :math:`P` will lie in it. Thus this point will be the intersection of the two lines :math:`\delta d`, :math:`\varepsilon e`.
 But in Figure 77, in which points :math:`D` and :math:`E` represent point :math:`S` of Figure 78, :math:`Dd` is perpendicular to :math:`BC` at a point :math:`\delta` (§ 14); so too :math:`Ee` is perpendicular to :math:`AC` at a point :math:`\varepsilon`. Therefore point :math:`P` is the one sought.
 
-Moreover, since the two triangles :math:`CPS` (fig. 78), :math:`CpE` (fig. 77) are right-angled at :math:`P` and :math:`p`, the first by supposition and the second by 31, Book III, and since :math:`CS` is the same as :math:`CE` and :math:`CP = Cp`, we shall also have :math:`PS = pE`.
-For (Fig. 78) :math:`(CS)^2 - (CP)^2 = (PS)^2` (47, Book I). Equally (Fig. 77) :math:`(CE)^2 - (Cp)^2 = (pE)^2`. But :math:`(CS)^2 - (CP)^2 = (CE)^2 - (Cp)^2`. Therefore :math:`(PS)^2 = (pE)^2`. Hence :math:`PS = pE`. Thus :math:`pE` is the altitude of the pyramid.
+Moreover, since the two triangles :math:`CPS` (fig. 78), :math:`CpE` (fig. 77) are right-angled at :math:`P` and :math:`p`, the first by supposition and the second by :ref:`31, Book III <euclid:iii.31>`, and since :math:`CS` is the same as :math:`CE` and :math:`CP = Cp`, we shall also have :math:`PS = pE`.
+For (Fig. 78) :math:`(CS)^2 - (CP)^2 = (PS)^2` (:ref:`47, Book I <euclid:i.47>`). Equally (Fig. 77) :math:`(CE)^2 - (Cp)^2 = (pE)^2`. But :math:`(CS)^2 - (CP)^2 = (CE)^2 - (Cp)^2`. Therefore :math:`(PS)^2 = (pE)^2`. Hence :math:`PS = pE`. Thus :math:`pE` is the altitude of the pyramid.
 
 .. picture:: 0113.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XI § 158 (Fig. 78): Tetrahedral Altitude & Spherical Triangle

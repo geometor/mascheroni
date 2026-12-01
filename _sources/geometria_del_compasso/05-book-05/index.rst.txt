@@ -1,13 +1,15 @@
 :order: 6
 :layout: book
 :type: chapter
-:excerpt: Compass-only ratio and proportion calculus (§§ 86–99, pp. 46–50, folios ``0071``–``0075``): third proportionals (§§ 86–92), the celebrated 4-circle concentric fourth proportional (§§ 93–95), proportional segment division (§ 96), the compass-only Golden Section (§§ 97–98), and the mean proportional (§ 99).
 :title: Book V: Proportional Distances
 :nav_title: Book V: Proportions
 :breadcrumb_title: Book V: Proportions
 :folio: 0071
 :folios: 0071
 :page: 46
+:excerpt: Compass-only ratio and proportion calculus (§§ 86–99): third proportionals across all magnitude regimes, the celebrated four-circle concentric fourth proportional, proportional segment division, Golden Section, and mean proportional.
+:card_image: 02-sec-93-fourth-prop/0073.g1.svg
+:media_style: vector
 
 .. _mascheroni-libro-5-en:
 .. _mascheroni-libro-5-it:

@@ -7,6 +7,7 @@
 :folios: 0088, 0089, 0090
 :page: 63
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Copies an angle given by three vertices, transfers triangle similarity, multiplies angles by integers, and verifies 45-degree angles by compass alone (§§ 113–117).
 
 .. _mascheroni-08-book-08-01-sec-113-angle-copy-en:
 
@@ -30,7 +31,7 @@ Although the angle :math:`abc` is not truly constructed until the straight lines
 *Solution.* Having found (§ 93) a fourth proportional to the three distances :math:`AB, ab, BC`, with this taken as radius and with center :math:`b` describe an arc passing through :math:`c`.
 Having also found a fourth proportional to the three :math:`AB, ab, AC`, with this taken as radius and with center :math:`a` describe another arc cutting the first at :math:`c`. Then angle :math:`abc = ABC`.
 
-*Demonstration.* Since the two triangles :math:`ABC, abc` have their sides proportional, they will have the angles opposite to proportional sides equal (VI.5).
+*Demonstration.* Since the two triangles :math:`ABC, abc` have their sides proportional, they will have the angles opposite to proportional sides equal (:ref:`VI.5 <euclid:vi.5>`).
 
 **115.** The solution of the preceding Problem (§ 114) will therefore also serve to solve this problem: Given the three points (fig. 51) :math:`A, B, C` at the vertices of a triangle, and two :math:`a, b` at those of another, to find the third vertex :math:`c` such that triangle :math:`abc` shall be similar to triangle :math:`ABC`.
 
@@ -44,7 +45,7 @@ Make :math:`DE = EF`. Then :math:`BAF` will be quadruple :math:`BAC`, etc.
 
 To quadruple it, one could also make :math:`BD = DF`.
 
-*Demonstration.* Since triangles :math:`BAC, CAD, DAE, EAF`, etc. have all their sides respectively equal, angles :math:`BAC, CAD, DAE, EAF`, etc. will be equal (I.8). Therefore, etc. Hence since angle :math:`BAD = DAF`, we shall also have :math:`BD = DF` (I.4).
+*Demonstration.* Since triangles :math:`BAC, CAD, DAE, EAF`, etc. have all their sides respectively equal, angles :math:`BAC, CAD, DAE, EAF`, etc. will be equal (:ref:`I.8 <euclid:i.8>`). Therefore, etc. Hence since angle :math:`BAD = DAF`, we shall also have :math:`BD = DF` (:ref:`I.4 <euclid:i.4>`).
 
 .. picture:: 0089.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VIII § 114 (Fig. 52): Angle Transfer on Concentric Arcs
@@ -59,7 +60,7 @@ If :math:`BF` is less or greater than :math:`FE`, angle :math:`BAG` will be less
 .. picture:: 0089.g2.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VIII § 115 (Fig. 53): Angle Addition on Semicircle
 
-right angle, :math:`BAF` will be less or greater than a right angle; hence :math:`BF` less or greater than :math:`FE` (I.24).
+right angle, :math:`BAF` will be less or greater than a right angle; hence :math:`BF` less or greater than :math:`FE` (:ref:`I.24 <euclid:i.24>`).
 
 .. toctree::
    :hidden:

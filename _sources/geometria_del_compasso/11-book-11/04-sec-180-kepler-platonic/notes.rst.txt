@@ -20,7 +20,7 @@ Witness & Folio Provenance
 * **Archival Witness:** :cite:`fazzari-1901` (Palermo 1901 centenary reprint of :cite:`mascheroni-1797`)
 * **Folio Span:** ``0131``–``0137`` (printed pp. ``106``–``112``)
 
-Folios ``0131``–``0137`` correspond to printed pages ``106``–``112`` (:cite:`fazzari-1901`). Paired with 300-DPI archival plates ``0132.g1.png``, ``0134.g1.png``, and calibrated 5-layer SVG ``0132.g1.svg``. Connects directly to Luca Pacioli's *De Divina Proportione* (``geometor/pacioli``) and Euclid Book XIII!
+Folios ``0131``–``0137`` correspond to printed pages ``106``–``112`` (:cite:`fazzari-1901`). Paired with 300-DPI archival plates ``0132.g1.png``, ``0134.g1.png``, and calibrated 5-layer SVG ``0132.g1.svg``. Connects directly to Luca Pacioli's *De Divina Proportione* (``geometor/pacioli``) and :ref:`Euclid Book XIII <euclid:book-xiii>`!
 
 Paired Visual Assets
 --------------------

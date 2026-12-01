@@ -7,6 +7,7 @@
 :folios: 0023, 0024, 0025, 0026, 0027, 0028, 0029
 :page: X
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Fazzari's critical survey of the reception of La Geometria del Compasso, recounting Bonaparte's session at the Institut National, Carette's 1798 French edition, and Lemoine's geometrographic praise.
 
 .. _mascheroni-00-preface-03-fazzari-critical-note-en:
 
