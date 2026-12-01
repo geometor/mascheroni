@@ -7,7 +7,7 @@
 
 *Dim.* Dalla dimostrazione del § 143 risulta essere anche la :math:`QE` terza proporzionale alle due :math:`EM, EA`, essendo anche la :math:`BAE` una retta. Sarà dunque la :math:`QE` raggio d'un cerchio, che passa pei tre punti :math:`M, A, B`; e sarà :math:`O` il centro (§ 144).
 
-Nella figura 59, nella quale il cerchio :math:`DBd` è inscritto al triangolo :math:`NLM`, avendosi la :math:`AD` perpendicolare ad :math:`LD`, e la :math:`NB` ad :math:`LB` (§ 131), i triangoli rettangoli :math:`NDA, NBL`, che hanno un angolo comune in :math:`N`, hanno anche il terzo angolo eguale (32, lib. I); quindi si ha la proporzione (4, lib. VI) :math:`NL : LB :: NA : DA`. Ma :math:`NL` è doppia di :math:`LB`; dunque anche :math:`NA` è doppia di :math:`DA`, cioè il raggio del cerchio circoscritto al triangolo equilatero è doppio del raggio del cerchio inscritto. Dunque ecc.
+Nella figura 59, nella quale il cerchio :math:`DBd` è inscritto al triangolo :math:`NLM`, avendosi la :math:`AD` perpendicolare ad :math:`LD`, e la :math:`NB` ad :math:`LB` (§ 131), i triangoli rettangoli :math:`NDA, NBL`, che hanno un angolo comune in :math:`N`, hanno anche il terzo angolo eguale (:ref:`32, lib. I <euclid:i.32>`); quindi si ha la proporzione (:ref:`4, lib. VI <euclid:vi.4>`) :math:`NL : LB :: NA : DA`. Ma :math:`NL` è doppia di :math:`LB`; dunque anche :math:`NA` è doppia di :math:`DA`, cioè il raggio del cerchio circoscritto al triangolo equilatero è doppio del raggio del cerchio inscritto. Dunque ecc.
 
 **147.** *Prob.* Ad un quadrato dato circoscrivere ed inscrivere un cerchio (fig. 73).
 
@@ -19,6 +19,6 @@ Nella figura 59, nella quale il cerchio :math:`DBd` è inscritto al triangolo :m
 .. picture:: 0109.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0109, 0109.g1)
 
-*Dim.* Se per brevità si suppone :math:`AB = 1`, si avrà :math:`AQ = \frac{1}{2}\sqrt{2}` (§ 104) :math:`= AO = BO`. Sarà dunque :math:`(AO)^2 + (BO)^2 = 1 = (AB)^2`. Quindi sarà retto l'angolo :math:`BOA` (48, lib. I), e semiretti gli angoli :math:`OAB, OBA` (5 e 32, lib. I). Essendo poi retto l'angolo :math:`BAP` del quadrato, sarà semiretto l'angolo :math:`OAP`. Dunque nei due triangoli :math:`BAO, PAO` si avrà un angolo eguale compreso fra lati eguali tra loro. Quindi sarà anche :math:`OB = OP` (4, lib. I). Nella stessa maniera si dimostra essere anche :math:`OB = OT`. Dunque il cerchio :math:`ABTP` è circoscritto al quadrato.
+*Dim.* Se per brevità si suppone :math:`AB = 1`, si avrà :math:`AQ = \frac{1}{2}\sqrt{2}` (§ 104) :math:`= AO = BO`. Sarà dunque :math:`(AO)^2 + (BO)^2 = 1 = (AB)^2`. Quindi sarà retto l'angolo :math:`BOA` (:ref:`48, lib. I <euclid:i.48>`), e semiretti gli angoli :math:`OAB, OBA` (:ref:`5 <euclid:i.5>` e :ref:`32, lib. I <euclid:i.32>`). Essendo poi retto l'angolo :math:`BAP` del quadrato, sarà semiretto l'angolo :math:`OAP`. Dunque nei due triangoli :math:`BAO, PAO` si avrà un angolo eguale compreso fra lati eguali tra loro. Quindi sarà anche :math:`OB = OP` (:ref:`4, lib. I <euclid:i.4>`). Nella stessa maniera si dimostra essere anche :math:`OB = OT`. Dunque il cerchio :math:`ABTP` è circoscritto al quadrato.
 
 La :math:`OM` è perpendicolare alla :math:`MA` (§ 83). Dunque la :math:`BA` è

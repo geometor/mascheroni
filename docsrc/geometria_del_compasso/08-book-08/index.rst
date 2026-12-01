@@ -1,13 +1,15 @@
 :order: 9
 :layout: book
 :type: chapter
-:excerpt: Angular transfer, multiplication, bisection, and trigonometric line constructions by compass alone (§§ 113–123, pp. 63–68, folios ``0088``–``0093``): copying and scaling angles given only by three vertices (§§ 113–117) and constructing sine, cosine, tangent, and secant—plus recovering the arc from each trigonometric line (§§ 118–123).
 :title: Book VIII: Angles & Trigonometric Lines
 :nav_title: Book VIII: Angles & Trig Lines
 :breadcrumb_title: Book VIII: Angles & Trig Lines
 :folio: 0088
 :folios: 0088
 :page: 63
+:excerpt: Angular transfer, multiplication, bisection, and trigonometric line constructions by compass alone (§§ 113–123): copying and scaling angles from three points and converting bidirectionally between arcs and sine, cosine, tangent, and secant.
+:card_image: 02-sec-118-trig-lines/0090.g1.svg
+:media_style: vector
 
 .. _mascheroni-libro-8-en:
 .. _mascheroni-libro-8-it:

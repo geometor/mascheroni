@@ -7,6 +7,7 @@
 :folios: 0177
 :page: 152
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Complete archival Indice (folio 0177, p. 152) and trailing endpapers of the 1901 Palermo centenary witness, indexing all twelve books of La Geometria del Compasso.
 
 .. _mascheroni-13-index-01-indice-en:
 

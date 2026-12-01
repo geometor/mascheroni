@@ -12,7 +12,7 @@ dunque lo saranno anche gli interni, e si avranno i cinque quadrati, che si vole
 
 *Sol.* Col lato del pentagono :math:`AB` preso per raggio, e coi centri :math:`A, B, C, D, E` si segnino degli archi, che si taglino in :math:`a, b, c, d, e`. Sarà fatto.
 
-*Dim.* Se si suppongano condotte le diagonali, e segnati i lati del pentagono :math:`ABCDE`, si avrà l'angolo :math:`BAC = BDA` (29, lib. III) :math:`= CAD`. Quindi :math:`Ab = bD` (6, lib. I). Si avrà poi :math:`BbA = bDA + bAD` (32, lib. I) :math:`= BAb + bAD = BAD = ABD` (5, lib. I). Quindi il triangolo :math:`ABb` sarà isoscele (6, lib. I), cioè sarà :math:`AB = Ab = bD`. Dunque ecc.
+*Dim.* Se si suppongano condotte le diagonali, e segnati i lati del pentagono :math:`ABCDE`, si avrà l'angolo :math:`BAC = BDA` (:ref:`29, lib. III <euclid:iii.29>`) :math:`= CAD`. Quindi :math:`Ab = bD` (:ref:`6, lib. I <euclid:i.6>`). Si avrà poi :math:`BbA = bDA + bAD` (:ref:`32, lib. I <euclid:i.32>`) :math:`= BAb + bAD = BAD = ABD` (:ref:`5, lib. I <euclid:i.5>`). Quindi il triangolo :math:`ABb` sarà isoscele (:ref:`6, lib. I <euclid:i.6>`), cioè sarà :math:`AB = Ab = bD`. Dunque ecc.
 
 Questa figura è il pentalfa, ossia l'igia di Pitagora.
 

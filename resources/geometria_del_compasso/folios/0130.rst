@@ -8,13 +8,13 @@
 :kind: body
 :status: ok
 
-sendo eguale a :math:`\frac{1}{2}AB \cdot Cm = \frac{1}{4}\sqrt{3}` (41, lib. I), sarà la superficie della piramide :math:`= \sqrt{3}`. Quindi il lato del quadrato, che l'agguaglia :math:`= \sqrt{\sqrt{3}}`. Ma è (fig. 88) la :math:`QR = \sqrt{\sqrt{3}}` (§ 174). Dunque la :math:`QR` è il lato del quadrato cercato. Che era il secondo.
+sendo eguale a :math:`\frac{1}{2}AB \cdot Cm = \frac{1}{4}\sqrt{3}` (:ref:`41, lib. I <euclid:i.41>`), sarà la superficie della piramide :math:`= \sqrt{3}`. Quindi il lato del quadrato, che l'agguaglia :math:`= \sqrt{\sqrt{3}}`. Ma è (fig. 88) la :math:`QR = \sqrt{\sqrt{3}}` (§ 174). Dunque la :math:`QR` è il lato del quadrato cercato. Che era il secondo.
 
-Essendo nelle piramidi eguali reciproche tra loro le basi e le altezze (9, lib. XII), si avrà :math:`1 : \sqrt{\frac{2}{3}} :: \frac{1}{4}\sqrt{3}` : alla base della piramide, che ha l'altezza :math:`= AB = 1`. Quindi sarà l'area di questa base :math:`= \frac{1}{4}\sqrt{2}`, e il lato del quadrato di quest'area :math:`= \frac{1}{2}\sqrt{\sqrt{2}} = Mm` (§ 174). Che era il terzo.
+Essendo nelle piramidi eguali reciproche tra loro le basi e le altezze (:ref:`9, lib. XII <euclid:xii.9>`), si avrà :math:`1 : \sqrt{\frac{2}{3}} :: \frac{1}{4}\sqrt{3}` : alla base della piramide, che ha l'altezza :math:`= AB = 1`. Quindi sarà l'area di questa base :math:`= \frac{1}{4}\sqrt{2}`, e il lato del quadrato di quest'area :math:`= \frac{1}{2}\sqrt{\sqrt{2}} = Mm` (§ 174). Che era il terzo.
 
 Essendo le piramidi d'altezza eguale in ragione delle basi, il quadrato eguale al triangolo :math:`ABC = \frac{1}{4}\sqrt{3}` avrà per lato :math:`\frac{1}{2}\sqrt{\sqrt{3}} = Qq` (§ 173). Che era il quarto.
 
-È poi il diametro della sfera circoscritta alla piramide tetraedra la potenza sesquialtera del lato della piramide (13, lib. XIII), cioè :math:`= \sqrt{\frac{3}{2}}`. È dunque :math:`= AN`. Che era il quinto.
+È poi il diametro della sfera circoscritta alla piramide tetraedra la potenza sesquialtera del lato della piramide (:ref:`13, lib. XIII <euclid:xiii.13>`), cioè :math:`= \sqrt{\frac{3}{2}}`. È dunque :math:`= AN`. Che era il quinto.
 
 **177.** *Prob.* Data l'altezza :math:`ST` d'una piramide (fig. 88 e 89) tetraedra regolare, trovare il suo lato :math:`AB`.
 

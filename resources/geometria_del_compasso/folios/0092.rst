@@ -19,7 +19,7 @@ in qualche punto :math:`C` della circonferenza si descriva un arco, che la tagli
 
 *Sol.* Descritto il cerchio :math:`CcK` col raggio :math:`AB` si trovi una dupla della :math:`ma` (§ 64). Fatto centro in qualche punto :math:`c` della circonferenza con questa dupla presa per raggio si tagli la circonferenza in :math:`K`. Si determini la semicirconferenza :math:`KcC` (§ 64). Si divida per metà l'arco :math:`Cc` in :math:`B` (§ 60). Sarà :math:`BC` l'arco cercato.
 
-*Dim.* Sia guidata l'altra corda :math:`Cc`. Essa sarà divisa per metà in :math:`M` ad angoli retti dal raggio :math:`AB` (§ 14). Ma anche l'angolo :math:`CcK` è retto (31, lib. III), essendo nel semicerchio :math:`CcK`. Dunque i due triangoli :math:`CMA, CcK`, che hanno un angolo comune in :math:`C` e l'altro retto, sono equiangoli tra loro (32, lib. I), e si ha (4, lib. VI) :math:`CM : Cc :: MA : cK`. Ma :math:`CM` è la metà di :math:`Cc`. Dunque :math:`MA = \frac{1}{2} cK = ma`. È poi :math:`MA` il coseno dell'arco :math:`BC`. Dunque ecc.
+*Dim.* Sia guidata l'altra corda :math:`Cc`. Essa sarà divisa per metà in :math:`M` ad angoli retti dal raggio :math:`AB` (§ 14). Ma anche l'angolo :math:`CcK` è retto (:ref:`31, lib. III <euclid:iii.31>`), essendo nel semicerchio :math:`CcK`. Dunque i due triangoli :math:`CMA, CcK`, che hanno un angolo comune in :math:`C` e l'altro retto, sono equiangoli tra loro (:ref:`32, lib. I <euclid:i.32>`), e si ha (:ref:`4, lib. VI <euclid:vi.4>`) :math:`CM : Cc :: MA : cK`. Ma :math:`CM` è la metà di :math:`Cc`. Dunque :math:`MA = \frac{1}{2} cK = ma`. È poi :math:`MA` il coseno dell'arco :math:`BC`. Dunque ecc.
 
 **122.** *Prob.* Data la tangente :math:`sb` di un arco di raggio dato :math:`AB` (fig. 55), trovare quest'arco.
 

@@ -5,7 +5,7 @@
 :language: it
 :status: transcribed
 
-al diametro :math:`BE`, e però tangente al cerchio (16, lib. III). Lo stesso si dimostra delle altre :math:`TFV, VER, RfS`. Avendo poi il triangolo :math:`BFT` i lati eguali rispettivamente ai lati del triangolo :math:`BFA`; sarà l'angolo :math:`BTF = BAF` (8, lib. I); quindi retto (§ 27). Lo stesso si dimostra degli altri angoli :math:`V, R, S`. Dunque ecc.
+al diametro :math:`BE`, e però tangente al cerchio (:ref:`16, lib. III <euclid:iii.16>`). Lo stesso si dimostra delle altre :math:`TFV, VER, RfS`. Avendo poi il triangolo :math:`BFT` i lati eguali rispettivamente ai lati del triangolo :math:`BFA`; sarà l'angolo :math:`BTF = BAF` (:ref:`8, lib. I <euclid:i.8>`); quindi retto (§ 27). Lo stesso si dimostra degli altri angoli :math:`V, R, S`. Dunque ecc.
 
 **133.** Ad un dato cerchio circoscrivere un pentagono regolare.
 

@@ -7,6 +7,7 @@
 :folios: 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168
 :page: 134
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Executes sub-arcsecond compass graduation down to single arc-minutes (§§ 236–249) and adapts the entire method to the French Republican 400-grad decimal circle (§§ 250–266).
 
 .. _mascheroni-12-book-12-03-sec-236-minutes-decimal-en:
 

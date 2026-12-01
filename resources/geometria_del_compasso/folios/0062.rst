@@ -10,7 +10,7 @@
 
 :math:`Q`, :math:`q` si descrivano due archi, che si taglino in :math:`T`. Sarà la :math:`AB` divisa in tre parti ne' due punti :math:`T`, :math:`t`.
 
-*Dim.* I punti :math:`T`, :math:`t` saranno nella retta :math:`VE` (§ 13). Sarà poi il triangolo isoscele :math:`EQT` simile all'isoscele :math:`EQV`, avendo un angolo comune in :math:`E` (5 e 32, lib. I, 4, lib. VI). Dunque :math:`(QE)^2 = ET \cdot EV` (17, lib. VI). Sostituendo in questa equazione a :math:`QE`, :math:`2AB`, e ad :math:`EV`, :math:`3AB`, ne verrà :math:`\frac{4}{3} AB = ET`; e quindi :math:`AT = \frac{1}{3} AB`. Nella stessa maniera si dimostrerà, che anche :math:`Bt` è un terzo di :math:`AB`, e quindi anche :math:`Tt`.
+*Dim.* I punti :math:`T`, :math:`t` saranno nella retta :math:`VE` (§ 13). Sarà poi il triangolo isoscele :math:`EQT` simile all'isoscele :math:`EQV`, avendo un angolo comune in :math:`E` (:ref:`5 <euclid:i.5>` e :ref:`32, lib. I <euclid:i.32>`, :ref:`4, lib. VI <euclid:vi.4>`). Dunque :math:`(QE)^2 = ET \cdot EV` (:ref:`17, lib. VI <euclid:vi.17>`). Sostituendo in questa equazione a :math:`QE`, :math:`2AB`, e ad :math:`EV`, :math:`3AB`, ne verrà :math:`\frac{4}{3} AB = ET`; e quindi :math:`AT = \frac{1}{3} AB`. Nella stessa maniera si dimostrerà, che anche :math:`Bt` è un terzo di :math:`AB`, e quindi anche :math:`Tt`.
 
 .. unit-break:: 03-book-03/05-sec-69-n-division
 

@@ -7,6 +7,7 @@
 :folios: 0032, 0033, 0034, 0035
 :page: 3
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: First part of Mascheroni's Preface (pp. 3–6), arguing that compass-only point determinations achieve greater instrumental accuracy than straightedge alignments in graduating astronomical circles.
 
 .. _mascheroni-00-preface-05-mascheroni-preface-i-en:
 .. _mascheroni-prefazione-orig-en:
@@ -41,7 +42,7 @@ Practical men know that having to slide along it with the scribing point brings 
 To these two difficulties the compass is not subject. Whenever it is firm in its opening and exceedingly fine at its points, once one point is centered immovably—which is not difficult—the other, sweeping around, marks of itself an arc so precise and exact that nothing could be more so.
 
 In reading that description I noticed that Graham met with four inconveniences. The first was that he had to work by trial. Setting aside the arc of sixty degrees, which was determined by him with the radius of the circle, all his subdivisions were executed by trial.
-The ancients furnished no means of dividing the circumference of a circle with the compass alone, other than into six; this is set forth and demonstrated in the fifteenth proposition of the fourth book of Euclid. Graham could not therefore obtain geometric precision except at a single point.
+The ancients furnished no means of dividing the circumference of a circle with the compass alone, other than into six; this is set forth and demonstrated in the :ref:`fifteenth proposition of the fourth book of Euclid <euclid:iv.15>`. Graham could not therefore obtain geometric precision except at a single point.
 
 The second inconvenience was the loss of time, which is necessarily consumed even by the most skillful in trials.
 

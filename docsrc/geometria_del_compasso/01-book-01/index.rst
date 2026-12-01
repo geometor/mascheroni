@@ -1,13 +1,15 @@
 :order: 2
 :layout: book
 :type: chapter
-:excerpt: Foundations of compass-only geometry (§§ 1–26, pp. 11–18, folios ``0040``–``0047``): equilateral circle intersections, point-pair line representation, orthogonal symmetry lemmas, isosceles metric equations, and parallelogram / Apollonius median identities.
 :title: Book I: Preliminaries
 :nav_title: Book I: Preliminaries
 :breadcrumb_title: Book I: Preliminaries
 :folio: 0040
 :folios: 0040
 :page: 11
+:excerpt: Foundations of compass-only geometry (§§ 1–26): equilateral circle intersections, point-pair representation of lines, orthogonal symmetry lemmas, isosceles metric identities, and parallelogram and Apollonius median theorems.
+:card_image: 01-sec-01-definitions/0040.g1.svg
+:media_style: vector
 
 .. _mascheroni-libro-1-en:
 .. _mascheroni-libro-1-it:

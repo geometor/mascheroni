@@ -25,7 +25,7 @@
 
 *Sol.* Col centro :math:`Q`, e col raggio :math:`Qp` si descriva un arco indefinito :math:`ApB`. Col centro :math:`p`, e col raggio :math:`MN` si descriva la semicirconferenza :math:`BAS`. Sarà :math:`AS` la terza proporzionale.
 
-*Dim.* Pel Lemma del § 22 sarà :math:`AS \cdot pQ = (Ap)^2`. Dunque :math:`AS \cdot pQ = (MN)^2`. Quindi (17, lib. VI) :math:`pQ : MN :: MN : AS`.
+*Dim.* Pel Lemma del § 22 sarà :math:`AS \cdot pQ = (Ap)^2`. Dunque :math:`AS \cdot pQ = (MN)^2`. Quindi (:ref:`17, lib. VI <euclid:vi.17>`) :math:`pQ : MN :: MN : AS`.
 
 **87.** Trovare una terza proporzionale alle due distanze :math:`Qp, MN` (fig. 36), delle quali la prima è minore della seconda, ma però maggiore della metà di quella.
 
@@ -47,14 +47,14 @@
 
 *Sol.* Col centro :math:`p`, raggio :math:`MN` si descriva un arco indefinito :math:`BAS`. Col centro :math:`Q`, raggio :math:`Qp` si descriva la semicirconferenza :math:`pbQ'` (§ 64). Col centro :math:`Q'`, raggio :math:`Q'p` si descriva un arco indefinito. Se quest'arco taglia l'arco :math:`BAS` in due punti :math:`B` ed :math:`A`; si determini la semicirconferenza :math:`BAS'` (§ 64). Col metodo dello stesso § 64 alla :math:`AS'` si aggiunga in linea retta un'eguale :math:`S'S`. Sarà :math:`AS` la terza proporzionale cercata.
 
-*Dim.* Si ha (§ 22) :math:`AS' \cdot pQ' = (Ap)^2 = (MN)^2`. Ma :math:`pQ' = 2pQ`. Dunque :math:`2AS' \cdot pQ = (MN)^2`; ossia :math:`AS \cdot pQ = (MN)^2`. Quindi (17, lib. I) :math:`pQ : MN :: MN : AS`.
+*Dim.* Si ha (§ 22) :math:`AS' \cdot pQ' = (Ap)^2 = (MN)^2`. Ma :math:`pQ' = 2pQ`. Dunque :math:`2AS' \cdot pQ = (MN)^2`; ossia :math:`AS \cdot pQ = (MN)^2`. Quindi (:ref:`17, lib. I <euclid:vi.17>`) :math:`pQ : MN :: MN : AS`.
 
 .. picture:: 0072.g3.svg
    :alt: Diagramma vettoriale calibrato (Folio 0072, 0072.g3)
 
 **90.** Se nemmeno l'arco :math:`pcQ''` descritto col centro :math:`Q'`, e col raggio :math:`Q'p` tagliasse l'arco :math:`BAS` descritto col centro :math:`p`, e col raggio :math:`MN`; si determini la semicirconferenza :math:`pcQ''`; col centro :math:`Q''`, e col raggio :math:`Q''p` si descriva un arco indefinito. Se questo taglia l'arco :math:`BAS` in due punti :math:`A` e :math:`B`; si determini la semicirconferenza :math:`BAS'` (§ 64). Si quadruplichi :math:`AS'` (§ 65), e sia :math:`AS = 4\,AS'`. Sarà questa la terza proporzionale cercata.
 
-*Dim.* Poichè si ha (§ 22) :math:`AS' \cdot pQ'' = (Ap)^2 = (MN)^2`. Quindi :math:`4\,AS' \cdot pQ = (MN)^2 = AS \cdot pQ`. Quindi (17, lib. VI) :math:`pQ : MN :: MN : AS`.
+*Dim.* Poichè si ha (§ 22) :math:`AS' \cdot pQ'' = (Ap)^2 = (MN)^2`. Quindi :math:`4\,AS' \cdot pQ = (MN)^2 = AS \cdot pQ`. Quindi (:ref:`17, lib. VI <euclid:vi.17>`) :math:`pQ : MN :: MN : AS`.
 
 **91.** Nella stessa guisa si procederebbe oltre, se nemmeno la distanza :math:`Q''p` fosse maggiore della metà della :math:`MN`; cioè si prenderebbe una distanza dupla di essa, e ottupla di :math:`Qp`, e si ottuplicherebbe la :math:`AS''`, che ne venisse determinata. Questa distanza ottupla della :math:`AS''` sarebbe la terza proporzionale cercata; e così via via.
 

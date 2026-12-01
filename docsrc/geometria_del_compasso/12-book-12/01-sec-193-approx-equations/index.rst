@@ -7,6 +7,7 @@
 :folios: 0145, 0146, 0147, 0148, 0149, 0150, 0151, 0152
 :page: 120
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Derives the foundational trigonometric chord equations of Book XII (§§ 193–214), approximating non-constructible sexagesimal degree arcs to sub-arcsecond accuracy.
 
 .. _mascheroni-12-book-12-01-sec-193-approx-equations-en:
 

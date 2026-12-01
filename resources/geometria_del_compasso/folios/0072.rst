@@ -30,7 +30,7 @@
 
 *Sol.* Col centro :math:`p`, raggio :math:`MN` si descriva un arco indefinito :math:`BAS`. Col centro :math:`Q`, raggio :math:`Qp` si descriva la semicirconferenza :math:`pbQ'` (§ 64). Col centro :math:`Q'`, raggio :math:`Q'p` si descriva un arco indefinito. Se quest'arco taglia l'arco :math:`BAS` in due punti :math:`B` ed :math:`A`; si determini la semicirconferenza :math:`BAS'` (§ 64). Col metodo dello stesso § 64 alla :math:`AS'` si aggiunga in linea retta un'eguale :math:`S'S`. Sarà :math:`AS` la terza proporzionale cercata.
 
-*Dim.* Si ha (§ 22) :math:`AS' \cdot pQ' = (Ap)^2 = (MN)^2`. Ma :math:`pQ' = 2pQ`. Dunque :math:`2AS' \cdot pQ = (MN)^2`; ossia :math:`AS \cdot pQ = (MN)^2`. Quindi (17, lib. I) :math:`pQ : MN :: MN : AS`.
+*Dim.* Si ha (§ 22) :math:`AS' \cdot pQ' = (Ap)^2 = (MN)^2`. Ma :math:`pQ' = 2pQ`. Dunque :math:`2AS' \cdot pQ = (MN)^2`; ossia :math:`AS \cdot pQ = (MN)^2`. Quindi (:ref:`17, lib. I <euclid:vi.17>`) :math:`pQ : MN :: MN : AS`.
 
 .. picture:: 0072.g3.svg
    :alt: Diagramma vettoriale calibrato (Folio 0072, 0072.g3)

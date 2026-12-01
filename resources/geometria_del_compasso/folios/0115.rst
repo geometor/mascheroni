@@ -38,4 +38,4 @@ Col centro :math:`E`, col raggio :math:`EC` si descriva un arco, che tagli il da
 
 *Dim.* Posto per brevità :math:`AB = 1`, sarà :math:`Ee = EC = BD = \sqrt{3}` (§ 2); quindi :math:`Be = BE - Ee = 2 - \sqrt{3} = Ab`; quindi :math:`be = AB - 2Ab = 2\sqrt{3} - 3 = (2 - \sqrt{3})\sqrt{3} = ec`. Sarà dunque :math:`Be : ec :: (2 - \sqrt{3}) : (2 - \sqrt{3})\sqrt{3} :: 1 : \sqrt{3}`.
 
-Ma se si suppone che la :math:`AB` sia tagliata per metà in :math:`T` dalla perpendicolare :math:`CT`; sarà pure :math:`BT : TC :: \frac{1}{2} : \frac{1}{2}\sqrt{3}` (§ 104); cioè :math:`BT : TC :: 1 : \sqrt{3}`. Dunque la :math:`ec` è parallela alla :math:`TC` (2,
+Ma se si suppone che la :math:`AB` sia tagliata per metà in :math:`T` dalla perpendicolare :math:`CT`; sarà pure :math:`BT : TC :: \frac{1}{2} : \frac{1}{2}\sqrt{3}` (§ 104); cioè :math:`BT : TC :: 1 : \sqrt{3}`. Dunque la :math:`ec` è parallela alla :math:`TC` (:ref:`2, <euclid:vi.2>`

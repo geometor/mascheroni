@@ -1,13 +1,15 @@
 :order: 11
 :layout: book
 :type: chapter
-:excerpt: Finding centers of circles, arcs, polygons, and three-point circumcircles without a straightedge (§§ 143–150, pp. 82–86, folios ``0107``–``0111``): opening with Mascheroni's celebrated solution to :term:`Napoleon's Problem <problema-di-napoleone>` (§ 143) and closing with the circumcenter through three arbitrary points (§ 150) and Mascheroni–Steiner minimal-instrument duality.
 :title: Book X: Determination of Centers & Napoleon's Problem
 :nav_title: Book X: Centers
 :breadcrumb_title: Book X: Centers
 :folio: 0107
 :folios: 0107
 :page: 82
+:excerpt: Determining centers of circles, arcs, polygons, and three-point circumcircles without a straightedge (§§ 143–150): opening with Napoleon's Problem and closing with the general circumcenter and Mascheroni–Steiner duality.
+:card_image: 01-sec-143-napoleon/0107.g1.svg
+:media_style: vector
 
 .. _mascheroni-libro-10-en:
 .. _mascheroni-libro-10-it:

@@ -10,21 +10,21 @@
 
 :math:`Qq` si bipartiranno egualmente in :math:`M` ad angoli retti, e le :math:`QP`, :math:`qp` saranno eguali.
 
-*Dim.* Poichè per l'eguaglianza de' lati de' due triangoli :math:`APB`, :math:`ApB` si ha l'angolo :math:`PAB = pAB` (8, lib. I). Ma è ancora :math:`APp = ApP` (5, lib. I). Dunque anche :math:`AMP = AMp` (Cor. Prop. 32, lib. I). Dunque entrambi retti (13, lib. I). E sarà :math:`Pp` bipartita in :math:`M` per la dimostrazione della Prop. 10, lib. I. Nella stessa maniera si dimostrerà, che si bipartono in :math:`M` la :math:`Qq` e la :math:`AB`. Dalle eguali poi :math:`QM`, e :math:`qM` togliendo le eguali :math:`PM`, :math:`pM`; i residui :math:`QP`, :math:`qp` saranno eguali.
+*Dim.* Poichè per l'eguaglianza de' lati de' due triangoli :math:`APB`, :math:`ApB` si ha l'angolo :math:`PAB = pAB` (:ref:`8, lib. I <euclid:i.8>`). Ma è ancora :math:`APp = ApP` (:ref:`5, lib. I <euclid:i.5>`). Dunque anche :math:`AMP = AMp` (:ref:`Cor. Prop. 32, lib. I <euclid:i.32>`). Dunque entrambi retti (:ref:`13, lib. I <euclid:i.13>`). E sarà :math:`Pp` bipartita in :math:`M` per la dimostrazione della :ref:`Prop. 10, lib. I <euclid:i.10>`. Nella stessa maniera si dimostrerà, che si bipartono in :math:`M` la :math:`Qq` e la :math:`AB`. Dalle eguali poi :math:`QM`, e :math:`qM` togliendo le eguali :math:`PM`, :math:`pM`; i residui :math:`QP`, :math:`qp` saranno eguali.
 
 .. unit-break:: 01-book-01/03-sec-15-metric-lemmas
 
-**15.** *Cor.* Sarà dunque :math:`(QM)^2 = (AQ)^2 - (AM)^2` (47, lib. I).
+**15.** *Cor.* Sarà dunque :math:`(QM)^2 = (AQ)^2 - (AM)^2` (:ref:`47, lib. I <euclid:i.47>`).
 
 **16.** *Lemma.* Stanti le stesse cose del § 13, sarà :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + Pp \cdot PQ`.
 
-*Dim.* Poichè è :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + 2MP \cdot PQ` (12, lib. II). Ma è :math:`2MP = Pp` (§ 14). Dunque ecc.
+*Dim.* Poichè è :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + 2MP \cdot PQ` (:ref:`12, lib. II <euclid:ii.12>`). Ma è :math:`2MP = Pp` (§ 14). Dunque ecc.
 
 **17.** *Lemma.* Sarà pure :math:`(AQ)^2 = (Ap)^2 + (pQ)^2 - pP \cdot pQ`.
 
-*Dim.* Poichè è :math:`(AQ)^2 = (Ap)^2 + (pQ)^2 - 2pM \cdot pQ` (13, lib. II). Ma è :math:`2pM = pP` (§ 14). Dunque ecc.
+*Dim.* Poichè è :math:`(AQ)^2 = (Ap)^2 + (pQ)^2 - 2pM \cdot pQ` (:ref:`13, lib. II <euclid:ii.13>`). Ma è :math:`2pM = pP` (§ 14). Dunque ecc.
 
-**18.** *Cor. I.* Essendo :math:`pQ = pP + PQ`; sarà :math:`(pQ)^2 = pP \cdot pQ + PQ \cdot pQ` (2, lib. II); quindi sottraendo :math:`pP \cdot pQ` si ha :math:`(pQ)^2 - pP \cdot pQ = PQ \cdot pQ`. E fatta la sostituzione di questo valore nel valore di :math:`(AQ)^2` del § 17, si avrà :math:`(AQ)^2 = (Ap)^2 + pQ \cdot PQ`. Donde sottraendo di qua e di là :math:`(Ap)^2`, nasce :math:`(AQ)^2 - (Ap)^2 = pQ \cdot PQ`. Se ora si eseguisca la moltiplicazione di :math:`AQ + Ap` per :math:`AQ - Ap`; si troverà :math:`(AQ + Ap)(AQ - Ap) = (AQ)^2 - (Ap)^2`. Quindi si avrà :math:`(AQ + Ap)(AQ - Ap) = pQ \cdot PQ`. Donde per la 16, lib. VI si deduce l'analogia
+**18.** *Cor. I.* Essendo :math:`pQ = pP + PQ`; sarà :math:`(pQ)^2 = pP \cdot pQ + PQ \cdot pQ` (:ref:`2, lib. II <euclid:ii.2>`); quindi sottraendo :math:`pP \cdot pQ` si ha :math:`(pQ)^2 - pP \cdot pQ = PQ \cdot pQ`. E fatta la sostituzione di questo valore nel valore di :math:`(AQ)^2` del § 17, si avrà :math:`(AQ)^2 = (Ap)^2 + pQ \cdot PQ`. Donde sottraendo di qua e di là :math:`(Ap)^2`, nasce :math:`(AQ)^2 - (Ap)^2 = pQ \cdot PQ`. Se ora si eseguisca la moltiplicazione di :math:`AQ + Ap` per :math:`AQ - Ap`; si troverà :math:`(AQ + Ap)(AQ - Ap) = (AQ)^2 - (Ap)^2`. Quindi si avrà :math:`(AQ + Ap)(AQ - Ap) = pQ \cdot PQ`. Donde per la :ref:`16, lib. VI <euclid:vi.16>` si deduce l'analogia
 
 .. math::
 

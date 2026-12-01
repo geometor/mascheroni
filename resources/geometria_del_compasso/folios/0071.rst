@@ -34,7 +34,7 @@ se ciò è; saranno parallele; se no; convergeranno dalla parte della minore.
 
 *Sol.* Col centro :math:`Q`, e col raggio :math:`Qp` si descriva un arco indefinito :math:`ApB`. Col centro :math:`p`, e col raggio :math:`MN` si descriva la semicirconferenza :math:`BAS`. Sarà :math:`AS` la terza proporzionale.
 
-*Dim.* Pel Lemma del § 22 sarà :math:`AS \cdot pQ = (Ap)^2`. Dunque :math:`AS \cdot pQ = (MN)^2`. Quindi (17, lib. VI) :math:`pQ : MN :: MN : AS`.
+*Dim.* Pel Lemma del § 22 sarà :math:`AS \cdot pQ = (Ap)^2`. Dunque :math:`AS \cdot pQ = (MN)^2`. Quindi (:ref:`17, lib. VI <euclid:vi.17>`) :math:`pQ : MN :: MN : AS`.
 
 **87.** Trovare una terza proporzionale alle due distanze :math:`Qp, MN` (fig. 36), delle quali la prima è minore della seconda, ma però maggiore della metà di quella.
 

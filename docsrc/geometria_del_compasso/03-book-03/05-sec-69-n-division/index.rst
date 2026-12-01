@@ -7,6 +7,7 @@
 :folios: 0062, 0063, 0064
 :page: 37
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Generalizes collinear extension and similar isosceles reflection to divide any distance into an arbitrary integer number n of equal parts (§§ 69–70), completing linear rational arithmetic.
 
 .. _mascheroni-03-book-03-05-sec-69-n-division-en:
 
@@ -35,8 +36,8 @@ If now to :math:`BQ` we add the equal :math:`Qq` (§ 64), then the other equals 
 form :math:`BH` seven times greater than :math:`BA`. With the extremities of this, namely points :math:`B` and :math:`H`, and with radius :math:`AB`, describe the indefinite arcs :math:`AC, GI`.
 With the same centers :math:`B` and :math:`H`, and with radius :math:`BH`, describe the two arcs :math:`HI, BC`. With center :math:`C` and the first radius :math:`AB` describe an indefinite arc :math:`BQ`. With radius :math:`CI` and center :math:`H` cut this arc at :math:`Q`; :math:`BQ` will lie along the direction of :math:`BA`, and will be the seventh part of it.
 
-*Dem.* Since triangle :math:`CQI` has sides respectively equal to triangle :math:`IHQ`, angle :math:`CIQ = IQH` (I.8), hence :math:`CI` is parallel to :math:`HQ` (I.28). And since :math:`CI` is also parallel to :math:`BH` (§ 23), point :math:`Q` will lie on :math:`BH`.
-Hence the two isosceles triangles :math:`CBQ, CBH` having a common base angle at :math:`B`, they will be similar (I.5 and 32; VI.4), and :math:`HB : BC :: BC : BQ`, or :math:`HB : AB :: AB : BQ`. Therefore as many times as :math:`HB` is greater than :math:`AB`, so many times will :math:`AB` be greater than :math:`BQ`.
+*Dem.* Since triangle :math:`CQI` has sides respectively equal to triangle :math:`IHQ`, angle :math:`CIQ = IQH` (:ref:`I.8 <euclid:i.8>`), hence :math:`CI` is parallel to :math:`HQ` (:ref:`I.28 <euclid:i.28>`). And since :math:`CI` is also parallel to :math:`BH` (§ 23), point :math:`Q` will lie on :math:`BH`.
+Hence the two isosceles triangles :math:`CBQ, CBH` having a common base angle at :math:`B`, they will be similar (:ref:`I.5 <euclid:i.5>` and :ref:`32 <euclid:i.32>`; :ref:`VI.4 <euclid:vi.4>`), and :math:`HB : BC :: BC : BQ`, or :math:`HB : AB :: AB : BQ`. Therefore as many times as :math:`HB` is greater than :math:`AB`, so many times will :math:`AB` be greater than :math:`BQ`.
 
 *Sol. II.* Let it be desired to divide :math:`AB`, for example, into five parts (fig. 23).
 
@@ -46,8 +47,8 @@ Hence the two isosceles triangles :math:`CBQ, CBH` having a common base angle at
 Having determined, as in Sol. I, :math:`BH` five times greater than :math:`AB`, with center :math:`H` and radius :math:`HB` describe an indeterminate arc :math:`CBc`.
 Now with radius :math:`BA` and center :math:`B` describe the semicircumference :math:`cCK` (§ 64). With the same radius :math:`AB` and center :math:`C` describe the arc :math:`BQ`. With radius :math:`CK` and center :math:`B` cut this arc at :math:`Q`; :math:`BQ` will be the fifth part of :math:`BA` placed along the same direction.
 
-*Dem.* The straight line :math:`BK` will lie on the continuation of :math:`Bc` (IV.15). Making therefore the due substitutions in § 22, we shall have :math:`KC \cdot BH = (BC)^2 = (AB)^2`; and hence (VI.17) :math:`BH : AB :: AB : KC`, or :math:`BH : AB :: AB : BQ`.
-As much, therefore, as :math:`BH` is greater than :math:`AB`, so much will :math:`AB` itself be greater than :math:`BQ`; and if :math:`BH = 5\,AB`, then also :math:`AB = 5\,BQ`. Moreover, from the mutual equality of the sides in the two triangles :math:`BKC, BCQ`, we shall have angle :math:`KCB = CBQ` (I.8).
+*Dem.* The straight line :math:`BK` will lie on the continuation of :math:`Bc` (:ref:`IV.15 <euclid:iv.15>`). Making therefore the due substitutions in § 22, we shall have :math:`KC \cdot BH = (BC)^2 = (AB)^2`; and hence (:ref:`VI.17 <euclid:vi.17>`) :math:`BH : AB :: AB : KC`, or :math:`BH : AB :: AB : BQ`.
+As much, therefore, as :math:`BH` is greater than :math:`AB`, so much will :math:`AB` itself be greater than :math:`BQ`; and if :math:`BH = 5\,AB`, then also :math:`AB = 5\,BQ`. Moreover, from the mutual equality of the sides in the two triangles :math:`BKC, BCQ`, we shall have angle :math:`KCB = CBQ` (:ref:`I.8 <euclid:i.8>`).
 But to angle :math:`KCB` is also equal angle :math:`CBH` (§ 22). Therefore :math:`BQ` lies along the direction of :math:`BH`.
 
 **70.** It is clearly seen that this last Problem (§ 69) can be very useful in practice for dividing into lines a given foot already divided into inches; since by its method, :math:`BH` being equal to twelve inches, :math:`BQ` will turn out equal to one twelfth of the first inch :math:`AB`, that is, to one line.

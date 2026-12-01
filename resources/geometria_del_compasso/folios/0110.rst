@@ -19,8 +19,8 @@ tangente al cerchio descritto col raggio :math:`OM`. Lo stesso si dimostra degli
 
 Se :math:`AB` è un lato del poligono, si divida per metà in :math:`T` (§ 66). Sarà :math:`OT` il raggio del cerchio inscritto, che si descriverà col medesimo centro :math:`O`. Se fosse qualunque altro :math:`Ab` uno de' lati del poligono, si divida per metà :math:`Ab` in :math:`t`. Sarà :math:`Ot` il raggio del cerchio da inscriversi col medesimo centro.
 
-*Dim.* Che :math:`O` sia il centro del cerchio, che passa pei tre punti :math:`B, A, M`, risulta dalla dimostrazione del § 14. Dunque è centro del cerchio circoscritto, poichè pei tre punti :math:`B, A, M` non si può far passare che un cerchio (25, lib. III).
+*Dim.* Che :math:`O` sia il centro del cerchio, che passa pei tre punti :math:`B, A, M`, risulta dalla dimostrazione del § 14. Dunque è centro del cerchio circoscritto, poichè pei tre punti :math:`B, A, M` non si può far passare che un cerchio (:ref:`25, lib. III <euclid:iii.25>`).
 
-È poi :math:`OT` perpendicolare alla :math:`TA` (§ 83). Quindi la :math:`TA` sarà tangente al cerchio descritto col raggio :math:`OT`, e col centro :math:`O` (16, lib. I). Lo stesso si dimostra di tutti gli altri lati eguali ad :math:`AB`. Dunque questo cerchio è inscritto al poligono, che ha per lato :math:`AB`. Istessamente si dimostra, che il cerchio descritto col raggio :math:`Ot`, e col centro :math:`O` è inscritto al poligono, che ha per lato :math:`Ab`.
+È poi :math:`OT` perpendicolare alla :math:`TA` (§ 83). Quindi la :math:`TA` sarà tangente al cerchio descritto col raggio :math:`OT`, e col centro :math:`O` (:ref:`16, lib. I <euclid:i.16>`). Lo stesso si dimostra di tutti gli altri lati eguali ad :math:`AB`. Dunque questo cerchio è inscritto al poligono, che ha per lato :math:`AB`. Istessamente si dimostra, che il cerchio descritto col raggio :math:`Ot`, e col centro :math:`O` è inscritto al poligono, che ha per lato :math:`Ab`.
 
 **149.** Se :math:`AB` è lato del poligono, nel quale si vuole inscrivere

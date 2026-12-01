@@ -21,7 +21,7 @@
 .. picture:: 0090.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0090, 0090.g1)
 
-*Dim.* Essendo l'angolo :math:`BAD` duplo di :math:`BAC` (§ 116) e duplo parimente di :math:`BAM` (33, lib. VI); sarà l'angolo :math:`BAC` lo stesso che :math:`BAM`. Ma l'angolo :math:`BAN` è la metà di :math:`BAM`. Dunque ecc.
+*Dim.* Essendo l'angolo :math:`BAD` duplo di :math:`BAC` (§ 116) e duplo parimente di :math:`BAM` (:ref:`33, lib. VI <euclid:vi.33>`); sarà l'angolo :math:`BAC` lo stesso che :math:`BAM`. Ma l'angolo :math:`BAN` è la metà di :math:`BAM`. Dunque ecc.
 
 **119.** *Prob.* Dato l'arco :math:`BC` (fig. 55) descritto col centro :math:`A`, trovare il suo seno, il coseno, la tangente e la secante.
 
@@ -32,9 +32,9 @@
 
 Col centro :math:`M`, raggio :math:`MA` si descriva un arco, che tagli, se può, la circonferenza in :math:`D` e :math:`d`. Si determini la semicirconferenza :math:`dD\delta` (§ 64). Per lo stesso § si aggiunga alla :math:`BA` la sua eguale :math:`BV`. Coi centri :math:`A` e :math:`V`, e col raggio :math:`D\delta` si descrivano due archi, che si taglino in :math:`S`. Sarà :math:`BS` la tangente, :math:`SA` la secante.
 
-*Dim.* La :math:`BA` taglia la :math:`Cc` ad angoli retti per metà in :math:`M` (§ 14). Dunque :math:`CM` è il seno, :math:`MA` è il coseno dell'arco :math:`BC`. La :math:`SB` è perpendicolare alla :math:`AB` (§ 83). La :math:`D\delta` è terza proporzionale alle due :math:`AM, AC` (§ 87); quindi anche la sua eguale :math:`AS`. Dunque nei due triangoli rettangoli :math:`AMC, ABS` si ha la proporzione :math:`AM : AC :: AB : AS`, ed invertendo (4, lib. V) :math:`AC : AM :: AS : AB`. Quindi (35, lib. V) :math:`(AC)^2 : (AM)^2 :: (AS)^2 : (AB)^2`. E sostituendo ad :math:`(AC)^2` e ad :math:`(AS)^2` i loro valori tratti dalla 47, lib. I, si avrà :math:`(AM)^2 + (MC)^2 : (AM)^2 :: (AB)^2 + (BS)^2 : (AB)^2`.
+*Dim.* La :math:`BA` taglia la :math:`Cc` ad angoli retti per metà in :math:`M` (§ 14). Dunque :math:`CM` è il seno, :math:`MA` è il coseno dell'arco :math:`BC`. La :math:`SB` è perpendicolare alla :math:`AB` (§ 83). La :math:`D\delta` è terza proporzionale alle due :math:`AM, AC` (§ 87); quindi anche la sua eguale :math:`AS`. Dunque nei due triangoli rettangoli :math:`AMC, ABS` si ha la proporzione :math:`AM : AC :: AB : AS`, ed invertendo (:ref:`4, lib. V <euclid:v.7>`) :math:`AC : AM :: AS : AB`. Quindi (:ref:`35, lib. V <euclid:vi.22>`) :math:`(AC)^2 : (AM)^2 :: (AS)^2 : (AB)^2`. E sostituendo ad :math:`(AC)^2` e ad :math:`(AS)^2` i loro valori tratti dalla :ref:`47, lib. I <euclid:i.47>`, si avrà :math:`(AM)^2 + (MC)^2 : (AM)^2 :: (AB)^2 + (BS)^2 : (AB)^2`.
 
-Quindi (17, lib. V) :math:`(MC)^2 : (AM)^2 :: (BS)^2 : (AB)^2`. Quindi (34, lib. V) :math:`MC : AM :: BS : AB`. Quindi anche i lati :math:`MC, BS` sono proporzionali. Si avrà dunque l'angolo :math:`MCA` lo stesso che :math:`BSA` (5, lib. VI). Quindi i punti :math:`A, C, S` saranno nella stessa retta, e :math:`BS` sarà la tangente ed :math:`AS` la secante dell'arco :math:`BC`.
+Quindi (:ref:`17, lib. V <euclid:v.17>`) :math:`(MC)^2 : (AM)^2 :: (BS)^2 : (AB)^2`. Quindi (:ref:`34, lib. V <euclid:vi.22>`) :math:`MC : AM :: BS : AB`. Quindi anche i lati :math:`MC, BS` sono proporzionali. Si avrà dunque l'angolo :math:`MCA` lo stesso che :math:`BSA` (:ref:`5, lib. VI <euclid:vi.5>`). Quindi i punti :math:`A, C, S` saranno nella stessa retta, e :math:`BS` sarà la tangente ed :math:`AS` la secante dell'arco :math:`BC`.
 
 Se il cerchio descritto col centro :math:`M`, raggio :math:`MA`, non tagliasse la circonferenza, o la tagliasse ad angoli troppo acuti, converrebbe ricorrere al § 89 o ai §§ 90 e 91.
 
@@ -43,7 +43,7 @@ Se il cerchio descritto col centro :math:`M`, raggio :math:`MA`, non tagliasse l
 .. picture:: 0091.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0091, 0091.g1)
 
-*Dim.* Se sia l'arco :math:`BCF` eguale al quadrante :math:`= FE`; per essere :math:`BC = QE`; sarà anche :math:`CF = FQ`. Sarà poi per le definizioni trigonometriche il seno dell'arco :math:`CF` la stessa cosa, che il coseno dell'arco :math:`BC`. La corda poi dell'arco :math:`CFQ`, doppio dell'arco :math:`CF`, sarà doppia del seno dell'arco :math:`CF`, ossia del coseno dell'arco :math:`BC`. Questa corda è :math:`CQ = AV`. Si ha poi (§ 22) :math:`AV \cdot Ee = (AB)^2`. Per essere poi retta la :math:`AmS` (§ 64) :math:`= 2Ee` e :math:`AV = 2\cos BC`; si avrà :math:`2Ee \cdot \cos BC = (AB)^2 = AS \cdot \cos BC`. Quindi :math:`\cos BC : AB :: AB : AS` (17, lib. VI). Sarà dunque :math:`AS` terza proporzionale al coseno ed al raggio; e però sarà eguale alla secante, secondo le dimostrazioni trigonometriche. È poi retto l'angolo :math:`ABS` (31, lib. III). Sarà dunque :math:`AS` la secante nella sua posizione, e quindi :math:`BS` la tangente.
+*Dim.* Se sia l'arco :math:`BCF` eguale al quadrante :math:`= FE`; per essere :math:`BC = QE`; sarà anche :math:`CF = FQ`. Sarà poi per le definizioni trigonometriche il seno dell'arco :math:`CF` la stessa cosa, che il coseno dell'arco :math:`BC`. La corda poi dell'arco :math:`CFQ`, doppio dell'arco :math:`CF`, sarà doppia del seno dell'arco :math:`CF`, ossia del coseno dell'arco :math:`BC`. Questa corda è :math:`CQ = AV`. Si ha poi (§ 22) :math:`AV \cdot Ee = (AB)^2`. Per essere poi retta la :math:`AmS` (§ 64) :math:`= 2Ee` e :math:`AV = 2\cos BC`; si avrà :math:`2Ee \cdot \cos BC = (AB)^2 = AS \cdot \cos BC`. Quindi :math:`\cos BC : AB :: AB : AS` (:ref:`17, lib. VI <euclid:vi.17>`). Sarà dunque :math:`AS` terza proporzionale al coseno ed al raggio; e però sarà eguale alla secante, secondo le dimostrazioni trigonometriche. È poi retto l'angolo :math:`ABS` (:ref:`31, lib. III <euclid:iii.31>`). Sarà dunque :math:`AS` la secante nella sua posizione, e quindi :math:`BS` la tangente.
 
 **120.** *Prob.* Dato il seno :math:`mn` (fig. 57) d'un arco d'un raggio dato :math:`AB`, trovare quest'arco.
 
@@ -58,7 +58,7 @@ Se il cerchio descritto col centro :math:`M`, raggio :math:`MA`, non tagliasse l
 
 *Sol.* Descritto il cerchio :math:`CcK` col raggio :math:`AB` si trovi una dupla della :math:`ma` (§ 64). Fatto centro in qualche punto :math:`c` della circonferenza con questa dupla presa per raggio si tagli la circonferenza in :math:`K`. Si determini la semicirconferenza :math:`KcC` (§ 64). Si divida per metà l'arco :math:`Cc` in :math:`B` (§ 60). Sarà :math:`BC` l'arco cercato.
 
-*Dim.* Sia guidata l'altra corda :math:`Cc`. Essa sarà divisa per metà in :math:`M` ad angoli retti dal raggio :math:`AB` (§ 14). Ma anche l'angolo :math:`CcK` è retto (31, lib. III), essendo nel semicerchio :math:`CcK`. Dunque i due triangoli :math:`CMA, CcK`, che hanno un angolo comune in :math:`C` e l'altro retto, sono equiangoli tra loro (32, lib. I), e si ha (4, lib. VI) :math:`CM : Cc :: MA : cK`. Ma :math:`CM` è la metà di :math:`Cc`. Dunque :math:`MA = \frac{1}{2} cK = ma`. È poi :math:`MA` il coseno dell'arco :math:`BC`. Dunque ecc.
+*Dim.* Sia guidata l'altra corda :math:`Cc`. Essa sarà divisa per metà in :math:`M` ad angoli retti dal raggio :math:`AB` (§ 14). Ma anche l'angolo :math:`CcK` è retto (:ref:`31, lib. III <euclid:iii.31>`), essendo nel semicerchio :math:`CcK`. Dunque i due triangoli :math:`CMA, CcK`, che hanno un angolo comune in :math:`C` e l'altro retto, sono equiangoli tra loro (:ref:`32, lib. I <euclid:i.32>`), e si ha (:ref:`4, lib. VI <euclid:vi.4>`) :math:`CM : Cc :: MA : cK`. Ma :math:`CM` è la metà di :math:`Cc`. Dunque :math:`MA = \frac{1}{2} cK = ma`. È poi :math:`MA` il coseno dell'arco :math:`BC`. Dunque ecc.
 
 **122.** *Prob.* Data la tangente :math:`sb` di un arco di raggio dato :math:`AB` (fig. 55), trovare quest'arco.
 

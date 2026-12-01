@@ -14,4 +14,4 @@
 § 96: Dividing a Segment in a Given Ratio — Summary
 ===================================================
 
-Compass-only proportional subdivision of a segment (§ 96, Fig. 40), answering Euclid VI.10.
+Compass-only proportional subdivision of a segment (§ 96, Fig. 40), answering :ref:`Euclid VI.10 <euclid:vi.10>`.

@@ -7,6 +7,7 @@
 :folios: 0093, 0094, 0095
 :page: 68
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Constructs similar polygons scaled in any prescribed area ratio by compass alone (§§ 124–127), combining Book VI half-roots with Book V concentric fourth proportionals.
 
 .. _mascheroni-09-book-09-01-sec-124-similar-en:
 
@@ -44,7 +45,7 @@ With the distance from :math:`v` to :math:`1` mark the two points :math:`ab`. Wi
 With centers :math:`c` and :math:`a`, and with the fourth and fifth distances taken from the inner circle (the fourth is from 3 to 4, the fifth from 4 to 5), mark two arcs intersecting at :math:`d`. In the same manner points :math:`e` and :math:`f` will be found, and the figure will be constructed.
 
 *Demonstration.* The chords of the inner circle stand to the respective chords of the outer circle as radius :math:`Ov` stands to radius :math:`OV` (§ 93), that is, as :math:`\sqrt{2}` to :math:`\sqrt{5}`. Therefore all sides of the triangles of figure :math:`abcefd` stand in the same ratio to the respective sides of the triangles of figure :math:`ABCEFD`.
-Hence the triangles of the two figures are equiangular and similar to one another (5, Book VI, def. 1). Therefore these same two polygonal figures are similar (20, Book VI), and since the proportion, or ratio of the areas of polygons, is the duplicate of the ratio of the sides (ibid.),
+Hence the triangles of the two figures are equiangular and similar to one another (:ref:`5, Book VI <euclid:vi.5>`, :ref:`def. 1 <euclid:vi.def.1>`). Therefore these same two polygonal figures are similar (:ref:`20, Book VI <euclid:vi.20>`), and since the proportion, or ratio of the areas of polygons, is the duplicate of the ratio of the sides (ibid.),
 the area of polygon :math:`abcefd` will be to the area :math:`ABCEFD` as :math:`2` to :math:`5`. Thus the area of the lesser figure will equal two fifths of the greater.
 
 From this example one sees what must be done, whatever other ratio may be desired for the area of the figure to be constructed to the given one. Two circumferences :math:`v` and :math:`V` shall be described, whose radii shall stand to one another in the ratio of the roots of the numbers forming the ratio of the areas.

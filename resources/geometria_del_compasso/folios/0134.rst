@@ -8,13 +8,13 @@
 :kind: body
 :status: ok
 
-rapporto al raggio del cerchio circoscritto, che ha la retta :math:`Bb` alla :math:`BA` (fig. 12) (§ 40). Ma posto :math:`AB = 1`, si ha :math:`Ab = \frac{1}{2}(\sqrt{5} - 1)`; :math:`(Ab)^2 = \frac{1}{4}(6 - 2\sqrt{5}) = \frac{1}{2}(3 - \sqrt{5})`; :math:`(Bb)^2 = (AB)^2 + (Ab)^2` (47, lib. I) :math:`= \frac{5 - \sqrt{5}}{2}`. Quindi si avrà :math:`Bb : AB :: \sqrt{\frac{5 - \sqrt{5}}{2}} : 1`; ma si ha
+rapporto al raggio del cerchio circoscritto, che ha la retta :math:`Bb` alla :math:`BA` (fig. 12) (§ 40). Ma posto :math:`AB = 1`, si ha :math:`Ab = \frac{1}{2}(\sqrt{5} - 1)`; :math:`(Ab)^2 = \frac{1}{4}(6 - 2\sqrt{5}) = \frac{1}{2}(3 - \sqrt{5})`; :math:`(Bb)^2 = (AB)^2 + (Ab)^2` (:ref:`47, lib. I <euclid:i.47>`) :math:`= \frac{5 - \sqrt{5}}{2}`. Quindi si avrà :math:`Bb : AB :: \sqrt{\frac{5 - \sqrt{5}}{2}} : 1`; ma si ha
 
 .. math::
 
    \sqrt{\frac{5 - \sqrt{5}}{2}} : 1 :: 1 : \sqrt{\frac{5 + \sqrt{5}}{10}}.
 
-Dunque posto il lato dell'icosaedro :math:`= 1`, sarà :math:`BD` (Fig. 92) :math:`= \sqrt{\frac{5 + \sqrt{5}}{10}}`. Si ha poi :math:`(AB)^2 = 5(BD)^2` (16, lib. 13) :math:`= \frac{5 + \sqrt{5}}{2}`. Dunque :math:`AB = \sqrt{\frac{5 + \sqrt{5}}{2}}`, e il raggio :math:`= \frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}}`.
+Dunque posto il lato dell'icosaedro :math:`= 1`, sarà :math:`BD` (Fig. 92) :math:`= \sqrt{\frac{5 + \sqrt{5}}{10}}`. Si ha poi :math:`(AB)^2 = 5(BD)^2` (:ref:`16, lib. 13 <euclid:xiii.16>`) :math:`= \frac{5 + \sqrt{5}}{2}`. Dunque :math:`AB = \sqrt{\frac{5 + \sqrt{5}}{2}}`, e il raggio :math:`= \frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}}`.
 
 **183.** *Prob.* Dato il lato :math:`AB` (Fig. 93) dei cinque corpi regolari, trovare il raggio delle diverse sfere, che li comprendono.
 

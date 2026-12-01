@@ -21,4 +21,4 @@
 .. picture:: 0111.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0111, 0111.g1)
 
-*Dim.* Vedi la 25, lib. III.
+*Dim.* Vedi la :ref:`25, lib. III <euclid:iii.25>`.

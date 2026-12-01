@@ -19,7 +19,7 @@ il cerchio, ci saranno molte maniere di dividerlo per metà (§ 66). Pel quadrat
 .. picture:: 0111.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0111, 0111.g1)
 
-*Dim.* Vedi la 25, lib. III.
+*Dim.* Vedi la :ref:`25, lib. III <euclid:iii.25>`.
 
 .. unit-break:: 11-book-11/01-sec-151-trigonometry
 

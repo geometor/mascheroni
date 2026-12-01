@@ -16,7 +16,7 @@ con esso, e coi due centri :math:`A` e :math:`B` si descrivano due archi, che si
 .. picture:: 0068.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0068, 0068.g1)
 
-*Dim.* L'angolo :math:`DAB` è nel semicerchio. Dunque è retto (31, lib. III).
+*Dim.* L'angolo :math:`DAB` è nel semicerchio. Dunque è retto (:ref:`31, lib. III <euclid:iii.31>`).
 
 .. unit-break:: 04-book-04/03-sec-78-drop-perp
 
@@ -50,6 +50,6 @@ con esso, e coi due centri :math:`A` e :math:`B` si descrivano due archi, che si
 
 *Sol.* Si faccia a :math:`CA = BD` (§ 11); :math:`BA = CD`. Sarà :math:`D` il punto cercato.
 
-*Dim.* Nei due triangoli :math:`CDB, CAB`, che hanno i tre lati eguali fra loro, l'angolo :math:`DCB` è eguale all'angolo :math:`CBA` (8, lib. I). Dunque :math:`CD` è parallela ad :math:`AB` (28, lib. I).
+*Dim.* Nei due triangoli :math:`CDB, CAB`, che hanno i tre lati eguali fra loro, l'angolo :math:`DCB` è eguale all'angolo :math:`CBA` (:ref:`8, lib. I <euclid:i.8>`). Dunque :math:`CD` è parallela ad :math:`AB` (:ref:`28, lib. I <euclid:i.28>`).
 
 **81.** *Prob.* Dati due punti :math:`A`, e :math:`B` d'una retta, e nn punto
