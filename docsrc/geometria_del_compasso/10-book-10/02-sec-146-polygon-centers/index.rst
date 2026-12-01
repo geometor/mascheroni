@@ -7,6 +7,7 @@
 :folios: 0108, 0109, 0110, 0111
 :page: 83
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Locates the circumcenters and incenters of equilateral triangles, squares, and arbitrary regular polygons using only compass intersections (§§ 146–149).
 
 .. _mascheroni-10-book-10-02-sec-146-polygon-centers-en:
 
@@ -26,7 +27,7 @@ Bisect :math:`QE` at :math:`m` (§ 66). With radius :math:`Qm` and the same cent
 
 *Demonstration.* From the demonstration of § 143 it follows that :math:`QE` is also the third proportional to :math:`EM`, :math:`EA`, since :math:`BAE` is also a straight line. Hence :math:`QE` will be the radius of a circle passing through the three points :math:`M`, :math:`A`, :math:`B`; and :math:`O` will be the center (§ 144).
 
-In figure 59, wherein the circle :math:`DBd` is inscribed in triangle :math:`NLM`, since :math:`AD` is perpendicular to :math:`LD` and :math:`NL` to :math:`LB` (§ 131), the right triangles :math:`NDA`, :math:`NBL`, having a common angle at :math:`N`, also have the third angle equal (32, Book I); hence we have the proportion (4, Book VI) :math:`NL : LB :: NA : DA`. But :math:`NL` is double :math:`LB`; therefore :math:`NA` is also double :math:`DA`, that is, the radius of the circle circumscribed to the equilateral triangle is double the radius of the inscribed circle. Hence, etc.
+In figure 59, wherein the circle :math:`DBd` is inscribed in triangle :math:`NLM`, since :math:`AD` is perpendicular to :math:`LD` and :math:`NL` to :math:`LB` (§ 131), the right triangles :math:`NDA`, :math:`NBL`, having a common angle at :math:`N`, also have the third angle equal (:ref:`32, Book I <euclid:i.32>`); hence we have the proportion (:ref:`4, Book VI <euclid:vi.4>`) :math:`NL : LB :: NA : DA`. But :math:`NL` is double :math:`LB`; therefore :math:`NA` is also double :math:`DA`, that is, the radius of the circle circumscribed to the equilateral triangle is double the radius of the inscribed circle. Hence, etc.
 
 **147.** *Problem. To circumscribe and inscribe a circle to a given square (fig. 73).*
 
@@ -36,8 +37,8 @@ With the same radius :math:`AE` and centers :math:`Q` and :math:`q`, mark two ar
 .. picture:: 0109.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book X § 147 (Fig. 73): Center of Square
 
-*Demonstration.* If for brevity we suppose :math:`AB = 1`, we shall have :math:`AQ = \frac{1}{2}\sqrt{2}` (§ 104) :math:`= AO = BO`. Therefore :math:`(AO)^2 + (BO)^2 = 1 = (AB)^2`. Hence angle :math:`BOA` will be right (48, Book I), and angles :math:`OAB`, :math:`OBA` half-right (5 and 32, Book I). Since angle :math:`BAP` of the square is right, angle :math:`OAP` will be half-right.
-Thus in the two triangles :math:`BAO`, :math:`PAO` we shall have an equal angle contained between equal sides. Hence :math:`OB = OP` (4, Book I). In the same manner :math:`OB = OT` is demonstrated. Therefore circle :math:`ABTP` is circumscribed to the square.
+*Demonstration.* If for brevity we suppose :math:`AB = 1`, we shall have :math:`AQ = \frac{1}{2}\sqrt{2}` (§ 104) :math:`= AO = BO`. Therefore :math:`(AO)^2 + (BO)^2 = 1 = (AB)^2`. Hence angle :math:`BOA` will be right (:ref:`48, Book I <euclid:i.48>`), and angles :math:`OAB`, :math:`OBA` half-right (:ref:`5 <euclid:i.5>` and :ref:`32, Book I <euclid:i.32>`). Since angle :math:`BAP` of the square is right, angle :math:`OAP` will be half-right.
+Thus in the two triangles :math:`BAO`, :math:`PAO` we shall have an equal angle contained between equal sides. Hence :math:`OB = OP` (:ref:`4, Book I <euclid:i.4>`). In the same manner :math:`OB = OT` is demonstrated. Therefore circle :math:`ABTP` is circumscribed to the square.
 
 :math:`OM` is perpendicular to :math:`MA` (§ 83).
 
@@ -53,9 +54,9 @@ If :math:`AB` is a side of the polygon, bisect it at :math:`T` (§ 66). :math:`O
 .. picture:: 0110.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book X § 148 (Fig. 74): Center of Regular Polygon by Compass
 
-*Demonstration.* That :math:`O` is the center of the circle passing through the three points :math:`B`, :math:`A`, :math:`M` follows from the demonstration of § 143. Therefore it is the center of the circumscribed circle, since through the three points :math:`B`, :math:`A`, :math:`M` only one circle can be drawn (25, Book III).
+*Demonstration.* That :math:`O` is the center of the circle passing through the three points :math:`B`, :math:`A`, :math:`M` follows from the demonstration of § 143. Therefore it is the center of the circumscribed circle, since through the three points :math:`B`, :math:`A`, :math:`M` only one circle can be drawn (:ref:`25, Book III <euclid:iii.25>`).
 
-Moreover :math:`OT` is perpendicular to :math:`TA` (§ 83). Hence :math:`TA` will be tangent to the circle described with radius :math:`OT` and center :math:`O` (16, Book I). The same is shown for all the other sides equal to :math:`AB`. Therefore this circle is inscribed in the polygon whose side is :math:`AB`.
+Moreover :math:`OT` is perpendicular to :math:`TA` (§ 83). Hence :math:`TA` will be tangent to the circle described with radius :math:`OT` and center :math:`O` (:ref:`16, Book I <euclid:i.16>`). The same is shown for all the other sides equal to :math:`AB`. Therefore this circle is inscribed in the polygon whose side is :math:`AB`.
 In like manner it is demonstrated that the circle described with radius :math:`Ot` and center :math:`O` is inscribed in the polygon whose side is :math:`Ab`.
 
 **149.** If :math:`AB` is the side of the polygon in which it is desired to inscribe the circle, there will be many ways of bisecting it (§ 66).

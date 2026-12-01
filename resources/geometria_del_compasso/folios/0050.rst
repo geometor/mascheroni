@@ -18,7 +18,7 @@
 
 *Dim.* Poichè se dagli archi eguali :math:`GF`, :math:`GB` (§ 30) si sottragono gli eguali :math:`CF`, :math:`NB` (§ 31); resteranno eguali :math:`GC`, :math:`GN`; ed essendo :math:`CN` una duodecima parte della circonferenza (§ 31); saranno :math:`GC`, :math:`GN` ventiquattresime parti di essa. Essendo poi :math:`FN = GL`; tolto via :math:`FG`; sarà :math:`NG = FL`. Dunque anche :math:`FL` sarà una ventiquattresima e la metà di :math:`FD` (§ 31). Nello stesso modo si dimostrerà essere eguali a questi gli archi :math:`DH`, :math:`HO`, :math:`FI`, :math:`IC`, così tutti gli altri determinati qui sopra.
 
-**33.** Noi ci siamo qui serviti senza citarle delle Prop. 26 e 27 del lib. III d'Euclide, che in un cerchio o in cerchj eguali le rette eguali sottendono archi eguali; il che faremo anche in seguito per brevità.
+**33.** Noi ci siamo qui serviti senza citarle delle Prop. :ref:`26 <euclid:iii.26>` e :ref:`27 del lib. III d'Euclide <euclid:iii.27>`, che in un cerchio o in cerchj eguali le rette eguali sottendono archi eguali; il che faremo anche in seguito per brevità.
 
 **34.** Gli antichi per via del centro :math:`A` col raggio :math:`AB` e col solo compasso divisero la circonferenza in sei parti eguali. Le altre divisioni le ottenevano col compasso e colla riga, prendendo varj punti fuori della circonferenza. Ora noi abbiamo trovato un punto :math:`a` tale, che solo basta a dividere la circonferenza in ventiquattro parti eguali col solo compasso. Il che è nello stesso tempo più spedito e comodo, e porta ad una divisione pratica molto più accurata dell'antica.
 

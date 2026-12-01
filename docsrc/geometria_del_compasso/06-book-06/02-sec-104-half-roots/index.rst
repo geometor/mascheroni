@@ -7,6 +7,7 @@
 :folios: 0078, 0079, 0080, 0081, 0082, 0083, 0084
 :page: 53
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Generates all twenty-five half-roots from half square root 1 through half square root 25 in a single compact compass figure (§§ 104–107) using only three base apertures.
 
 .. _mascheroni-06-book-06-02-sec-104-half-roots-en:
 
@@ -70,11 +71,11 @@ Since the angle :math:`FAR` is right (§ 27), we have :math:`(RF)^2 = (FA)^2 + (
 Since the base :math:`BAE` of the triangle :math:`BME` is bisected by the straight line :math:`AM`, we shall have by § 26, :math:`(BM)^2 + (EM)^2 = 2(AB)^2 + 2(AM)^2`; that is, :math:`(Aa)^2 + (BD)^2 = 2(AB)^2 + 2(AM)^2`; that is, :math:`2 + 3 = 2 + 2(AM)^2`. Hence :math:`6 = 4(AM)^2`; :math:`\sqrt{6} = 2AM`; :math:`AM = \frac{1}{2}\sqrt{6}`.
 
 Having compared above the points :math:`Q, T, q, E, R, A` of this Fig. 45 with the points :math:`A, q, B, Q, P, p` of Fig. 3, it will follow from § 13 that in this Fig. 45 :math:`AQ = Aq = QR = Rq`. For the same reasons, the four :math:`AP, Ap, PT, Tp` will turn out equal to one another and to these four.
-Therefore, since the two isosceles triangles :math:`PTA, QAR` have all their sides equal to each other, the angle :math:`PAT = QRA` (I.8), and since :math:`TAR` is a straight line, :math:`PA` will be parallel to :math:`QR` (I.29). Hence :math:`PQ` is also equal and parallel to :math:`AR` (I.33).
+Therefore, since the two isosceles triangles :math:`PTA, QAR` have all their sides equal to each other, the angle :math:`PAT = QRA` (:ref:`I.8 <euclid:i.8>`), and since :math:`TAR` is a straight line, :math:`PA` will be parallel to :math:`QR` (:ref:`I.29 <euclid:i.29>`). Hence :math:`PQ` is also equal and parallel to :math:`AR` (:ref:`I.33 <euclid:i.33>`).
 
-But :math:`Qq` is perpendicular to :math:`AR` (§ 14). Therefore also to :math:`PQ` (I.27).
-Next, in the two triangles :math:`PAT, RAq`, the two angles :math:`PAT, RAq` are equal (I.8), and :math:`TAR` is a straight line. Therefore, since the two angles :math:`PAT, PAR` are equal to two right angles (I.13), so also will be the two :math:`PAR, RAq`.
-Hence :math:`PAq` will also be a straight line (I.14). Therefore :math:`(Pq)^2 = (2RQ)^2 = (PQ)^2 + (Qq)^2` (I.47); that is, :math:`2 = \frac{1}{4} + (Qq)^2`; hence :math:`\frac{7}{4} = (Qq)^2`, and :math:`Qq = \frac{1}{2}\sqrt{7}`.
+But :math:`Qq` is perpendicular to :math:`AR` (§ 14). Therefore also to :math:`PQ` (:ref:`I.27 <euclid:i.27>`).
+Next, in the two triangles :math:`PAT, RAq`, the two angles :math:`PAT, RAq` are equal (:ref:`I.8 <euclid:i.8>`), and :math:`TAR` is a straight line. Therefore, since the two angles :math:`PAT, PAR` are equal to two right angles (:ref:`I.13 <euclid:i.13>`), so also will be the two :math:`PAR, RAq`.
+Hence :math:`PAq` will also be a straight line (:ref:`I.14 <euclid:i.14>`). Therefore :math:`(Pq)^2 = (2RQ)^2 = (PQ)^2 + (Qq)^2` (:ref:`I.47 <euclid:i.47>`); that is, :math:`2 = \frac{1}{4} + (Qq)^2`; hence :math:`\frac{7}{4} = (Qq)^2`, and :math:`Qq = \frac{1}{2}\sqrt{7}`.
 
 Next we have :math:`(Aa)^2 = 2` (§ 27) :math:`= \frac{8}{4}`. Hence :math:`Aa = \frac{\sqrt{8}}{\sqrt{4}} = \frac{1}{2}\sqrt{8}`.
 
@@ -82,13 +83,13 @@ Also let :math:`BR = \frac{3}{2} = \frac{1}{2}\sqrt{9}`.
 
 If we compare the points :math:`B, L, R, l, A` of this Fig. 45 with the points :math:`Q, A, p, B, P` of Fig. 3, from the equation :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + Pp \cdot PQ` of § 16 we shall obtain for this Fig. 45 the equation :math:`(BL)^2 = (LA)^2 + (AB)^2 + AR \cdot AB`; that is, :math:`(BL)^2 = 1 + 1 + \frac{1}{2} = \frac{10}{4}`. Hence :math:`BL = \frac{1}{2}\sqrt{10}`.
 
-The two triangles :math:`PSA, PBA` have their sides respectively equal. Therefore the angle :math:`SPA = PAB` (I.8). Hence :math:`PS` and :math:`BA` are parallel (I.28). But :math:`Pp` cuts :math:`BR` at right angles (§ 14). Therefore it will also be perpendicular to :math:`PS` (I.27).
-Then in the same manner as :math:`(Qq)^2 = \frac{7}{4}` was proved, it will also be proved that :math:`(Pp)^2 = \frac{7}{4}`. Hence since :math:`(pS)^2 = (Pp)^2 + (PS)^2` (I.47), we shall have :math:`(pS)^2 = \frac{7}{4} + 1 = \frac{11}{4}`; hence :math:`pS = \frac{1}{2}\sqrt{11}`.
+The two triangles :math:`PSA, PBA` have their sides respectively equal. Therefore the angle :math:`SPA = PAB` (:ref:`I.8 <euclid:i.8>`). Hence :math:`PS` and :math:`BA` are parallel (:ref:`I.28 <euclid:i.28>`). But :math:`Pp` cuts :math:`BR` at right angles (§ 14). Therefore it will also be perpendicular to :math:`PS` (:ref:`I.27 <euclid:i.27>`).
+Then in the same manner as :math:`(Qq)^2 = \frac{7}{4}` was proved, it will also be proved that :math:`(Pp)^2 = \frac{7}{4}`. Hence since :math:`(pS)^2 = (Pp)^2 + (PS)^2` (:ref:`I.47 <euclid:i.47>`), we shall have :math:`(pS)^2 = \frac{7}{4} + 1 = \frac{11}{4}`; hence :math:`pS = \frac{1}{2}\sqrt{11}`.
 
 Next we have :math:`(BD)^2 = 3` (§ 2) :math:`= \frac{12}{4}`. Hence :math:`BD = \frac{1}{2}\sqrt{12}`.
 
 We also have :math:`(HF)^2 = (HA)^2 + (AF)^2`; and since :math:`QO` is proved parallel to :math:`BE` in the same manner as was proved for :math:`PS`, the points :math:`O, P, Q, S` will lie on the same straight line, and :math:`PO = QO - PQ = 1 - \frac{1}{2} = \frac{1}{2} = PQ`.
-Therefore, since :math:`OP` is equal and parallel both to :math:`TA` and to :math:`TB`, :math:`OT, PA` will also be equal and parallel, and the two :math:`OB, PT` to each other (I.33). But it was proved above that :math:`PT = PA`. Therefore it will also be equal to these, :math:`= OT = OB`.
+Therefore, since :math:`OP` is equal and parallel both to :math:`TA` and to :math:`TB`, :math:`OT, PA` will also be equal and parallel, and the two :math:`OB, PT` to each other (:ref:`I.33 <euclid:i.33>`). But it was proved above that :math:`PT = PA`. Therefore it will also be equal to these, :math:`= OT = OB`.
 For the same reason, on the other side :math:`oT, oB` will be equal to :math:`pA = PA`. Now if we compare the points :math:`O, o, A, T, B, H` with the points :math:`A, B, Q, P, p, q` of Fig. 3, it will follow from § 14 that :math:`HB = AT = \frac{1}{2}`. Therefore :math:`(HA)^2 = (\frac{3}{2})^2 = \frac{9}{4}`; hence :math:`(HF)^2 = \frac{9}{4} + 1 = \frac{13}{4}` and :math:`HF = \frac{1}{2}\sqrt{13}`.
 
 If we compare the points :math:`E, O, H, o, A` with the points :math:`Q, A, p, B, P` of Fig. 3, from the equation :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + Pp \cdot PQ` of § 16 we shall obtain for this Figure :math:`(EO)^2 = (OA)^2 + (AE)^2 + HA \cdot AE = 1 + 1 + \frac{3}{2} = \frac{7}{2} = \frac{14}{4}`. Hence :math:`EO = \frac{1}{2}\sqrt{14}`.
@@ -103,22 +104,22 @@ By the right angle :math:`aAH` (§ 27), we have :math:`(Ha)^2 = (HA)^2 + (Aa)^2 
 Since it is proved in the same way that :math:`(AN)^2 = \frac{3}{2}`, as was proved for :math:`(AM)^2`, and likewise :math:`(An)^2 = \frac{3}{2}`; because :math:`NR` bisects the base :math:`AE` of the triangle :math:`ANE`, we shall have (§ 26) :math:`(AN)^2 + (NE)^2 = 2(AR)^2 + 2(RN)^2`; that is, :math:`\frac{3}{2} + 2 = \frac{2}{4} + 2(RN)^2`; and reducing we find :math:`(RN)^2 = \frac{3}{2} = (AN)^2`. Likewise we find :math:`(Rn)^2 = \frac{3}{2}`.
 Now if we compare the points :math:`H, N, R, n, A` of this Fig. 45 with the points :math:`Q, A, p, B, P` of Fig. 3, from the equation :math:`(AQ)^2 = (AP)^2 + (PQ)^2 + Pp \cdot PQ` of § 16 we shall obtain for Fig. 45 the equation :math:`(HN)^2 = (AN)^2 + (AH)^2 + AR \cdot AH`, that is, :math:`(HN)^2 = \frac{3}{2} + \frac{9}{4} + \frac{3}{4} = \frac{18}{4}`. Hence :math:`HN = \frac{1}{2}\sqrt{18}`.
 
-Since :math:`DR` is perpendicular to :math:`AE`, that is, to :math:`HR`, we shall have :math:`(HD)^2 = (HR)^2 + (RD)^2` (I.47) :math:`= 4 + \frac{3}{4} = \frac{19}{4}`; hence :math:`HD = \frac{1}{2}\sqrt{19}`.
+Since :math:`DR` is perpendicular to :math:`AE`, that is, to :math:`HR`, we shall have :math:`(HD)^2 = (HR)^2 + (RD)^2` (:ref:`I.47 <euclid:i.47>`) :math:`= 4 + \frac{3}{4} = \frac{19}{4}`; hence :math:`HD = \frac{1}{2}\sqrt{19}`.
 
 Since the base :math:`aA\alpha` of the triangle :math:`ag\alpha` is bisected by the straight line :math:`gA`, we shall have (§ 26) :math:`(ag)^2 + (\alpha g)^2 = 2(Aa)^2 + 2(Ag)^2`; that is, :math:`(ag)^2 + 1 = 4 + 2`; and :math:`(ag)^2 = 5 = \frac{20}{4}`; hence :math:`ag = \frac{1}{2}\sqrt{20}`.
 
-Since the two triangles :math:`HTV, AED` have their sides equal to each other, the angle :math:`VTH = DEA` (I.8), and since the points :math:`H, T, A, E` lie on the same straight line, :math:`VT` will be parallel to its equal :math:`DE` (I.29), and hence :math:`VD` is also parallel and equal to :math:`TE` (I.33).
-But :math:`Dd` is perpendicular to :math:`AE`, that is, to :math:`TE`; therefore also to :math:`VD` (I.27). Hence :math:`(dV)^2 = (VD)^2 + (Dd)^2 = (TE)^2 + (BD)^2 = (\frac{3}{2})^2 + 3` (§ 2) :math:`= \frac{9}{4} + \frac{12}{4} = \frac{21}{4}`; hence :math:`dV = \frac{1}{2}\sqrt{21}`.
+Since the two triangles :math:`HTV, AED` have their sides equal to each other, the angle :math:`VTH = DEA` (:ref:`I.8 <euclid:i.8>`), and since the points :math:`H, T, A, E` lie on the same straight line, :math:`VT` will be parallel to its equal :math:`DE` (:ref:`I.29 <euclid:i.29>`), and hence :math:`VD` is also parallel and equal to :math:`TE` (:ref:`I.33 <euclid:i.33>`).
+But :math:`Dd` is perpendicular to :math:`AE`, that is, to :math:`TE`; therefore also to :math:`VD` (:ref:`I.27 <euclid:i.27>`). Hence :math:`(dV)^2 = (VD)^2 + (Dd)^2 = (TE)^2 + (BD)^2 = (\frac{3}{2})^2 + 3` (§ 2) :math:`= \frac{9}{4} + \frac{12}{4} = \frac{21}{4}`; hence :math:`dV = \frac{1}{2}\sqrt{21}`.
 
-Having proved :math:`PS` equal and parallel to :math:`AE`, and :math:`ps` for the same reason, :math:`SE` will also be equal and parallel to :math:`AP` (I.33), and likewise :math:`sE` to :math:`Ap`. By the equality and parallelism of the three :math:`PS, TR, ps`, the equality of :math:`RS, Rs` to :math:`PT, pT`, both proved equal to :math:`AP = RQ`, will be proved in the same way.
+Having proved :math:`PS` equal and parallel to :math:`AE`, and :math:`ps` for the same reason, :math:`SE` will also be equal and parallel to :math:`AP` (:ref:`I.33 <euclid:i.33>`), and likewise :math:`sE` to :math:`Ap`. By the equality and parallelism of the three :math:`PS, TR, ps`, the equality of :math:`RS, Rs` to :math:`PT, pT`, both proved equal to :math:`AP = RQ`, will be proved in the same way.
 Comparing now the points :math:`H, S, E, s, R` of this Figure with the points :math:`Q, A, p, B, P` of Fig. 3, from the equation :math:`(AQ)^2 = (Ap)^2 + pQ \cdot PQ` (§ 18) we shall obtain for this Fig. 45, :math:`(HS)^2 = (SE)^2 + EH \cdot RH = (RQ)^2 + EH \cdot RH = \frac{2}{4} + \frac{5}{2} \cdot 2 = \frac{22}{4}`. Hence :math:`HS = \frac{1}{2}\sqrt{22}`.
 
 Since the base :math:`AE` of the triangle :math:`AME` is bisected by :math:`MR`, we shall have (§ 26) :math:`(AM)^2 + (EM)^2 = 2(RA)^2 + 2(RM)^2`; that is, :math:`\frac{6}{4} + 3 = \frac{2}{4} + 2(RM)^2`. Hence reducing we obtain :math:`(RM)^2 = 2 = (BM)^2 = (Bm)^2`; of which value :math:`(Rm)^2` is proved to be in the same way. Hence :math:`BM = MR = Rm = mB`.
 Now if we compare the four points :math:`B, M, R, m` of this Figure with the four points :math:`A, Q, B, q` of Fig. 3, since from § 15 we have :math:`(QM)^2 = (AQ)^2 - (AM)^2`, and hence :math:`4(QM)^2 = 4(AQ)^2 - 4(AM)^2`, that is, :math:`(Qq)^2 = 4(AQ)^2 - (AB)^2`, we shall have for this Fig. 45, :math:`(Mm)^2 = 4(BM)^2 - (BR)^2 = 8 - (\frac{3}{2})^2 = \frac{32}{4} - \frac{9}{4} = \frac{23}{4}`; hence :math:`Mm = \frac{1}{2}\sqrt{23}`.
 
-Since the triangles :math:`BME, BnE` have their sides equal to each other, and both have the common base :math:`BE` bisected by :math:`AM, An`, from the equation of § 26 the same value will result for the two :math:`AM, An`. Therefore, since the triangles :math:`BAM, EAn` have their sides equal to each other, the angle :math:`BAM = EAn` (I.8).
-Hence, because of the straight line :math:`BAE`, since the sum of the two angles :math:`MAB, MAE` equals two right angles (I.13), substituting for the angle :math:`MAB` its equal :math:`EAn`, the sum of the two angles :math:`MAE, EAn` will also equal two right angles.
-Therefore the two :math:`MA, An` will form a single straight line (I.14). Thus :math:`(Mn)^2 = 4(AM)^2 = \frac{24}{4}`. Hence :math:`Mn = \frac{1}{2}\sqrt{24}`.
+Since the triangles :math:`BME, BnE` have their sides equal to each other, and both have the common base :math:`BE` bisected by :math:`AM, An`, from the equation of § 26 the same value will result for the two :math:`AM, An`. Therefore, since the triangles :math:`BAM, EAn` have their sides equal to each other, the angle :math:`BAM = EAn` (:ref:`I.8 <euclid:i.8>`).
+Hence, because of the straight line :math:`BAE`, since the sum of the two angles :math:`MAB, MAE` equals two right angles (:ref:`I.13 <euclid:i.13>`), substituting for the angle :math:`MAB` its equal :math:`EAn`, the sum of the two angles :math:`MAE, EAn` will also equal two right angles.
+Therefore the two :math:`MA, An` will form a single straight line (:ref:`I.14 <euclid:i.14>`). Thus :math:`(Mn)^2 = 4(AM)^2 = \frac{24}{4}`. Hence :math:`Mn = \frac{1}{2}\sqrt{24}`.
 
 Finally :math:`HE = \frac{5}{2} = \frac{1}{2}\sqrt{25}`.
 

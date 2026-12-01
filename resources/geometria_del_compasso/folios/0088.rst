@@ -5,7 +5,7 @@
 :language: it
 :status: transcribed
 
-lati e l'angolo compreso eguale, sarà il terzo lato :math:`cd` eguale al terzo :math:`CD` (4, lib. I). Ma :math:`CD = d\delta`. Dunque il triangolo :math:`cd\delta` è isoscele. È poi isoscele anche il triangolo :math:`cCS`, e si ha la proporzione: la :math:`c\delta` alla :math:`CD`, ovvero alla :math:`d\delta`, come la :math:`Cc` alla :math:`CS`; onde viene ancora :math:`c\delta : cd :: cC : cS`. Dunque i due triangoli :math:`c\delta d, cCS` hanno gli angoli eguali tra loro (5, lib. VI). Quindi essendo l'angolo :math:`c\delta d = cCS`; sarà la :math:`CS` parallela alla :math:`\delta d` (29, lib. I), alla quale essendo pur parallela la :math:`CD`, sarà in essa il punto :math:`S`. Dunque ecc.
+lati e l'angolo compreso eguale, sarà il terzo lato :math:`cd` eguale al terzo :math:`CD` (:ref:`4, lib. I <euclid:i.4>`). Ma :math:`CD = d\delta`. Dunque il triangolo :math:`cd\delta` è isoscele. È poi isoscele anche il triangolo :math:`cCS`, e si ha la proporzione: la :math:`c\delta` alla :math:`CD`, ovvero alla :math:`d\delta`, come la :math:`Cc` alla :math:`CS`; onde viene ancora :math:`c\delta : cd :: cC : cS`. Dunque i due triangoli :math:`c\delta d, cCS` hanno gli angoli eguali tra loro (:ref:`5, lib. VI <euclid:vi.5>`). Quindi essendo l'angolo :math:`c\delta d = cCS`; sarà la :math:`CS` parallela alla :math:`\delta d` (:ref:`29, lib. I <euclid:i.29>`), alla quale essendo pur parallela la :math:`CD`, sarà in essa il punto :math:`S`. Dunque ecc.
 
 .. unit-break:: 08-book-08/01-sec-113-angle-copy
 

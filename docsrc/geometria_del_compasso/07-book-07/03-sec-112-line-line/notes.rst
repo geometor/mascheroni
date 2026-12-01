@@ -20,7 +20,7 @@ Witness & Folio Provenance
 * **Archival Witness:** :cite:`fazzari-1901` (Palermo 1901 centenary reprint of :cite:`mascheroni-1797`)
 * **Folio Span:** ``0086``–``0088`` (printed pp. ``61``–``63``)
 
-Folios ``0086``–``0088`` correspond to printed pages ``61``–``63`` (:cite:`fazzari-1901`). Paired with 300-DPI archival plates ``0087.g1.png``, ``0087.g2.png``, and calibrated 5-layer SVG ``0087.g1.svg``. Notice that Book VII proves the full equivalence with Euclid's Postulates 1–3; all remaining Books VIII–XII showcase optimized synthetic constructions.
+Folios ``0086``–``0088`` correspond to printed pages ``61``–``63`` (:cite:`fazzari-1901`). Paired with 300-DPI archival plates ``0087.g1.png``, ``0087.g2.png``, and calibrated 5-layer SVG ``0087.g1.svg``. Notice that Book VII proves the full equivalence with Euclid's :ref:`Postulate 1 <euclid:i.post.1>`, :ref:`2 <euclid:i.post.2>`, and :ref:`3 <euclid:i.post.3>`; all remaining Books VIII–XII showcase optimized synthetic constructions.
 
 Paired Visual Assets
 --------------------

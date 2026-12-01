@@ -7,6 +7,7 @@
 :folios: 0049, 0050
 :page: 20
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Divides the circumference into 8, 12, and 24 equal arcs (§§ 30–35) by compass alone, reusing only the unit radius and the single root-2 auxiliary point constructed in § 27.
 
 .. _mascheroni-02-book-02-02-sec-30-octants-en:
 
@@ -18,8 +19,8 @@
 
 *Sol.* Remaining as in § 27 (fig. 9), let :math:`AB = aG = aH` with the 1st compass, :math:`Aa = Gg = Hh` with the 3rd compass; it will also be :math:`Aa = gh`; and the circumference will be divided into eight equal parts at the points :math:`B, G, F, H, E, h, f, g`.
 
-*Dem.* Since :math:`(Aa)^2 = 2` (§ 27), we shall have :math:`(Aa)^2 = (AG)^2 + (aG)^2`. Therefore the angle :math:`aGA` will be right (I.48). Hence in the isosceles triangle :math:`aGA` the other two angles :math:`GAa, GaA`, equal to each other (I.5), will be half-right (I.32). Therefore the angle :math:`GAF`, which is the same as the angle :math:`GAa` (§ 28), will be half of :math:`BAF`.
-Thus also the arc :math:`GF = BG`. But by construction :math:`Gg = BF` (III.26). Therefore subtracting :math:`BG` from both sides, :math:`GF = Bg`. In the same way it will be demonstrated that the other arcs are equal. The circumference will thus be divided into equal parts each half of the quadrant, and hence into eight.
+*Dem.* Since :math:`(Aa)^2 = 2` (§ 27), we shall have :math:`(Aa)^2 = (AG)^2 + (aG)^2`. Therefore the angle :math:`aGA` will be right (:ref:`I.48 <euclid:i.48>`). Hence in the isosceles triangle :math:`aGA` the other two angles :math:`GAa, GaA`, equal to each other (:ref:`I.5 <euclid:i.5>`), will be half-right (:ref:`I.32 <euclid:i.32>`). Therefore the angle :math:`GAF`, which is the same as the angle :math:`GAa` (§ 28), will be half of :math:`BAF`.
+Thus also the arc :math:`GF = BG`. But by construction :math:`Gg = BF` (:ref:`III.26 <euclid:iii.26>`). Therefore subtracting :math:`BG` from both sides, :math:`GF = Bg`. In the same way it will be demonstrated that the other arcs are equal. The circumference will thus be divided into equal parts each half of the quadrant, and hence into eight.
 
 **31.** *Prob.* To divide the circumference into twelve equal parts.
 
@@ -35,7 +36,7 @@ And in the same manner it will be demonstrated that all the others are twelfth p
 *Dem.* Since if from the equal arcs :math:`GF, GB` (§ 30) we subtract the equal arcs :math:`CF, NB` (§ 31), :math:`GC, GN` will remain equal; and since :math:`CN` is a twelfth part of the circumference (§ 31), :math:`GC, GN` will be twenty-fourth parts of it. Then since :math:`FN = GL`, taking away :math:`FG`, we have :math:`NG = FL`.
 Hence :math:`FL` will also be a twenty-fourth and half of :math:`FD` (§ 31). In the same way the arcs :math:`DH, HO, FI, IC` will be proved equal to these, as well as all the others determined above.
 
-**33.** We have here used without citing them Props. 26 and 27 of Book III of Euclid, that in a circle or in equal circles equal straight lines subtend equal arcs; which we shall also do hereafter for brevity.
+**33.** We have here used without citing them Props. :ref:`26 <euclid:iii.26>` and :ref:`27 of Book III of Euclid <euclid:iii.27>`, that in a circle or in equal circles equal straight lines subtend equal arcs; which we shall also do hereafter for brevity.
 
 **34.** The ancients, using center :math:`A` with radius :math:`AB` and the compass alone, divided the circumference into six equal parts. The other divisions they obtained with compass and straightedge, taking various points outside the circumference.
 Now we have found a point :math:`a` such that it alone suffices to divide the circumference into twenty-four equal parts with the compass alone. Which is at once more expeditious and convenient, and leads to a practical division much more accurate than the ancient one.

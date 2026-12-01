@@ -8,13 +8,13 @@
 :kind: body
 :status: ok
 
-:math:`cB = BA` (15, lib. IV). Si faccia a :math:`BD = Ba = Ea` col 2° compasso; ad :math:`Aa = BF = Bf` col 3° compasso. Si avrà divisa la circonferenza in quattro parti eguali :math:`BF`, :math:`FE`, :math:`Ff`, :math:`fB`.
+:math:`cB = BA` (:ref:`15, lib. IV <euclid:iv.15>`). Si faccia a :math:`BD = Ba = Ea` col 2° compasso; ad :math:`Aa = BF = Bf` col 3° compasso. Si avrà divisa la circonferenza in quattro parti eguali :math:`BF`, :math:`FE`, :math:`Ff`, :math:`fB`.
 
-*Dim.* Essendo :math:`BAE` un diametro (15, lib. IV); e avendo i triangoli :math:`aAB`, :math:`aAE` tutti i lati eguali, e però eguali gli angoli :math:`aAB`, :math:`aAE` (8, lib. I); questi saranno retti (13, lib. I). Dunque :math:`(aB)^2 = (AB)^2 + (aA)^2` (47, lib. I); e sottraendo :math:`(AB)^2` da tutte due le parti, si ha :math:`(aB)^2 - (AB)^2 = (aA)^2`. Si faccia per brevità :math:`AB = 1`; sarà :math:`(aB)^2 = (BD)^2 = 3` (§ 2). Sarà dunque :math:`(aA)^2 = 3 - 1 = 2`, e quindi anche :math:`(BF)^2 = (aA)^2 = 2 = 1 + 1 = (AB)^2 + (AF^2)`. Dunque nel triangolo :math:`FAB` l'angolo :math:`FAB` sarà retto (48, lib. I), e però anche l'angolo :math:`FAE` (13, lib. I). Saranno dunque gli archi :math:`BF`, :math:`FE` eguali tra loro, e quarti di cerchio, come pure gli archi :math:`Bf`, :math:`fE`.
+*Dim.* Essendo :math:`BAE` un diametro (:ref:`15, lib. IV <euclid:iv.15>`); e avendo i triangoli :math:`aAB`, :math:`aAE` tutti i lati eguali, e però eguali gli angoli :math:`aAB`, :math:`aAE` (:ref:`8, lib. I <euclid:i.8>`); questi saranno retti (:ref:`13, lib. I <euclid:i.13>`). Dunque :math:`(aB)^2 = (AB)^2 + (aA)^2` (:ref:`47, lib. I <euclid:i.47>`); e sottraendo :math:`(AB)^2` da tutte due le parti, si ha :math:`(aB)^2 - (AB)^2 = (aA)^2`. Si faccia per brevità :math:`AB = 1`; sarà :math:`(aB)^2 = (BD)^2 = 3` (§ 2). Sarà dunque :math:`(aA)^2 = 3 - 1 = 2`, e quindi anche :math:`(BF)^2 = (aA)^2 = 2 = 1 + 1 = (AB)^2 + (AF^2)`. Dunque nel triangolo :math:`FAB` l'angolo :math:`FAB` sarà retto (:ref:`48, lib. I <euclid:i.48>`), e però anche l'angolo :math:`FAE` (:ref:`13, lib. I <euclid:i.13>`). Saranno dunque gli archi :math:`BF`, :math:`FE` eguali tra loro, e quarti di cerchio, come pure gli archi :math:`Bf`, :math:`fE`.
 
 **28.** *Cor.* Essendo retti gli angoli :math:`BAa`, :math:`BAF`; i tre punti :math:`A`, :math:`F`, :math:`a` saranno nella stessa retta.
 
-**29.** Abbiamo dunque già la circonferenza divisa in due parti eguali per esempio nei punti :math:`B` ed :math:`E`; in tre parti, come ne' punti :math:`B`, :math:`D`, :math:`d` (15, lib. IV); in quattro parti ne' punti :math:`B`, :math:`F`, :math:`E`, :math:`f` (§ 27); in sei parti nei punti :math:`B`, :math:`C`, :math:`D`, :math:`E`, :math:`d`, :math:`c`. (15, lib. IV).
+**29.** Abbiamo dunque già la circonferenza divisa in due parti eguali per esempio nei punti :math:`B` ed :math:`E`; in tre parti, come ne' punti :math:`B`, :math:`D`, :math:`d` (:ref:`15, lib. IV <euclid:iv.15>`); in quattro parti ne' punti :math:`B`, :math:`F`, :math:`E`, :math:`f` (§ 27); in sei parti nei punti :math:`B`, :math:`C`, :math:`D`, :math:`E`, :math:`d`, :math:`c`. (:ref:`15, lib. IV <euclid:iv.15>`).
 
 .. unit-break:: 02-book-02/02-sec-30-octants
 
@@ -22,7 +22,7 @@
 
 *Sol.* Stanti le cose come al § 27. (fig. 9), si faccia ad :math:`AB = aG = aH` compasso 1°, ad :math:`Aa = Gg = Hh` compasso 3°; sarà anche ad :math:`Aa = gh`; e la circonferenza sarà divisa in otto parti eguali ne' punti :math:`B`, :math:`G`, :math:`F`, :math:`H`, :math:`E`, :math:`h`, :math:`f`, :math:`g`.
 
-*Dim.* Poichè essendo :math:`(Aa)^2 = 2` (§ 27); sarà :math:`(Aa)^2 = (AG)^2 + (aG)^2`. Sarà dunque retto l'angolo :math:`aGA` (48, lib. I). Quindi pel triangolo isoscele :math:`aGA` gli altri due angoli :math:`GAa`, :math:`GaA` tra loro eguali (5, lib. I) saranno semiretti (32, lib. I). Dunque l'angolo :math:`GAF`, che è lo stesso coll'angolo :math:`GAa` (§ 28), sarà la metà di :math:`BAF`. Dunque anche l'arco :math:`GF = BG`. Ma per costruzione è :math:`Gg = BF` (26, lib. III). Dunque tolto di qua e di là :math:`BG`; sarà :math:`GF = Bg`. Nello stesso modo si dimostrerà, che gli altri archi sono eguali. Sarà dunque la circonferenza divisa in parti eguali ciascuna alla metà del quadrante, e però in otto.
+*Dim.* Poichè essendo :math:`(Aa)^2 = 2` (§ 27); sarà :math:`(Aa)^2 = (AG)^2 + (aG)^2`. Sarà dunque retto l'angolo :math:`aGA` (:ref:`48, lib. I <euclid:i.48>`). Quindi pel triangolo isoscele :math:`aGA` gli altri due angoli :math:`GAa`, :math:`GaA` tra loro eguali (:ref:`5, lib. I <euclid:i.5>`) saranno semiretti (:ref:`32, lib. I <euclid:i.32>`). Dunque l'angolo :math:`GAF`, che è lo stesso coll'angolo :math:`GAa` (§ 28), sarà la metà di :math:`BAF`. Dunque anche l'arco :math:`GF = BG`. Ma per costruzione è :math:`Gg = BF` (:ref:`26, lib. III <euclid:iii.26>`). Dunque tolto di qua e di là :math:`BG`; sarà :math:`GF = Bg`. Nello stesso modo si dimostrerà, che gli altri archi sono eguali. Sarà dunque la circonferenza divisa in parti eguali ciascuna alla metà del quadrante, e però in otto.
 
 **31.** *Prob.* Dividere la circonferenza in dodici parti eguali.
 

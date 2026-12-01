@@ -7,6 +7,7 @@
 :folios: 0068
 :page: 43
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Reflects any external point orthogonally across a virtual line in two circles (§ 78) and bisects the reflection chord to drop the exact perpendicular foot (§ 79).
 
 .. _mascheroni-04-book-04-03-sec-78-drop-perp-en:
 

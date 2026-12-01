@@ -7,6 +7,7 @@
 :folios: 0171, 0172, 0173, 0174, 0175, 0176
 :page: 147
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Concludes the treatise with compass approximations for cubing the sphere and duplicating through octuplicating the cube (§§ 273–280), reaching two-millionths accuracy for the cube root of 2.
 
 .. _mascheroni-12-book-12-05-sec-273-sphere-cube-en:
 
@@ -30,7 +31,7 @@
 .. picture:: 0172.g2.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book XII § 274 (Fig. 105): Cube-Sphere Arc Construction
 
-*Demonstration.* The arc :math:`FL` will be :math:`= 60^\circ` (15, Book IV). Moreover (putting :math:`AB = 1`), we have :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0.4142136`, which is found to be the chord of :math:`23^\circ 54' \frac{976}{2846}`. Hence the arc :math:`LM` will be :math:`= 36^\circ 5' \frac{1870}{2846}`, which has for its chord :math:`0.6195986`.
+*Demonstration.* The arc :math:`FL` will be :math:`= 60^\circ` (:ref:`15, Book IV <euclid:iv.15>`). Moreover (putting :math:`AB = 1`), we have :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0.4142136`, which is found to be the chord of :math:`23^\circ 54' \frac{976}{2846}`. Hence the arc :math:`LM` will be :math:`= 36^\circ 5' \frac{1870}{2846}`, which has for its chord :math:`0.6195986`.
 Now since, as is known, the volume of a sphere of radius :math:`R` is expressed by the formula :math:`\frac{4}{3}\pi R^3`, setting :math:`\frac{4}{3}\pi R^3 = 1`, which is the volume of the given cube, we shall have :math:`\log R = \frac{\log 3 - \log 4 - \log \pi}{3} = -1 + 0.7926371 = \log 0.6203504`. The error committed in defect therefore does not reach :math:`0.0008`.
 
 **275.** All these approximations in the rectification, quadrature, and cubature of the circumference, the circle, and the sphere, and in the inverse Problems, leaving no errors of one-thousandth of the radius, are judged to be sufficient for practice.
@@ -80,13 +81,13 @@ With radius :math:`BD`, center :math:`B`, describe the arc :math:`d\tau\delta Da
 
 Since the arc :math:`OFG = 105^\circ` (§ 29, 30), its chord will be :math:`OG = 2\sin 52^\circ 30' = 1.5867066`. Moreover we have :math:`\sqrt[3]{4} = 1.5874007`. The defect therefore is about :math:`0.0007`.
 
-Next, the arc :math:`EL` will be :math:`= \frac{5}{24}` of the circumference (§ 32) :math:`= 75^\circ`. If in equation (4) we introduce :math:`A' = 75^\circ`, the arc :math:`A = B\omega` results :math:`= 32^\circ 27' \frac{27}{2454}`. Hence :math:`F\omega` will be :math:`= 57^\circ 32' \frac{2427}{2454}`. Then since :math:`FO = 60^\circ` (15, Book IV), the arc :math:`OF\omega` will be :math:`= 117^\circ 32' \frac{2427}{2454}`, which has for its chord :math:`1.7102744`. Moreover we have :math:`\sqrt[3]{5} = 1.7099757`. The excess therefore does not reach :math:`0.0003`.
+Next, the arc :math:`EL` will be :math:`= \frac{5}{24}` of the circumference (§ 32) :math:`= 75^\circ`. If in equation (4) we introduce :math:`A' = 75^\circ`, the arc :math:`A = B\omega` results :math:`= 32^\circ 27' \frac{27}{2454}`. Hence :math:`F\omega` will be :math:`= 57^\circ 32' \frac{2427}{2454}`. Then since :math:`FO = 60^\circ` (:ref:`15, Book IV <euclid:iv.15>`), the arc :math:`OF\omega` will be :math:`= 117^\circ 32' \frac{2427}{2454}`, which has for its chord :math:`1.7102744`. Moreover we have :math:`\sqrt[3]{5} = 1.7099757`. The excess therefore does not reach :math:`0.0003`.
 
 Since :math:`BD = B\tau = D\pi = \sqrt{3}` and :math:`D\tau = B\pi = 1`, we shall have (§ 23) :math:`\pi\tau \cdot BD = (BD)^2 - (B\pi)^2`; that is, :math:`\pi\tau \cdot \sqrt{3} = 2`; hence :math:`\pi\tau = \frac{2}{\sqrt{3}} = 1.1547005`, which is found to be the chord of :math:`70^\circ 31' \frac{1725}{2375} = B\varepsilon`. Therefore the arc :math:`cB\varepsilon` will be :math:`= 130^\circ 31' \frac{1725}{2375}`, which has for its chord :math:`1.8164964`.
 
 Moreover we have :math:`\sqrt[3]{6} = 1.8171204`. Therefore a defect less than :math:`0.0007` is committed.
 
-The two triangles :math:`C\delta p`, :math:`Bp\delta`, having their sides respectively equal, will be equal (8, 26 Book I); and being on the same base :math:`p\delta`, they will lie between the same parallels :math:`p\delta`, :math:`BC` (39, Book I). Therefore the angle :math:`BC\delta` will be :math:`= B\delta p` (27, Book I). Hence :math:`\cos CB\delta = \frac{1}{6}\sqrt{11}` (§ 272) :math:`= \cos B\delta p`. Moreover we have from Trigonometry :math:`(Bp)^2 = (B\delta)^2 + (p\delta)^2 - 2 B\delta \cdot p\delta \cos B\delta p`;
+The two triangles :math:`C\delta p`, :math:`Bp\delta`, having their sides respectively equal, will be equal (:ref:`8 <euclid:i.8>`, :ref:`26 Book I <euclid:i.26>`); and being on the same base :math:`p\delta`, they will lie between the same parallels :math:`p\delta`, :math:`BC` (:ref:`39, Book I <euclid:i.39>`). Therefore the angle :math:`BC\delta` will be :math:`= B\delta p` (:ref:`27, Book I <euclid:i.27>`). Hence :math:`\cos CB\delta = \frac{1}{6}\sqrt{11}` (§ 272) :math:`= \cos B\delta p`. Moreover we have from Trigonometry :math:`(Bp)^2 = (B\delta)^2 + (p\delta)^2 - 2 B\delta \cdot p\delta \cos B\delta p`;
 and since :math:`Bp = C\delta`, because it is determined by the same construction, we shall have :math:`4 - \frac{1}{3}\sqrt{33} = 3 + (p\delta)^2 - 2 p\delta \cdot \sqrt{3} \cdot \frac{1}{6}\sqrt{11}`; hence :math:`1 - \frac{1}{3}\sqrt{33} = (p\delta)^2 - p\delta \cdot \frac{1}{3}\sqrt{33}`. Adding to both sides of the equation the square of :math:`\frac{1}{6}\sqrt{33}`, there will result :math:`\left(1 - \frac{1}{6}\sqrt{33}\right)^2 = \left(p\delta - \frac{1}{6}\sqrt{33}\right)^2`; hence :math:`p\delta - \frac{1}{6}\sqrt{33} = \pm \left(1 - \frac{1}{6}\sqrt{33}\right)`.
 Moreover we have (§ 23) :math:`p\delta \cdot dE = (dE)^2 - (pd)^2`; that is, :math:`p\delta = 1 - (pd)^2`, and hence less than unity; therefore we shall determine :math:`p\delta = \frac{1}{3}\sqrt{33} - 1 = 0.9148541`, which is found to be the chord of :math:`54^\circ 26' \frac{1408}{2586}`. Moreover we have :math:`q\tau = LM` of Fig. 103 :math:`=` the chord of the arc :math:`31^\circ 28' \frac{2518}{2799}` (§ 270).
 Therefore the arc :math:`cB\mu\nu = 60^\circ + 54^\circ 26' \frac{1408}{2588} + 31^\circ 28' \frac{2513}{2799} = 145^\circ 55' \frac{1607}{1022}`, of which arc the chord is found to be :math:`c\nu = 1.9122214`. Moreover we have :math:`\sqrt[3]{7} = 1.9129309`. Therefore a defect less than :math:`0.000702` is committed.

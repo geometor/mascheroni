@@ -30,4 +30,4 @@ il lato di un cubo eguale prossimamente in solidità alla medesima.
 .. picture:: 0172.g2.png
    :alt: Figura archivistica (Palermo 1901, Folio 0172, 0172.g2)
 
-*Dim.* Sarà l'arco :math:`FL = 60^\circ` (15, lib. IV). Si ha poi (posto :math:`AB = 1`) :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0{,}4142136`, che si trova
+*Dim.* Sarà l'arco :math:`FL = 60^\circ` (:ref:`15, lib. IV <euclid:iv.15>`). Si ha poi (posto :math:`AB = 1`) :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0{,}4142136`, che si trova

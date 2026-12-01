@@ -26,7 +26,7 @@ Parimente si ha :math:`\alpha M : \alpha g :: MR : gr`, cioè :math:`2 : 1 :: \s
 
 Si ha egualmente :math:`\alpha M : \alpha B :: MS : Bs`. Ma :math:`MS = bE = \frac{1}{2}(\sqrt{5} + 1)` (§ 182), dunque :math:`2 : \sqrt{3} :: \frac{1}{2}(\sqrt{5} + 1) : Bs`. Quindi :math:`Bs = \frac{1}{4}\sqrt{3} \cdot (\sqrt{5} + 1)`.
 
-Si ha finalmente :math:`\alpha M : \alpha g :: MT : gt`. Ma :math:`MT = BL`. È poi :math:`(BL)^2 = (BE)^2 - (EL)^2` (31, lib. III; 47, lib. I), cioè :math:`(BL)^2 = (BE)^2 - (Ab)^2 = 4 - \frac{1}{2}(3 - \sqrt{5})` (§ 182) :math:`= \frac{5 + \sqrt{5}}{2}` Quindi :math:`BL = MT = \sqrt{\frac{5 + \sqrt{5}}{2}}`; e però :math:`2 : 1 :: \sqrt{\frac{5 + \sqrt{5}}{2}} : gt`; e quindi :math:`gt = \frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}}`.
+Si ha finalmente :math:`\alpha M : \alpha g :: MT : gt`. Ma :math:`MT = BL`. È poi :math:`(BL)^2 = (BE)^2 - (EL)^2` (:ref:`31, lib. III <euclid:iii.31>`; :ref:`47, lib. I <euclid:i.47>`), cioè :math:`(BL)^2 = (BE)^2 - (Ab)^2 = 4 - \frac{1}{2}(3 - \sqrt{5})` (§ 182) :math:`= \frac{5 + \sqrt{5}}{2}` Quindi :math:`BL = MT = \sqrt{\frac{5 + \sqrt{5}}{2}}`; e però :math:`2 : 1 :: \sqrt{\frac{5 + \sqrt{5}}{2}} : gt`; e quindi :math:`gt = \frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}}`.
 
 Dunque le distanze :math:`Bp`, :math:`Bq`, :math:`gr`, :math:`Bs`, :math:`gt` saranno rispettivamente i raggi delle sfere, che comprendono i cinque corpi regolari piramide, cubo, ottaedro, dodecaedro, icosaedro.
 

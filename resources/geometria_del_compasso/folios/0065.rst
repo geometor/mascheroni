@@ -12,7 +12,7 @@
 
 **DELL'ADDIZIONE E SOTTRAZIONE DELLE DISTANZE; DELLA SITUAZIONE DELLE PERPENDICOLARI E DELLE PARALLELE**
 
-**71.** L'aggiungere, o togliere una distanza da un'altra data, che è così semplice e facile a farsi col compasso e colla riga, tirando una retta indefinita pei due estremi della prima distanza, e sopra essa aggiungendo, o togliendo la seconda distanza col compasso (3, lib. I) non è certo così pronta cosa, e spedita a farla col solo compasso; nè qui si propongono questi Problemi come di grande uso; ma solo perchè si vegga non poter esserci alcun Problema della Geometria Elementare, che non si possa anche sciogliere col compasso solo nel senso spiegato (§ I), il che si dimostrerà poi più rigorosamente a suo luogo, e perchè non manchi alcuno degli Elementi di questa nuova Geometria giusta la promessa (§ 7).
+**71.** L'aggiungere, o togliere una distanza da un'altra data, che è così semplice e facile a farsi col compasso e colla riga, tirando una retta indefinita pei due estremi della prima distanza, e sopra essa aggiungendo, o togliendo la seconda distanza col compasso (:ref:`3, lib. I <euclid:i.3>`) non è certo così pronta cosa, e spedita a farla col solo compasso; nè qui si propongono questi Problemi come di grande uso; ma solo perchè si vegga non poter esserci alcun Problema della Geometria Elementare, che non si possa anche sciogliere col compasso solo nel senso spiegato (§ I), il che si dimostrerà poi più rigorosamente a suo luogo, e perchè non manchi alcuno degli Elementi di questa nuova Geometria giusta la promessa (§ 7).
 
 **72.** *Prob.* Dalla distanza :math:`AB` togliere una distanza eguale a :math:`CD` (fig. 24).
 

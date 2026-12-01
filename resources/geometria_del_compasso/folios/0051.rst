@@ -16,11 +16,11 @@ poi l'arco :math:`BG` un'ottava parte della circonferenza; sarà il quadrato del
 .. picture:: 0051.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0051, 0051.g1)
 
-*Dim.* Sul diametro :math:`BE` si cali la perpendicolare :math:`GP`. Nel triangolo rettangolo :math:`GPA` a cagione dell'angolo semiretto :math:`GAP` sarà semiretto ancora :math:`AGP` (32, lib. I). Saranno dunque eguali i lati :math:`GP`, :math:`PA` (6, lib. I). È poi :math:`(AG)^2 = (PG)^2 + (AP)^2` (47, lib. I). Dunque :math:`(AG)^2 = 2(AP)^2`; quindi :math:`2(AG)^2 = 4(AP)^2`, ossia :math:`2 = (2AP)^2`, e quindi :math:`\sqrt{2} = 2AP`; :math:`AP = \frac{1}{2}\sqrt{2}`; :math:`BP = AB - AP = 1 - \frac{1}{2}\sqrt{2}`. Si ha poi, essendo retto l'angolo :math:`BGE` (31, lib. III), :math:`BP : BG :: BG : BE` (8, 4, lib. VI); quindi (17, lib. VI) :math:`(GB)^2 = BP \cdot BE = 2BP`. Dunque :math:`(BG)^2 = 2 - \sqrt{2}`.
+*Dim.* Sul diametro :math:`BE` si cali la perpendicolare :math:`GP`. Nel triangolo rettangolo :math:`GPA` a cagione dell'angolo semiretto :math:`GAP` sarà semiretto ancora :math:`AGP` (:ref:`32, lib. I <euclid:i.32>`). Saranno dunque eguali i lati :math:`GP`, :math:`PA` (:ref:`6, lib. I <euclid:i.6>`). È poi :math:`(AG)^2 = (PG)^2 + (AP)^2` (:ref:`47, lib. I <euclid:i.47>`). Dunque :math:`(AG)^2 = 2(AP)^2`; quindi :math:`2(AG)^2 = 4(AP)^2`, ossia :math:`2 = (2AP)^2`, e quindi :math:`\sqrt{2} = 2AP`; :math:`AP = \frac{1}{2}\sqrt{2}`; :math:`BP = AB - AP = 1 - \frac{1}{2}\sqrt{2}`. Si ha poi, essendo retto l'angolo :math:`BGE` (:ref:`31, lib. III <euclid:iii.31>`), :math:`BP : BG :: BG : BE` (:ref:`8 <euclid:vi.8>`, :ref:`4, lib. VI <euclid:vi.4>`); quindi (:ref:`17, lib. VI <euclid:vi.17>`) :math:`(GB)^2 = BP \cdot BE = 2BP`. Dunque :math:`(BG)^2 = 2 - \sqrt{2}`.
 
 **37.** *Lemma.* Stanti le stesse cose del § 36, sarà il quadrato della :math:`GE` corda di tre ottave parti della circonferenza, ossia :math:`(GE)^2 = 2 + \sqrt{2}`.
 
-*Dim.* Poichè sarà :math:`(BE)^2 = (GE)^2 + (BG)^2` (47, lib. I). Ma :math:`(BE)^2 = 4`; :math:`(BG)^2 = 2 - \sqrt{2}` (§ 36). Dunque :math:`4 = (GE)^2 + 2 - \sqrt{2}`, e togliendo 2, aggiungendo :math:`\sqrt{2}`, si avrà :math:`2 + \sqrt{2} = (GE)^2`.
+*Dim.* Poichè sarà :math:`(BE)^2 = (GE)^2 + (BG)^2` (:ref:`47, lib. I <euclid:i.47>`). Ma :math:`(BE)^2 = 4`; :math:`(BG)^2 = 2 - \sqrt{2}` (§ 36). Dunque :math:`4 = (GE)^2 + 2 - \sqrt{2}`, e togliendo 2, aggiungendo :math:`\sqrt{2}`, si avrà :math:`2 + \sqrt{2} = (GE)^2`.
 
 **38.** *Prob.* Essendosi già divisa la circonferenza in ventiquattro parti (§ 32) eguali; suddividerla in quarantotto.
 

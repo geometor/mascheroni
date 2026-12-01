@@ -8,7 +8,7 @@
 :kind: frontmatter
 :status: ok
 
-Nel leggere quella descrizione avvertii, che GRAHAM ebbe quattro incomodi. Il primo fu, che dovette operare per via di tentativi. Prescindendo dall'arco di sessanta gradi, che fu da lui determinato col raggio del cerchio; tutte le sue soddivisioni furono eseguite tentando. Gli Antichi non hanno somministrato mezzo di dividere la circonferenza di un cerchio col solo compasso, altro che in sei; questo viene esposto e dimostrato nella proposizione decimaquinta del libro quarto d'Euclide. Non potè dunque GRAHAM ottenere precisione geometrica, fuorchè in un punto.
+Nel leggere quella descrizione avvertii, che GRAHAM ebbe quattro incomodi. Il primo fu, che dovette operare per via di tentativi. Prescindendo dall'arco di sessanta gradi, che fu da lui determinato col raggio del cerchio; tutte le sue soddivisioni furono eseguite tentando. Gli Antichi non hanno somministrato mezzo di dividere la circonferenza di un cerchio col solo compasso, altro che in sei; questo viene esposto e dimostrato nella :ref:`proposizione decimaquinta del libro quarto d'Euclide <euclid:iv.15>`. Non potè dunque GRAHAM ottenere precisione geometrica, fuorchè in un punto.
 
 Il secondo incomodo fu la perdita di tempo, che necessariamente si consuma anche dai più abili nei tentativi.
 

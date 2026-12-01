@@ -7,6 +7,7 @@
 :folios: 0030
 :page: 1
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Mascheroni's Italian hendecasyllabic verse dedication A Bonaparte l'italico (p. 1), dedicating La Geometria del Compasso to General Napoleon Bonaparte during the 1797 Italian campaign.
 
 .. _mascheroni-00-preface-04-dedication-bonaparte-en:
 .. _mascheroni-dedica-en:

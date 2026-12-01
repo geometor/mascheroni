@@ -7,6 +7,7 @@
 :folios: 0068, 0069
 :page: 43
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Constructs a line parallel to a given point pair through an external point in just two compass circles (§§ 80–81) by completing a compass parallelogram.
 
 .. _mascheroni-04-book-04-04-sec-80-parallels-en:
 
@@ -21,7 +22,7 @@
 
 *Sol.* Make :math:`CA = BD` (§ 11); :math:`BA = CD`. Then :g:`D` will be the point sought.
 
-*Dem.* In the two triangles :math:`CDB, CAB`, which have their three sides equal to one another, angle :math:`DCB` is equal to angle :math:`CBA` (I.8). Therefore :math:`CD` is parallel to :math:`AB` (I.28).
+*Dem.* In the two triangles :math:`CDB, CAB`, which have their three sides equal to one another, angle :math:`DCB` is equal to angle :math:`CBA` (:ref:`I.8 <euclid:i.8>`). Therefore :math:`CD` is parallel to :math:`AB` (:ref:`I.28 <euclid:i.28>`).
 
 **81.** *Prob.* Given two points :math:`A` and :math:`B` of a straight line, and a point :math:`C` outside it, to place at this point :math:`C` a distance :math:`CE` (fig. 30) such that the straight line :math:`CE` is parallel to :math:`AB` and equal to a given :math:`MN`.
 

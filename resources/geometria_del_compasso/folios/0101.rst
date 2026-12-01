@@ -5,7 +5,7 @@
 :language: it
 :status: transcribed
 
-:math:`2Bb \cdot AB = (NE)^2`. Ma :math:`2Bb \cdot AB = 2(Ab)^2` (§ 46). Dunque :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 + (Ab)^2 = (NE)^2`. Ma :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 = (AB)^2`. Dunque :math:`(AB)^2 + (Ab)^2 = (NE)^2`. Sarà dunque :math:`NE` il lato del pentagono iscritto nel cerchio :math:`BDd` (§ 50) (10, lib. XIII); quindi essendo l'arco :math:`NE` eguale a due decime della circonferenza, sarà l'arco :math:`BCN` eguale a tre decime, e l'angolo :math:`BAN` sarà l'angolo del pentagono regolare. Essendo poi la :math:`BN` sottesa ai due lati :math:`BA, AN` del pentagono regolare; sarà essa il lato del triangolo isoscele, che ha per base :math:`AB` e ciascuno degli angoli alla base duplo dell'angolo al vertice (11, lib. IV). Saranno dunque anche i punti :math:`L` ed :math:`M` vertici del pentagono regolare.
+:math:`2Bb \cdot AB = (NE)^2`. Ma :math:`2Bb \cdot AB = 2(Ab)^2` (§ 46). Dunque :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 + (Ab)^2 = (NE)^2`. Ma :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 = (AB)^2`. Dunque :math:`(AB)^2 + (Ab)^2 = (NE)^2`. Sarà dunque :math:`NE` il lato del pentagono iscritto nel cerchio :math:`BDd` (§ 50) (:ref:`10, lib. XIII <euclid:xiii.10>`); quindi essendo l'arco :math:`NE` eguale a due decime della circonferenza, sarà l'arco :math:`BCN` eguale a tre decime, e l'angolo :math:`BAN` sarà l'angolo del pentagono regolare. Essendo poi la :math:`BN` sottesa ai due lati :math:`BA, AN` del pentagono regolare; sarà essa il lato del triangolo isoscele, che ha per base :math:`AB` e ciascuno degli angoli alla base duplo dell'angolo al vertice (:ref:`11, lib. IV <euclid:iv.11>`). Saranno dunque anche i punti :math:`L` ed :math:`M` vertici del pentagono regolare.
 
 **138.** *Prob.* Sopra un dato lato :math:`AB` costruire un esagono regolare (Fig. 65).
 
@@ -17,7 +17,7 @@
 .. picture:: 0101.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0101, 0101.g1)
 
-Per la Dimostrazione vedi la 15, lib. IV.
+Per la Dimostrazione vedi la :ref:`15, lib. IV <euclid:iv.15>`.
 
 **139.** *Prob.* Sopra un dato lato :math:`AB` costruire un ottagono regolare (Fig. 66).
 

@@ -7,6 +7,7 @@
 :folios: 0067, 0068
 :page: 42
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Erects an arbitrary (§ 76) or prescribed-length (§ 77) perpendicular at an endpoint of a virtual straight line using only compass arcs.
 
 .. _mascheroni-04-book-04-02-sec-76-perpendiculars-en:
 .. _mascheroni-libro-4-sec-76-en:
@@ -23,8 +24,8 @@
 *Sol.* With center :math:`B` and distance :math:`CD` as radius, describe a circle :math:`FEHG`. With center :math:`A` and distance :math:`AB` as radius,
 describe an arc cutting the circle at :math:`F` and :math:`E`. Determine the semicircumference :math:`FEG` (§ 64). Bisect the arc :math:`GE` at :math:`H` (§ 60). Then :math:`H` will be the point sought.
 
-*Dem.* By the similarity of the two triangles :math:`GEB, EBA` (§ 22), angle :math:`GEB = EBA`, and hence :math:`GE` is parallel to :math:`BA` (I.28).
-But :math:`BH`, which bisects the angle :math:`GBE`, is perpendicular to the chord :math:`GE` (I.9, 11, 12). Therefore it is also perpendicular to :math:`BA` (I.28). Moreover :math:`BH = CD`. Hence :math:`H` is the point sought.
+*Dem.* By the similarity of the two triangles :math:`GEB, EBA` (§ 22), angle :math:`GEB = EBA`, and hence :math:`GE` is parallel to :math:`BA` (:ref:`I.28 <euclid:i.28>`).
+But :math:`BH`, which bisects the angle :math:`GBE`, is perpendicular to the chord :math:`GE` (:ref:`I.9 <euclid:i.9>`, :ref:`11 <euclid:i.11>`, :ref:`12 <euclid:i.12>`). Therefore it is also perpendicular to :math:`BA` (:ref:`I.28 <euclid:i.28>`). Moreover :math:`BH = CD`. Hence :math:`H` is the point sought.
 
 If :math:`AB` should be too much less than :math:`CD`, double or triple it, etc. (§§ 64, 65).
 
@@ -35,7 +36,7 @@ If :math:`AB` should be too much less than :math:`CD`, double or triple it, etc.
 .. picture:: 0068.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book IV § 77 (Fig. 27): Perpendicular via Circular Arc DAB
 
-*Dem.* The angle :math:`DAB` is in a semicircle. Therefore it is a right angle (III.31).
+*Dem.* The angle :math:`DAB` is in a semicircle. Therefore it is a right angle (:ref:`III.31 <euclid:iii.31>`).
 
 .. toctree::
    :hidden:

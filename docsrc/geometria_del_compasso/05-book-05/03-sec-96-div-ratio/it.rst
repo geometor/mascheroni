@@ -21,4 +21,4 @@
 
 *Sol.* Alla :math:`PQ` si aggiunga in linea retta la :math:`QV` eguale alla :math:`RS` (§ 73). Alle tre :math:`PV, MN, PQ` si trovi la quarta proporzionale (§ 93), la quale si collochi sulla :math:`MN` in :math:`MP`, il che si fa sottraendola dalla :math:`MN` (§ 72). Sarà fatto.
 
-*Dim.* Essendo :math:`PV : MN :: PQ : MP`, sarà ancora :math:`PV : MN :: QV : PN` (5, lib. V). Sarà dunque :math:`PQ :` :math:`MP :: QV : PN`. Quindi (16, lib. V) :math:`PQ : QV :: MP : PN`; ossia :math:`PQ : RS :: MP :: PN`.
+*Dim.* Essendo :math:`PV : MN :: PQ : MP`, sarà ancora :math:`PV : MN :: QV : PN` (:ref:`5, lib. V <euclid:v.19>`). Sarà dunque :math:`PQ :` :math:`MP :: QV : PN`. Quindi (:ref:`16, lib. V <euclid:v.16>`) :math:`PQ : QV :: MP : PN`; ossia :math:`PQ : RS :: MP :: PN`.

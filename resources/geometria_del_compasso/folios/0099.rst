@@ -7,7 +7,7 @@
 
 vano degli archi, che si taglino nei punti :math:`b, c, d, e`, ecc. Questi saranno i vertici del poligono regolare circoscritto.
 
-*Dim.* Pel § 22 si ha :math:`pP \cdot VC = (CD)^2`, cioè :math:`cC \cdot BD = (BC)^2`. Quindi (17, lib. VI) :math:`BD : BC :: BC : Cc`. Ma :math:`BC = CD` e :math:`Bc = cC`. Dunque nei due triangoli isosceli :math:`BCD, BcC` tutti i lati saranno proporzionali. Dunque (5, lib. VI) sarà l'angolo :math:`cCB = CBD`. Quindi le due :math:`cC, BD` saranno parallele (28, lib. I). Nella stessa guisa si proverà, che alla stessa :math:`BD` è parallela anche la :math:`Cd`. Saranno dunque i punti :math:`c, C, d` nella stessa retta. Ma per essere :math:`BC = CD`, il raggio :math:`AC` è perpendicolare alla :math:`BD` (§ 14). Dunque anche alla :math:`cd` (29, lib. I). Dunque la :math:`cd` è tangente (16, lib. III) alla sua metà in :math:`C`. Lo stesso si dimostra della :math:`de = cd` nella sua metà in :math:`D`, e così delle altre. Saranno poi queste tante di numero, quanti sono i punti :math:`B, C, D, E`, ecc. Dunque ecc. (def. 2ª, lib. IV).
+*Dim.* Pel § 22 si ha :math:`pP \cdot VC = (CD)^2`, cioè :math:`cC \cdot BD = (BC)^2`. Quindi (:ref:`17, lib. VI <euclid:vi.17>`) :math:`BD : BC :: BC : Cc`. Ma :math:`BC = CD` e :math:`Bc = cC`. Dunque nei due triangoli isosceli :math:`BCD, BcC` tutti i lati saranno proporzionali. Dunque (:ref:`5, lib. VI <euclid:vi.5>`) sarà l'angolo :math:`cCB = CBD`. Quindi le due :math:`cC, BD` saranno parallele (:ref:`28, lib. I <euclid:i.28>`). Nella stessa guisa si proverà, che alla stessa :math:`BD` è parallela anche la :math:`Cd`. Saranno dunque i punti :math:`c, C, d` nella stessa retta. Ma per essere :math:`BC = CD`, il raggio :math:`AC` è perpendicolare alla :math:`BD` (§ 14). Dunque anche alla :math:`cd` (:ref:`29, lib. I <euclid:i.29>`). Dunque la :math:`cd` è tangente (:ref:`16, lib. III <euclid:iii.16>`) alla sua metà in :math:`C`. Lo stesso si dimostra della :math:`de = cd` nella sua metà in :math:`D`, e così delle altre. Saranno poi queste tante di numero, quanti sono i punti :math:`B, C, D, E`, ecc. Dunque ecc. (:ref:`def. 2ª, lib. IV <euclid:iv.def.2>`).
 
 .. unit-break:: 09-book-09/03-sec-135-given-side
 
@@ -19,7 +19,7 @@ vano degli archi, che si taglino nei punti :math:`b, c, d, e`, ecc. Questi saran
 
 *Sol.* Si trovino come al § 100 i due punti :math:`F, T`. Sarà :math:`ABTF` il quadrato cercato (fig. 43).
 
-*Dim.* Essendosi ivi dimostrato essere la :math:`BT` eguale e parallela ad :math:`FA`, e perciò perpendicolare ad :math:`AB`; anche la :math:`FT` sarà parallela alla :math:`BA` (33, lib. I). Quindi anche gli angoli :math:`BTF, AFT` saranno retti (27, lib. I), e :math:`ABTF` un quadrato (Def. 32, lib. I).
+*Dim.* Essendosi ivi dimostrato essere la :math:`BT` eguale e parallela ad :math:`FA`, e perciò perpendicolare ad :math:`AB`; anche la :math:`FT` sarà parallela alla :math:`BA` (:ref:`33, lib. I <euclid:i.33>`). Quindi anche gli angoli :math:`BTF, AFT` saranno retti (:ref:`27, lib. I <euclid:i.27>`), e :math:`ABTF` un quadrato (:ref:`Def. 32, lib. I <euclid:i.def.22>`).
 
 .. picture:: 0099.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0099, 0099.g1)

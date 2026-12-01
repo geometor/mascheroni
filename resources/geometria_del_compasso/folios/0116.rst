@@ -8,7 +8,7 @@
 :kind: body
 :status: ok
 
-lib. VI), e quindi perpendicolare alla :math:`AB` (27, lib. I). Lo stesso si dimostrerà della :math:`db`. Dunque :math:`becd` è il quadrato inscritto.
+:ref:`lib. VI <euclid:vi.2>`), e quindi perpendicolare alla :math:`AB` (:ref:`27, lib. I <euclid:i.27>`). Lo stesso si dimostrerà della :math:`db`. Dunque :math:`becd` è il quadrato inscritto.
 
 *Sol. II.* Se poi non ci volessimo servire della intersezione dei lati dati del triangolo :math:`ABC`; ma solamente dati i tre punti estremi :math:`A`, :math:`B` e :math:`C` del triangolo si dovessero trovare i quattro punti :math:`b`, :math:`e`, :math:`c`, :math:`d` del quadrato da inscriversi;
 

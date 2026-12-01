@@ -7,6 +7,7 @@
 :folios: 0035, 0036, 0037, 0038
 :page: 7
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Second part of Mascheroni's Preface (pp. 7–9), presenting his complete twelve-book architectural roadmap, his adoption of Tacquet's proportion numbering, and Fazzari's 1901 editorial note.
 
 .. _mascheroni-00-preface-06-mascheroni-preface-ii-en:
 

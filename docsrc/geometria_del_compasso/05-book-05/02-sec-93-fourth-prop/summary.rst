@@ -14,4 +14,4 @@
 §§ 93–95: Concentric Fourth Proportional — Summary
 ==================================================
 
-Concentric 4-circle fourth proportional (§§ 93–95, Fig. 39, :math:`S = 14`, exact model ``geometor.mascheroni.concentric_fourth_proportional``) — simpler than Euclid VI.12.
+Concentric 4-circle fourth proportional (§§ 93–95, Fig. 39, :math:`S = 14`, exact model ``geometor.mascheroni.concentric_fourth_proportional``) — simpler than :ref:`Euclid VI.12 <euclid:vi.12>`.

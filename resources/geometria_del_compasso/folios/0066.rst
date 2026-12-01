@@ -8,13 +8,13 @@
 :kind: body
 :status: ok
 
-l'angolo :math:`EBG = FBG` (8, lib. I). Sarà dunque l'angolo :math:`EBG` eguale alla metà dell'angolo :math:`EBF`. Avendo pure i lati eguali tra loro i due triangoli :math:`EBA, FBA`; si proverà nella stessa maniera, che anche l'angolo :math:`EBA` è la metà dell'angolo :math:`EBF`. Dunque l'angolo :math:`EBG` è eguale ad :math:`EBA`. Dunque il punto :math:`G` è sulla :math:`BA`. Ma è anche :math:`BG` eguale alla :math:`CD`. Dunque :math:`GA` sarà il residuo della :math:`AB` toltane la :math:`CD`.
+l'angolo :math:`EBG = FBG` (:ref:`8, lib. I <euclid:i.8>`). Sarà dunque l'angolo :math:`EBG` eguale alla metà dell'angolo :math:`EBF`. Avendo pure i lati eguali tra loro i due triangoli :math:`EBA, FBA`; si proverà nella stessa maniera, che anche l'angolo :math:`EBA` è la metà dell'angolo :math:`EBF`. Dunque l'angolo :math:`EBG` è eguale ad :math:`EBA`. Dunque il punto :math:`G` è sulla :math:`BA`. Ma è anche :math:`BG` eguale alla :math:`CD`. Dunque :math:`GA` sarà il residuo della :math:`AB` toltane la :math:`CD`.
 
 **73.** *Prob.* Alla distanza :math:`AB` aggiungere la distanza :math:`CD` in linea retta (fig. 24).
 
 *Sol.* Col centro :math:`B` (se l'aggiunta si vuol fare da quella parte), e col raggio :math:`CD` si descriva il cerchio :math:`FGEH`. Col centro :math:`A`, e con qualche raggio si descriva un arco, che tagli il cerchio in :math:`E` ed :math:`F`. Si divida in due l'arco :math:`EHF` in :math:`H` (§ 60). Sarà il punto :math:`H` sulla retta :math:`AB`; e sarà :math:`AH` la somma delle due distanze :math:`AB, CD`.
 
-*Dim.* Per l'eguaglianza de' lati tra loro ne' due triangoli :math:`EBH, FBH`, così pure ne' due triangoli :math:`EBA, FBA` si troverà (8, lib. I) l'angolo :math:`EBH = FBH`, e l'angolo :math:`EBA = FBA`. Dunque :math:`EBH + EBA = FBH + FBA`. Ma la somma di tutti questi quattro angoli è eguale a quattro retti (13, lib. I). Dunque la loro metà, per esempio :math:`EBH + EBA`, sarà eguale a due retti, e quindi la :math:`HBA` sarà una retta (14, lib. I). È poi :math:`BH = CD`. Dunque :math:`AH = AB + CD`.
+*Dim.* Per l'eguaglianza de' lati tra loro ne' due triangoli :math:`EBH, FBH`, così pure ne' due triangoli :math:`EBA, FBA` si troverà (:ref:`8, lib. I <euclid:i.8>`) l'angolo :math:`EBH = FBH`, e l'angolo :math:`EBA = FBA`. Dunque :math:`EBH + EBA = FBH + FBA`. Ma la somma di tutti questi quattro angoli è eguale a quattro retti (:ref:`13, lib. I <euclid:i.13>`). Dunque la loro metà, per esempio :math:`EBH + EBA`, sarà eguale a due retti, e quindi la :math:`HBA` sarà una retta (:ref:`14, lib. I <euclid:i.14>`). È poi :math:`BH = CD`. Dunque :math:`AH = AB + CD`.
 
 **74.** *Prob.* Sulla :math:`AB` da :math:`A` verso :math:`B` collocare la :math:`CD` maggiore della :math:`AB` (fig. 25).
 
@@ -26,4 +26,4 @@ l'angolo :math:`EBG = FBG` (8, lib. I). Sarà dunque l'angolo :math:`EBG` eguale
 
 *Sol.* Col centro :math:`A`, e col raggio :math:`CD` si descriva un arco indefinito :math:`LMN`, ovvero un cerchio intero. Col centro :math:`B`, e con raggio arbitrario si descriva un arco, che tagli il primo ne' due punti :math:`L` ed :math:`N`. Si divida in due parti eguali l'arco :math:`LN` (§ 60) in :math:`M`. Sarà la :math:`AM` la stessa :math:`CD` posta a quel luogo, che che si voleva.
 
-*Dim.* Col metodo delle dimostrazioni de' due Problemi precedenti (§§ 72 e 73) si troverà, che essendo l'angolo :math:`LMA = NMA` (8, lib. I) :math:`= \frac{1}{2} LMN`; così pure :math:`LMB = NMB = \frac{1}{2} LMN`;
+*Dim.* Col metodo delle dimostrazioni de' due Problemi precedenti (§§ 72 e 73) si troverà, che essendo l'angolo :math:`LMA = NMA` (:ref:`8, lib. I <euclid:i.8>`) :math:`= \frac{1}{2} LMN`; così pure :math:`LMB = NMB = \frac{1}{2} LMN`;

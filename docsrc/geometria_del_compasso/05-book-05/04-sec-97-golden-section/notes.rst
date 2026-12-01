@@ -20,7 +20,7 @@ Witness & Folio Provenance
 * **Archival Witness:** :cite:`fazzari-1901` (Palermo 1901 centenary reprint of :cite:`mascheroni-1797`)
 * **Folio Span:** ``0075``–``0075`` (printed pp. ``50``–``50``)
 
-Folio ``0075`` corresponds to printed page ``50`` (:cite:`fazzari-1901`). Paired with both 300-DPI archival plate ``0075.g1.png`` and calibrated 5-layer SVG ``0075.g1.svg``. Directly links Mascheroni's Book V to GEOMETOR's divine-proportion canon (``geometor/divine``, ``geometor/pacioli``, Euclid II.11 & VI.30).
+Folio ``0075`` corresponds to printed page ``50`` (:cite:`fazzari-1901`). Paired with both 300-DPI archival plate ``0075.g1.png`` and calibrated 5-layer SVG ``0075.g1.svg``. Directly links Mascheroni's Book V to GEOMETOR's divine-proportion canon (``geometor/divine``, ``geometor/pacioli``, :ref:`Euclid II.11 <euclid:ii.11>` & :ref:`VI.30 <euclid:vi.30>`).
 
 Paired Visual Assets
 --------------------

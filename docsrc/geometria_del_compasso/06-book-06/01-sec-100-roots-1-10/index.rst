@@ -7,6 +7,7 @@
 :folios: 0076, 0077, 0078
 :page: 51
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
+:excerpt: Builds Mascheroni's master radical lattice (§§ 100–103), extracting all ten square roots from 1 through 10 in one unified compass diagram and extending the lattice up to square root of 36.
 
 .. _mascheroni-06-book-06-01-sec-100-roots-1-10-en:
 
@@ -35,9 +36,9 @@ With the same radius :math:`BD`, and with centers :math:`D` and :math:`d`, mark 
 
 *Demonstration.* It has been proved that :math:`(Aa)^2 = 2` (§ 27). Therefore :math:`Aa = \sqrt{2}`. It has been proved that :math:`BD = \sqrt{3}` (§ 2). We also have :math:`BE = 2 = \sqrt{4}`.
 
-Then, since the two triangles :math:`BTA`, :math:`TAF` have their sides equal to each other, the angle :math:`BTA = TAF` (I.8). Hence :math:`BT` is parallel to :math:`FA` (I.28), and therefore :math:`BT` is also perpendicular to :math:`BA`, just like :math:`FA` (§ 27) (I.27).
+Then, since the two triangles :math:`BTA`, :math:`TAF` have their sides equal to each other, the angle :math:`BTA = TAF` (:ref:`I.8 <euclid:i.8>`). Hence :math:`BT` is parallel to :math:`FA` (:ref:`I.28 <euclid:i.28>`), and therefore :math:`BT` is also perpendicular to :math:`BA`, just like :math:`FA` (§ 27) (:ref:`I.27 <euclid:i.27>`).
 Since point :math:`A` and point :math:`E` are equidistant from points :math:`D` and :math:`d`, and so likewise are point :math:`B` and point :math:`V`, the four points :math:`B, A, E, V` lie on the same straight line (§ 13), and :math:`EV = BA` (§ 14).
-Therefore :math:`(ET)^2 = (TB)^2 + (BE)^2` (I.47) :math:`= (AB)^2 + 4(AB)^2 = 5`; hence :math:`ET = \sqrt{5}`. Likewise :math:`(aV)^2 = (Aa)^2 + (AV)^2`. But since :math:`EV = BA`, we also have :math:`AV = BE = 2AB`; hence :math:`(AV)^2 = 4(AB)^2 = 4`, and :math:`(Aa)^2 = 2` (§ 27).
+Therefore :math:`(ET)^2 = (TB)^2 + (BE)^2` (:ref:`I.47 <euclid:i.47>`) :math:`= (AB)^2 + 4(AB)^2 = 5`; hence :math:`ET = \sqrt{5}`. Likewise :math:`(aV)^2 = (Aa)^2 + (AV)^2`. But since :math:`EV = BA`, we also have :math:`AV = BE = 2AB`; hence :math:`(AV)^2 = 4(AB)^2 = 4`, and :math:`(Aa)^2 = 2` (§ 27).
 
 .. picture:: 0076.g1.svg
    :alt: Calibrated 5-layer vector diagram of Book VI § 100 (Fig. 43): exact radical distances √1 through √10
@@ -52,7 +53,7 @@ With the root of the next greater square number taken as radius—which is found
 
 For example, suppose we want the root of 29. Subtracted from 36, this leaves remainder 7. With radius :math:`CV = \sqrt{7}` (§ 100), describe the semicircle :math:`QLR`, and with centers :math:`Q` and :math:`R`, and with radius :math:`= 6`, mark two arcs intersecting at :math:`P`; then :math:`AP = \sqrt{29}`.
 
-*Demonstration.* Since the angle :math:`PAQ` is right (§ 83), we have :math:`(PQ)^2 = (AQ)^2 + (AP)^2` (I.47). Hence subtracting :math:`(AQ)^2`, we obtain :math:`(PQ)^2 - (AQ)^2 = (AP)^2`. Now setting :math:`(PQ)^2 = 36` and :math:`(AQ)^2` successively equal to the whole numbers from unity up to 10,
+*Demonstration.* Since the angle :math:`PAQ` is right (§ 83), we have :math:`(PQ)^2 = (AQ)^2 + (AP)^2` (:ref:`I.47 <euclid:i.47>`). Hence subtracting :math:`(AQ)^2`, we obtain :math:`(PQ)^2 - (AQ)^2 = (AP)^2`. Now setting :math:`(PQ)^2 = 36` and :math:`(AQ)^2` successively equal to the whole numbers from unity up to 10,
 we shall have :math:`(AP)^2` successively equal from 36 down to 25. Therefore for :math:`AP` we shall obtain successively the roots of these numbers. The root of 25 is 5, and is had from § 65. Setting :math:`(PQ)^2 = 25`, we obtain by the same method the roots from 25 down to 16,
 and setting :math:`(PQ)^2 = 16`, we obtain the others from 16 down to 10.
 

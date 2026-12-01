@@ -8,7 +8,7 @@
 :kind: body
 :status: ok
 
-*Dim.* Il punto :math:`M` sarà sulla :math:`BE` (§ 13). Essendo poi simili i due triangoli isosceli :math:`PBM`, :math:`PBE` a cagione d'un angolo alla base comune in :math:`B` (5 e 32, lib. I; 4, lib. VI); sarà :math:`BE : BP :: BP : BM`; quindi (17, lib. VI) :math:`BE \cdot BM = (BP)^2 = (AB)^2`, ossia :math:`2AB \cdot BM = (AB)^2`; quindi dividendo per :math:`AB`, risulta :math:`2BM = AB`.
+*Dim.* Il punto :math:`M` sarà sulla :math:`BE` (§ 13). Essendo poi simili i due triangoli isosceli :math:`PBM`, :math:`PBE` a cagione d'un angolo alla base comune in :math:`B` (:ref:`5 <euclid:i.5>` e :ref:`32, lib. I <euclid:i.32>`; :ref:`4, lib. VI <euclid:vi.4>`); sarà :math:`BE : BP :: BP : BM`; quindi (:ref:`17, lib. VI <euclid:vi.17>`) :math:`BE \cdot BM = (BP)^2 = (AB)^2`, ossia :math:`2AB \cdot BM = (AB)^2`; quindi dividendo per :math:`AB`, risulta :math:`2BM = AB`.
 
 .. unit-break:: 03-book-03/03-sec-67-binary
 
@@ -22,4 +22,4 @@ Si faccia ad :math:`AQ' = BR' = Br' = r'O = R'O`. Sarà il punto :math:`O` alla 
 
 Seguitando collo stesso metodo, si dividerebbe :math:`AO` in due parti eguali ecc. all'infinito.
 
-*Dim.* S'immagini una retta :math:`P'A`, che divide in due la base :math:`BE` del triangolo :math:`P'BE` (§ 12). Sarà :math:`(BP')^2 + (P'E)^2 = 2(AB)^2 + 2(AP')^2` (§ 26). Quindi sostituiti i valori di :math:`BP' = AB` e di :math:`P'E = 2AB`, e sottratto :math:`2(AB)^2`; si avrà :math:`3(AB)^2 = 2(AP')^2`, e quindi dividendo per 2, risulterà :math:`(AP')^2 = (BQ')^2 = \frac{3}{2}(AB)^2`. Essendo poi :math:`N` nella retta :math:`BE` (§ 13); sarà il triangolo isoscele :math:`Q'BN` simile al triangolo isoscele :math:`Q'BE` a cagione dell'angolo comune in :math:`B` (5 e 32, lib. I, e 4, lib. VI). Quindi :math:`(BQ')^2 = BN \cdot BE` (17, lib. VI). Quindi paragonando tra loro i due valori di :math:`(BQ')^2`, si avrà :math:`\frac{3}{2}(AB)^2 = BN \cdot BE = 2BN \cdot AB`, e divi-
+*Dim.* S'immagini una retta :math:`P'A`, che divide in due la base :math:`BE` del triangolo :math:`P'BE` (§ 12). Sarà :math:`(BP')^2 + (P'E)^2 = 2(AB)^2 + 2(AP')^2` (§ 26). Quindi sostituiti i valori di :math:`BP' = AB` e di :math:`P'E = 2AB`, e sottratto :math:`2(AB)^2`; si avrà :math:`3(AB)^2 = 2(AP')^2`, e quindi dividendo per 2, risulterà :math:`(AP')^2 = (BQ')^2 = \frac{3}{2}(AB)^2`. Essendo poi :math:`N` nella retta :math:`BE` (§ 13); sarà il triangolo isoscele :math:`Q'BN` simile al triangolo isoscele :math:`Q'BE` a cagione dell'angolo comune in :math:`B` (:ref:`5 <euclid:i.5>` e :ref:`32, lib. I <euclid:i.32>`, e :ref:`4, lib. VI <euclid:vi.4>`). Quindi :math:`(BQ')^2 = BN \cdot BE` (:ref:`17, lib. VI <euclid:vi.17>`). Quindi paragonando tra loro i due valori di :math:`(BQ')^2`, si avrà :math:`\frac{3}{2}(AB)^2 = BN \cdot BE = 2BN \cdot AB`, e divi-
