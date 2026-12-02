@@ -30,7 +30,7 @@ FOLIOS_DIR = REPO_ROOT / "resources" / "geometria_del_compasso" / "folios"
 
 def test_version_and_cli() -> None:
     """Verify initial semantic version and clean zero-argument CLI execution."""
-    assert __version__ == "0.2.1"
+    assert __version__ == "0.2.3"
     assert run([]) == 0
 
 

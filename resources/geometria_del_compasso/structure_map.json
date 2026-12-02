@@ -1913,5 +1913,463 @@
       "note": "Blank back endpaper 4"
     }
   },
-  "total_scans": 181
+  "total_scans": 181,
+  "collections": [
+    {
+      "path": "00-preface",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "1",
+        "nav_title": "Preface",
+        "breadcrumb_title": "Preface",
+        "title": "Preface & Dedication to Bonaparte",
+        "folios": "0013",
+        "folio": "0013",
+        "page": "frontispiece",
+        "excerpt": "Frontispiece portrait, 1901 Palermo centenary title page, Gaetano Fazzari's biographical and geometrographic preface, Mascheroni's poetic dedication to Bonaparte, and his preface introducing the twelve-book compass-only program.",
+        "card_image": "01-portrait-title/0013.g1.png",
+        "media_style": "matted-plate"
+      },
+      "anchors": [
+        "mascheroni-prefazione-en",
+        "mascheroni-prefazione-it",
+        "mascheroni-prefazione-summary",
+        "mascheroni-prefazione-notes",
+        "mascheroni-prefazione-container"
+      ],
+      "title": "Preface & Dedication to Bonaparte",
+      "rubric": "*Prefazione e Dedica a Bonaparte*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "01-book-01",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "2",
+        "nav_title": "Book I: Preliminaries",
+        "breadcrumb_title": "Book I: Preliminaries",
+        "title": "Book I: Preliminaries",
+        "folios": "0040",
+        "folio": "0040",
+        "page": "11",
+        "excerpt": "Foundations of compass-only geometry (§§ 1–26): equilateral circle intersections, point-pair representation of lines, orthogonal symmetry lemmas, isosceles metric identities, and parallelogram and Apollonius median theorems.",
+        "card_image": "01-sec-01-definitions/0040.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-1-en",
+        "mascheroni-libro-1-it",
+        "mascheroni-libro-1-summary",
+        "mascheroni-libro-1-notes",
+        "mascheroni-libro-1-container"
+      ],
+      "title": "Book I: Preliminaries",
+      "rubric": "*Libro Primo: Preliminare (§§ 1–26)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "02-book-02",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "3",
+        "nav_title": "Book II: Circle Division",
+        "breadcrumb_title": "Book II: Circle Division",
+        "title": "Book II: Division of the Circumference",
+        "folios": "0048",
+        "folio": "0048",
+        "page": "19",
+        "excerpt": "Exact compass-only division of the circumference and circular arcs (§§ 27–63): opening with circle quadrisection and advancing through the regular pentagon, decagon, Golden Ratio, and 240-part circle using only three compass apertures.",
+        "card_image": "01-sec-27-quadrisection/0048.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-2-en",
+        "mascheroni-libro-2-it",
+        "mascheroni-libro-2-summary",
+        "mascheroni-libro-2-notes"
+      ],
+      "title": "Book II: Division of the Circumference",
+      "rubric": "*Libro Secondo: Della divisione della circonferenza e degli archi del cerchio (§§ 27–63)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "03-book-03",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "4",
+        "nav_title": "Book III: Linear Distances",
+        "breadcrumb_title": "Book III: Linear Distances",
+        "title": "Book III: Multiplication & Division of Straight Distances",
+        "folios": "0057",
+        "folio": "0057",
+        "page": "32",
+        "excerpt": "Linear arithmetic along an un-drawn straight line (§§ 64–70): collinear doubling and integer multiples, five compass-only segment bisection solutions, binary subdivision, exact trisection, and general n-part division.",
+        "card_image": "02-sec-66-bisection/0058.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-3-en",
+        "mascheroni-libro-3-it",
+        "mascheroni-libro-3-summary",
+        "mascheroni-libro-3-notes",
+        "mascheroni-libro-3-container"
+      ],
+      "title": "Book III: Multiplication & Division of Straight Distances",
+      "rubric": "*Libro Terzo: Della moltiplicazione e divisione delle distanze in linea retta (§§ 64–70)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "04-book-04",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "5",
+        "nav_title": "Book IV: Perpendiculars & Parallels",
+        "breadcrumb_title": "Book IV: Perpendiculars & Parallels",
+        "title": "Book IV: Addition, Perpendiculars & Parallels",
+        "folios": "0065",
+        "folio": "0065",
+        "page": "40",
+        "excerpt": "Affine and orthogonal constructions by compass alone (§§ 71–85): collinear addition and subtraction of distances, erecting and dropping perpendiculars, two-circle parallels, and pure compass tests for collinearity, orthogonality, and parallelism.",
+        "card_image": "04-sec-80-parallels/0068.g3.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-4-en",
+        "mascheroni-libro-4-it",
+        "mascheroni-libro-4-summary",
+        "mascheroni-libro-4-notes"
+      ],
+      "title": "Book IV: Addition, Perpendiculars & Parallels",
+      "rubric": "*Libro Quarto: Dell'addizione e sottrazione delle distanze; delle perpendicolari e delle parallele (§§ 71–85)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "05-book-05",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "6",
+        "nav_title": "Book V: Proportions",
+        "breadcrumb_title": "Book V: Proportions",
+        "title": "Book V: Proportional Distances",
+        "folios": "0071",
+        "folio": "0071",
+        "page": "46",
+        "excerpt": "Compass-only ratio and proportion calculus (§§ 86–99): third proportionals across all magnitude regimes, the celebrated four-circle concentric fourth proportional, proportional segment division, Golden Section, and mean proportional.",
+        "card_image": "02-sec-93-fourth-prop/0073.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-5-en",
+        "mascheroni-libro-5-it",
+        "mascheroni-libro-5-summary",
+        "mascheroni-libro-5-notes"
+      ],
+      "title": "Book V: Proportional Distances",
+      "rubric": "*Libro Quinto: Delle distanze proporzionali (§§ 86–99)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "06-book-06",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "7",
+        "nav_title": "Book VI: Square Roots",
+        "breadcrumb_title": "Book VI: Square Roots",
+        "title": "Book VI: Square Roots",
+        "folios": "0076",
+        "folio": "0076",
+        "page": "51",
+        "excerpt": "Unified compass-only radical lattices (§§ 100–109): generating square roots 1 through 10 in one compact figure, extending to square root 36, constructing all 25 half-roots, and refining acute arc intersection angles.",
+        "card_image": "01-sec-100-roots-1-10/0076.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-6-en",
+        "mascheroni-libro-6-it",
+        "mascheroni-libro-6-summary",
+        "mascheroni-libro-6-notes"
+      ],
+      "title": "Book VI: Square Roots",
+      "rubric": "*Libro Sesto: Delle radici (§§ 100–109)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "07-book-07",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "8",
+        "nav_title": "Book VII: Intersections",
+        "breadcrumb_title": "Book VII: Intersections",
+        "title": "Book VII: Intersections of Lines & Circles",
+        "folios": "0085",
+        "folio": "0085",
+        "page": "60",
+        "excerpt": "The theoretical climax of La Geometria del Compasso (§§ 110–112): intersecting a virtual straight line with a circle and intersecting two virtual lines by compass alone, completing the constructive proof of the Mohr–Mascheroni theorem.",
+        "card_image": "03-sec-112-line-line/0087.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-7-en",
+        "mascheroni-libro-7-it",
+        "mascheroni-libro-7-summary",
+        "mascheroni-libro-7-notes"
+      ],
+      "title": "Book VII: Intersections of Lines & Circles",
+      "rubric": "*Libro Settimo: Della intersezione delle rette cogli archi di cerchio e tra loro (§§ 110–112)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "08-book-08",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "9",
+        "nav_title": "Book VIII: Angles & Trig Lines",
+        "breadcrumb_title": "Book VIII: Angles & Trig Lines",
+        "title": "Book VIII: Angles & Trigonometric Lines",
+        "folios": "0088",
+        "folio": "0088",
+        "page": "63",
+        "excerpt": "Angular transfer, multiplication, bisection, and trigonometric line constructions by compass alone (§§ 113–123): copying and scaling angles from three points and converting bidirectionally between arcs and sine, cosine, tangent, and secant.",
+        "card_image": "02-sec-118-trig-lines/0090.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-8-en",
+        "mascheroni-libro-8-it",
+        "mascheroni-libro-8-summary",
+        "mascheroni-libro-8-notes"
+      ],
+      "title": "Book VIII: Angles & Trigonometric Lines",
+      "rubric": "*Libro Ottavo: Della costruzione, moltiplicazione e divisione degli angoli e delle linee trigonometriche (§§ 113–123)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "09-book-09",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "10",
+        "nav_title": "Book IX: Regular Polygons",
+        "breadcrumb_title": "Book IX: Regular Polygons",
+        "title": "Book IX: Similar Figures & Regular Polygons",
+        "folios": "0093",
+        "folio": "0093",
+        "page": "68",
+        "excerpt": "Compass-only similarity, area scaling, and regular polygon synthesis (§§ 124–142): scaling arbitrary polygons in prescribed area ratios, inscribing and circumscribing regular polygons, and constructing regular polygons on a given side.",
+        "card_image": "02-sec-128-inscribed/0097.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-9-en",
+        "mascheroni-libro-9-it",
+        "mascheroni-libro-9-summary",
+        "mascheroni-libro-9-notes"
+      ],
+      "title": "Book IX: Similar Figures & Regular Polygons",
+      "rubric": "*Libro Nono: Delle figure simili e dei poligoni regolari (§§ 124–142)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "10-book-10",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "11",
+        "nav_title": "Book X: Centers",
+        "breadcrumb_title": "Book X: Centers",
+        "title": "Book X: Determination of Centers & Napoleon's Problem",
+        "folios": "0107",
+        "folio": "0107",
+        "page": "82",
+        "excerpt": "Determining centers of circles, arcs, polygons, and three-point circumcircles without a straightedge (§§ 143–150): opening with Napoleon's Problem and closing with the general circumcenter and Mascheroni–Steiner duality.",
+        "card_image": "01-sec-143-napoleon/0107.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-10-en",
+        "mascheroni-libro-10-it",
+        "mascheroni-libro-10-summary",
+        "mascheroni-libro-10-notes"
+      ],
+      "title": "Book X: Determination of Centers & Napoleon's Problem",
+      "rubric": "*Libro Decimo: Dei centri (§§ 143–150)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "11-book-11",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "12",
+        "nav_title": "Book XI: Miscellaneous",
+        "breadcrumb_title": "Book XI: Miscellaneous",
+        "title": "Book XI: Miscellaneous Problems & Platonic Solids",
+        "folios": "0111",
+        "folio": "0111",
+        "page": "86",
+        "excerpt": "Mascheroni's virtuoso gallery of advanced compass problems (§§ 151–192): synthetic trigonometric identities, inscribed squares and octagons, four-center architectural ovals, the Kepler triangle, all five Platonic solid circumradii, and symmetric tilings.",
+        "card_image": "04-sec-180-kepler-platonic/0132.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-11-en",
+        "mascheroni-libro-11-it",
+        "mascheroni-libro-11-summary",
+        "mascheroni-libro-11-notes"
+      ],
+      "title": "Book XI: Miscellaneous Problems & Platonic Solids",
+      "rubric": "*Libro Undecimo: Problemi varj (§§ 151–192)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "12-book-12",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "13",
+        "nav_title": "Book XII: Approximations",
+        "breadcrumb_title": "Book XII: Approximations",
+        "title": "Book XII: Problems by Approximation",
+        "folios": "0145",
+        "folio": "0145",
+        "page": "120",
+        "excerpt": "Applied precision geometry by compass alone (§§ 193–280): twelve chord equations for sexagesimal and 400-grad decimal circle graduation, plus ultra-accurate circle rectification, squaring, sphere cubature, and Delian cube duplication.",
+        "card_image": "05-sec-273-sphere-cube/0172.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-libro-12-en",
+        "mascheroni-libro-12-it",
+        "mascheroni-libro-12-summary",
+        "mascheroni-libro-12-notes"
+      ],
+      "title": "Book XII: Problems by Approximation",
+      "rubric": "*Libro Duodecimo: Problemi per approssimazione (§§ 193–280)*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "13-index",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "14",
+        "nav_title": "Index",
+        "breadcrumb_title": "Index",
+        "title": "Index of the Twelve Books",
+        "folios": "0177",
+        "folio": "0177",
+        "page": "152",
+        "excerpt": "Original archival Indice (folio 0177, p. 152) and closing endpapers of Gaetano Fazzari's 1901 Palermo centenary edition, summarizing all twelve canonical books of Lorenzo Mascheroni's La Geometria del Compasso.",
+        "card_image": "geometria_del_compasso/11-book-11/05-sec-186-tessellations/0143.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "mascheroni-indice-en",
+        "mascheroni-indice-it",
+        "mascheroni-indice-summary",
+        "mascheroni-indice-notes"
+      ],
+      "title": "Index of the Twelve Books",
+      "rubric": "*Indice dei Libri*",
+      "separator_before_collection": false,
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": "1",
+        "nav_title": "Geometry of the Compass",
+        "breadcrumb_title": "Geometry of the Compass",
+        "title": "The Geometry of the Compass",
+        "book_title": "The Geometry of the Compass",
+        "book_subtitle": "La Geometria del Compasso — Lorenzo Mascheroni (Pavia, 1797 / Palermo, 1901)",
+        "author": "Lorenzo Mascheroni",
+        "year": "1797",
+        "tracks": "English: index | Italian: title-it",
+        "folios": "0014",
+        "folio": "0014",
+        "page": "title",
+        "kicker": "Pavia 1797 / Palermo 1901 · 12 Books · 55 Leaves · §§ 1–280",
+        "description": "Complete 12-book codex proving constructively across §§ 1–280 that every Euclidean construction can be executed with the compass alone, paired with Fazzari's 1901 chalkboard plates.",
+        "excerpt": "Complete 12-Book Digital Scriptorium codex of Lorenzo Mascheroni's 1797 Pavia masterpiece proving constructively across §§ 1–280 that every Euclidean construction can be executed with the compass alone.",
+        "card_image": "geometria_del_compasso/05-book-05/02-sec-93-fourth-prop/0073.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "geometria_del_compasso-index"
+      ],
+      "title": "The Geometry of the Compass",
+      "rubric": "*La Geometria del Compasso* — :person:`Lorenzo Mascheroni <mascheroni>` (Pavia, 1797 / Palermo, 1901)",
+      "title_page_lines": [
+        "| **Author:** :person:`Lorenzo Mascheroni <mascheroni>` (1750–1800)",
+        "| **Dedication:** General :person:`Napoléon Bonaparte <bonaparte>` (Pavia, 1797)",
+        "| **First Edition (1797):** *La Geometria del Compasso*, Pavia: Presso gli Eredi di Pietro Galeazzi, Anno V",
+        "| **French Translation (1798):** *Géométrie du compas*, trans. :person:`Antoine-Michel Carette <carette>`, Paris: Duprat",
+        "| **Archival Witness (1901):** Centenary Edition, ed. :person:`Gaetano Fazzari <fazzari>`, Palermo: Prem. Casa Ed. «Era Nova» (181 scans, §§ 1–280, 108 inline chalkboard figures)",
+        "| **Digital Scriptorium Codex:** Complete 12-Book, 55-Leaf Synchronized 4-Track Edition (*English · Italian · Summary · Notes*)"
+      ],
+      "intro": ".. epigraph::\n\n   « Se le sue dimostrazioni, con il continuo richiamo alle proposizioni di Euclide, del resto unico testo allora di Geometria elementare, riescano qualche volta pesanti e potrebbero essere oggidì semplificate, le sue costruzioni sono sempre elegantissime e spesso più semplici di quelle che ordinariamente si fanno adoperando e riga e compasso : di ciò il lettore può facilmente persuadersi adoperando p. es. il metodo della Geometrografia del :person:`Lemoine <lemoine>` per determinare la semplicità e l'esattezza di una costruzione geometrica. »\n\n   — :person:`Gaetano Fazzari <fazzari>`, *Prefazione storica* (:cite:`fazzari-1901`, p. XI)",
+      "separator_before_collection": true,
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nScholarly Apparatus\n-------------------\n\n* :doc:`People </people/index>` — Prosopographical register of 13 geometers, translators, and commentators in the compass-only tradition.\n* :doc:`Bibliography </bibliography/index>` — Primary archival witnesses, Carette's 1798 translation, Fazzari's 1901 centenary edition, and Mohr's 1672 *Euclides Danicus*.\n* :doc:`Glossary </glossary>` — Italian, French, and English operational and structural terms in compass-only geometry.\n* :doc:`About This Edition </about/index>` — Methodological architecture of the GEOMETOR Digital Scriptorium edition.\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title Pages\n\n   title-it"
+      ]
+    }
+  ]
 }

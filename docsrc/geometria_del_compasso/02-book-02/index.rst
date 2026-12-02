@@ -1,11 +1,11 @@
-:order: 3
 :layout: book
 :type: chapter
-:title: Book II: Division of the Circumference
+:order: 3
 :nav_title: Book II: Circle Division
 :breadcrumb_title: Book II: Circle Division
-:folio: 0048
+:title: Book II: Division of the Circumference
 :folios: 0048
+:folio: 0048
 :page: 19
 :excerpt: Exact compass-only division of the circumference and circular arcs (§§ 27–63): opening with circle quadrisection and advancing through the regular pentagon, decagon, Golden Ratio, and 240-part circle using only three compass apertures.
 :card_image: 01-sec-27-quadrisection/0048.g1.svg
@@ -16,7 +16,6 @@
 .. _mascheroni-libro-2-summary:
 .. _mascheroni-libro-2-notes:
 
-======================================
 Book II: Division of the Circumference
 ======================================
 
