@@ -1,11 +1,11 @@
-:order: 9
 :layout: book
 :type: chapter
-:title: Book VIII: Angles & Trigonometric Lines
+:order: 9
 :nav_title: Book VIII: Angles & Trig Lines
 :breadcrumb_title: Book VIII: Angles & Trig Lines
-:folio: 0088
+:title: Book VIII: Angles & Trigonometric Lines
 :folios: 0088
+:folio: 0088
 :page: 63
 :excerpt: Angular transfer, multiplication, bisection, and trigonometric line constructions by compass alone (§§ 113–123): copying and scaling angles from three points and converting bidirectionally between arcs and sine, cosine, tangent, and secant.
 :card_image: 02-sec-118-trig-lines/0090.g1.svg
@@ -16,7 +16,6 @@
 .. _mascheroni-libro-8-summary:
 .. _mascheroni-libro-8-notes:
 
-=======================================
 Book VIII: Angles & Trigonometric Lines
 =======================================
 
