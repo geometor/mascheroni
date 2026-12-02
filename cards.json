@@ -6160,7 +6160,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/mascheroni/sources/",
       "kicker": "GEOMETOR • mascheroni",
-      "description_source": "empty",
+      "description": "The Geometry of the Compass is transcribed directly from Public Domain archival scans indexed in resources/geometria_del_compasso/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
