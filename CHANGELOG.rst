@@ -2,6 +2,12 @@
 changelog
 =========
 
+0.2.4 (2026-12-03)
+------------------
+
+- **100% Source-First Digital Scriptorium Architecture**: Migrated all 55 English leaf tracks (``resources/geometria_del_compasso/en/``), all 70 container and leaf summaries (``resources/geometria_del_compasso/summaries/``), all 55 critical notes prose files (``resources/geometria_del_compasso/notes/``), native title page (``resources/geometria_del_compasso/frontmatter/title-it.rst``), and declarative Italian-track leaf metadata (``structure_map.json``) into canonical source-first folders under ``resources/geometria_del_compasso/`` without altering ``folios/``.
+- **Deterministic Full-Codex Assembly & Verification**: Upgraded ``src/geometor/mascheroni/assemble.py`` so ``publish assemble`` deterministically rebuilds all 337 files in ``docsrc/geometria_del_compasso/`` (15 ``.. collection::`` containers, 15 container summaries, ``title-it.rst``, 220 leaf track files, 85 calibrated SVGs including lacuna reconstruction ``0057.g1.svg``, and matted frontispiece ``0013.g1.png``) with exact ``--check`` diff reporting (``0`` diffs) and added clean-room rebuild/idempotence tests in ``tests/test_assemble.py``.
+
 0.2.3 (2026-12-01)
 ------------------
 

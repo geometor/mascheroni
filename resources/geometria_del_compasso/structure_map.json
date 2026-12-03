@@ -32,7 +32,15 @@
           "plates": [
             "0013.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 1,
+          "nav_title": "Portrait & Title Page",
+          "breadcrumb_title": "Portrait & Title Page",
+          "page": "frontispiece",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-00-preface-01-portrait-title-it"
+          ]
         },
         {
           "id": "02-fazzari-biography",
@@ -42,7 +50,16 @@
           "folio_start": "0016",
           "folio_end": "0022",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "Fazzari Biography (I)",
+          "breadcrumb_title": "Fazzari Biography (I)",
+          "page": "III",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-00-preface-02-fazzari-biography-it",
+            "mascheroni-prefazione-fazzari-it"
+          ]
         },
         {
           "id": "03-fazzari-critical-note",
@@ -52,7 +69,15 @@
           "folio_start": "0023",
           "folio_end": "0029",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "Fazzari on Geometrography (II)",
+          "breadcrumb_title": "Fazzari on Geometrography (II)",
+          "page": "X",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-00-preface-03-fazzari-critical-note-it"
+          ]
         },
         {
           "id": "04-dedication-bonaparte",
@@ -62,7 +87,16 @@
           "folio_start": "0030",
           "folio_end": "0031",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 4,
+          "nav_title": "Dedication to Bonaparte",
+          "breadcrumb_title": "Dedication to Bonaparte",
+          "page": "1",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-00-preface-04-dedication-bonaparte-it",
+            "mascheroni-dedica-it"
+          ]
         },
         {
           "id": "05-mascheroni-preface-i",
@@ -72,7 +106,16 @@
           "folio_start": "0032",
           "folio_end": "0035",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 5,
+          "nav_title": "Mascheroni Preface (I)",
+          "breadcrumb_title": "Mascheroni Preface (I)",
+          "page": "3",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-00-preface-05-mascheroni-preface-i-it",
+            "mascheroni-prefazione-orig-it"
+          ]
         },
         {
           "id": "06-mascheroni-preface-ii",
@@ -82,7 +125,15 @@
           "folio_start": "0036",
           "folio_end": "0039",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 6,
+          "nav_title": "Mascheroni Preface (II)",
+          "breadcrumb_title": "Mascheroni Preface (II)",
+          "page": "7",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-00-preface-06-mascheroni-preface-ii-it"
+          ]
         }
       ]
     },
@@ -106,6 +157,15 @@
           ],
           "svgs": [
             "0040.g1.svg"
+          ],
+          "order": 1,
+          "nav_title": "§§ 1–5: Principles",
+          "breadcrumb_title": "§§ 1–5: Principles",
+          "page": "11",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-01-book-01-01-sec-01-definitions-it",
+            "mascheroni-libro-1-sec-1-it"
           ]
         },
         {
@@ -118,7 +178,16 @@
           "plates": [
             "0043.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§§ 6–14: Notation & Symmetry",
+          "breadcrumb_title": "§§ 6–14: Notation & Symmetry",
+          "page": "13",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-01-book-01-02-sec-06-notation-it",
+            "mascheroni-libro-1-sec-2-it"
+          ]
         },
         {
           "id": "03-sec-15-metric-lemmas",
@@ -131,7 +200,15 @@
             "0045.g1.png",
             "0046.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "§§ 15–22: Metric Identities",
+          "breadcrumb_title": "§§ 15–22: Metric Identities",
+          "page": "16",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-01-book-01-03-sec-15-metric-lemmas-it"
+          ]
         },
         {
           "id": "04-sec-23-parallelograms",
@@ -145,7 +222,15 @@
             "0047.g1.png",
             "0047.g2.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 4,
+          "nav_title": "§§ 23–26: Parallelograms & Medians",
+          "breadcrumb_title": "§§ 23–26: Parallelograms & Medians",
+          "page": "17",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-01-book-01-04-sec-23-parallelograms-it"
+          ]
         }
       ]
     },
@@ -169,6 +254,14 @@
           ],
           "svgs": [
             "0048.g1.svg"
+          ],
+          "order": 1,
+          "nav_title": "§§ 27–29: Circle Quadrisection",
+          "breadcrumb_title": "§§ 27–29: Circle Quadrisection",
+          "page": "19",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-02-book-02-01-sec-27-quadrisection-it"
           ]
         },
         {
@@ -179,7 +272,15 @@
           "folio_start": "0049",
           "folio_end": "0050",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§§ 30–35: 8, 12, 24 Parts",
+          "breadcrumb_title": "§§ 30–35: 8, 12, 24 Parts",
+          "page": "20",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-02-book-02-02-sec-30-octants-it"
+          ]
         },
         {
           "id": "03-sec-36-chords-48",
@@ -192,7 +293,15 @@
             "0051.g1.png",
             "0051.g2.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "§§ 36–39: 48-Part Division",
+          "breadcrumb_title": "§§ 36–39: 48-Part Division",
+          "page": "22",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-02-book-02-03-sec-36-chords-48-it"
+          ]
         },
         {
           "id": "04-sec-40-pentagon",
@@ -206,6 +315,14 @@
           ],
           "svgs": [
             "0053.g1.svg"
+          ],
+          "order": 4,
+          "nav_title": "§§ 40–44: Pentagon & Decagon",
+          "breadcrumb_title": "§§ 40–44: Pentagon & Decagon",
+          "page": "24",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-02-book-02-04-sec-40-pentagon-it"
           ]
         },
         {
@@ -216,7 +333,15 @@
           "folio_start": "0055",
           "folio_end": "0056",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 5,
+          "nav_title": "§§ 45–63: Golden Ratio & Arc Bisection",
+          "breadcrumb_title": "§§ 45–63: Golden Ratio & Arc Bisection",
+          "page": "26",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-02-book-02-05-sec-45-golden-arc-it"
+          ]
         }
       ]
     },
@@ -238,6 +363,15 @@
           "plates": [],
           "svgs": [
             "0057.g1.svg"
+          ],
+          "order": 1,
+          "nav_title": "§§ 64–65: Collinear Doubling",
+          "breadcrumb_title": "§§ 64–65: Collinear Doubling",
+          "page": "32",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-03-book-03-01-sec-64-doubling-it",
+            "mascheroni-libro-3-sec-64-it"
           ]
         },
         {
@@ -252,6 +386,15 @@
           ],
           "svgs": [
             "0058.g1.svg"
+          ],
+          "order": 2,
+          "nav_title": "§ 66: Segment Bisection",
+          "breadcrumb_title": "§ 66: Segment Bisection",
+          "page": "32",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-03-book-03-02-sec-66-bisection-it",
+            "mascheroni-libro-3-sec-66-it"
           ]
         },
         {
@@ -264,7 +407,16 @@
           "plates": [
             "0060.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "§ 67: Binary Subdivision",
+          "breadcrumb_title": "§ 67: Binary Subdivision",
+          "page": "34",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-03-book-03-03-sec-67-binary-it",
+            "mascheroni-libro-3-sec-67-it"
+          ]
         },
         {
           "id": "04-sec-68-trisection",
@@ -278,6 +430,15 @@
           ],
           "svgs": [
             "0061.g1.svg"
+          ],
+          "order": 4,
+          "nav_title": "§ 68: Distance Trisection",
+          "breadcrumb_title": "§ 68: Distance Trisection",
+          "page": "36",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-03-book-03-04-sec-68-trisection-it",
+            "mascheroni-libro-3-sec-68-it"
           ]
         },
         {
@@ -292,7 +453,15 @@
             "0063.g1.png",
             "0063.g2.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 5,
+          "nav_title": "§§ 69–70: n-Part Division",
+          "breadcrumb_title": "§§ 69–70: n-Part Division",
+          "page": "37",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-03-book-03-05-sec-69-n-division-it"
+          ]
         }
       ]
     },
@@ -315,7 +484,15 @@
             "0065.g1.png",
             "0066.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 1,
+          "nav_title": "§§ 71–75: Add & Subtract",
+          "breadcrumb_title": "§§ 71–75: Add & Subtract",
+          "page": "40",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-04-book-04-01-sec-71-add-sub-it"
+          ]
         },
         {
           "id": "02-sec-76-perpendiculars",
@@ -328,7 +505,16 @@
             "0067.g1.png",
             "0068.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§§ 76–77: Erect Perpendicular",
+          "breadcrumb_title": "§§ 76–77: Erect Perpendicular",
+          "page": "42",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-04-book-04-02-sec-76-perpendiculars-it",
+            "mascheroni-libro-4-sec-76-it"
+          ]
         },
         {
           "id": "03-sec-78-drop-perp",
@@ -340,7 +526,15 @@
           "plates": [
             "0068.g2.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "§§ 78–79: Drop Perpendicular",
+          "breadcrumb_title": "§§ 78–79: Drop Perpendicular",
+          "page": "43",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-04-book-04-03-sec-78-drop-perp-it"
+          ]
         },
         {
           "id": "04-sec-80-parallels",
@@ -355,6 +549,14 @@
           ],
           "svgs": [
             "0068.g3.svg"
+          ],
+          "order": 4,
+          "nav_title": "§§ 80–81: Parallels",
+          "breadcrumb_title": "§§ 80–81: Parallels",
+          "page": "43",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-04-book-04-04-sec-80-parallels-it"
           ]
         },
         {
@@ -370,7 +572,15 @@
             "0070.g2.png",
             "0071.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 5,
+          "nav_title": "§§ 82–85: Incidence Tests",
+          "breadcrumb_title": "§§ 82–85: Incidence Tests",
+          "page": "44",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-04-book-04-05-sec-82-tests-it"
+          ]
         }
       ]
     },
@@ -395,7 +605,15 @@
             "0072.g2.png",
             "0072.g3.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 1,
+          "nav_title": "§§ 86–92: Third Proportional",
+          "breadcrumb_title": "§§ 86–92: Third Proportional",
+          "page": "46",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-05-book-05-01-sec-86-third-prop-it"
+          ]
         },
         {
           "id": "02-sec-93-fourth-prop",
@@ -409,6 +627,14 @@
           ],
           "svgs": [
             "0073.g1.svg"
+          ],
+          "order": 2,
+          "nav_title": "§§ 93–95: Fourth Proportional",
+          "breadcrumb_title": "§§ 93–95: Fourth Proportional",
+          "page": "48",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-05-book-05-02-sec-93-fourth-prop-it"
           ]
         },
         {
@@ -421,7 +647,15 @@
           "plates": [
             "0074.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "§ 96: Proportional Division",
+          "breadcrumb_title": "§ 96: Proportional Division",
+          "page": "49",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-05-book-05-03-sec-96-div-ratio-it"
+          ]
         },
         {
           "id": "04-sec-97-golden-section",
@@ -435,6 +669,14 @@
           ],
           "svgs": [
             "0075.g1.svg"
+          ],
+          "order": 4,
+          "nav_title": "§§ 97–98: Golden Section",
+          "breadcrumb_title": "§§ 97–98: Golden Section",
+          "page": "50",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-05-book-05-04-sec-97-golden-section-it"
           ]
         },
         {
@@ -447,7 +689,15 @@
           "plates": [
             "0075.g2.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 5,
+          "nav_title": "§ 99: Mean Proportional",
+          "breadcrumb_title": "§ 99: Mean Proportional",
+          "page": "50",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-05-book-05-05-sec-99-mean-prop-it"
+          ]
         }
       ]
     },
@@ -472,6 +722,14 @@
           ],
           "svgs": [
             "0076.g1.svg"
+          ],
+          "order": 1,
+          "nav_title": "§§ 100–103: Roots √1–√36",
+          "breadcrumb_title": "§§ 100–103: Roots √1–√36",
+          "page": "51",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-06-book-06-01-sec-100-roots-1-10-it"
           ]
         },
         {
@@ -484,7 +742,15 @@
           "plates": [
             "0078.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§§ 104–107: Half-Roots",
+          "breadcrumb_title": "§§ 104–107: Half-Roots",
+          "page": "53",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-06-book-06-02-sec-104-half-roots-it"
+          ]
         },
         {
           "id": "03-sec-108-precision-roots",
@@ -494,7 +760,15 @@
           "folio_start": "0083",
           "folio_end": "0085",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "§§ 108–109: Precision Refinement",
+          "breadcrumb_title": "§§ 108–109: Precision Refinement",
+          "page": "58",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-06-book-06-03-sec-108-precision-roots-it"
+          ]
         }
       ]
     },
@@ -519,6 +793,14 @@
           ],
           "svgs": [
             "0085.g1.svg"
+          ],
+          "order": 1,
+          "nav_title": "§ 110: Line–Circle (General)",
+          "breadcrumb_title": "§ 110: Line–Circle (General)",
+          "page": "60",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-07-book-07-01-sec-110-line-circle-it"
           ]
         },
         {
@@ -531,7 +813,15 @@
           "plates": [
             "0086.g2.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§ 111: Diametral Intersection",
+          "breadcrumb_title": "§ 111: Diametral Intersection",
+          "page": "61",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-07-book-07-02-sec-111-diametral-it"
+          ]
         },
         {
           "id": "03-sec-112-line-line",
@@ -546,6 +836,14 @@
           ],
           "svgs": [
             "0087.g1.svg"
+          ],
+          "order": 3,
+          "nav_title": "§ 112: Line–Line & Inversion",
+          "breadcrumb_title": "§ 112: Line–Line & Inversion",
+          "page": "61",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-07-book-07-03-sec-112-line-line-it"
           ]
         }
       ]
@@ -570,7 +868,15 @@
             "0089.g1.png",
             "0089.g2.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 1,
+          "nav_title": "§§ 113–117: Angle Operations",
+          "breadcrumb_title": "§§ 113–117: Angle Operations",
+          "page": "63",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-08-book-08-01-sec-113-angle-copy-it"
+          ]
         },
         {
           "id": "02-sec-118-trig-lines",
@@ -585,7 +891,15 @@
             "0091.g1.png",
             "0092.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§§ 118–123: Sine, Cosine, Tangent",
+          "breadcrumb_title": "§§ 118–123: Sine, Cosine, Tangent",
+          "page": "65",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-08-book-08-02-sec-118-trig-lines-it"
+          ]
         }
       ]
     },
@@ -607,7 +921,15 @@
           "plates": [
             "0093.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 1,
+          "nav_title": "§§ 124–127: Similar Figures",
+          "breadcrumb_title": "§§ 124–127: Similar Figures",
+          "page": "68",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-09-book-09-01-sec-124-similar-it"
+          ]
         },
         {
           "id": "02-sec-128-inscribed",
@@ -622,7 +944,15 @@
             "0098.g1.png",
             "0098.g2.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§§ 128–134: Inscribed & Circumscribed",
+          "breadcrumb_title": "§§ 128–134: Inscribed & Circumscribed",
+          "page": "70",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-09-book-09-02-sec-128-inscribed-it"
+          ]
         },
         {
           "id": "03-sec-135-given-side",
@@ -637,7 +967,15 @@
             "0101.g2.png",
             "0105.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "§§ 135–142: Polygons on a Side",
+          "breadcrumb_title": "§§ 135–142: Polygons on a Side",
+          "page": "74",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-09-book-09-03-sec-135-given-side-it"
+          ]
         }
       ]
     },
@@ -661,6 +999,14 @@
           ],
           "svgs": [
             "0107.g1.svg"
+          ],
+          "order": 1,
+          "nav_title": "§§ 143–145: Napoleon's Problem",
+          "breadcrumb_title": "§§ 143–145: Napoleon's Problem",
+          "page": "82",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-10-book-10-01-sec-143-napoleon-it"
           ]
         },
         {
@@ -675,7 +1021,15 @@
             "0109.g1.png",
             "0110.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§§ 146–149: Polygon Centers",
+          "breadcrumb_title": "§§ 146–149: Polygon Centers",
+          "page": "83",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-10-book-10-02-sec-146-polygon-centers-it"
+          ]
         },
         {
           "id": "03-sec-150-three-points",
@@ -689,6 +1043,14 @@
           ],
           "svgs": [
             "0111.g1.svg"
+          ],
+          "order": 3,
+          "nav_title": "§ 150: Circumcenter & Duality",
+          "breadcrumb_title": "§ 150: Circumcenter & Duality",
+          "page": "86",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-10-book-10-03-sec-150-three-points-it"
           ]
         }
       ]
@@ -713,7 +1075,15 @@
             "0112.g1.png",
             "0113.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 1,
+          "nav_title": "§§ 151–160: Trig Identities",
+          "breadcrumb_title": "§§ 151–160: Trig Identities",
+          "page": "86",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-11-book-11-01-sec-151-trigonometry-it"
+          ]
         },
         {
           "id": "02-sec-161-inscribed-polygons",
@@ -726,7 +1096,15 @@
             "0115.g1.png",
             "0120.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§§ 161–169: Inscribed Polygons",
+          "breadcrumb_title": "§§ 161–169: Inscribed Polygons",
+          "page": "90",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-11-book-11-02-sec-161-inscribed-polygons-it"
+          ]
         },
         {
           "id": "03-sec-170-ovals-tangents",
@@ -739,7 +1117,15 @@
             "0126.g1.png",
             "0128.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "§§ 170–179: Ovals & Arches",
+          "breadcrumb_title": "§§ 170–179: Ovals & Arches",
+          "page": "99",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-11-book-11-03-sec-170-ovals-tangents-it"
+          ]
         },
         {
           "id": "04-sec-180-kepler-platonic",
@@ -754,6 +1140,14 @@
           ],
           "svgs": [
             "0132.g1.svg"
+          ],
+          "order": 4,
+          "nav_title": "§§ 180–185: Kepler & Platonic Solids",
+          "breadcrumb_title": "§§ 180–185: Kepler & Platonic Solids",
+          "page": "106",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-11-book-11-04-sec-180-kepler-platonic-it"
           ]
         },
         {
@@ -767,7 +1161,15 @@
             "0138.g1.png",
             "0143.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 5,
+          "nav_title": "§§ 186–192: Circle Packings",
+          "breadcrumb_title": "§§ 186–192: Circle Packings",
+          "page": "113",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-11-book-11-05-sec-186-tessellations-it"
+          ]
         }
       ]
     },
@@ -787,7 +1189,15 @@
           "folio_start": "0145",
           "folio_end": "0151",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 1,
+          "nav_title": "§§ 193–214: Chord Equations",
+          "breadcrumb_title": "§§ 193–214: Chord Equations",
+          "page": "120",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-12-book-12-01-sec-193-approx-equations-it"
+          ]
         },
         {
           "id": "02-sec-215-twelve-equations",
@@ -797,7 +1207,15 @@
           "folio_start": "0152",
           "folio_end": "0158",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 2,
+          "nav_title": "§§ 215–235: Twelve Equations",
+          "breadcrumb_title": "§§ 215–235: Twelve Equations",
+          "page": "127",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-12-book-12-02-sec-215-twelve-equations-it"
+          ]
         },
         {
           "id": "03-sec-236-minutes-decimal",
@@ -807,7 +1225,15 @@
           "folio_start": "0159",
           "folio_end": "0167",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 3,
+          "nav_title": "§§ 236–266: Minutes & 400-Grad",
+          "breadcrumb_title": "§§ 236–266: Minutes & 400-Grad",
+          "page": "134",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-12-book-12-03-sec-236-minutes-decimal-it"
+          ]
         },
         {
           "id": "04-sec-267-rectification-squaring",
@@ -824,6 +1250,14 @@
           ],
           "svgs": [
             "0168.g1.svg"
+          ],
+          "order": 4,
+          "nav_title": "§§ 267–272: Rectification & √π",
+          "breadcrumb_title": "§§ 267–272: Rectification & √π",
+          "page": "143",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-12-book-12-04-sec-267-rectification-squaring-it"
           ]
         },
         {
@@ -839,7 +1273,15 @@
             "0173.g1.png",
             "0174.g1.png"
           ],
-          "svgs": []
+          "svgs": [],
+          "order": 5,
+          "nav_title": "§§ 273–280: Sphere & Cube ∛2–∛8",
+          "breadcrumb_title": "§§ 273–280: Sphere & Cube ∛2–∛8",
+          "page": "147",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-12-book-12-05-sec-273-sphere-cube-it"
+          ]
         }
       ]
     },
@@ -859,7 +1301,15 @@
           "folio_start": "0177",
           "folio_end": "0181",
           "plates": [],
-          "svgs": []
+          "svgs": [],
+          "order": 1,
+          "nav_title": "Archival Indice",
+          "breadcrumb_title": "Archival Indice",
+          "page": "152",
+          "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
+          "anchors_it": [
+            "mascheroni-13-index-01-indice-it"
+          ]
         }
       ]
     }
