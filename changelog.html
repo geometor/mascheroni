@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/mascheroni/changelog.html" />
-  <meta name="description" content="Declarative Collection Container Assembly: Wired all 15 Book Codex .. collection:: container pages into structure_map.json[&#34;collections&#34;] so publish assemble deterministically builds every…" />
+  <meta name="description" content="100% Source-First Digital Scriptorium Architecture: Migrated all 55 English leaf tracks (resources/geometria_del_compasso/en/), all 70 container and leaf summaries…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="changelog — Lorenzo Mascheroni • GEOMETOR" />
-  <meta property="og:description" content="Declarative Collection Container Assembly: Wired all 15 Book Codex .. collection:: container pages into structure_map.json[&#34;collections&#34;] so publish assemble deterministically builds every…" />
+  <meta property="og:description" content="100% Source-First Digital Scriptorium Architecture: Migrated all 55 English leaf tracks (resources/geometria_del_compasso/en/), all 70 container and leaf summaries…" />
   <meta property="og:url" content="https://geometor.github.io/mascheroni/changelog.html" />
   <meta property="og:image" content="https://geometor.github.io/mascheroni/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Lorenzo Mascheroni — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="changelog — Lorenzo Mascheroni • GEOMETOR" />
-  <meta name="twitter:description" content="Declarative Collection Container Assembly: Wired all 15 Book Codex .. collection:: container pages into structure_map.json[&#34;collections&#34;] so publish assemble deterministically builds every…" />
+  <meta name="twitter:description" content="100% Source-First Digital Scriptorium Architecture: Migrated all 55 English leaf tracks (resources/geometria_del_compasso/en/), all 70 container and leaf summaries…" />
   <meta name="twitter:image" content="https://geometor.github.io/mascheroni/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Lorenzo Mascheroni — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -105,25 +105,32 @@
         <section class="level-1" id="changelog">
         <h1>changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
         <section class="level-2" id="id1">
-        <h2>0.2.3 (2026-12-01)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <h2>0.2.4 (2026-12-03)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>100% Source-First Digital Scriptorium Architecture</strong>: Migrated all 55 English leaf tracks (<code class="docutils literal notranslate"><span class="pre">resources/geometria_del_compasso/en/</span></code>), all 70 container and leaf summaries (<code class="docutils literal notranslate"><span class="pre">resources/geometria_del_compasso/summaries/</span></code>), all 55 critical notes prose files (<code class="docutils literal notranslate"><span class="pre">resources/geometria_del_compasso/notes/</span></code>), native title page (<code class="docutils literal notranslate"><span class="pre">resources/geometria_del_compasso/frontmatter/title-it.rst</span></code>), and declarative Italian-track leaf metadata (<code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>) into canonical source-first folders under <code class="docutils literal notranslate"><span class="pre">resources/geometria_del_compasso/</span></code> without altering <code class="docutils literal notranslate"><span class="pre">folios/</span></code>.</p></li>
+        <li><p><strong>Deterministic Full-Codex Assembly &amp; Verification</strong>: Upgraded <code class="docutils literal notranslate"><span class="pre">src/geometor/mascheroni/assemble.py</span></code> so <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> deterministically rebuilds all 337 files in <code class="docutils literal notranslate"><span class="pre">docsrc/geometria_del_compasso/</span></code> (15 <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> containers, 15 container summaries, <code class="docutils literal notranslate"><span class="pre">title-it.rst</span></code>, 220 leaf track files, 85 calibrated SVGs including lacuna reconstruction <code class="docutils literal notranslate"><span class="pre">0057.g1.svg</span></code>, and matted frontispiece <code class="docutils literal notranslate"><span class="pre">0013.g1.png</span></code>) with exact <code class="docutils literal notranslate"><span class="pre">--check</span></code> diff reporting (<code class="docutils literal notranslate"><span class="pre">0</span></code> diffs) and added clean-room rebuild/idempotence tests in <code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code>.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="id2">
+        <h2>0.2.3 (2026-12-01)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Declarative Collection Container Assembly</strong>: Wired all 15 Book Codex <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container pages into <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code> so <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> deterministically builds every book/chapter container and live <code class="docutils literal notranslate"><span class="pre">docsrc/sources/_stats.rst.inc</span></code> coverage stats from source (0 diffs under <code class="docutils literal notranslate"><span class="pre">--check</span></code>).</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id2">
-        <h2>0.2.2 (2026-12-01)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id3">
+        <h2>0.2.2 (2026-12-01)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>changed</strong>: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text <code class="docutils literal notranslate"><span class="pre">:excerpt:</span></code> descriptions and representative <code class="docutils literal notranslate"><span class="pre">:card_image:</span></code> graphics, and wire Euclid references to canonical <code class="docutils literal notranslate"><span class="pre">geometor/euclid</span></code> InterSphinx records via <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">v0.11.0</span></code>.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id3">
-        <h2>0.2.1 (2026-11-30)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id4">
+        <h2>0.2.1 (2026-11-30)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>changed</strong>: Adopted <code class="docutils literal notranslate"><span class="pre">photon-platform/publish</span></code> <code class="docutils literal notranslate"><span class="pre">v0.9.0</span></code> + <code class="docutils literal notranslate"><span class="pre">v0.10.0</span></code> Book Codex standards — retained the frontispiece medallion portrait <code class="docutils literal notranslate"><span class="pre">0013.g1.png</span></code> in natural portrait polarity with transparent outer-corner matting (<code class="docutils literal notranslate"><span class="pre">type:</span> <span class="pre">portrait</span></code>, <code class="docutils literal notranslate"><span class="pre">invert_png:</span> <span class="pre">false</span></code>), promoted all 84 routine geometric construction figures to interactive vector-only <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> <code class="docutils literal notranslate"><span class="pre">.g*.svg</span></code> plates in <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code> (preserving all 85 original crops in <code class="docutils literal notranslate"><span class="pre">resources/</span></code>), updated the book hero card to <code class="docutils literal notranslate"><span class="pre">0073.g1.svg</span></code> (<code class="docutils literal notranslate"><span class="pre">:media_style:</span> <span class="pre">vector</span></code>), removed all inline <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> directives across the codex in favor of unbroken prose, and moved all 181 source folio links into <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter rendered in the Book Codex bottom navigation bar.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id4">
-        <h2>0.2.0 (2026-11-30)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id5">
+        <h2>0.2.0 (2026-11-30)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>added</strong>: Complete auditable archival folio layer in <code class="docutils literal notranslate"><span class="pre">resources/geometria_del_compasso/</span></code> classifying all 181 300-DPI Palermo Centenary (1901) scans (162 content + 19 non-content) in <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>, with page-by-page visually verified <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code> Italian diplomatic transcriptions, <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.notes.rst</span></code> philological logs, 63 graphic manifests covering 85 crops and paired calibrated plates (preserving the engraved portrait ornament <code class="docutils literal notranslate"><span class="pre">0013.g1.png</span></code> and <code class="docutils literal notranslate"><span class="pre">0057.g1.svg</span></code> lacuna reconstruction), and <code class="docutils literal notranslate"><span class="pre">resources/folio_reviews.json</span></code> (162/162 verified).</p></li>
         <li><p><strong>added</strong>: Deterministic <code class="docutils literal notranslate"><span class="pre">src/geometor/mascheroni/assemble.py</span></code> compiler (wired to <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code>) and <code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code> compiling all 55 Italian <code class="docutils literal notranslate"><span class="pre">it.rst</span></code> leaves with cross-folio hyphenation/paragraph healing and injecting GitHub PR provenance tables into all 55 <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> files.</p></li>
@@ -131,8 +138,8 @@
         <li><p><strong>removed</strong>: Retired stale <code class="docutils literal notranslate"><span class="pre">extracted_text/</span></code>, <code class="docutils literal notranslate"><span class="pre">extracted_graphics/</span></code>, and 3 obsolete empty book directories.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id5">
-        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id6">
+        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Initialize <code class="docutils literal notranslate"><span class="pre">geometor.mascheroni</span></code> (codex archetype): the Italian geometer whose 1797 La Geometria del Compasso proved that every Euclidean construction can be executed with the compass alone.</p></li>
         </ul>
@@ -235,7 +242,7 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=a47416a6"></script>
+  <script src="_static/documentation_options.js?v=6ffd866b"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>

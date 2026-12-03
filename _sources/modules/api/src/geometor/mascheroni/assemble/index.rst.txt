@@ -5,13 +5,22 @@ src.geometor.mascheroni.assemble
 
 .. autoapi-nested-parse::
 
-   Auditable folio-to-codex assembly pipeline for GEOMETOR Mascheroni.
+   Source-first auditable folio-to-codex assembly pipeline for GEOMETOR Mascheroni.
 
-   Compiles the 162 visually verified 1901 Palermo Centenary Italian folio
-   transcriptions under ``resources/geometria_del_compasso/folios/`` into all 55
-   Book Codex ``it.rst`` leaves under ``docsrc/geometria_del_compasso/``,
-   synchronizes all paired archival plates, and injects live GitHub scholar-audit
-   provenance tables into every leaf's ``notes.rst``.
+   Deterministically compiles 100% of ``docsrc/geometria_del_compasso/`` from the
+   canonical source-first tree under ``resources/geometria_del_compasso/``:
+
+   - ``structure_map.json`` — declarative ``.. collection::`` containers (15) and
+     ordered leaf metadata (55 units, 181 scans = 162 content + 19 non-content)
+   - ``folios/`` — 181 300-DPI scans, 162 visually vetted 1901 Palermo Centenary
+     Italian diplomatic ``<NNNN>.rst`` transcriptions, ``<NNNN>.notes.rst`` logs,
+     63 graphic manifests, 85 crops, and 85 calibrated ``.euclid-graphic`` SVGs
+   - ``en/`` — 55 English-track leaf sources (``<section>/<leaf>.rst``)
+   - ``summaries/`` — 70 summary sources (book root ``index.rst``, 14 section
+     container ``<section>/index.rst``, and 55 leaf ``<section>/<leaf>.rst``)
+   - ``notes/`` — 55 critical notes prose sources (``<section>/<leaf>.rst``)
+     augmented at assembly time with live GitHub scholar-audit provenance tables
+   - ``frontmatter/`` — standalone native book frontmatter (``title-it.rst``)
 
    Usage::
 
@@ -26,6 +35,8 @@ Attributes
 .. autoapisummary::
 
    src.geometor.mascheroni.assemble.EDITION_SLUG
+   src.geometor.mascheroni.assemble.PROVENANCE_BEGIN
+   src.geometor.mascheroni.assemble.PROVENANCE_END
 
 
 Functions
@@ -35,6 +46,10 @@ Functions
 
    src.geometor.mascheroni.assemble.default_repo_root
    src.geometor.mascheroni.assemble.collect_edition_folios
+   src.geometor.mascheroni.assemble.discover_leaf_specs
+   src.geometor.mascheroni.assemble.discover_ordered_units
+   src.geometor.mascheroni.assemble.compile_unit_italian
+   src.geometor.mascheroni.assemble.compile_unit_notes
    src.geometor.mascheroni.assemble.inject_provenance_into_notes
    src.geometor.mascheroni.assemble.assemble_edition
    src.geometor.mascheroni.assemble.main
@@ -47,6 +62,14 @@ Module Contents
    :value: 'geometria_del_compasso'
 
 
+.. py:data:: PROVENANCE_BEGIN
+   :value: '.. BEGIN_FOLIO_PROVENANCE'
+
+
+.. py:data:: PROVENANCE_END
+   :value: '.. END_FOLIO_PROVENANCE'
+
+
 .. py:function:: default_repo_root() -> pathlib.Path
 
    Return the root directory of the ``geometor/mascheroni`` repository.
@@ -57,18 +80,38 @@ Module Contents
    Load all transcribed content folios and group them by canonical relative unit ID.
 
 
+.. py:function:: discover_leaf_specs(edition_dir: pathlib.Path) -> list[tuple[str, dict[str, Any]]]
+
+   Return ordered ``(rel_unit, leaf_spec)`` pairs from ``structure_map.json``.
+
+
+.. py:function:: discover_ordered_units(edition_dir: pathlib.Path) -> list[str]
+
+   Return the 55 canonical leaf unit paths from ``structure_map.json``.
+
+
+.. py:function:: compile_unit_italian(folios: list[photon_platform.publish.folio_assemble.FolioRecord], leaf_spec: dict[str, Any], rel_unit: str) -> str
+
+   Compile a leaf's Italian ``it.rst`` purely from vetted folios and ``structure_map.json``.
+
+
+.. py:function:: compile_unit_notes(notes_prose: str, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str) -> str
+
+   Compile a leaf's ``notes.rst`` from source prose and live GitHub provenance table.
+
+
 .. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
 
    Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
 
 
-.. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
+.. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True, notes_only: bool = False) -> dict[str, Any]
 
-   Audit and compile all 55 Italian leaves of *La Geometria del Compasso*.
+   Audit and deterministically assemble 100% of *La Geometria del Compasso* from source.
 
 
 .. py:function:: main(argv: list[str] | None = None) -> int
 
-   CLI entry point for the GEOMETOR Mascheroni auditable folio assembler.
+   CLI entry point for the GEOMETOR Mascheroni source-first codex assembler.
 
 

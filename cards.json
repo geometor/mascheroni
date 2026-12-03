@@ -96,7 +96,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/mascheroni/changelog.html",
       "kicker": "GEOMETOR • mascheroni",
-      "description": "Declarative Collection Container Assembly: Wired all 15 Book Codex .. collection:: container pages into structure_map.json[\"collections\"] so publish assemble deterministically builds every book/chapter container and live…",
+      "description": "100% Source-First Digital Scriptorium Architecture: Migrated all 55 English leaf tracks (resources/geometria_del_compasso/en/), all 70 container and leaf summaries (resources/geometria_del_compasso/summaries/), all 55 critical notes prose…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "changelog"
@@ -5765,7 +5765,7 @@
       "title": "src.geometor.mascheroni.assemble",
       "url": "https://geometor.github.io/mascheroni/modules/api/src/geometor/mascheroni/assemble/",
       "kicker": "GEOMETOR • mascheroni",
-      "description": "Auditable folio-to-codex assembly pipeline for GEOMETOR Mascheroni.",
+      "description": "Source-first auditable folio-to-codex assembly pipeline for GEOMETOR Mascheroni.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image_alt": "src.geometor.mascheroni.assemble"
