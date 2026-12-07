@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0111
 :folios: 0111, 0112, 0113, 0114, 0115
-:title: §§ 151–160: Dimostrazioni geometriche delle identità trigonometriche (Fig. 76–78)
-:nav_title: §§ 151–160: Trig Identities
-:breadcrumb_title: §§ 151–160: Trig Identities
+:title: §§ 151–160
+:nav_title: §§ 151–160
+:breadcrumb_title: §§ 151–160
 :page: 86
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-11-book-11-01-sec-151-trigonometry-it:
 
-§§ 151–160: Dimostrazioni geometriche delle identità trigonometriche (Fig. 76–78)
-=================================================================================
+§§ 151–160
+==========
 
 **LIBRO UNDECIMO**
 

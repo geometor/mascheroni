@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 23–26: Parallelograms & Apollonius's Theorem
-:nav_title: §§ 23–26: Parallelograms & Medians
-:breadcrumb_title: §§ 23–26: Parallelograms & Medians
+:title: §§ 23–26
+:nav_title: §§ 23–26
+:breadcrumb_title: §§ 23–26
 :folio: 0046
 :folios: 0046, 0047
 :page: 17
@@ -11,9 +11,9 @@
 
 .. _mascheroni-01-book-01-04-sec-23-parallelograms-en:
 
-===============================================
-§§ 23–26: Parallelograms & Apollonius's Theorem
-===============================================
+========
+§§ 23–26
+========
 
 **23.** *Lemma.* If :math:`AB = AC = BD`, and :math:`AD = BC`; then (fig. 5) :math:`DC \cdot AB = (AB)^2 - (AD)^2`.
 

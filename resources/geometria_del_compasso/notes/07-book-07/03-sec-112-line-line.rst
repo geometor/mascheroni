@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 112: Intersection of Two Virtual Lines & Circular Inversion — Critical Notes
-:nav_title: § 112: Line–Line & Inversion
-:breadcrumb_title: § 112: Line–Line & Inversion
+:title: § 112 — Critical Notes
+:nav_title: § 112
+:breadcrumb_title: § 112
 :folio: 0086
 :folios: 0086, 0087, 0088
 :page: 61
@@ -10,9 +10,11 @@
 
 .. _mascheroni-07-book-07-03-sec-112-line-line-notes:
 
-==============================================================================
-§ 112: Intersection of Two Virtual Lines & Circular Inversion — Critical Notes
-==============================================================================
+======================
+§ 112 — Critical Notes
+======================
+
+.. rubric:: Intersection of Two Virtual Lines & Circular Inversion
 
 Witness & Folio Provenance
 --------------------------

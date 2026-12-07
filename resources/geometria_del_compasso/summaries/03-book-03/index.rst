@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book III: Multiplication & Division of Straight Distances (§§ 64–70)
+:title: Book III: Of the Multiplication and Division of Distances in a Straight Line — Summary
 
 .. _geometria_del_compasso-03-book-03-summary:
 
-Summary — Book III: Multiplication & Division of Straight Distances (§§ 64–70)
-==============================================================================
+Book III: Of the Multiplication and Division of Distances in a Straight Line — Summary
+======================================================================================
+
+.. rubric:: Collinear Doubling, Bisection, Trisection & General n-Part Division (§§ 64–70)
 
 .. summary::
 

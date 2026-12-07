@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 64–65: Collinear Doubling & Integer Multiples — Critical Notes
-:nav_title: §§ 64–65: Collinear Doubling
-:breadcrumb_title: §§ 64–65: Collinear Doubling
+:title: §§ 64–65 — Critical Notes
+:nav_title: §§ 64–65
+:breadcrumb_title: §§ 64–65
 :folio: 0057
 :folios: 0057
 :page: 32
@@ -11,9 +11,11 @@
 .. _mascheroni-03-book-03-01-sec-64-doubling-notes:
 .. _mascheroni-libro-3-sec-64-notes:
 
-=================================================================
-§§ 64–65: Collinear Doubling & Integer Multiples — Critical Notes
-=================================================================
+=========================
+§§ 64–65 — Critical Notes
+=========================
+
+.. rubric:: Collinear Doubling & Integer Multiples
 
 Witness & Folio Provenance
 --------------------------
@@ -32,24 +34,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0057``
-     - 32
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0057.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0057.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0057.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/03-book-03/01-sec-64-doubling <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/03-book-03/01-sec-64-doubling>`_.
+   **Archival Provenance:** Folio ``0057`` (p. 32) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/03-book-03/01-sec-64-doubling>`_.
 
 .. END_FOLIO_PROVENANCE

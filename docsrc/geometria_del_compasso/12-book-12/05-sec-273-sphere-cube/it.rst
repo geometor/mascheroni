@@ -3,16 +3,16 @@
 :order: 5
 :folio: 0171
 :folios: 0171, 0172, 0173, 0174, 0175, 0176
-:title: §§ 273–280: Cubatura della sfera e duplicazione fino all'ottuplicazione del cubo (Fig. 105–108)
-:nav_title: §§ 273–280: Sphere & Cube ∛2–∛8
-:breadcrumb_title: §§ 273–280: Sphere & Cube ∛2–∛8
+:title: §§ 273–280
+:nav_title: §§ 273–280
+:breadcrumb_title: §§ 273–280
 :page: 147
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-12-book-12-05-sec-273-sphere-cube-it:
 
-§§ 273–280: Cubatura della sfera e duplicazione fino all'ottuplicazione del cubo (Fig. 105–108)
-===============================================================================================
+§§ 273–280
+==========
 
 **273.** *Prob.* Dato (fig. 105) il raggio :math:`AB` d'una sfera, trovare il lato di un cubo eguale prossimamente in solidità alla medesima.
 

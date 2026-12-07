@@ -3,18 +3,15 @@
 :order: 1
 :folio: 0177
 :folios: 0177
-:title: Indice generale dell'edizione centenaria (1901)
-:nav_title: Archival Indice
-:breadcrumb_title: Archival Indice
+:title: Indice
+:nav_title: Indice
+:breadcrumb_title: Indice
 :page: 152
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-13-index-01-indice-it:
 
-Indice generale dell'edizione centenaria (1901)
-===============================================
-
-INDICE
+Indice
 ======
 
 +-----------+----------------------------------------------------------------------------------------+----------+

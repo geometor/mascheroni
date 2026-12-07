@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 4
-:nav_title: Book III: Linear Distances
-:breadcrumb_title: Book III: Linear Distances
-:title: Book III: Multiplication & Division of Straight Distances
+:nav_title: Book III: Distances in a Straight Line
+:breadcrumb_title: Book III: Distances in a Straight Line
+:title: Book III: Of the Multiplication and Division of Distances in a Straight Line
 :folios: 0057
 :folio: 0057
 :page: 32
@@ -17,10 +17,10 @@
 .. _mascheroni-libro-3-notes:
 .. _mascheroni-libro-3-container:
 
-Book III: Multiplication & Division of Straight Distances
-=========================================================
+Book III: Of the Multiplication and Division of Distances in a Straight Line
+============================================================================
 
-.. rubric:: *Libro Terzo: Della moltiplicazione e divisione delle distanze in linea retta (§§ 64–70)*
+.. rubric:: *Libro Terzo: Della moltiplicazione e divisione delle distanze in linea retta*
 
 .. collection::
    :sort: order

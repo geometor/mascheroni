@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 86–92: Third Proportional & Iterative Doubling
-:nav_title: §§ 86–92: Third Proportional
-:breadcrumb_title: §§ 86–92: Third Proportional
+:title: §§ 86–92
+:nav_title: §§ 86–92
+:breadcrumb_title: §§ 86–92
 :folio: 0071
 :folios: 0071, 0072, 0073
 :page: 46
@@ -11,9 +11,9 @@
 
 .. _mascheroni-05-book-05-01-sec-86-third-prop-en:
 
-=================================================
-§§ 86–92: Third Proportional & Iterative Doubling
-=================================================
+========
+§§ 86–92
+========
 
 **BOOK FIVE**
 

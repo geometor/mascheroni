@@ -3,16 +3,16 @@
 :order: 2
 :folio: 0115
 :folios: 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124
-:title: §§ 161–169: Quadrato nel triangolo equilatero e ottagoni di area doppia o tripla (Fig. 79–83)
-:nav_title: §§ 161–169: Inscribed Polygons
-:breadcrumb_title: §§ 161–169: Inscribed Polygons
+:title: §§ 161–169
+:nav_title: §§ 161–169
+:breadcrumb_title: §§ 161–169
 :page: 90
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-11-book-11-02-sec-161-inscribed-polygons-it:
 
-§§ 161–169: Quadrato nel triangolo equilatero e ottagoni di area doppia o tripla (Fig. 79–83)
-=============================================================================================
+§§ 161–169
+==========
 
 **161.** *Prob.* In un dato triangolo equilatero :math:`ABC` (fig. 79) inscrivere un quadrato :math:`becd` (§ 124).
 

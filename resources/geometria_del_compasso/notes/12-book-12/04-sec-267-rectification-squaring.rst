@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 267–272: Circle Rectification, Radian Arc & Squaring (√π) — Critical Notes
-:nav_title: §§ 267–272: Rectification & √π
-:breadcrumb_title: §§ 267–272: Rectification & √π
+:title: §§ 267–272 — Critical Notes
+:nav_title: §§ 267–272
+:breadcrumb_title: §§ 267–272
 :folio: 0168
 :folios: 0168, 0169, 0170, 0171
 :page: 143
@@ -10,9 +10,11 @@
 
 .. _mascheroni-12-book-12-04-sec-267-rectification-squaring-notes:
 
-=============================================================================
-§§ 267–272: Circle Rectification, Radian Arc & Squaring (√π) — Critical Notes
-=============================================================================
+===========================
+§§ 267–272 — Critical Notes
+===========================
+
+.. rubric:: Circle Rectification, Radian Arc & Squaring (√π)
 
 Witness & Folio Provenance
 --------------------------

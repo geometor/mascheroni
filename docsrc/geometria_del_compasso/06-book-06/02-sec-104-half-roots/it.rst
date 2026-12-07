@@ -3,16 +3,16 @@
 :order: 2
 :folio: 0078
 :folios: 0078, 0079, 0080, 0081, 0082, 0083, 0084
-:title: §§ 104–107: Mezze radici ½√1 fino a ½√25 (Fig. 45)
-:nav_title: §§ 104–107: Half-Roots
-:breadcrumb_title: §§ 104–107: Half-Roots
+:title: §§ 104–107
+:nav_title: §§ 104–107
+:breadcrumb_title: §§ 104–107
 :page: 53
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-06-book-06-02-sec-104-half-roots-it:
 
-§§ 104–107: Mezze radici ½√1 fino a ½√25 (Fig. 45)
-==================================================
+§§ 104–107
+==========
 
 **104.** *Prob.* Trovare (fig. 45) facilmente la metà delle radici dei numeri interi dall'uno fino al venticinque.
 

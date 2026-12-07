@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: Fazzari on Geometrography & Legacy (pp. X–XVI)
-:nav_title: Fazzari on Geometrography (II)
-:breadcrumb_title: Fazzari on Geometrography (II)
+:title: Lorenzo Mascheroni and His Mathematical Works (II)
+:nav_title: Mascheroni and His Works (II)
+:breadcrumb_title: Mascheroni and His Works (II)
 :folio: 0023
 :folios: 0023, 0024, 0025, 0026, 0027, 0028, 0029
 :page: X
@@ -11,9 +11,9 @@
 
 .. _mascheroni-00-preface-03-fazzari-critical-note-en:
 
-==============================================
-Fazzari on Geometrography & Legacy (pp. X–XVI)
-==============================================
+==================================================
+Lorenzo Mascheroni and His Mathematical Works (II)
+==================================================
 
 Cardano (6), Tartaglia (7), and Benedetti (8), sixteenth-century Italian geometers, proposed and succeeded in constructing all Euclidean problems—that is, those of the first and second degree—by means of the straightedge and the compass of constant opening, a geometry moreover not unknown to the Greeks, as appears from a passage of Pappus of Alexandria in his *Mathematical Collection*,
 and which had already aroused the interest of the Arabs, as appears from a *Book of Geometric Constructions* by Abū al-Wafā' (9); Poncelet (10) and Steiner (11) then proved that these problems can likewise be constructed with the straightedge and a fixed circle of known center on the drawing sheet. Brianchon (12), instead, at the beginning of the nineteenth century cultivated another branch of Geometry, proposing the solution of certain problems by the use of the straightedge alone.

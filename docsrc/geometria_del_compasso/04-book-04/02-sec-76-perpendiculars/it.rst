@@ -3,17 +3,17 @@
 :order: 2
 :folio: 0067
 :folios: 0067, 0068
-:title: §§ 76–77: Alzare una perpendicolare all'estremo di una distanza
-:nav_title: §§ 76–77: Erect Perpendicular
-:breadcrumb_title: §§ 76–77: Erect Perpendicular
+:title: §§ 76–77
+:nav_title: §§ 76–77
+:breadcrumb_title: §§ 76–77
 :page: 42
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-04-book-04-02-sec-76-perpendiculars-it:
 .. _mascheroni-libro-4-sec-76-it:
 
-§§ 76–77: Alzare una perpendicolare all'estremo di una distanza
-===============================================================
+§§ 76–77
+========
 
 **76.** *Prob.* Dati i due punti :math:`A` e :math:`B`; trovare un punto :math:`H` tale, che la retta :math:`BH` sia perpendicolare alla :math:`AB` in :math:`B` ed eguale ad una data :math:`CD` (fig. 26).
 

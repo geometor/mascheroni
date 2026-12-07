@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0124
 :folios: 0124, 0125, 0126, 0127, 0128, 0129, 0130, 0131
-:title: §§ 170–179: Ovali a quattro centri, archi tangenti e applicazioni architettoniche (Fig. 86–88)
-:nav_title: §§ 170–179: Ovals & Arches
-:breadcrumb_title: §§ 170–179: Ovals & Arches
+:title: §§ 170–179
+:nav_title: §§ 170–179
+:breadcrumb_title: §§ 170–179
 :page: 99
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-11-book-11-03-sec-170-ovals-tangents-it:
 
-§§ 170–179: Ovali a quattro centri, archi tangenti e applicazioni architettoniche (Fig. 86–88)
-==============================================================================================
+§§ 170–179
+==========
 
 **170.** *Prob.* Col centro :math:`A` (fig. 84) descrivere un cerchio, che tocchi i quattro ultimamente inscritti (§ 169) in un cerchio dato.
 

@@ -3,16 +3,16 @@
 :order: 5
 :folio: 0055
 :folios: 0055, 0056
-:title: §§ 45–63: Estrema e media ragione, divisione in 240 parti e bisezione d'arco
-:nav_title: §§ 45–63: Golden Ratio & Arc Bisection
-:breadcrumb_title: §§ 45–63: Golden Ratio & Arc Bisection
+:title: §§ 45–63
+:nav_title: §§ 45–63
+:breadcrumb_title: §§ 45–63
 :page: 26
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-02-book-02-05-sec-45-golden-arc-it:
 
-§§ 45–63: Estrema e media ragione, divisione in 240 parti e bisezione d'arco
-============================================================================
+§§ 45–63
+========
 
 **45.** Essendo pel § 40
 

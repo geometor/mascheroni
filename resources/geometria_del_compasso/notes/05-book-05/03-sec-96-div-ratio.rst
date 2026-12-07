@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 96: Dividing a Segment in a Given Ratio — Critical Notes
-:nav_title: § 96: Proportional Division
-:breadcrumb_title: § 96: Proportional Division
+:title: § 96 — Critical Notes
+:nav_title: § 96
+:breadcrumb_title: § 96
 :folio: 0074
 :folios: 0074
 :page: 49
@@ -10,9 +10,11 @@
 
 .. _mascheroni-05-book-05-03-sec-96-div-ratio-notes:
 
-==========================================================
-§ 96: Dividing a Segment in a Given Ratio — Critical Notes
-==========================================================
+=====================
+§ 96 — Critical Notes
+=====================
+
+.. rubric:: Dividing a Segment in a Given Ratio
 
 Witness & Folio Provenance
 --------------------------

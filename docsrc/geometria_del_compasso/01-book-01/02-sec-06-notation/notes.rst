@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 6–14: Compass Notation & Symmetry Lemmas — Critical Notes
-:nav_title: §§ 6–14: Notation & Symmetry
-:breadcrumb_title: §§ 6–14: Notation & Symmetry
+:title: §§ 6–14 — Critical Notes
+:nav_title: §§ 6–14
+:breadcrumb_title: §§ 6–14
 :folio: 0042
 :folios: 0042, 0043, 0044
 :page: 13
@@ -11,9 +11,11 @@
 .. _mascheroni-01-book-01-02-sec-06-notation-notes:
 .. _mascheroni-libro-1-sec-2-notes:
 
-============================================================
-§§ 6–14: Compass Notation & Symmetry Lemmas — Critical Notes
-============================================================
+========================
+§§ 6–14 — Critical Notes
+========================
+
+.. rubric:: Compass Notation & Symmetry Lemmas
 
 Witness & Folio Provenance
 --------------------------
@@ -32,36 +34,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0041``
-     - 12
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0041.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0041.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0041.notes.rst>`_
-   * - ``0042``
-     - 13
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0042.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0042.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0042.notes.rst>`_
-   * - ``0043``
-     - 14
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0043.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0043.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0043.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0043.json>`_
-   * - ``0044``
-     - 15
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0044.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0044.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0044.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/01-book-01/02-sec-06-notation <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/01-book-01/02-sec-06-notation>`_.
+   **Archival Provenance:** Folios ``0041``–``0044`` (pp. 12–15) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/01-book-01/02-sec-06-notation>`_.
 
 .. END_FOLIO_PROVENANCE

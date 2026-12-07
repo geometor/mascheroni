@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 118–123: Angle Bisection & Trigonometric Lines — Critical Notes
-:nav_title: §§ 118–123: Sine, Cosine, Tangent
-:breadcrumb_title: §§ 118–123: Sine, Cosine, Tangent
+:title: §§ 118–123 — Critical Notes
+:nav_title: §§ 118–123
+:breadcrumb_title: §§ 118–123
 :folio: 0090
 :folios: 0090, 0091, 0092, 0093
 :page: 65
@@ -10,9 +10,11 @@
 
 .. _mascheroni-08-book-08-02-sec-118-trig-lines-notes:
 
-==================================================================
-§§ 118–123: Angle Bisection & Trigonometric Lines — Critical Notes
-==================================================================
+===========================
+§§ 118–123 — Critical Notes
+===========================
+
+.. rubric:: Angle Bisection & Trigonometric Lines
 
 Witness & Folio Provenance
 --------------------------
@@ -34,36 +36,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0090``
-     - 65
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0090.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0090.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0090.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0090.json>`_
-   * - ``0091``
-     - 66
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0091.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0091.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0091.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0091.json>`_
-   * - ``0092``
-     - 67
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0092.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0092.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0092.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0092.json>`_
-   * - ``0093``
-     - 68
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0093.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0093.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0093.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0093.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/08-book-08/02-sec-118-trig-lines <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/08-book-08/02-sec-118-trig-lines>`_.
+   **Archival Provenance:** Folios ``0090``–``0093`` (pp. 65–68) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/08-book-08/02-sec-118-trig-lines>`_.
 
 .. END_FOLIO_PROVENANCE

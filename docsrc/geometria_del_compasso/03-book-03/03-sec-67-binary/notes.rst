@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 67: Repeated Binary Subdivision — Critical Notes
-:nav_title: § 67: Binary Subdivision
-:breadcrumb_title: § 67: Binary Subdivision
+:title: § 67 — Critical Notes
+:nav_title: § 67
+:breadcrumb_title: § 67
 :folio: 0059
 :folios: 0059, 0060
 :page: 34
@@ -11,9 +11,11 @@
 .. _mascheroni-03-book-03-03-sec-67-binary-notes:
 .. _mascheroni-libro-3-sec-67-notes:
 
-==================================================
-§ 67: Repeated Binary Subdivision — Critical Notes
-==================================================
+=====================
+§ 67 — Critical Notes
+=====================
+
+.. rubric:: Repeated Binary Subdivision
 
 Witness & Folio Provenance
 --------------------------
@@ -32,32 +34,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0059``
-     - 34
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0059.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0059.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0059.notes.rst>`_
-   * - ``0060``
-     - 35
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0060.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0060.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0060.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0060.json>`_
-   * - ``0061``
-     - 36
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0061.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0061.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0061.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0061.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/03-book-03/03-sec-67-binary <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/03-book-03/03-sec-67-binary>`_.
+   **Archival Provenance:** Folios ``0059``–``0061`` (pp. 34–36) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/03-book-03/03-sec-67-binary>`_.
 
 .. END_FOLIO_PROVENANCE

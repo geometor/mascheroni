@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 12
-:nav_title: Book XI: Miscellaneous
-:breadcrumb_title: Book XI: Miscellaneous
-:title: Book XI: Miscellaneous Problems & Platonic Solids
+:nav_title: Book XI: Miscellaneous Problems
+:breadcrumb_title: Book XI: Miscellaneous Problems
+:title: Book XI: Miscellaneous Problems
 :folios: 0111
 :folio: 0111
 :page: 86
@@ -16,10 +16,10 @@
 .. _mascheroni-libro-11-summary:
 .. _mascheroni-libro-11-notes:
 
-Book XI: Miscellaneous Problems & Platonic Solids
-=================================================
+Book XI: Miscellaneous Problems
+===============================
 
-.. rubric:: *Libro Undecimo: Problemi varj (§§ 151–192)*
+.. rubric:: *Libro Undecimo: Problemi varj*
 
 .. collection::
    :sort: order

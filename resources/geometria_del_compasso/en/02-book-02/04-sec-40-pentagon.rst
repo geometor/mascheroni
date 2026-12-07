@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 40–44: Regular Pentagon, Decagon & 120-Part Circle
-:nav_title: §§ 40–44: Pentagon & Decagon
-:breadcrumb_title: §§ 40–44: Pentagon & Decagon
+:title: §§ 40–44
+:nav_title: §§ 40–44
+:breadcrumb_title: §§ 40–44
 :folio: 0052
 :folios: 0052, 0053, 0054, 0055
 :page: 24
@@ -11,9 +11,9 @@
 
 .. _mascheroni-02-book-02-04-sec-40-pentagon-en:
 
-=====================================================
-§§ 40–44: Regular Pentagon, Decagon & 120-Part Circle
-=====================================================
+========
+§§ 40–44
+========
 
 **40.** *Prob.* To divide the circumference :math:`BDd` into five equal parts.
 

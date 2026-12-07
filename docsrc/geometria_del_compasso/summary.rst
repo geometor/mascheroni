@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — The Geometry of the Compass (Mascheroni, 1797 / 1901)
+:title: The Geometry of the Compass — Summary
 
 .. _geometria_del_compasso-summary:
 
-Summary — *La Geometria del Compasso* (Lorenzo Mascheroni, 1797)
-================================================================
+The Geometry of the Compass — Summary
+=====================================
+
+.. rubric:: *La Geometria del Compasso* — Lorenzo Mascheroni (Pavia, 1797 / Palermo, 1901)
 
 .. summary::
 

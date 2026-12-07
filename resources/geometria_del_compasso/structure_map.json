@@ -17,15 +17,15 @@
     {
       "id": "00-preface",
       "title": "Preface & Dedication to Bonaparte",
-      "title_it": "Prefazione e Dedica a Bonaparte",
+      "title_it": "Prefazione e dedica a Bonaparte",
       "path": "geometria_del_compasso/00-preface/index",
       "folio_start": "0013",
       "folio_end": "0039",
       "leaves": [
         {
           "id": "01-portrait-title",
-          "title": "Portrait & Centenary Title Page",
-          "title_it": "Ritratto e Frontespizio (Palermo, 1901)",
+          "title": "Portrait & Title Page",
+          "title_it": "Ritratto e frontespizio",
           "path": "geometria_del_compasso/00-preface/01-portrait-title/index",
           "folio_start": "0001",
           "folio_end": "0015",
@@ -40,115 +40,127 @@
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-00-preface-01-portrait-title-it"
-          ]
+          ],
+          "nav_title_it": "Ritratto e frontespizio",
+          "breadcrumb_title_it": "Ritratto e frontespizio"
         },
         {
           "id": "02-fazzari-biography",
-          "title": "Fazzari's Biographical Preface (pp. III–IX)",
-          "title_it": "Lorenzo Mascheroni e le sue opere matematiche (pp. III–IX)",
+          "title": "Lorenzo Mascheroni and His Mathematical Works (I)",
+          "title_it": "Lorenzo Mascheroni e le sue opere matematiche (I)",
           "path": "geometria_del_compasso/00-preface/02-fazzari-biography/index",
           "folio_start": "0016",
           "folio_end": "0022",
           "plates": [],
           "svgs": [],
           "order": 2,
-          "nav_title": "Fazzari Biography (I)",
-          "breadcrumb_title": "Fazzari Biography (I)",
+          "nav_title": "Mascheroni and His Works (I)",
+          "breadcrumb_title": "Mascheroni and His Works (I)",
           "page": "III",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-00-preface-02-fazzari-biography-it",
             "mascheroni-prefazione-fazzari-it"
-          ]
+          ],
+          "nav_title_it": "Mascheroni e le sue opere (I)",
+          "breadcrumb_title_it": "Mascheroni e le sue opere (I)"
         },
         {
           "id": "03-fazzari-critical-note",
-          "title": "Fazzari on Geometrography & Legacy (pp. X–XVI)",
-          "title_it": "Fazzari sulla Geometrografia e la fortuna dell'opera (pp. X–XVI)",
+          "title": "Lorenzo Mascheroni and His Mathematical Works (II)",
+          "title_it": "Lorenzo Mascheroni e le sue opere matematiche (II)",
           "path": "geometria_del_compasso/00-preface/03-fazzari-critical-note/index",
           "folio_start": "0023",
           "folio_end": "0029",
           "plates": [],
           "svgs": [],
           "order": 3,
-          "nav_title": "Fazzari on Geometrography (II)",
-          "breadcrumb_title": "Fazzari on Geometrography (II)",
+          "nav_title": "Mascheroni and His Works (II)",
+          "breadcrumb_title": "Mascheroni and His Works (II)",
           "page": "X",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-00-preface-03-fazzari-critical-note-it"
-          ]
+          ],
+          "nav_title_it": "Mascheroni e le sue opere (II)",
+          "breadcrumb_title_it": "Mascheroni e le sue opere (II)"
         },
         {
           "id": "04-dedication-bonaparte",
-          "title": "Dedication to Bonaparte",
-          "title_it": "A Bonaparte l'Italico",
+          "title": "To Bonaparte the Italic",
+          "title_it": "A Bonaparte l'italico",
           "path": "geometria_del_compasso/00-preface/04-dedication-bonaparte/index",
           "folio_start": "0030",
           "folio_end": "0031",
           "plates": [],
           "svgs": [],
           "order": 4,
-          "nav_title": "Dedication to Bonaparte",
-          "breadcrumb_title": "Dedication to Bonaparte",
+          "nav_title": "To Bonaparte the Italic",
+          "breadcrumb_title": "To Bonaparte the Italic",
           "page": "1",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-00-preface-04-dedication-bonaparte-it",
             "mascheroni-dedica-it"
-          ]
+          ],
+          "nav_title_it": "A Bonaparte l'italico",
+          "breadcrumb_title_it": "A Bonaparte l'italico"
         },
         {
           "id": "05-mascheroni-preface-i",
-          "title": "Mascheroni's Preface: Purpose & Precision",
-          "title_it": "Prefazione dell'Autore: Scopo e precisione del compasso (pp. 3–6)",
+          "title": "Preface (I)",
+          "title_it": "Prefazione (I)",
           "path": "geometria_del_compasso/00-preface/05-mascheroni-preface-i/index",
           "folio_start": "0032",
           "folio_end": "0035",
           "plates": [],
           "svgs": [],
           "order": 5,
-          "nav_title": "Mascheroni Preface (I)",
-          "breadcrumb_title": "Mascheroni Preface (I)",
+          "nav_title": "Preface (I)",
+          "breadcrumb_title": "Preface (I)",
           "page": "3",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-00-preface-05-mascheroni-preface-i-it",
             "mascheroni-prefazione-orig-it"
-          ]
+          ],
+          "nav_title_it": "Prefazione (I)",
+          "breadcrumb_title_it": "Prefazione (I)"
         },
         {
           "id": "06-mascheroni-preface-ii",
-          "title": "Mascheroni's Preface: Architecture of the Twelve Books",
-          "title_it": "Prefazione dell'Autore: Disegno dei dodici Libri (pp. 7–9)",
+          "title": "Preface (II)",
+          "title_it": "Prefazione (II)",
           "path": "geometria_del_compasso/00-preface/06-mascheroni-preface-ii/index",
           "folio_start": "0036",
           "folio_end": "0039",
           "plates": [],
           "svgs": [],
           "order": 6,
-          "nav_title": "Mascheroni Preface (II)",
-          "breadcrumb_title": "Mascheroni Preface (II)",
+          "nav_title": "Preface (II)",
+          "breadcrumb_title": "Preface (II)",
           "page": "7",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-00-preface-06-mascheroni-preface-ii-it"
-          ]
+          ],
+          "nav_title_it": "Prefazione (II)",
+          "breadcrumb_title_it": "Prefazione (II)"
         }
       ]
     },
     {
       "id": "01-book-01",
-      "title": "Book I: Preliminaries",
-      "title_it": "Libro Primo: Preliminare (§§ 1–26)",
+      "title": "Book I: Preliminary",
+      "title_it": "Libro Primo: Preliminare",
       "path": "geometria_del_compasso/01-book-01/index",
       "folio_start": "0040",
       "folio_end": "0047",
       "leaves": [
         {
           "id": "01-sec-01-definitions",
-          "title": "§§ 1–5: Principles & Fundamental Compass Operations",
-          "title_it": "§§ 1–5: Principî e operazioni fondamentali del compasso",
+          "title": "§§ 1–5",
+          "title_it": "§§ 1–5",
           "path": "geometria_del_compasso/01-book-01/01-sec-01-definitions/index",
           "folio_start": "0040",
           "folio_end": "0041",
@@ -159,19 +171,21 @@
             "0040.g1.svg"
           ],
           "order": 1,
-          "nav_title": "§§ 1–5: Principles",
-          "breadcrumb_title": "§§ 1–5: Principles",
+          "nav_title": "§§ 1–5",
+          "breadcrumb_title": "§§ 1–5",
           "page": "11",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-01-book-01-01-sec-01-definitions-it",
             "mascheroni-libro-1-sec-1-it"
-          ]
+          ],
+          "nav_title_it": "§§ 1–5",
+          "breadcrumb_title_it": "§§ 1–5"
         },
         {
           "id": "02-sec-06-notation",
-          "title": "§§ 6–14: Compass Notation & Symmetry Lemmas",
-          "title_it": "§§ 6–14: Notazioni del compasso e lemmi di simmetria",
+          "title": "§§ 6–14",
+          "title_it": "§§ 6–14",
           "path": "geometria_del_compasso/01-book-01/02-sec-06-notation/index",
           "folio_start": "0042",
           "folio_end": "0044",
@@ -180,19 +194,21 @@
           ],
           "svgs": [],
           "order": 2,
-          "nav_title": "§§ 6–14: Notation & Symmetry",
-          "breadcrumb_title": "§§ 6–14: Notation & Symmetry",
+          "nav_title": "§§ 6–14",
+          "breadcrumb_title": "§§ 6–14",
           "page": "13",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-01-book-01-02-sec-06-notation-it",
             "mascheroni-libro-1-sec-2-it"
-          ]
+          ],
+          "nav_title_it": "§§ 6–14",
+          "breadcrumb_title_it": "§§ 6–14"
         },
         {
           "id": "03-sec-15-metric-lemmas",
-          "title": "§§ 15–22: Isosceles & Chord Metric Identities",
-          "title_it": "§§ 15–22: Identità metriche dei triangoli isosceli e delle corde",
+          "title": "§§ 15–22",
+          "title_it": "§§ 15–22",
           "path": "geometria_del_compasso/01-book-01/03-sec-15-metric-lemmas/index",
           "folio_start": "0045",
           "folio_end": "0046",
@@ -202,18 +218,20 @@
           ],
           "svgs": [],
           "order": 3,
-          "nav_title": "§§ 15–22: Metric Identities",
-          "breadcrumb_title": "§§ 15–22: Metric Identities",
+          "nav_title": "§§ 15–22",
+          "breadcrumb_title": "§§ 15–22",
           "page": "16",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-01-book-01-03-sec-15-metric-lemmas-it"
-          ]
+          ],
+          "nav_title_it": "§§ 15–22",
+          "breadcrumb_title_it": "§§ 15–22"
         },
         {
           "id": "04-sec-23-parallelograms",
-          "title": "§§ 23–26: Parallelograms & Apollonius's Theorem",
-          "title_it": "§§ 23–26: Parallelogrammi e teorema della mediana (Apollonio)",
+          "title": "§§ 23–26",
+          "title_it": "§§ 23–26",
           "path": "geometria_del_compasso/01-book-01/04-sec-23-parallelograms/index",
           "folio_start": "0046",
           "folio_end": "0047",
@@ -224,28 +242,30 @@
           ],
           "svgs": [],
           "order": 4,
-          "nav_title": "§§ 23–26: Parallelograms & Medians",
-          "breadcrumb_title": "§§ 23–26: Parallelograms & Medians",
+          "nav_title": "§§ 23–26",
+          "breadcrumb_title": "§§ 23–26",
           "page": "17",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-01-book-01-04-sec-23-parallelograms-it"
-          ]
+          ],
+          "nav_title_it": "§§ 23–26",
+          "breadcrumb_title_it": "§§ 23–26"
         }
       ]
     },
     {
       "id": "02-book-02",
-      "title": "Book II: Division of the Circumference",
-      "title_it": "Libro Secondo: Della divisione della circonferenza e degli archi del cerchio (§§ 27–63)",
+      "title": "Book II: Of the Division of the Circumference and of Circular Arcs",
+      "title_it": "Libro Secondo: Della divisione della circonferenza e degli archi del cerchio",
       "path": "geometria_del_compasso/02-book-02/index",
       "folio_start": "0048",
       "folio_end": "0056",
       "leaves": [
         {
           "id": "01-sec-27-quadrisection",
-          "title": "§§ 27–29: Quadrisection of the Circumference",
-          "title_it": "§§ 27–29: Divisione della circonferenza in quattro parti eguali",
+          "title": "§§ 27–29",
+          "title_it": "§§ 27–29",
           "path": "geometria_del_compasso/02-book-02/01-sec-27-quadrisection/index",
           "folio_start": "0048",
           "folio_end": "0049",
@@ -256,36 +276,40 @@
             "0048.g1.svg"
           ],
           "order": 1,
-          "nav_title": "§§ 27–29: Circle Quadrisection",
-          "breadcrumb_title": "§§ 27–29: Circle Quadrisection",
+          "nav_title": "§§ 27–29",
+          "breadcrumb_title": "§§ 27–29",
           "page": "19",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-02-book-02-01-sec-27-quadrisection-it"
-          ]
+          ],
+          "nav_title_it": "§§ 27–29",
+          "breadcrumb_title_it": "§§ 27–29"
         },
         {
           "id": "02-sec-30-octants",
-          "title": "§§ 30–35: Division into 8, 12, and 24 Parts",
-          "title_it": "§§ 30–35: Divisione in 8, 12 e 24 parti eguali",
+          "title": "§§ 30–35",
+          "title_it": "§§ 30–35",
           "path": "geometria_del_compasso/02-book-02/02-sec-30-octants/index",
           "folio_start": "0049",
           "folio_end": "0050",
           "plates": [],
           "svgs": [],
           "order": 2,
-          "nav_title": "§§ 30–35: 8, 12, 24 Parts",
-          "breadcrumb_title": "§§ 30–35: 8, 12, 24 Parts",
+          "nav_title": "§§ 30–35",
+          "breadcrumb_title": "§§ 30–35",
           "page": "20",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-02-book-02-02-sec-30-octants-it"
-          ]
+          ],
+          "nav_title_it": "§§ 30–35",
+          "breadcrumb_title_it": "§§ 30–35"
         },
         {
           "id": "03-sec-36-chords-48",
-          "title": "§§ 36–39: Chord Lemmas & 48-Part Division",
-          "title_it": "§§ 36–39: Lemmi sulle corde e divisione in 48 parti",
+          "title": "§§ 36–39",
+          "title_it": "§§ 36–39",
           "path": "geometria_del_compasso/02-book-02/03-sec-36-chords-48/index",
           "folio_start": "0051",
           "folio_end": "0052",
@@ -295,18 +319,20 @@
           ],
           "svgs": [],
           "order": 3,
-          "nav_title": "§§ 36–39: 48-Part Division",
-          "breadcrumb_title": "§§ 36–39: 48-Part Division",
+          "nav_title": "§§ 36–39",
+          "breadcrumb_title": "§§ 36–39",
           "page": "22",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-02-book-02-03-sec-36-chords-48-it"
-          ]
+          ],
+          "nav_title_it": "§§ 36–39",
+          "breadcrumb_title_it": "§§ 36–39"
         },
         {
           "id": "04-sec-40-pentagon",
-          "title": "§§ 40–44: Regular Pentagon, Decagon & 120-Part Circle",
-          "title_it": "§§ 40–44: Pentagono regolare, decagono e divisione in 120 parti",
+          "title": "§§ 40–44",
+          "title_it": "§§ 40–44",
           "path": "geometria_del_compasso/02-book-02/04-sec-40-pentagon/index",
           "folio_start": "0053",
           "folio_end": "0054",
@@ -317,46 +343,50 @@
             "0053.g1.svg"
           ],
           "order": 4,
-          "nav_title": "§§ 40–44: Pentagon & Decagon",
-          "breadcrumb_title": "§§ 40–44: Pentagon & Decagon",
+          "nav_title": "§§ 40–44",
+          "breadcrumb_title": "§§ 40–44",
           "page": "24",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-02-book-02-04-sec-40-pentagon-it"
-          ]
+          ],
+          "nav_title_it": "§§ 40–44",
+          "breadcrumb_title_it": "§§ 40–44"
         },
         {
           "id": "05-sec-45-golden-arc",
-          "title": "§§ 45–63: Golden Ratio Proof, 240-Part Circle & Arc Bisection",
-          "title_it": "§§ 45–63: Estrema e media ragione, divisione in 240 parti e bisezione d'arco",
+          "title": "§§ 45–63",
+          "title_it": "§§ 45–63",
           "path": "geometria_del_compasso/02-book-02/05-sec-45-golden-arc/index",
           "folio_start": "0055",
           "folio_end": "0056",
           "plates": [],
           "svgs": [],
           "order": 5,
-          "nav_title": "§§ 45–63: Golden Ratio & Arc Bisection",
-          "breadcrumb_title": "§§ 45–63: Golden Ratio & Arc Bisection",
+          "nav_title": "§§ 45–63",
+          "breadcrumb_title": "§§ 45–63",
           "page": "26",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-02-book-02-05-sec-45-golden-arc-it"
-          ]
+          ],
+          "nav_title_it": "§§ 45–63",
+          "breadcrumb_title_it": "§§ 45–63"
         }
       ]
     },
     {
       "id": "03-book-03",
-      "title": "Book III: Multiplication & Division of Straight Distances",
-      "title_it": "Libro Terzo: Della moltiplicazione e divisione delle distanze in linea retta (§§ 64–70)",
+      "title": "Book III: Of the Multiplication and Division of Distances in a Straight Line",
+      "title_it": "Libro Terzo: Della moltiplicazione e divisione delle distanze in linea retta",
       "path": "geometria_del_compasso/03-book-03/index",
       "folio_start": "0057",
       "folio_end": "0064",
       "leaves": [
         {
           "id": "01-sec-64-doubling",
-          "title": "§§ 64–65: Collinear Doubling & Integer Multiples",
-          "title_it": "§§ 64–65: Raddoppiamento e moltiplicazione d'una distanza in linea retta",
+          "title": "§§ 64–65",
+          "title_it": "§§ 64–65",
           "path": "geometria_del_compasso/03-book-03/01-sec-64-doubling/index",
           "folio_start": "0057",
           "folio_end": "0057",
@@ -365,19 +395,21 @@
             "0057.g1.svg"
           ],
           "order": 1,
-          "nav_title": "§§ 64–65: Collinear Doubling",
-          "breadcrumb_title": "§§ 64–65: Collinear Doubling",
+          "nav_title": "§§ 64–65",
+          "breadcrumb_title": "§§ 64–65",
           "page": "32",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-03-book-03-01-sec-64-doubling-it",
             "mascheroni-libro-3-sec-64-it"
-          ]
+          ],
+          "nav_title_it": "§§ 64–65",
+          "breadcrumb_title_it": "§§ 64–65"
         },
         {
           "id": "02-sec-66-bisection",
-          "title": "§ 66: Segment Bisection Without Straightedge",
-          "title_it": "§ 66: Dividere per metà una distanza data (Soluzioni I–V)",
+          "title": "§ 66",
+          "title_it": "§ 66",
           "path": "geometria_del_compasso/03-book-03/02-sec-66-bisection/index",
           "folio_start": "0057",
           "folio_end": "0059",
@@ -388,19 +420,21 @@
             "0058.g1.svg"
           ],
           "order": 2,
-          "nav_title": "§ 66: Segment Bisection",
-          "breadcrumb_title": "§ 66: Segment Bisection",
+          "nav_title": "§ 66",
+          "breadcrumb_title": "§ 66",
           "page": "32",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-03-book-03-02-sec-66-bisection-it",
             "mascheroni-libro-3-sec-66-it"
-          ]
+          ],
+          "nav_title_it": "§ 66",
+          "breadcrumb_title_it": "§ 66"
         },
         {
           "id": "03-sec-67-binary",
-          "title": "§ 67: Repeated Binary Subdivision",
-          "title_it": "§ 67: Suddivisione binaria in 4, 8, 16 parti eguali",
+          "title": "§ 67",
+          "title_it": "§ 67",
           "path": "geometria_del_compasso/03-book-03/03-sec-67-binary/index",
           "folio_start": "0059",
           "folio_end": "0060",
@@ -409,19 +443,21 @@
           ],
           "svgs": [],
           "order": 3,
-          "nav_title": "§ 67: Binary Subdivision",
-          "breadcrumb_title": "§ 67: Binary Subdivision",
+          "nav_title": "§ 67",
+          "breadcrumb_title": "§ 67",
           "page": "34",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-03-book-03-03-sec-67-binary-it",
             "mascheroni-libro-3-sec-67-it"
-          ]
+          ],
+          "nav_title_it": "§ 67",
+          "breadcrumb_title_it": "§ 67"
         },
         {
           "id": "04-sec-68-trisection",
-          "title": "§ 68: Exact Distance Trisection",
-          "title_it": "§ 68: Dividere in tre parti eguali una distanza data (Fig. 20)",
+          "title": "§ 68",
+          "title_it": "§ 68",
           "path": "geometria_del_compasso/03-book-03/04-sec-68-trisection/index",
           "folio_start": "0061",
           "folio_end": "0062",
@@ -432,19 +468,21 @@
             "0061.g1.svg"
           ],
           "order": 4,
-          "nav_title": "§ 68: Distance Trisection",
-          "breadcrumb_title": "§ 68: Distance Trisection",
+          "nav_title": "§ 68",
+          "breadcrumb_title": "§ 68",
           "page": "36",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-03-book-03-04-sec-68-trisection-it",
             "mascheroni-libro-3-sec-68-it"
-          ]
+          ],
+          "nav_title_it": "§ 68",
+          "breadcrumb_title_it": "§ 68"
         },
         {
           "id": "05-sec-69-n-division",
-          "title": "§§ 69–70: Division into Any Number of Equal Parts",
-          "title_it": "§§ 69–70: Divisione d'una distanza in un numero qualunque di parti eguali",
+          "title": "§§ 69–70",
+          "title_it": "§§ 69–70",
           "path": "geometria_del_compasso/03-book-03/05-sec-69-n-division/index",
           "folio_start": "0062",
           "folio_end": "0064",
@@ -455,28 +493,30 @@
           ],
           "svgs": [],
           "order": 5,
-          "nav_title": "§§ 69–70: n-Part Division",
-          "breadcrumb_title": "§§ 69–70: n-Part Division",
+          "nav_title": "§§ 69–70",
+          "breadcrumb_title": "§§ 69–70",
           "page": "37",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-03-book-03-05-sec-69-n-division-it"
-          ]
+          ],
+          "nav_title_it": "§§ 69–70",
+          "breadcrumb_title_it": "§§ 69–70"
         }
       ]
     },
     {
       "id": "04-book-04",
-      "title": "Book IV: Addition, Perpendiculars & Parallels",
-      "title_it": "Libro Quarto: Dell'addizione e sottrazione delle distanze; delle perpendicolari e delle parallele (§§ 71–85)",
+      "title": "Book IV: Of the Addition and Subtraction of Distances; of the Position of Perpendiculars and Parallels",
+      "title_it": "Libro Quarto: Dell'addizione e sottrazione delle distanze; della situazione delle perpendicolari e delle parallele",
       "path": "geometria_del_compasso/04-book-04/index",
       "folio_start": "0065",
       "folio_end": "0071",
       "leaves": [
         {
           "id": "01-sec-71-add-sub",
-          "title": "§§ 71–75: Addition & Subtraction of Distances",
-          "title_it": "§§ 71–75: Addizione e sottrazione delle distanze in linea retta",
+          "title": "§§ 71–75",
+          "title_it": "§§ 71–75",
           "path": "geometria_del_compasso/04-book-04/01-sec-71-add-sub/index",
           "folio_start": "0065",
           "folio_end": "0066",
@@ -486,18 +526,20 @@
           ],
           "svgs": [],
           "order": 1,
-          "nav_title": "§§ 71–75: Add & Subtract",
-          "breadcrumb_title": "§§ 71–75: Add & Subtract",
+          "nav_title": "§§ 71–75",
+          "breadcrumb_title": "§§ 71–75",
           "page": "40",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-04-book-04-01-sec-71-add-sub-it"
-          ]
+          ],
+          "nav_title_it": "§§ 71–75",
+          "breadcrumb_title_it": "§§ 71–75"
         },
         {
           "id": "02-sec-76-perpendiculars",
-          "title": "§§ 76–77: Erecting a Perpendicular at an Endpoint",
-          "title_it": "§§ 76–77: Alzare una perpendicolare all'estremo di una distanza",
+          "title": "§§ 76–77",
+          "title_it": "§§ 76–77",
           "path": "geometria_del_compasso/04-book-04/02-sec-76-perpendiculars/index",
           "folio_start": "0067",
           "folio_end": "0068",
@@ -507,19 +549,21 @@
           ],
           "svgs": [],
           "order": 2,
-          "nav_title": "§§ 76–77: Erect Perpendicular",
-          "breadcrumb_title": "§§ 76–77: Erect Perpendicular",
+          "nav_title": "§§ 76–77",
+          "breadcrumb_title": "§§ 76–77",
           "page": "42",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-04-book-04-02-sec-76-perpendiculars-it",
             "mascheroni-libro-4-sec-76-it"
-          ]
+          ],
+          "nav_title_it": "§§ 76–77",
+          "breadcrumb_title_it": "§§ 76–77"
         },
         {
           "id": "03-sec-78-drop-perp",
-          "title": "§§ 78–79: Dropping a Perpendicular & Orthogonal Reflection",
-          "title_it": "§§ 78–79: Abbassare una perpendicolare e riflessione ortogonale",
+          "title": "§§ 78–79",
+          "title_it": "§§ 78–79",
           "path": "geometria_del_compasso/04-book-04/03-sec-78-drop-perp/index",
           "folio_start": "0068",
           "folio_end": "0068",
@@ -528,18 +572,20 @@
           ],
           "svgs": [],
           "order": 3,
-          "nav_title": "§§ 78–79: Drop Perpendicular",
-          "breadcrumb_title": "§§ 78–79: Drop Perpendicular",
+          "nav_title": "§§ 78–79",
+          "breadcrumb_title": "§§ 78–79",
           "page": "43",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-04-book-04-03-sec-78-drop-perp-it"
-          ]
+          ],
+          "nav_title_it": "§§ 78–79",
+          "breadcrumb_title_it": "§§ 78–79"
         },
         {
           "id": "04-sec-80-parallels",
-          "title": "§§ 80–81: Parallels Through an External Point",
-          "title_it": "§§ 80–81: Condurre una parallela per un punto dato (Fig. 29–30)",
+          "title": "§§ 80–81",
+          "title_it": "§§ 80–81",
           "path": "geometria_del_compasso/04-book-04/04-sec-80-parallels/index",
           "folio_start": "0068",
           "folio_end": "0069",
@@ -551,18 +597,20 @@
             "0068.g3.svg"
           ],
           "order": 4,
-          "nav_title": "§§ 80–81: Parallels",
-          "breadcrumb_title": "§§ 80–81: Parallels",
+          "nav_title": "§§ 80–81",
+          "breadcrumb_title": "§§ 80–81",
           "page": "43",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-04-book-04-04-sec-80-parallels-it"
-          ]
+          ],
+          "nav_title_it": "§§ 80–81",
+          "breadcrumb_title_it": "§§ 80–81"
         },
         {
           "id": "05-sec-82-tests",
-          "title": "§§ 82–85: Collinearity, Right-Angle & Parallel Tests",
-          "title_it": "§§ 82–85: Esaminare collinearità, perpendicolarità e parallelismo",
+          "title": "§§ 82–85",
+          "title_it": "§§ 82–85",
           "path": "geometria_del_compasso/04-book-04/05-sec-82-tests/index",
           "folio_start": "0069",
           "folio_end": "0071",
@@ -574,28 +622,30 @@
           ],
           "svgs": [],
           "order": 5,
-          "nav_title": "§§ 82–85: Incidence Tests",
-          "breadcrumb_title": "§§ 82–85: Incidence Tests",
+          "nav_title": "§§ 82–85",
+          "breadcrumb_title": "§§ 82–85",
           "page": "44",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-04-book-04-05-sec-82-tests-it"
-          ]
+          ],
+          "nav_title_it": "§§ 82–85",
+          "breadcrumb_title_it": "§§ 82–85"
         }
       ]
     },
     {
       "id": "05-book-05",
-      "title": "Book V: Proportional Distances",
-      "title_it": "Libro Quinto: Delle distanze proporzionali (§§ 86–99)",
+      "title": "Book V: Of Proportional Distances",
+      "title_it": "Libro Quinto: Delle distanze proporzionali",
       "path": "geometria_del_compasso/05-book-05/index",
       "folio_start": "0071",
       "folio_end": "0075",
       "leaves": [
         {
           "id": "01-sec-86-third-prop",
-          "title": "§§ 86–92: Third Proportional & Iterative Doubling",
-          "title_it": "§§ 86–92: Terza proporzionale e casi di raddoppiamento iterativo",
+          "title": "§§ 86–92",
+          "title_it": "§§ 86–92",
           "path": "geometria_del_compasso/05-book-05/01-sec-86-third-prop/index",
           "folio_start": "0071",
           "folio_end": "0073",
@@ -607,18 +657,20 @@
           ],
           "svgs": [],
           "order": 1,
-          "nav_title": "§§ 86–92: Third Proportional",
-          "breadcrumb_title": "§§ 86–92: Third Proportional",
+          "nav_title": "§§ 86–92",
+          "breadcrumb_title": "§§ 86–92",
           "page": "46",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-05-book-05-01-sec-86-third-prop-it"
-          ]
+          ],
+          "nav_title_it": "§§ 86–92",
+          "breadcrumb_title_it": "§§ 86–92"
         },
         {
           "id": "02-sec-93-fourth-prop",
-          "title": "§§ 93–95: Concentric Fourth Proportional",
-          "title_it": "§§ 93–95: Quarta proporzionale per cerchi concentrici (Fig. 39)",
+          "title": "§§ 93–95",
+          "title_it": "§§ 93–95",
           "path": "geometria_del_compasso/05-book-05/02-sec-93-fourth-prop/index",
           "folio_start": "0073",
           "folio_end": "0074",
@@ -629,18 +681,20 @@
             "0073.g1.svg"
           ],
           "order": 2,
-          "nav_title": "§§ 93–95: Fourth Proportional",
-          "breadcrumb_title": "§§ 93–95: Fourth Proportional",
+          "nav_title": "§§ 93–95",
+          "breadcrumb_title": "§§ 93–95",
           "page": "48",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-05-book-05-02-sec-93-fourth-prop-it"
-          ]
+          ],
+          "nav_title_it": "§§ 93–95",
+          "breadcrumb_title_it": "§§ 93–95"
         },
         {
           "id": "03-sec-96-div-ratio",
-          "title": "§ 96: Dividing a Segment in a Given Ratio",
-          "title_it": "§ 96: Dividere una distanza in una ragione data (Fig. 40)",
+          "title": "§ 96",
+          "title_it": "§ 96",
           "path": "geometria_del_compasso/05-book-05/03-sec-96-div-ratio/index",
           "folio_start": "0074",
           "folio_end": "0074",
@@ -649,18 +703,20 @@
           ],
           "svgs": [],
           "order": 3,
-          "nav_title": "§ 96: Proportional Division",
-          "breadcrumb_title": "§ 96: Proportional Division",
+          "nav_title": "§ 96",
+          "breadcrumb_title": "§ 96",
           "page": "49",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-05-book-05-03-sec-96-div-ratio-it"
-          ]
+          ],
+          "nav_title_it": "§ 96",
+          "breadcrumb_title_it": "§ 96"
         },
         {
           "id": "04-sec-97-golden-section",
-          "title": "§§ 97–98: Golden Section by Compass Alone",
-          "title_it": "§§ 97–98: Dividere una distanza in estrema e media ragione (Fig. 41)",
+          "title": "§§ 97–98",
+          "title_it": "§§ 97–98",
           "path": "geometria_del_compasso/05-book-05/04-sec-97-golden-section/index",
           "folio_start": "0075",
           "folio_end": "0075",
@@ -671,18 +727,20 @@
             "0075.g1.svg"
           ],
           "order": 4,
-          "nav_title": "§§ 97–98: Golden Section",
-          "breadcrumb_title": "§§ 97–98: Golden Section",
+          "nav_title": "§§ 97–98",
+          "breadcrumb_title": "§§ 97–98",
           "page": "50",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-05-book-05-04-sec-97-golden-section-it"
-          ]
+          ],
+          "nav_title_it": "§§ 97–98",
+          "breadcrumb_title_it": "§§ 97–98"
         },
         {
           "id": "05-sec-99-mean-prop",
-          "title": "§ 99: Mean Proportional by Compass Alone",
-          "title_it": "§ 99: Trovare la media proporzionale tra due distanze (Fig. 42)",
+          "title": "§ 99",
+          "title_it": "§ 99",
           "path": "geometria_del_compasso/05-book-05/05-sec-99-mean-prop/index",
           "folio_start": "0075",
           "folio_end": "0075",
@@ -691,28 +749,30 @@
           ],
           "svgs": [],
           "order": 5,
-          "nav_title": "§ 99: Mean Proportional",
-          "breadcrumb_title": "§ 99: Mean Proportional",
+          "nav_title": "§ 99",
+          "breadcrumb_title": "§ 99",
           "page": "50",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-05-book-05-05-sec-99-mean-prop-it"
-          ]
+          ],
+          "nav_title_it": "§ 99",
+          "breadcrumb_title_it": "§ 99"
         }
       ]
     },
     {
       "id": "06-book-06",
-      "title": "Book VI: Square Roots",
-      "title_it": "Libro Sesto: Delle radici (§§ 100–109)",
+      "title": "Book VI: Of Roots",
+      "title_it": "Libro Sesto: Delle radici",
       "path": "geometria_del_compasso/06-book-06/index",
       "folio_start": "0076",
       "folio_end": "0085",
       "leaves": [
         {
           "id": "01-sec-100-roots-1-10",
-          "title": "§§ 100–103: Square Roots √1 through √10 & √36",
-          "title_it": "§§ 100–103: Radici dei numeri interi da 1 fino a 10 e fino a 36",
+          "title": "§§ 100–103",
+          "title_it": "§§ 100–103",
           "path": "geometria_del_compasso/06-book-06/01-sec-100-roots-1-10/index",
           "folio_start": "0076",
           "folio_end": "0077",
@@ -724,18 +784,20 @@
             "0076.g1.svg"
           ],
           "order": 1,
-          "nav_title": "§§ 100–103: Roots √1–√36",
-          "breadcrumb_title": "§§ 100–103: Roots √1–√36",
+          "nav_title": "§§ 100–103",
+          "breadcrumb_title": "§§ 100–103",
           "page": "51",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-06-book-06-01-sec-100-roots-1-10-it"
-          ]
+          ],
+          "nav_title_it": "§§ 100–103",
+          "breadcrumb_title_it": "§§ 100–103"
         },
         {
           "id": "02-sec-104-half-roots",
-          "title": "§§ 104–107: Half-Roots ½√1 through ½√25",
-          "title_it": "§§ 104–107: Mezze radici ½√1 fino a ½√25 (Fig. 45)",
+          "title": "§§ 104–107",
+          "title_it": "§§ 104–107",
           "path": "geometria_del_compasso/06-book-06/02-sec-104-half-roots/index",
           "folio_start": "0078",
           "folio_end": "0082",
@@ -744,46 +806,50 @@
           ],
           "svgs": [],
           "order": 2,
-          "nav_title": "§§ 104–107: Half-Roots",
-          "breadcrumb_title": "§§ 104–107: Half-Roots",
+          "nav_title": "§§ 104–107",
+          "breadcrumb_title": "§§ 104–107",
           "page": "53",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-06-book-06-02-sec-104-half-roots-it"
-          ]
+          ],
+          "nav_title_it": "§§ 104–107",
+          "breadcrumb_title_it": "§§ 104–107"
         },
         {
           "id": "03-sec-108-precision-roots",
-          "title": "§§ 108–109: Acute-Angle Refinement & Alternative Root Scheme",
-          "title_it": "§§ 108–109: Miglioramento degli angoli d'intersezione della Fig. 45",
+          "title": "§§ 108–109",
+          "title_it": "§§ 108–109",
           "path": "geometria_del_compasso/06-book-06/03-sec-108-precision-roots/index",
           "folio_start": "0083",
           "folio_end": "0085",
           "plates": [],
           "svgs": [],
           "order": 3,
-          "nav_title": "§§ 108–109: Precision Refinement",
-          "breadcrumb_title": "§§ 108–109: Precision Refinement",
+          "nav_title": "§§ 108–109",
+          "breadcrumb_title": "§§ 108–109",
           "page": "58",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-06-book-06-03-sec-108-precision-roots-it"
-          ]
+          ],
+          "nav_title_it": "§§ 108–109",
+          "breadcrumb_title_it": "§§ 108–109"
         }
       ]
     },
     {
       "id": "07-book-07",
-      "title": "Book VII: Intersections of Lines & Circles",
-      "title_it": "Libro Settimo: Della intersezione delle rette cogli archi di cerchio e tra loro (§§ 110–112)",
+      "title": "Book VII: Of the Intersection of Straight Lines with Circular Arcs and with One Another",
+      "title_it": "Libro Settimo: Della intersezione delle rette cogli archi di cerchio e tra loro",
       "path": "geometria_del_compasso/07-book-07/index",
       "folio_start": "0085",
       "folio_end": "0088",
       "leaves": [
         {
           "id": "01-sec-110-line-circle",
-          "title": "§ 110: Line–Circle Intersection (Non-Diametral)",
-          "title_it": "§ 110: Intersezione di una retta con un cerchio (caso generale, Fig. 46–47)",
+          "title": "§ 110",
+          "title_it": "§ 110",
           "path": "geometria_del_compasso/07-book-07/01-sec-110-line-circle/index",
           "folio_start": "0085",
           "folio_end": "0086",
@@ -795,18 +861,20 @@
             "0085.g1.svg"
           ],
           "order": 1,
-          "nav_title": "§ 110: Line–Circle (General)",
-          "breadcrumb_title": "§ 110: Line–Circle (General)",
+          "nav_title": "§ 110",
+          "breadcrumb_title": "§ 110",
           "page": "60",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-07-book-07-01-sec-110-line-circle-it"
-          ]
+          ],
+          "nav_title_it": "§ 110",
+          "breadcrumb_title_it": "§ 110"
         },
         {
           "id": "02-sec-111-diametral",
-          "title": "§ 111: Line–Circle Intersection Through the Center",
-          "title_it": "§ 111: Intersezione di un diametro virtuale col cerchio (Fig. 48)",
+          "title": "§ 111",
+          "title_it": "§ 111",
           "path": "geometria_del_compasso/07-book-07/02-sec-111-diametral/index",
           "folio_start": "0086",
           "folio_end": "0086",
@@ -815,18 +883,20 @@
           ],
           "svgs": [],
           "order": 2,
-          "nav_title": "§ 111: Diametral Intersection",
-          "breadcrumb_title": "§ 111: Diametral Intersection",
+          "nav_title": "§ 111",
+          "breadcrumb_title": "§ 111",
           "page": "61",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-07-book-07-02-sec-111-diametral-it"
-          ]
+          ],
+          "nav_title_it": "§ 111",
+          "breadcrumb_title_it": "§ 111"
         },
         {
           "id": "03-sec-112-line-line",
-          "title": "§ 112: Intersection of Two Virtual Lines & Circular Inversion",
-          "title_it": "§ 112: Intersezione di due rette virtuali e inversione circolare (Fig. 49–50)",
+          "title": "§ 112",
+          "title_it": "§ 112",
           "path": "geometria_del_compasso/07-book-07/03-sec-112-line-line/index",
           "folio_start": "0086",
           "folio_end": "0088",
@@ -838,28 +908,30 @@
             "0087.g1.svg"
           ],
           "order": 3,
-          "nav_title": "§ 112: Line–Line & Inversion",
-          "breadcrumb_title": "§ 112: Line–Line & Inversion",
+          "nav_title": "§ 112",
+          "breadcrumb_title": "§ 112",
           "page": "61",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-07-book-07-03-sec-112-line-line-it"
-          ]
+          ],
+          "nav_title_it": "§ 112",
+          "breadcrumb_title_it": "§ 112"
         }
       ]
     },
     {
       "id": "08-book-08",
-      "title": "Book VIII: Angles & Trigonometric Lines",
-      "title_it": "Libro Ottavo: Della costruzione, moltiplicazione e divisione degli angoli e delle linee trigonometriche (§§ 113–123)",
+      "title": "Book VIII: Of the Construction, Multiplication, and Division of Angles and of Trigonometric Lines",
+      "title_it": "Libro Ottavo: Della costruzione, moltiplicazione e divisione degli angoli e delle linee trigonometriche",
       "path": "geometria_del_compasso/08-book-08/index",
       "folio_start": "0088",
       "folio_end": "0093",
       "leaves": [
         {
           "id": "01-sec-113-angle-copy",
-          "title": "§§ 113–117: Copying, Multiplying & Testing Angles",
-          "title_it": "§§ 113–117: Trasporto, moltiplicazione e verifica degli angoli (Fig. 51–53)",
+          "title": "§§ 113–117",
+          "title_it": "§§ 113–117",
           "path": "geometria_del_compasso/08-book-08/01-sec-113-angle-copy/index",
           "folio_start": "0088",
           "folio_end": "0089",
@@ -870,18 +942,20 @@
           ],
           "svgs": [],
           "order": 1,
-          "nav_title": "§§ 113–117: Angle Operations",
-          "breadcrumb_title": "§§ 113–117: Angle Operations",
+          "nav_title": "§§ 113–117",
+          "breadcrumb_title": "§§ 113–117",
           "page": "63",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-08-book-08-01-sec-113-angle-copy-it"
-          ]
+          ],
+          "nav_title_it": "§§ 113–117",
+          "breadcrumb_title_it": "§§ 113–117"
         },
         {
           "id": "02-sec-118-trig-lines",
-          "title": "§§ 118–123: Angle Bisection & Trigonometric Lines",
-          "title_it": "§§ 118–123: Bisezione dell'angolo e linee trigonometriche (Fig. 54–57)",
+          "title": "§§ 118–123",
+          "title_it": "§§ 118–123",
           "path": "geometria_del_compasso/08-book-08/02-sec-118-trig-lines/index",
           "folio_start": "0090",
           "folio_end": "0093",
@@ -893,28 +967,30 @@
           ],
           "svgs": [],
           "order": 2,
-          "nav_title": "§§ 118–123: Sine, Cosine, Tangent",
-          "breadcrumb_title": "§§ 118–123: Sine, Cosine, Tangent",
+          "nav_title": "§§ 118–123",
+          "breadcrumb_title": "§§ 118–123",
           "page": "65",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-08-book-08-02-sec-118-trig-lines-it"
-          ]
+          ],
+          "nav_title_it": "§§ 118–123",
+          "breadcrumb_title_it": "§§ 118–123"
         }
       ]
     },
     {
       "id": "09-book-09",
-      "title": "Book IX: Similar Figures & Regular Polygons",
-      "title_it": "Libro Nono: Delle figure simili e dei poligoni regolari (§§ 124–142)",
+      "title": "Book IX: Of Similar Figures and Regular Polygons",
+      "title_it": "Libro Nono: Delle figure simili e dei poligoni regolari",
       "path": "geometria_del_compasso/09-book-09/index",
       "folio_start": "0093",
       "folio_end": "0106",
       "leaves": [
         {
           "id": "01-sec-124-similar",
-          "title": "§§ 124–127: Similar Figures & Area Ratios",
-          "title_it": "§§ 124–127: Costruzione di figure simili in data ragione di aree (Fig. 58)",
+          "title": "§§ 124–127",
+          "title_it": "§§ 124–127",
           "path": "geometria_del_compasso/09-book-09/01-sec-124-similar/index",
           "folio_start": "0093",
           "folio_end": "0095",
@@ -923,18 +999,20 @@
           ],
           "svgs": [],
           "order": 1,
-          "nav_title": "§§ 124–127: Similar Figures",
-          "breadcrumb_title": "§§ 124–127: Similar Figures",
+          "nav_title": "§§ 124–127",
+          "breadcrumb_title": "§§ 124–127",
           "page": "68",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-09-book-09-01-sec-124-similar-it"
-          ]
+          ],
+          "nav_title_it": "§§ 124–127",
+          "breadcrumb_title_it": "§§ 124–127"
         },
         {
           "id": "02-sec-128-inscribed",
-          "title": "§§ 128–134: Inscribed & Circumscribed Regular Polygons",
-          "title_it": "§§ 128–134: Poligoni regolari inscritti e circoscritti al cerchio (Fig. 59–62)",
+          "title": "§§ 128–134",
+          "title_it": "§§ 128–134",
           "path": "geometria_del_compasso/09-book-09/02-sec-128-inscribed/index",
           "folio_start": "0095",
           "folio_end": "0099",
@@ -946,18 +1024,20 @@
           ],
           "svgs": [],
           "order": 2,
-          "nav_title": "§§ 128–134: Inscribed & Circumscribed",
-          "breadcrumb_title": "§§ 128–134: Inscribed & Circumscribed",
+          "nav_title": "§§ 128–134",
+          "breadcrumb_title": "§§ 128–134",
           "page": "70",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-09-book-09-02-sec-128-inscribed-it"
-          ]
+          ],
+          "nav_title_it": "§§ 128–134",
+          "breadcrumb_title_it": "§§ 128–134"
         },
         {
           "id": "03-sec-135-given-side",
-          "title": "§§ 135–142: Regular Polygons on a Given Side",
-          "title_it": "§§ 135–142: Costruire poligoni regolari sopra un dato lato (Fig. 63–70)",
+          "title": "§§ 135–142",
+          "title_it": "§§ 135–142",
           "path": "geometria_del_compasso/09-book-09/03-sec-135-given-side/index",
           "folio_start": "0099",
           "folio_end": "0106",
@@ -969,28 +1049,30 @@
           ],
           "svgs": [],
           "order": 3,
-          "nav_title": "§§ 135–142: Polygons on a Side",
-          "breadcrumb_title": "§§ 135–142: Polygons on a Side",
+          "nav_title": "§§ 135–142",
+          "breadcrumb_title": "§§ 135–142",
           "page": "74",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-09-book-09-03-sec-135-given-side-it"
-          ]
+          ],
+          "nav_title_it": "§§ 135–142",
+          "breadcrumb_title_it": "§§ 135–142"
         }
       ]
     },
     {
       "id": "10-book-10",
-      "title": "Book X: Determination of Centers & Napoleon's Problem",
-      "title_it": "Libro Decimo: Dei centri (§§ 143–150)",
+      "title": "Book X: Of Centers",
+      "title_it": "Libro Decimo: Dei centri",
       "path": "geometria_del_compasso/10-book-10/index",
       "folio_start": "0107",
       "folio_end": "0111",
       "leaves": [
         {
           "id": "01-sec-143-napoleon",
-          "title": "§§ 143–145: Center of a Given Circle (Napoleon's Problem)",
-          "title_it": "§§ 143–145: Trovare il centro d'un cerchio dato — Problema di Napoleone (Fig. 71)",
+          "title": "§§ 143–145",
+          "title_it": "§§ 143–145",
           "path": "geometria_del_compasso/10-book-10/01-sec-143-napoleon/index",
           "folio_start": "0107",
           "folio_end": "0108",
@@ -1001,18 +1083,20 @@
             "0107.g1.svg"
           ],
           "order": 1,
-          "nav_title": "§§ 143–145: Napoleon's Problem",
-          "breadcrumb_title": "§§ 143–145: Napoleon's Problem",
+          "nav_title": "§§ 143–145",
+          "breadcrumb_title": "§§ 143–145",
           "page": "82",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-10-book-10-01-sec-143-napoleon-it"
-          ]
+          ],
+          "nav_title_it": "§§ 143–145",
+          "breadcrumb_title_it": "§§ 143–145"
         },
         {
           "id": "02-sec-146-polygon-centers",
-          "title": "§§ 146–149: Inscribing & Circumscribing Circles to Polygons",
-          "title_it": "§§ 146–149: Cerchi circoscritti ed inscritti ai poligoni regolari (Fig. 72–74)",
+          "title": "§§ 146–149",
+          "title_it": "§§ 146–149",
           "path": "geometria_del_compasso/10-book-10/02-sec-146-polygon-centers/index",
           "folio_start": "0108",
           "folio_end": "0110",
@@ -1023,18 +1107,20 @@
           ],
           "svgs": [],
           "order": 2,
-          "nav_title": "§§ 146–149: Polygon Centers",
-          "breadcrumb_title": "§§ 146–149: Polygon Centers",
+          "nav_title": "§§ 146–149",
+          "breadcrumb_title": "§§ 146–149",
           "page": "83",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-10-book-10-02-sec-146-polygon-centers-it"
-          ]
+          ],
+          "nav_title_it": "§§ 146–149",
+          "breadcrumb_title_it": "§§ 146–149"
         },
         {
           "id": "03-sec-150-three-points",
-          "title": "§ 150: Circumcenter Through Three Points & Steiner Duality",
-          "title_it": "§ 150: Centro del cerchio per tre punti e dualità Mascheroni–Steiner (Fig. 75)",
+          "title": "§ 150",
+          "title_it": "§ 150",
           "path": "geometria_del_compasso/10-book-10/03-sec-150-three-points/index",
           "folio_start": "0111",
           "folio_end": "0111",
@@ -1045,28 +1131,30 @@
             "0111.g1.svg"
           ],
           "order": 3,
-          "nav_title": "§ 150: Circumcenter & Duality",
-          "breadcrumb_title": "§ 150: Circumcenter & Duality",
+          "nav_title": "§ 150",
+          "breadcrumb_title": "§ 150",
           "page": "86",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-10-book-10-03-sec-150-three-points-it"
-          ]
+          ],
+          "nav_title_it": "§ 150",
+          "breadcrumb_title_it": "§ 150"
         }
       ]
     },
     {
       "id": "11-book-11",
-      "title": "Book XI: Miscellaneous Problems & Platonic Solids",
-      "title_it": "Libro Undecimo: Problemi varj (§§ 151–192)",
+      "title": "Book XI: Miscellaneous Problems",
+      "title_it": "Libro Undecimo: Problemi varj",
       "path": "geometria_del_compasso/11-book-11/index",
       "folio_start": "0111",
       "folio_end": "0144",
       "leaves": [
         {
           "id": "01-sec-151-trigonometry",
-          "title": "§§ 151–160: Compass Proofs of Trigonometric Identities",
-          "title_it": "§§ 151–160: Dimostrazioni geometriche delle identità trigonometriche (Fig. 76–78)",
+          "title": "§§ 151–160",
+          "title_it": "§§ 151–160",
           "path": "geometria_del_compasso/11-book-11/01-sec-151-trigonometry/index",
           "folio_start": "0111",
           "folio_end": "0114",
@@ -1077,18 +1165,20 @@
           ],
           "svgs": [],
           "order": 1,
-          "nav_title": "§§ 151–160: Trig Identities",
-          "breadcrumb_title": "§§ 151–160: Trig Identities",
+          "nav_title": "§§ 151–160",
+          "breadcrumb_title": "§§ 151–160",
           "page": "86",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-11-book-11-01-sec-151-trigonometry-it"
-          ]
+          ],
+          "nav_title_it": "§§ 151–160",
+          "breadcrumb_title_it": "§§ 151–160"
         },
         {
           "id": "02-sec-161-inscribed-polygons",
-          "title": "§§ 161–169: Inscribed Squares, Octagons & Area Scaling",
-          "title_it": "§§ 161–169: Quadrato nel triangolo equilatero e ottagoni di area doppia o tripla (Fig. 79–83)",
+          "title": "§§ 161–169",
+          "title_it": "§§ 161–169",
           "path": "geometria_del_compasso/11-book-11/02-sec-161-inscribed-polygons/index",
           "folio_start": "0115",
           "folio_end": "0123",
@@ -1098,18 +1188,20 @@
           ],
           "svgs": [],
           "order": 2,
-          "nav_title": "§§ 161–169: Inscribed Polygons",
-          "breadcrumb_title": "§§ 161–169: Inscribed Polygons",
+          "nav_title": "§§ 161–169",
+          "breadcrumb_title": "§§ 161–169",
           "page": "90",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-11-book-11-02-sec-161-inscribed-polygons-it"
-          ]
+          ],
+          "nav_title_it": "§§ 161–169",
+          "breadcrumb_title_it": "§§ 161–169"
         },
         {
           "id": "03-sec-170-ovals-tangents",
-          "title": "§§ 170–179: Four-Center Ovals, Tangents & Architectural Arches",
-          "title_it": "§§ 170–179: Ovali a quattro centri, archi tangenti e applicazioni architettoniche (Fig. 86–88)",
+          "title": "§§ 170–179",
+          "title_it": "§§ 170–179",
           "path": "geometria_del_compasso/11-book-11/03-sec-170-ovals-tangents/index",
           "folio_start": "0124",
           "folio_end": "0130",
@@ -1119,18 +1211,20 @@
           ],
           "svgs": [],
           "order": 3,
-          "nav_title": "§§ 170–179: Ovals & Arches",
-          "breadcrumb_title": "§§ 170–179: Ovals & Arches",
+          "nav_title": "§§ 170–179",
+          "breadcrumb_title": "§§ 170–179",
           "page": "99",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-11-book-11-03-sec-170-ovals-tangents-it"
-          ]
+          ],
+          "nav_title_it": "§§ 170–179",
+          "breadcrumb_title_it": "§§ 170–179"
         },
         {
           "id": "04-sec-180-kepler-platonic",
-          "title": "§§ 180–185: Kepler Triangle & Platonic Solid Circumradii",
-          "title_it": "§§ 180–185: Triangolo rettangolo aureo (Keplero) e raggi dei cinque poliedri regolari (Fig. 91–93)",
+          "title": "§§ 180–185",
+          "title_it": "§§ 180–185",
           "path": "geometria_del_compasso/11-book-11/04-sec-180-kepler-platonic/index",
           "folio_start": "0131",
           "folio_end": "0137",
@@ -1142,18 +1236,20 @@
             "0132.g1.svg"
           ],
           "order": 4,
-          "nav_title": "§§ 180–185: Kepler & Platonic Solids",
-          "breadcrumb_title": "§§ 180–185: Kepler & Platonic Solids",
+          "nav_title": "§§ 180–185",
+          "breadcrumb_title": "§§ 180–185",
           "page": "106",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-11-book-11-04-sec-180-kepler-platonic-it"
-          ]
+          ],
+          "nav_title_it": "§§ 180–185",
+          "breadcrumb_title_it": "§§ 180–185"
         },
         {
           "id": "05-sec-186-tessellations",
-          "title": "§§ 186–192: Five-Square Cross & Seven-Hexagon Flower",
-          "title_it": "§§ 186–192: Cinque quadrati e sette esagoni regolari inscritti nel cerchio (Fig. 96, 100)",
+          "title": "§§ 186–192",
+          "title_it": "§§ 186–192",
           "path": "geometria_del_compasso/11-book-11/05-sec-186-tessellations/index",
           "folio_start": "0138",
           "folio_end": "0144",
@@ -1163,82 +1259,90 @@
           ],
           "svgs": [],
           "order": 5,
-          "nav_title": "§§ 186–192: Circle Packings",
-          "breadcrumb_title": "§§ 186–192: Circle Packings",
+          "nav_title": "§§ 186–192",
+          "breadcrumb_title": "§§ 186–192",
           "page": "113",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-11-book-11-05-sec-186-tessellations-it"
-          ]
+          ],
+          "nav_title_it": "§§ 186–192",
+          "breadcrumb_title_it": "§§ 186–192"
         }
       ]
     },
     {
       "id": "12-book-12",
       "title": "Book XII: Problems by Approximation",
-      "title_it": "Libro Duodecimo: Problemi per approssimazione (§§ 193–280)",
+      "title_it": "Libro Duodecimo: Problemi per approssimazione",
       "path": "geometria_del_compasso/12-book-12/index",
       "folio_start": "0145",
       "folio_end": "0176",
       "leaves": [
         {
           "id": "01-sec-193-approx-equations",
-          "title": "§§ 193–214: Fundamental Chord Equations & Sexagesimal Degrees",
-          "title_it": "§§ 193–214: Equazioni fondamentali delle corde e divisione in gradi (pp. 120–126)",
+          "title": "§§ 193–214",
+          "title_it": "§§ 193–214",
           "path": "geometria_del_compasso/12-book-12/01-sec-193-approx-equations/index",
           "folio_start": "0145",
           "folio_end": "0151",
           "plates": [],
           "svgs": [],
           "order": 1,
-          "nav_title": "§§ 193–214: Chord Equations",
-          "breadcrumb_title": "§§ 193–214: Chord Equations",
+          "nav_title": "§§ 193–214",
+          "breadcrumb_title": "§§ 193–214",
           "page": "120",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-12-book-12-01-sec-193-approx-equations-it"
-          ]
+          ],
+          "nav_title_it": "§§ 193–214",
+          "breadcrumb_title_it": "§§ 193–214"
         },
         {
           "id": "02-sec-215-twelve-equations",
-          "title": "§§ 215–235: The Twelve Logarithmic Graduation Equations",
-          "title_it": "§§ 215–235: Le dodici equazioni logaritmiche per la graduazione del cerchio (pp. 127–133)",
+          "title": "§§ 215–235",
+          "title_it": "§§ 215–235",
           "path": "geometria_del_compasso/12-book-12/02-sec-215-twelve-equations/index",
           "folio_start": "0152",
           "folio_end": "0158",
           "plates": [],
           "svgs": [],
           "order": 2,
-          "nav_title": "§§ 215–235: Twelve Equations",
-          "breadcrumb_title": "§§ 215–235: Twelve Equations",
+          "nav_title": "§§ 215–235",
+          "breadcrumb_title": "§§ 215–235",
           "page": "127",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-12-book-12-02-sec-215-twelve-equations-it"
-          ]
+          ],
+          "nav_title_it": "§§ 215–235",
+          "breadcrumb_title_it": "§§ 215–235"
         },
         {
           "id": "03-sec-236-minutes-decimal",
-          "title": "§§ 236–266: Arc-Minutes & French 400-Grad Decimal Circle",
-          "title_it": "§§ 236–266: Minuti d'arco e divisione decimale francese in 400 gradi (pp. 134–142)",
+          "title": "§§ 236–266",
+          "title_it": "§§ 236–266",
           "path": "geometria_del_compasso/12-book-12/03-sec-236-minutes-decimal/index",
           "folio_start": "0159",
           "folio_end": "0167",
           "plates": [],
           "svgs": [],
           "order": 3,
-          "nav_title": "§§ 236–266: Minutes & 400-Grad",
-          "breadcrumb_title": "§§ 236–266: Minutes & 400-Grad",
+          "nav_title": "§§ 236–266",
+          "breadcrumb_title": "§§ 236–266",
           "page": "134",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-12-book-12-03-sec-236-minutes-decimal-it"
-          ]
+          ],
+          "nav_title_it": "§§ 236–266",
+          "breadcrumb_title_it": "§§ 236–266"
         },
         {
           "id": "04-sec-267-rectification-squaring",
-          "title": "§§ 267–272: Circle Rectification, Radian Arc & Squaring (√π)",
-          "title_it": "§§ 267–272: Rettificazione del quadrante, arco radiante e quadratura del cerchio (Fig. 101–104)",
+          "title": "§§ 267–272",
+          "title_it": "§§ 267–272",
           "path": "geometria_del_compasso/12-book-12/04-sec-267-rectification-squaring/index",
           "folio_start": "0168",
           "folio_end": "0171",
@@ -1252,18 +1356,20 @@
             "0168.g1.svg"
           ],
           "order": 4,
-          "nav_title": "§§ 267–272: Rectification & √π",
-          "breadcrumb_title": "§§ 267–272: Rectification & √π",
+          "nav_title": "§§ 267–272",
+          "breadcrumb_title": "§§ 267–272",
           "page": "143",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-12-book-12-04-sec-267-rectification-squaring-it"
-          ]
+          ],
+          "nav_title_it": "§§ 267–272",
+          "breadcrumb_title_it": "§§ 267–272"
         },
         {
           "id": "05-sec-273-sphere-cube",
-          "title": "§§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8)",
-          "title_it": "§§ 273–280: Cubatura della sfera e duplicazione fino all'ottuplicazione del cubo (Fig. 105–108)",
+          "title": "§§ 273–280",
+          "title_it": "§§ 273–280",
           "path": "geometria_del_compasso/12-book-12/05-sec-273-sphere-cube/index",
           "folio_start": "0172",
           "folio_end": "0176",
@@ -1275,41 +1381,45 @@
           ],
           "svgs": [],
           "order": 5,
-          "nav_title": "§§ 273–280: Sphere & Cube ∛2–∛8",
-          "breadcrumb_title": "§§ 273–280: Sphere & Cube ∛2–∛8",
+          "nav_title": "§§ 273–280",
+          "breadcrumb_title": "§§ 273–280",
           "page": "147",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-12-book-12-05-sec-273-sphere-cube-it"
-          ]
+          ],
+          "nav_title_it": "§§ 273–280",
+          "breadcrumb_title_it": "§§ 273–280"
         }
       ]
     },
     {
       "id": "13-index",
-      "title": "Index of the Twelve Books",
-      "title_it": "Indice dei Libri",
+      "title": "Index",
+      "title_it": "Indice",
       "path": "geometria_del_compasso/13-index/index",
       "folio_start": "0177",
       "folio_end": "0181",
       "leaves": [
         {
           "id": "01-indice",
-          "title": "Archival Table of Contents (Indice)",
-          "title_it": "Indice generale dell'edizione centenaria (1901)",
+          "title": "Index",
+          "title_it": "Indice",
           "path": "geometria_del_compasso/13-index/01-indice/index",
           "folio_start": "0177",
           "folio_end": "0181",
           "plates": [],
           "svgs": [],
           "order": 1,
-          "nav_title": "Archival Indice",
-          "breadcrumb_title": "Archival Indice",
+          "nav_title": "Index",
+          "breadcrumb_title": "Index",
           "page": "152",
           "tracks": "English: index | Italian: it | Summary: summary | Notes: notes",
           "anchors_it": [
             "mascheroni-13-index-01-indice-it"
-          ]
+          ],
+          "nav_title_it": "Indice",
+          "breadcrumb_title_it": "Indice"
         }
       ]
     }
@@ -2371,8 +2481,8 @@
         "layout": "book",
         "type": "chapter",
         "order": "1",
-        "nav_title": "Preface",
-        "breadcrumb_title": "Preface",
+        "nav_title": "Preface & Dedication",
+        "breadcrumb_title": "Preface & Dedication",
         "title": "Preface & Dedication to Bonaparte",
         "folios": "0013",
         "folio": "0013",
@@ -2389,7 +2499,7 @@
         "mascheroni-prefazione-container"
       ],
       "title": "Preface & Dedication to Bonaparte",
-      "rubric": "*Prefazione e Dedica a Bonaparte*",
+      "rubric": "*Prefazione e dedica a Bonaparte*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2401,9 +2511,9 @@
         "layout": "book",
         "type": "chapter",
         "order": "2",
-        "nav_title": "Book I: Preliminaries",
-        "breadcrumb_title": "Book I: Preliminaries",
-        "title": "Book I: Preliminaries",
+        "nav_title": "Book I: Preliminary",
+        "breadcrumb_title": "Book I: Preliminary",
+        "title": "Book I: Preliminary",
         "folios": "0040",
         "folio": "0040",
         "page": "11",
@@ -2418,8 +2528,8 @@
         "mascheroni-libro-1-notes",
         "mascheroni-libro-1-container"
       ],
-      "title": "Book I: Preliminaries",
-      "rubric": "*Libro Primo: Preliminare (§§ 1–26)*",
+      "title": "Book I: Preliminary",
+      "rubric": "*Libro Primo: Preliminare*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2431,9 +2541,9 @@
         "layout": "book",
         "type": "chapter",
         "order": "3",
-        "nav_title": "Book II: Circle Division",
-        "breadcrumb_title": "Book II: Circle Division",
-        "title": "Book II: Division of the Circumference",
+        "nav_title": "Book II: Division of the Circumference",
+        "breadcrumb_title": "Book II: Division of the Circumference",
+        "title": "Book II: Of the Division of the Circumference and of Circular Arcs",
         "folios": "0048",
         "folio": "0048",
         "page": "19",
@@ -2447,8 +2557,8 @@
         "mascheroni-libro-2-summary",
         "mascheroni-libro-2-notes"
       ],
-      "title": "Book II: Division of the Circumference",
-      "rubric": "*Libro Secondo: Della divisione della circonferenza e degli archi del cerchio (§§ 27–63)*",
+      "title": "Book II: Of the Division of the Circumference and of Circular Arcs",
+      "rubric": "*Libro Secondo: Della divisione della circonferenza e degli archi del cerchio*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2460,9 +2570,9 @@
         "layout": "book",
         "type": "chapter",
         "order": "4",
-        "nav_title": "Book III: Linear Distances",
-        "breadcrumb_title": "Book III: Linear Distances",
-        "title": "Book III: Multiplication & Division of Straight Distances",
+        "nav_title": "Book III: Distances in a Straight Line",
+        "breadcrumb_title": "Book III: Distances in a Straight Line",
+        "title": "Book III: Of the Multiplication and Division of Distances in a Straight Line",
         "folios": "0057",
         "folio": "0057",
         "page": "32",
@@ -2477,8 +2587,8 @@
         "mascheroni-libro-3-notes",
         "mascheroni-libro-3-container"
       ],
-      "title": "Book III: Multiplication & Division of Straight Distances",
-      "rubric": "*Libro Terzo: Della moltiplicazione e divisione delle distanze in linea retta (§§ 64–70)*",
+      "title": "Book III: Of the Multiplication and Division of Distances in a Straight Line",
+      "rubric": "*Libro Terzo: Della moltiplicazione e divisione delle distanze in linea retta*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2492,7 +2602,7 @@
         "order": "5",
         "nav_title": "Book IV: Perpendiculars & Parallels",
         "breadcrumb_title": "Book IV: Perpendiculars & Parallels",
-        "title": "Book IV: Addition, Perpendiculars & Parallels",
+        "title": "Book IV: Of the Addition and Subtraction of Distances; of the Position of Perpendiculars and Parallels",
         "folios": "0065",
         "folio": "0065",
         "page": "40",
@@ -2506,8 +2616,8 @@
         "mascheroni-libro-4-summary",
         "mascheroni-libro-4-notes"
       ],
-      "title": "Book IV: Addition, Perpendiculars & Parallels",
-      "rubric": "*Libro Quarto: Dell'addizione e sottrazione delle distanze; delle perpendicolari e delle parallele (§§ 71–85)*",
+      "title": "Book IV: Of the Addition and Subtraction of Distances; of the Position of Perpendiculars and Parallels",
+      "rubric": "*Libro Quarto: Dell'addizione e sottrazione delle distanze; della situazione delle perpendicolari e delle parallele*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2519,9 +2629,9 @@
         "layout": "book",
         "type": "chapter",
         "order": "6",
-        "nav_title": "Book V: Proportions",
-        "breadcrumb_title": "Book V: Proportions",
-        "title": "Book V: Proportional Distances",
+        "nav_title": "Book V: Proportional Distances",
+        "breadcrumb_title": "Book V: Proportional Distances",
+        "title": "Book V: Of Proportional Distances",
         "folios": "0071",
         "folio": "0071",
         "page": "46",
@@ -2535,8 +2645,8 @@
         "mascheroni-libro-5-summary",
         "mascheroni-libro-5-notes"
       ],
-      "title": "Book V: Proportional Distances",
-      "rubric": "*Libro Quinto: Delle distanze proporzionali (§§ 86–99)*",
+      "title": "Book V: Of Proportional Distances",
+      "rubric": "*Libro Quinto: Delle distanze proporzionali*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2548,9 +2658,9 @@
         "layout": "book",
         "type": "chapter",
         "order": "7",
-        "nav_title": "Book VI: Square Roots",
-        "breadcrumb_title": "Book VI: Square Roots",
-        "title": "Book VI: Square Roots",
+        "nav_title": "Book VI: Of Roots",
+        "breadcrumb_title": "Book VI: Of Roots",
+        "title": "Book VI: Of Roots",
         "folios": "0076",
         "folio": "0076",
         "page": "51",
@@ -2564,8 +2674,8 @@
         "mascheroni-libro-6-summary",
         "mascheroni-libro-6-notes"
       ],
-      "title": "Book VI: Square Roots",
-      "rubric": "*Libro Sesto: Delle radici (§§ 100–109)*",
+      "title": "Book VI: Of Roots",
+      "rubric": "*Libro Sesto: Delle radici*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2579,7 +2689,7 @@
         "order": "8",
         "nav_title": "Book VII: Intersections",
         "breadcrumb_title": "Book VII: Intersections",
-        "title": "Book VII: Intersections of Lines & Circles",
+        "title": "Book VII: Of the Intersection of Straight Lines with Circular Arcs and with One Another",
         "folios": "0085",
         "folio": "0085",
         "page": "60",
@@ -2593,8 +2703,8 @@
         "mascheroni-libro-7-summary",
         "mascheroni-libro-7-notes"
       ],
-      "title": "Book VII: Intersections of Lines & Circles",
-      "rubric": "*Libro Settimo: Della intersezione delle rette cogli archi di cerchio e tra loro (§§ 110–112)*",
+      "title": "Book VII: Of the Intersection of Straight Lines with Circular Arcs and with One Another",
+      "rubric": "*Libro Settimo: Della intersezione delle rette cogli archi di cerchio e tra loro*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2606,9 +2716,9 @@
         "layout": "book",
         "type": "chapter",
         "order": "9",
-        "nav_title": "Book VIII: Angles & Trig Lines",
-        "breadcrumb_title": "Book VIII: Angles & Trig Lines",
-        "title": "Book VIII: Angles & Trigonometric Lines",
+        "nav_title": "Book VIII: Angles & Trigonometric Lines",
+        "breadcrumb_title": "Book VIII: Angles & Trigonometric Lines",
+        "title": "Book VIII: Of the Construction, Multiplication, and Division of Angles and of Trigonometric Lines",
         "folios": "0088",
         "folio": "0088",
         "page": "63",
@@ -2622,8 +2732,8 @@
         "mascheroni-libro-8-summary",
         "mascheroni-libro-8-notes"
       ],
-      "title": "Book VIII: Angles & Trigonometric Lines",
-      "rubric": "*Libro Ottavo: Della costruzione, moltiplicazione e divisione degli angoli e delle linee trigonometriche (§§ 113–123)*",
+      "title": "Book VIII: Of the Construction, Multiplication, and Division of Angles and of Trigonometric Lines",
+      "rubric": "*Libro Ottavo: Della costruzione, moltiplicazione e divisione degli angoli e delle linee trigonometriche*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2635,9 +2745,9 @@
         "layout": "book",
         "type": "chapter",
         "order": "10",
-        "nav_title": "Book IX: Regular Polygons",
-        "breadcrumb_title": "Book IX: Regular Polygons",
-        "title": "Book IX: Similar Figures & Regular Polygons",
+        "nav_title": "Book IX: Similar Figures & Polygons",
+        "breadcrumb_title": "Book IX: Similar Figures & Polygons",
+        "title": "Book IX: Of Similar Figures and Regular Polygons",
         "folios": "0093",
         "folio": "0093",
         "page": "68",
@@ -2651,8 +2761,8 @@
         "mascheroni-libro-9-summary",
         "mascheroni-libro-9-notes"
       ],
-      "title": "Book IX: Similar Figures & Regular Polygons",
-      "rubric": "*Libro Nono: Delle figure simili e dei poligoni regolari (§§ 124–142)*",
+      "title": "Book IX: Of Similar Figures and Regular Polygons",
+      "rubric": "*Libro Nono: Delle figure simili e dei poligoni regolari*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2664,9 +2774,9 @@
         "layout": "book",
         "type": "chapter",
         "order": "11",
-        "nav_title": "Book X: Centers",
-        "breadcrumb_title": "Book X: Centers",
-        "title": "Book X: Determination of Centers & Napoleon's Problem",
+        "nav_title": "Book X: Of Centers",
+        "breadcrumb_title": "Book X: Of Centers",
+        "title": "Book X: Of Centers",
         "folios": "0107",
         "folio": "0107",
         "page": "82",
@@ -2680,8 +2790,8 @@
         "mascheroni-libro-10-summary",
         "mascheroni-libro-10-notes"
       ],
-      "title": "Book X: Determination of Centers & Napoleon's Problem",
-      "rubric": "*Libro Decimo: Dei centri (§§ 143–150)*",
+      "title": "Book X: Of Centers",
+      "rubric": "*Libro Decimo: Dei centri*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2693,9 +2803,9 @@
         "layout": "book",
         "type": "chapter",
         "order": "12",
-        "nav_title": "Book XI: Miscellaneous",
-        "breadcrumb_title": "Book XI: Miscellaneous",
-        "title": "Book XI: Miscellaneous Problems & Platonic Solids",
+        "nav_title": "Book XI: Miscellaneous Problems",
+        "breadcrumb_title": "Book XI: Miscellaneous Problems",
+        "title": "Book XI: Miscellaneous Problems",
         "folios": "0111",
         "folio": "0111",
         "page": "86",
@@ -2709,8 +2819,8 @@
         "mascheroni-libro-11-summary",
         "mascheroni-libro-11-notes"
       ],
-      "title": "Book XI: Miscellaneous Problems & Platonic Solids",
-      "rubric": "*Libro Undecimo: Problemi varj (§§ 151–192)*",
+      "title": "Book XI: Miscellaneous Problems",
+      "rubric": "*Libro Undecimo: Problemi varj*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2722,8 +2832,8 @@
         "layout": "book",
         "type": "chapter",
         "order": "13",
-        "nav_title": "Book XII: Approximations",
-        "breadcrumb_title": "Book XII: Approximations",
+        "nav_title": "Book XII: Problems by Approximation",
+        "breadcrumb_title": "Book XII: Problems by Approximation",
         "title": "Book XII: Problems by Approximation",
         "folios": "0145",
         "folio": "0145",
@@ -2739,7 +2849,7 @@
         "mascheroni-libro-12-notes"
       ],
       "title": "Book XII: Problems by Approximation",
-      "rubric": "*Libro Duodecimo: Problemi per approssimazione (§§ 193–280)*",
+      "rubric": "*Libro Duodecimo: Problemi per approssimazione*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"
@@ -2753,7 +2863,7 @@
         "order": "14",
         "nav_title": "Index",
         "breadcrumb_title": "Index",
-        "title": "Index of the Twelve Books",
+        "title": "Index",
         "folios": "0177",
         "folio": "0177",
         "page": "152",
@@ -2767,8 +2877,8 @@
         "mascheroni-indice-summary",
         "mascheroni-indice-notes"
       ],
-      "title": "Index of the Twelve Books",
-      "rubric": "*Indice dei Libri*",
+      "title": "Index",
+      "rubric": "*Indice*",
       "separator_before_collection": false,
       "collection": {
         "sort": "order"

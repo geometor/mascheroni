@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 170–179: Four-Center Ovals, Tangents & Architectural Arches — Critical Notes
-:nav_title: §§ 170–179: Ovals & Arches
-:breadcrumb_title: §§ 170–179: Ovals & Arches
+:title: §§ 170–179 — Critical Notes
+:nav_title: §§ 170–179
+:breadcrumb_title: §§ 170–179
 :folio: 0124
 :folios: 0124, 0125, 0126, 0127, 0128, 0129, 0130
 :page: 99
@@ -10,9 +10,11 @@
 
 .. _mascheroni-11-book-11-03-sec-170-ovals-tangents-notes:
 
-===============================================================================
-§§ 170–179: Four-Center Ovals, Tangents & Architectural Arches — Critical Notes
-===============================================================================
+===========================
+§§ 170–179 — Critical Notes
+===========================
+
+.. rubric:: Four-Center Ovals, Tangents & Architectural Arches
 
 Witness & Folio Provenance
 --------------------------

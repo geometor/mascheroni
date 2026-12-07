@@ -3,16 +3,16 @@
 :order: 2
 :folio: 0152
 :folios: 0152, 0153, 0154, 0155, 0156, 0157, 0158
-:title: §§ 215–235: Le dodici equazioni logaritmiche per la graduazione del cerchio (pp. 127–133)
-:nav_title: §§ 215–235: Twelve Equations
-:breadcrumb_title: §§ 215–235: Twelve Equations
+:title: §§ 215–235
+:nav_title: §§ 215–235
+:breadcrumb_title: §§ 215–235
 :page: 127
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-12-book-12-02-sec-215-twelve-equations-it:
 
-§§ 215–235: Le dodici equazioni logaritmiche per la graduazione del cerchio (pp. 127–133)
-=========================================================================================
+§§ 215–235
+==========
 
 **215.** Più limitate sono le equazioni (5) e (6). Poichè nella (5) non si possono impiegare archi :math:`B'`, che abbiano la corda minore di :math:`bf`, nè maggiore di :math:`bF`; egualmente nella (6) sono esclusi tutti gli archi :math:`E'` di corda minore di :math:`eF` e maggiore di :math:`ef`.
 

@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0099
 :folios: 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106
-:title: §§ 135–142: Costruire poligoni regolari sopra un dato lato (Fig. 63–70)
-:nav_title: §§ 135–142: Polygons on a Side
-:breadcrumb_title: §§ 135–142: Polygons on a Side
+:title: §§ 135–142
+:nav_title: §§ 135–142
+:breadcrumb_title: §§ 135–142
 :page: 74
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-09-book-09-03-sec-135-given-side-it:
 
-§§ 135–142: Costruire poligoni regolari sopra un dato lato (Fig. 63–70)
-=======================================================================
+§§ 135–142
+==========
 
 **135.** *Prob.* Sopra un dato lato :math:`AE` costruire un triangolo equilatero (Fig. 1).
 

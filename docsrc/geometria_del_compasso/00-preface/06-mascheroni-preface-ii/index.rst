@@ -1,8 +1,8 @@
 :order: 6
 :layout: book
-:title: Mascheroni's Preface: Architecture of the Twelve Books
-:nav_title: Mascheroni Preface (II)
-:breadcrumb_title: Mascheroni Preface (II)
+:title: Preface (II)
+:nav_title: Preface (II)
+:breadcrumb_title: Preface (II)
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038
 :page: 7
@@ -11,9 +11,9 @@
 
 .. _mascheroni-00-preface-06-mascheroni-preface-ii-en:
 
-======================================================
-Mascheroni's Preface: Architecture of the Twelve Books
-======================================================
+============
+Preface (II)
+============
 
 Now I have arrived, as will be seen from the book, at dividing promptly the circumference into two hundred and forty parts with geometric exactness by means of the compass alone and employing nothing else than three points taken outside the circumference itself.
 Each of these parts comes out to one degree and a half of the division hitherto used into three hundred and sixty degrees. I divide, whenever it pleases, each arc into two. That geometrically. By way of approximation, I divide the circumference by the sole means of those three points into degrees and quarters of a degree

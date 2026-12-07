@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: § 66: Segment Bisection Without Straightedge — Summary
-:nav_title: § 66: Segment Bisection
-:breadcrumb_title: § 66: Segment Bisection
+:title: § 66 — Summary
+:nav_title: § 66
+:breadcrumb_title: § 66
 :folio: 0057
 :folios: 0057
 :page: 32
@@ -11,8 +11,10 @@
 .. _mascheroni-03-book-03-02-sec-66-bisection-summary:
 .. _mascheroni-libro-3-sec-66-summary:
 
-======================================================
-§ 66: Segment Bisection Without Straightedge — Summary
-======================================================
+==============
+§ 66 — Summary
+==============
+
+.. rubric:: Segment Bisection Without Straightedge
 
 Exact compass-only segment bisection (§ 66, Sol. V, Fig. 17): 7 circles total (:math:`10 C_1 + 7 C_3`, :math:`S = 17, E = 10`). Exact symbolic model in ``geometor.mascheroni.mascheroni_midpoint``.

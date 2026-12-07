@@ -3,16 +3,16 @@
 :order: 5
 :folio: 0075
 :folios: 0075
-:title: § 99: Trovare la media proporzionale tra due distanze (Fig. 42)
-:nav_title: § 99: Mean Proportional
-:breadcrumb_title: § 99: Mean Proportional
+:title: § 99
+:nav_title: § 99
+:breadcrumb_title: § 99
 :page: 50
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-05-book-05-05-sec-99-mean-prop-it:
 
-§ 99: Trovare la media proporzionale tra due distanze (Fig. 42)
-===============================================================
+§ 99
+====
 
 **99.** *Prob.* Tra le due distanze date :math:`AB` e :math:`CD` (fig. 42) trovare la media proporzionale.
 

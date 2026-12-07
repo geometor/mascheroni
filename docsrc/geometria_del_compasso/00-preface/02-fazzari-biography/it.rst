@@ -3,17 +3,17 @@
 :order: 2
 :folio: 0016
 :folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
-:title: Lorenzo Mascheroni e le sue opere matematiche (pp. III–IX)
-:nav_title: Fazzari Biography (I)
-:breadcrumb_title: Fazzari Biography (I)
+:title: Lorenzo Mascheroni e le sue opere matematiche (I)
+:nav_title: Mascheroni e le sue opere (I)
+:breadcrumb_title: Mascheroni e le sue opere (I)
 :page: III
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-00-preface-02-fazzari-biography-it:
 .. _mascheroni-prefazione-fazzari-it:
 
-Lorenzo Mascheroni e le sue opere matematiche (pp. III–IX)
-==========================================================
+Lorenzo Mascheroni e le sue opere matematiche (I)
+=================================================
 
 **LORENZO MASCHERONI**
 

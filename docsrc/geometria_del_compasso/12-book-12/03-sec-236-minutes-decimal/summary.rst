@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 236–266: Arc-Minutes & French 400-Grad Decimal Circle — Summary
-:nav_title: §§ 236–266: Minutes & 400-Grad
-:breadcrumb_title: §§ 236–266: Minutes & 400-Grad
+:title: §§ 236–266 — Summary
+:nav_title: §§ 236–266
+:breadcrumb_title: §§ 236–266
 :folio: 0159
 :folios: 0159
 :page: 134
@@ -10,8 +10,10 @@
 
 .. _mascheroni-12-book-12-03-sec-236-minutes-decimal-summary:
 
-==================================================================
-§§ 236–266: Arc-Minutes & French 400-Grad Decimal Circle — Summary
-==================================================================
+====================
+§§ 236–266 — Summary
+====================
+
+.. rubric:: Arc-Minutes & French 400-Grad Decimal Circle
 
 Sub-arcsecond compass graduation down to :math:`1'` (§§ 236–249) and full adaptation to the French Republican 400-grad decimal circle (§§ 250–266).

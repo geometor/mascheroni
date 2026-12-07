@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 128–134: Inscribed & Circumscribed Regular Polygons
-:nav_title: §§ 128–134: Inscribed & Circumscribed
-:breadcrumb_title: §§ 128–134: Inscribed & Circumscribed
+:title: §§ 128–134
+:nav_title: §§ 128–134
+:breadcrumb_title: §§ 128–134
 :folio: 0095
 :folios: 0095, 0096, 0097, 0098, 0099
 :page: 70
@@ -11,9 +11,9 @@
 
 .. _mascheroni-09-book-09-02-sec-128-inscribed-en:
 
-======================================================
-§§ 128–134: Inscribed & Circumscribed Regular Polygons
-======================================================
+==========
+§§ 128–134
+==========
 
 **128.** *Problem. To inscribe in a given circle a regular polygon among those which can be inscribed therein with compass and straightedge.*
 

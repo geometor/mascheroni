@@ -3,16 +3,16 @@
 :order: 2
 :folio: 0095
 :folios: 0095, 0096, 0097, 0098, 0099
-:title: §§ 128–134: Poligoni regolari inscritti e circoscritti al cerchio (Fig. 59–62)
-:nav_title: §§ 128–134: Inscribed & Circumscribed
-:breadcrumb_title: §§ 128–134: Inscribed & Circumscribed
+:title: §§ 128–134
+:nav_title: §§ 128–134
+:breadcrumb_title: §§ 128–134
 :page: 70
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-09-book-09-02-sec-128-inscribed-it:
 
-§§ 128–134: Poligoni regolari inscritti e circoscritti al cerchio (Fig. 59–62)
-==============================================================================
+§§ 128–134
+==========
 
 **128.** *Prob.* Iscrivere ad un cerchio dato un poligono regolare tra quelli, che si possono iscrivere ad esso col compasso e colla riga.
 

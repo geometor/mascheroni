@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 3
-:nav_title: Book II: Circle Division
-:breadcrumb_title: Book II: Circle Division
-:title: Book II: Division of the Circumference
+:nav_title: Book II: Division of the Circumference
+:breadcrumb_title: Book II: Division of the Circumference
+:title: Book II: Of the Division of the Circumference and of Circular Arcs
 :folios: 0048
 :folio: 0048
 :page: 19
@@ -16,10 +16,10 @@
 .. _mascheroni-libro-2-summary:
 .. _mascheroni-libro-2-notes:
 
-Book II: Division of the Circumference
-======================================
+Book II: Of the Division of the Circumference and of Circular Arcs
+==================================================================
 
-.. rubric:: *Libro Secondo: Della divisione della circonferenza e degli archi del cerchio (§§ 27–63)*
+.. rubric:: *Libro Secondo: Della divisione della circonferenza e degli archi del cerchio*
 
 .. collection::
    :sort: order

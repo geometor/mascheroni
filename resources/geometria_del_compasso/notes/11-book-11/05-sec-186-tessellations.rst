@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 186–192: Five-Square Cross & Seven-Hexagon Flower — Critical Notes
-:nav_title: §§ 186–192: Circle Packings
-:breadcrumb_title: §§ 186–192: Circle Packings
+:title: §§ 186–192 — Critical Notes
+:nav_title: §§ 186–192
+:breadcrumb_title: §§ 186–192
 :folio: 0138
 :folios: 0138, 0139, 0140, 0141, 0142, 0143, 0144
 :page: 113
@@ -10,9 +10,11 @@
 
 .. _mascheroni-11-book-11-05-sec-186-tessellations-notes:
 
-=====================================================================
-§§ 186–192: Five-Square Cross & Seven-Hexagon Flower — Critical Notes
-=====================================================================
+===========================
+§§ 186–192 — Critical Notes
+===========================
+
+.. rubric:: Five-Square Cross & Seven-Hexagon Flower
 
 Witness & Folio Provenance
 --------------------------

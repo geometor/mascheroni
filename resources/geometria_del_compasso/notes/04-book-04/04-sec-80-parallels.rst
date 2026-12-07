@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 80–81: Parallels Through an External Point — Critical Notes
-:nav_title: §§ 80–81: Parallels
-:breadcrumb_title: §§ 80–81: Parallels
+:title: §§ 80–81 — Critical Notes
+:nav_title: §§ 80–81
+:breadcrumb_title: §§ 80–81
 :folio: 0068
 :folios: 0068, 0069
 :page: 43
@@ -10,9 +10,11 @@
 
 .. _mascheroni-04-book-04-04-sec-80-parallels-notes:
 
-==============================================================
-§§ 80–81: Parallels Through an External Point — Critical Notes
-==============================================================
+=========================
+§§ 80–81 — Critical Notes
+=========================
+
+.. rubric:: Parallels Through an External Point
 
 Witness & Folio Provenance
 --------------------------

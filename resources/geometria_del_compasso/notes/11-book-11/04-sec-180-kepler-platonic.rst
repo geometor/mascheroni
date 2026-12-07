@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 180–185: Kepler Triangle & Platonic Solid Circumradii — Critical Notes
-:nav_title: §§ 180–185: Kepler & Platonic Solids
-:breadcrumb_title: §§ 180–185: Kepler & Platonic Solids
+:title: §§ 180–185 — Critical Notes
+:nav_title: §§ 180–185
+:breadcrumb_title: §§ 180–185
 :folio: 0131
 :folios: 0131, 0132, 0133, 0134, 0135, 0136, 0137
 :page: 106
@@ -10,9 +10,11 @@
 
 .. _mascheroni-11-book-11-04-sec-180-kepler-platonic-notes:
 
-=========================================================================
-§§ 180–185: Kepler Triangle & Platonic Solid Circumradii — Critical Notes
-=========================================================================
+===========================
+§§ 180–185 — Critical Notes
+===========================
+
+.. rubric:: Kepler Triangle & Platonic Solid Circumradii
 
 Witness & Folio Provenance
 --------------------------

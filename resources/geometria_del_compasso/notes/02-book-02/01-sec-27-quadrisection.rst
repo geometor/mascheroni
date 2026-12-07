@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 27–29: Quadrisection of the Circumference — Critical Notes
-:nav_title: §§ 27–29: Circle Quadrisection
-:breadcrumb_title: §§ 27–29: Circle Quadrisection
+:title: §§ 27–29 — Critical Notes
+:nav_title: §§ 27–29
+:breadcrumb_title: §§ 27–29
 :folio: 0048
 :folios: 0048, 0049
 :page: 19
@@ -10,9 +10,11 @@
 
 .. _mascheroni-02-book-02-01-sec-27-quadrisection-notes:
 
-=============================================================
-§§ 27–29: Quadrisection of the Circumference — Critical Notes
-=============================================================
+=========================
+§§ 27–29 — Critical Notes
+=========================
+
+.. rubric:: Quadrisection of the Circumference
 
 Witness & Folio Provenance
 --------------------------

@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: § 68: Exact Distance Trisection
-:nav_title: § 68: Distance Trisection
-:breadcrumb_title: § 68: Distance Trisection
+:title: § 68
+:nav_title: § 68
+:breadcrumb_title: § 68
 :folio: 0061
 :folios: 0061, 0062
 :page: 36
@@ -12,9 +12,9 @@
 .. _mascheroni-03-book-03-04-sec-68-trisection-en:
 .. _mascheroni-libro-3-sec-68-en:
 
-===============================
-§ 68: Exact Distance Trisection
-===============================
+====
+§ 68
+====
 
 **68.** *Prob.* To divide the distance :math:`AB` into three equal parts.
 

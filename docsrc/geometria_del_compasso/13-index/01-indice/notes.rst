@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: Archival Table of Contents (Indice) — Critical Notes
-:nav_title: Archival Indice
-:breadcrumb_title: Archival Indice
+:title: Index — Critical Notes
+:nav_title: Index
+:breadcrumb_title: Index
 :folio: 0177
 :folios: 0177, 0178, 0179, 0180, 0181
 :page: 152
@@ -10,9 +10,11 @@
 
 .. _mascheroni-13-index-01-indice-notes:
 
-====================================================
-Archival Table of Contents (Indice) — Critical Notes
-====================================================
+======================
+Index — Critical Notes
+======================
+
+.. rubric:: Table of Contents of the 1901 Palermo Centenary Edition
 
 Witness & Folio Provenance
 --------------------------
@@ -26,24 +28,8 @@ Folio ``0177`` prints the original *Indice* listing exact page starts for all tw
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0177``
-     - 152
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0177.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0177.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0177.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/13-index/01-indice <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/13-index/01-indice>`_.
+   **Archival Provenance:** Folio ``0177`` (p. 152) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/13-index/01-indice>`_.
 
 .. END_FOLIO_PROVENANCE

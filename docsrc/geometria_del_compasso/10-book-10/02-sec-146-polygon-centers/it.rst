@@ -3,16 +3,16 @@
 :order: 2
 :folio: 0108
 :folios: 0108, 0109, 0110, 0111
-:title: §§ 146–149: Cerchi circoscritti ed inscritti ai poligoni regolari (Fig. 72–74)
-:nav_title: §§ 146–149: Polygon Centers
-:breadcrumb_title: §§ 146–149: Polygon Centers
+:title: §§ 146–149
+:nav_title: §§ 146–149
+:breadcrumb_title: §§ 146–149
 :page: 83
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-10-book-10-02-sec-146-polygon-centers-it:
 
-§§ 146–149: Cerchi circoscritti ed inscritti ai poligoni regolari (Fig. 72–74)
-==============================================================================
+§§ 146–149
+==========
 
 **146.** *Prob.* Ad un triangolo equilatero (fig. 72) dato circoscrivere ed inscrivere un cerchio.
 

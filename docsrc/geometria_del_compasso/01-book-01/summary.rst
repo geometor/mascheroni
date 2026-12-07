@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book I: Preliminaries (§§ 1–26)
+:title: Book I: Preliminary — Summary
 
 .. _geometria_del_compasso-01-book-01-summary:
 
-Summary — Book I: Preliminaries (§§ 1–26)
-=========================================
+Book I: Preliminary — Summary
+=============================
+
+.. rubric:: Foundations, Compass Notation, Symmetry & Metric Lemmas (§§ 1–26)
 
 .. summary::
 

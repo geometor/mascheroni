@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 118–123: Angle Bisection & Trigonometric Lines — Critical Notes
-:nav_title: §§ 118–123: Sine, Cosine, Tangent
-:breadcrumb_title: §§ 118–123: Sine, Cosine, Tangent
+:title: §§ 118–123 — Critical Notes
+:nav_title: §§ 118–123
+:breadcrumb_title: §§ 118–123
 :folio: 0090
 :folios: 0090, 0091, 0092, 0093
 :page: 65
@@ -10,9 +10,11 @@
 
 .. _mascheroni-08-book-08-02-sec-118-trig-lines-notes:
 
-==================================================================
-§§ 118–123: Angle Bisection & Trigonometric Lines — Critical Notes
-==================================================================
+===========================
+§§ 118–123 — Critical Notes
+===========================
+
+.. rubric:: Angle Bisection & Trigonometric Lines
 
 Witness & Folio Provenance
 --------------------------

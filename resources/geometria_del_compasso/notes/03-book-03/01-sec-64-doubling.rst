@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 64–65: Collinear Doubling & Integer Multiples — Critical Notes
-:nav_title: §§ 64–65: Collinear Doubling
-:breadcrumb_title: §§ 64–65: Collinear Doubling
+:title: §§ 64–65 — Critical Notes
+:nav_title: §§ 64–65
+:breadcrumb_title: §§ 64–65
 :folio: 0057
 :folios: 0057
 :page: 32
@@ -11,9 +11,11 @@
 .. _mascheroni-03-book-03-01-sec-64-doubling-notes:
 .. _mascheroni-libro-3-sec-64-notes:
 
-=================================================================
-§§ 64–65: Collinear Doubling & Integer Multiples — Critical Notes
-=================================================================
+=========================
+§§ 64–65 — Critical Notes
+=========================
+
+.. rubric:: Collinear Doubling & Integer Multiples
 
 Witness & Folio Provenance
 --------------------------

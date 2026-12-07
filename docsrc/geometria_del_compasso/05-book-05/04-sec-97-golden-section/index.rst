@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 97–98: Golden Section by Compass Alone
-:nav_title: §§ 97–98: Golden Section
-:breadcrumb_title: §§ 97–98: Golden Section
+:title: §§ 97–98
+:nav_title: §§ 97–98
+:breadcrumb_title: §§ 97–98
 :folio: 0075
 :folios: 0075
 :page: 50
@@ -11,9 +11,9 @@
 
 .. _mascheroni-05-book-05-04-sec-97-golden-section-en:
 
-=========================================
-§§ 97–98: Golden Section by Compass Alone
-=========================================
+========
+§§ 97–98
+========
 
 **97.** *Prob.* To divide :math:`AB` (fig. 41) in extreme and mean ratio.
 

@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 82–85: Collinearity, Right-Angle & Parallel Tests
-:nav_title: §§ 82–85: Incidence Tests
-:breadcrumb_title: §§ 82–85: Incidence Tests
+:title: §§ 82–85
+:nav_title: §§ 82–85
+:breadcrumb_title: §§ 82–85
 :folio: 0069
 :folios: 0069, 0070, 0071
 :page: 44
@@ -11,9 +11,9 @@
 
 .. _mascheroni-04-book-04-05-sec-82-tests-en:
 
-====================================================
-§§ 82–85: Collinearity, Right-Angle & Parallel Tests
-====================================================
+========
+§§ 82–85
+========
 
 **82.** *Prob.* To examine whether the three points :math:`A, B, C` lie in a straight line (fig. 31).
 

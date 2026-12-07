@@ -3,7 +3,7 @@
 :order: 14
 :nav_title: Index
 :breadcrumb_title: Index
-:title: Index of the Twelve Books
+:title: Index
 :folios: 0177
 :folio: 0177
 :page: 152
@@ -16,10 +16,10 @@
 .. _mascheroni-indice-summary:
 .. _mascheroni-indice-notes:
 
-Index of the Twelve Books
-=========================
+Index
+=====
 
-.. rubric:: *Indice dei Libri*
+.. rubric:: *Indice*
 
 .. collection::
    :sort: order

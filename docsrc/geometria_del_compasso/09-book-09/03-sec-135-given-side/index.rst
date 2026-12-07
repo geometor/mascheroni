@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 135–142: Regular Polygons on a Given Side
-:nav_title: §§ 135–142: Polygons on a Side
-:breadcrumb_title: §§ 135–142: Polygons on a Side
+:title: §§ 135–142
+:nav_title: §§ 135–142
+:breadcrumb_title: §§ 135–142
 :folio: 0099
 :folios: 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106
 :page: 74
@@ -11,9 +11,9 @@
 
 .. _mascheroni-09-book-09-03-sec-135-given-side-en:
 
-============================================
-§§ 135–142: Regular Polygons on a Given Side
-============================================
+==========
+§§ 135–142
+==========
 
 **135.** *Prob. Upon a given side* :math:`AE` *to construct an equilateral triangle (Fig. 1).*
 

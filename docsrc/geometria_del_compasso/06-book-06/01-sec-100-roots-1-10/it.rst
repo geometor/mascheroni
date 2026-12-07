@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0076
 :folios: 0076, 0077, 0078
-:title: §§ 100–103: Radici dei numeri interi da 1 fino a 10 e fino a 36
-:nav_title: §§ 100–103: Roots √1–√36
-:breadcrumb_title: §§ 100–103: Roots √1–√36
+:title: §§ 100–103
+:nav_title: §§ 100–103
+:breadcrumb_title: §§ 100–103
 :page: 51
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-06-book-06-01-sec-100-roots-1-10-it:
 
-§§ 100–103: Radici dei numeri interi da 1 fino a 10 e fino a 36
-===============================================================
+§§ 100–103
+==========
 
 **LIBRO SESTO**
 

@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 112: Intersection of Two Virtual Lines & Circular Inversion
-:nav_title: § 112: Line–Line & Inversion
-:breadcrumb_title: § 112: Line–Line & Inversion
+:title: § 112
+:nav_title: § 112
+:breadcrumb_title: § 112
 :folio: 0086
 :folios: 0086, 0087, 0088
 :page: 61
@@ -11,9 +11,9 @@
 
 .. _mascheroni-07-book-07-03-sec-112-line-line-en:
 
-=============================================================
-§ 112: Intersection of Two Virtual Lines & Circular Inversion
-=============================================================
+=====
+§ 112
+=====
 
 **112. Problem.** Given two points :math:`A, B` of one straight line (figs. 49 and 50), and two points :math:`C, D` of another; to find the point :math:`S` where they intersect.
 

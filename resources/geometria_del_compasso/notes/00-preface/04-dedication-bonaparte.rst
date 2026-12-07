@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: Dedication to Bonaparte — Critical Notes
-:nav_title: Dedication to Bonaparte
-:breadcrumb_title: Dedication to Bonaparte
+:title: To Bonaparte the Italic — Critical Notes
+:nav_title: To Bonaparte the Italic
+:breadcrumb_title: To Bonaparte the Italic
 :folio: 0030
 :folios: 0030, 0031
 :page: 1
@@ -12,8 +12,10 @@
 .. _mascheroni-dedica-notes:
 
 ========================================
-Dedication to Bonaparte — Critical Notes
+To Bonaparte the Italic — Critical Notes
 ========================================
+
+.. rubric:: Mascheroni's Hendecasyllabic Verse Dedication to Napoleon Bonaparte
 
 Witness & Folio Provenance
 --------------------------

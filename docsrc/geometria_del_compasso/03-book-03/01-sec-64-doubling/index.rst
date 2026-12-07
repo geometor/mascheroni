@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 64–65: Collinear Doubling & Integer Multiples
-:nav_title: §§ 64–65: Collinear Doubling
-:breadcrumb_title: §§ 64–65: Collinear Doubling
+:title: §§ 64–65
+:nav_title: §§ 64–65
+:breadcrumb_title: §§ 64–65
 :folio: 0057
 :folios: 0057
 :page: 32
@@ -12,9 +12,9 @@
 .. _mascheroni-03-book-03-01-sec-64-doubling-en:
 .. _mascheroni-libro-3-sec-64-en:
 
-================================================
-§§ 64–65: Collinear Doubling & Integer Multiples
-================================================
+========
+§§ 64–65
+========
 
 *[Physical lacuna in the digitized 1901 witness: the opening of Book Three and §§ 64–65 stood on printed p. 31, which is absent from the digitized Harvard copy between folios 0056 and 0057. For the mathematical reconstruction, see the Summary and Notes tracks.]*
 

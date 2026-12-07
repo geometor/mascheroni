@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 180–185: Kepler Triangle & Platonic Solid Circumradii
-:nav_title: §§ 180–185: Kepler & Platonic Solids
-:breadcrumb_title: §§ 180–185: Kepler & Platonic Solids
+:title: §§ 180–185
+:nav_title: §§ 180–185
+:breadcrumb_title: §§ 180–185
 :folio: 0131
 :folios: 0131, 0132, 0133, 0134, 0135, 0136, 0137, 0138
 :page: 106
@@ -11,9 +11,9 @@
 
 .. _mascheroni-11-book-11-04-sec-180-kepler-platonic-en:
 
-========================================================
-§§ 180–185: Kepler Triangle & Platonic Solid Circumradii
-========================================================
+==========
+§§ 180–185
+==========
 
 **180. Problem.** To describe (Fig. 90) a right triangle whose sides stand in arithmetic progression.
 

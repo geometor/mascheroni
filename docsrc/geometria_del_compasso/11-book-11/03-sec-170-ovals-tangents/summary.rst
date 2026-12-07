@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 170–179: Four-Center Ovals, Tangents & Architectural Arches — Summary
-:nav_title: §§ 170–179: Ovals & Arches
-:breadcrumb_title: §§ 170–179: Ovals & Arches
+:title: §§ 170–179 — Summary
+:nav_title: §§ 170–179
+:breadcrumb_title: §§ 170–179
 :folio: 0124
 :folios: 0124
 :page: 99
@@ -10,8 +10,10 @@
 
 .. _mascheroni-11-book-11-03-sec-170-ovals-tangents-summary:
 
-========================================================================
-§§ 170–179: Four-Center Ovals, Tangents & Architectural Arches — Summary
-========================================================================
+====================
+§§ 170–179 — Summary
+====================
+
+.. rubric:: Four-Center Ovals, Tangents & Architectural Arches
 
 Exact :math:`C^1` four-center architectural ovals and tangent-arc assemblies (§§ 170–179, Figs. 86–88) on prescribed major and minor axes.

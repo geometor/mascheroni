@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 9
-:nav_title: Book VIII: Angles & Trig Lines
-:breadcrumb_title: Book VIII: Angles & Trig Lines
-:title: Book VIII: Angles & Trigonometric Lines
+:nav_title: Book VIII: Angles & Trigonometric Lines
+:breadcrumb_title: Book VIII: Angles & Trigonometric Lines
+:title: Book VIII: Of the Construction, Multiplication, and Division of Angles and of Trigonometric Lines
 :folios: 0088
 :folio: 0088
 :page: 63
@@ -16,10 +16,10 @@
 .. _mascheroni-libro-8-summary:
 .. _mascheroni-libro-8-notes:
 
-Book VIII: Angles & Trigonometric Lines
-=======================================
+Book VIII: Of the Construction, Multiplication, and Division of Angles and of Trigonometric Lines
+=================================================================================================
 
-.. rubric:: *Libro Ottavo: Della costruzione, moltiplicazione e divisione degli angoli e delle linee trigonometriche (§§ 113–123)*
+.. rubric:: *Libro Ottavo: Della costruzione, moltiplicazione e divisione degli angoli e delle linee trigonometriche*
 
 .. collection::
    :sort: order

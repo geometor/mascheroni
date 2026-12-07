@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 135–142: Regular Polygons on a Given Side — Critical Notes
-:nav_title: §§ 135–142: Polygons on a Side
-:breadcrumb_title: §§ 135–142: Polygons on a Side
+:title: §§ 135–142 — Critical Notes
+:nav_title: §§ 135–142
+:breadcrumb_title: §§ 135–142
 :folio: 0099
 :folios: 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106
 :page: 74
@@ -10,9 +10,11 @@
 
 .. _mascheroni-09-book-09-03-sec-135-given-side-notes:
 
-=============================================================
-§§ 135–142: Regular Polygons on a Given Side — Critical Notes
-=============================================================
+===========================
+§§ 135–142 — Critical Notes
+===========================
+
+.. rubric:: Regular Polygons on a Given Side
 
 Witness & Folio Provenance
 --------------------------

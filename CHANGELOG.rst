@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.5 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Verified all 14 containers and 55 leaves directly against the 300-DPI Palermo 1901 scans (``0013``–``0145`` and printed *Indice* ``0177``), restoring Mascheroni's complete Italian Book I–XII titles verbatim (including missing ``della situazione`` in *Libro Quarto*) and faithful English translations, removing all ``(pp. III–IX)`` / ``(Palermo, 1901)`` page-range citations and invented editorial subtitles across Books I–XII in favor of Mascheroni's authentic continuous article numbering (``§§ 1–5`` through ``§§ 273–280``), emitting Italian ``:nav_title:`` / ``:breadcrumb_title:`` on all 55 ``it.rst`` pages, and moving all scannable topics into ``:excerpt:`` cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/mascheroni/assemble.py`` to emit compact ``.. container:: provenance-colophon`` blocks via ``render_provenance_colophon`` and ``skip_leading_headings=True``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added ``tests/test_title_parity.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``, 55 units), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (683/683 badges resolved), ``pytest`` (22 passed), ``ruff`` (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.4 (2026-12-03)
 ------------------
 

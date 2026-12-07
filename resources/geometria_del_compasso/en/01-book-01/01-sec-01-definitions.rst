@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 1–5: Principles & Fundamental Compass Operations
-:nav_title: §§ 1–5: Principles
-:breadcrumb_title: §§ 1–5: Principles
+:title: §§ 1–5
+:nav_title: §§ 1–5
+:breadcrumb_title: §§ 1–5
 :folio: 0040
 :folios: 0040, 0041
 :page: 11
@@ -12,9 +12,9 @@
 .. _mascheroni-01-book-01-01-sec-01-definitions-en:
 .. _mascheroni-libro-1-sec-1-en:
 
-===================================================
-§§ 1–5: Principles & Fundamental Compass Operations
-===================================================
+======
+§§ 1–5
+======
 
 **BOOK ONE**
 

@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: § 68: Exact Distance Trisection — Critical Notes
-:nav_title: § 68: Distance Trisection
-:breadcrumb_title: § 68: Distance Trisection
+:title: § 68 — Critical Notes
+:nav_title: § 68
+:breadcrumb_title: § 68
 :folio: 0061
 :folios: 0061, 0062
 :page: 36
@@ -11,9 +11,11 @@
 .. _mascheroni-03-book-03-04-sec-68-trisection-notes:
 .. _mascheroni-libro-3-sec-68-notes:
 
-================================================
-§ 68: Exact Distance Trisection — Critical Notes
-================================================
+=====================
+§ 68 — Critical Notes
+=====================
+
+.. rubric:: Exact Distance Trisection
 
 Witness & Folio Provenance
 --------------------------

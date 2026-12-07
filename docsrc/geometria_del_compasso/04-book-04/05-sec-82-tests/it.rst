@@ -3,16 +3,16 @@
 :order: 5
 :folio: 0069
 :folios: 0069, 0070, 0071
-:title: §§ 82–85: Esaminare collinearità, perpendicolarità e parallelismo
-:nav_title: §§ 82–85: Incidence Tests
-:breadcrumb_title: §§ 82–85: Incidence Tests
+:title: §§ 82–85
+:nav_title: §§ 82–85
+:breadcrumb_title: §§ 82–85
 :page: 44
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-04-book-04-05-sec-82-tests-it:
 
-§§ 82–85: Esaminare collinearità, perpendicolarità e parallelismo
-=================================================================
+§§ 82–85
+========
 
 **82.** *Prob.* Esaminare se i tre punti :math:`A, B, C` sono in linea retta (fig. 31).
 

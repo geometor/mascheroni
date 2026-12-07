@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 170–179: Four-Center Ovals, Tangents & Architectural Arches
-:nav_title: §§ 170–179: Ovals & Arches
-:breadcrumb_title: §§ 170–179: Ovals & Arches
+:title: §§ 170–179
+:nav_title: §§ 170–179
+:breadcrumb_title: §§ 170–179
 :folio: 0124
 :folios: 0124, 0125, 0126, 0127, 0128, 0129, 0130, 0131
 :page: 99
@@ -11,9 +11,9 @@
 
 .. _mascheroni-11-book-11-03-sec-170-ovals-tangents-en:
 
-==============================================================
-§§ 170–179: Four-Center Ovals, Tangents & Architectural Arches
-==============================================================
+==========
+§§ 170–179
+==========
 
 **170. Problem.** With center :math:`A` (Fig. 84), to describe a circle that touches the four circles last inscribed (§ 169) in a given circle.
 

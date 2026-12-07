@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 80–81: Parallels Through an External Point
-:nav_title: §§ 80–81: Parallels
-:breadcrumb_title: §§ 80–81: Parallels
+:title: §§ 80–81
+:nav_title: §§ 80–81
+:breadcrumb_title: §§ 80–81
 :folio: 0068
 :folios: 0068, 0069
 :page: 43
@@ -11,9 +11,9 @@
 
 .. _mascheroni-04-book-04-04-sec-80-parallels-en:
 
-=============================================
-§§ 80–81: Parallels Through an External Point
-=============================================
+========
+§§ 80–81
+========
 
 **80.** *Prob.* Given two points :g:`A` and :g:`B` of a straight line, and a point :g:`C` outside it (fig. 29), through which it is desired to draw a parallel to :math:`AB`; to find another point :g:`D` determining its position.
 

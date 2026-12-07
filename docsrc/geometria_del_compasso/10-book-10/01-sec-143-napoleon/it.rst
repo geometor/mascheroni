@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0107
 :folios: 0107, 0108
-:title: §§ 143–145: Trovare il centro d'un cerchio dato — Problema di Napoleone (Fig. 71)
-:nav_title: §§ 143–145: Napoleon's Problem
-:breadcrumb_title: §§ 143–145: Napoleon's Problem
+:title: §§ 143–145
+:nav_title: §§ 143–145
+:breadcrumb_title: §§ 143–145
 :page: 82
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-10-book-10-01-sec-143-napoleon-it:
 
-§§ 143–145: Trovare il centro d'un cerchio dato — Problema di Napoleone (Fig. 71)
-=================================================================================
+§§ 143–145
+==========
 
 **LIBRO DECIMO**
 

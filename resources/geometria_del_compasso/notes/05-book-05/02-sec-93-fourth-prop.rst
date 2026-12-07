@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 93–95: Concentric Fourth Proportional — Critical Notes
-:nav_title: §§ 93–95: Fourth Proportional
-:breadcrumb_title: §§ 93–95: Fourth Proportional
+:title: §§ 93–95 — Critical Notes
+:nav_title: §§ 93–95
+:breadcrumb_title: §§ 93–95
 :folio: 0073
 :folios: 0073, 0074
 :page: 48
@@ -10,9 +10,11 @@
 
 .. _mascheroni-05-book-05-02-sec-93-fourth-prop-notes:
 
-=========================================================
-§§ 93–95: Concentric Fourth Proportional — Critical Notes
-=========================================================
+=========================
+§§ 93–95 — Critical Notes
+=========================
+
+.. rubric:: Concentric Fourth Proportional
 
 Witness & Folio Provenance
 --------------------------

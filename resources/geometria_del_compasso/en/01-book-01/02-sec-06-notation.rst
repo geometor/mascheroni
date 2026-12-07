@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 6–14: Compass Notation & Symmetry Lemmas
-:nav_title: §§ 6–14: Notation & Symmetry
-:breadcrumb_title: §§ 6–14: Notation & Symmetry
+:title: §§ 6–14
+:nav_title: §§ 6–14
+:breadcrumb_title: §§ 6–14
 :folio: 0041
 :folios: 0041, 0042, 0043, 0044
 :page: 13
@@ -12,9 +12,9 @@
 .. _mascheroni-01-book-01-02-sec-06-notation-en:
 .. _mascheroni-libro-1-sec-2-en:
 
-===========================================
-§§ 6–14: Compass Notation & Symmetry Lemmas
-===========================================
+=======
+§§ 6–14
+=======
 
 **6.** Thus then we shall reach the end of this treatise, so that no element may be lacking whereby, with the compass alone, all those points of any Problem whatsoever may be determined which until now were wont to be determined with the circle and straightedge.
 

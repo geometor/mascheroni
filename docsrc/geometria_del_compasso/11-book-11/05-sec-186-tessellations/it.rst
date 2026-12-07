@@ -3,16 +3,16 @@
 :order: 5
 :folio: 0138
 :folios: 0138, 0139, 0140, 0141, 0142, 0143, 0144, 0145
-:title: §§ 186–192: Cinque quadrati e sette esagoni regolari inscritti nel cerchio (Fig. 96, 100)
-:nav_title: §§ 186–192: Circle Packings
-:breadcrumb_title: §§ 186–192: Circle Packings
+:title: §§ 186–192
+:nav_title: §§ 186–192
+:breadcrumb_title: §§ 186–192
 :page: 113
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-11-book-11-05-sec-186-tessellations-it:
 
-§§ 186–192: Cinque quadrati e sette esagoni regolari inscritti nel cerchio (Fig. 96, 100)
-=========================================================================================
+§§ 186–192
+==========
 
 **186. Prob.** In un cerchio (fig. 96) di raggio dato :math:`AB` inscrivere cinque quadrati eguali, de' quali uno sia concentrico al cerchio, e gli altri lo tocchino, avendo ciascuno un lato comune col quadrato di mezzo.
 

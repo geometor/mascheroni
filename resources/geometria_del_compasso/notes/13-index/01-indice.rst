@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: Archival Table of Contents (Indice) — Critical Notes
-:nav_title: Archival Indice
-:breadcrumb_title: Archival Indice
+:title: Index — Critical Notes
+:nav_title: Index
+:breadcrumb_title: Index
 :folio: 0177
 :folios: 0177, 0178, 0179, 0180, 0181
 :page: 152
@@ -10,9 +10,11 @@
 
 .. _mascheroni-13-index-01-indice-notes:
 
-====================================================
-Archival Table of Contents (Indice) — Critical Notes
-====================================================
+======================
+Index — Critical Notes
+======================
+
+.. rubric:: Table of Contents of the 1901 Palermo Centenary Edition
 
 Witness & Folio Provenance
 --------------------------

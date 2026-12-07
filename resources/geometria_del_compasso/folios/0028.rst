@@ -8,8 +8,8 @@
 :kind: frontmatter
 :status: ok
 
-NOTE.
------
+Note
+----
 
 \(1) Alcuni biografi, fra' quali il Savioli ed il Mangili pongono la nascita del M. il 14 maggio e il 14 marzo, mentre essa avvenne il 13 maggio. Vedi Fiammazzo, *Nel XIV luglio XCM Primo centenario della morte di Lorenzo Mascheroni* [Bergamo 1900, pag. 78].
 

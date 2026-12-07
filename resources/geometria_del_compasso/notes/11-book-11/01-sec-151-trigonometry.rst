@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 151–160: Compass Proofs of Trigonometric Identities — Critical Notes
-:nav_title: §§ 151–160: Trig Identities
-:breadcrumb_title: §§ 151–160: Trig Identities
+:title: §§ 151–160 — Critical Notes
+:nav_title: §§ 151–160
+:breadcrumb_title: §§ 151–160
 :folio: 0111
 :folios: 0111, 0112, 0113, 0114
 :page: 86
@@ -10,9 +10,11 @@
 
 .. _mascheroni-11-book-11-01-sec-151-trigonometry-notes:
 
-=======================================================================
-§§ 151–160: Compass Proofs of Trigonometric Identities — Critical Notes
-=======================================================================
+===========================
+§§ 151–160 — Critical Notes
+===========================
+
+.. rubric:: Compass Proofs of Trigonometric Identities
 
 Witness & Folio Provenance
 --------------------------

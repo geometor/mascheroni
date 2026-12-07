@@ -3,16 +3,16 @@
 :order: 2
 :folio: 0073
 :folios: 0073, 0074
-:title: §§ 93–95: Quarta proporzionale per cerchi concentrici (Fig. 39)
-:nav_title: §§ 93–95: Fourth Proportional
-:breadcrumb_title: §§ 93–95: Fourth Proportional
+:title: §§ 93–95
+:nav_title: §§ 93–95
+:breadcrumb_title: §§ 93–95
 :page: 48
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-05-book-05-02-sec-93-fourth-prop-it:
 
-§§ 93–95: Quarta proporzionale per cerchi concentrici (Fig. 39)
-===============================================================
+§§ 93–95
+========
 
 **93.** Trovare la quarta proporzionale alle tre distanze :math:`PQ, RS, TV` (fig. 39).
 

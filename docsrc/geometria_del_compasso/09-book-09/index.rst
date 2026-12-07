@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 10
-:nav_title: Book IX: Regular Polygons
-:breadcrumb_title: Book IX: Regular Polygons
-:title: Book IX: Similar Figures & Regular Polygons
+:nav_title: Book IX: Similar Figures & Polygons
+:breadcrumb_title: Book IX: Similar Figures & Polygons
+:title: Book IX: Of Similar Figures and Regular Polygons
 :folios: 0093
 :folio: 0093
 :page: 68
@@ -16,10 +16,10 @@
 .. _mascheroni-libro-9-summary:
 .. _mascheroni-libro-9-notes:
 
-Book IX: Similar Figures & Regular Polygons
-===========================================
+Book IX: Of Similar Figures and Regular Polygons
+================================================
 
-.. rubric:: *Libro Nono: Delle figure simili e dei poligoni regolari (§§ 124–142)*
+.. rubric:: *Libro Nono: Delle figure simili e dei poligoni regolari*
 
 .. collection::
    :sort: order

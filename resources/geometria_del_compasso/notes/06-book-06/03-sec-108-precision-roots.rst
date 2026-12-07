@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 108–109: Acute-Angle Refinement & Alternative Root Scheme — Critical Notes
-:nav_title: §§ 108–109: Precision Refinement
-:breadcrumb_title: §§ 108–109: Precision Refinement
+:title: §§ 108–109 — Critical Notes
+:nav_title: §§ 108–109
+:breadcrumb_title: §§ 108–109
 :folio: 0083
 :folios: 0083, 0084, 0085
 :page: 58
@@ -10,9 +10,11 @@
 
 .. _mascheroni-06-book-06-03-sec-108-precision-roots-notes:
 
-=============================================================================
-§§ 108–109: Acute-Angle Refinement & Alternative Root Scheme — Critical Notes
-=============================================================================
+===========================
+§§ 108–109 — Critical Notes
+===========================
+
+.. rubric:: Acute-Angle Refinement & Alternative Root Scheme
 
 Witness & Folio Provenance
 --------------------------

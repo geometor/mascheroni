@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 150: Circumcenter Through Three Points & Steiner Duality — Critical Notes
-:nav_title: § 150: Circumcenter & Duality
-:breadcrumb_title: § 150: Circumcenter & Duality
+:title: § 150 — Critical Notes
+:nav_title: § 150
+:breadcrumb_title: § 150
 :folio: 0111
 :folios: 0111
 :page: 86
@@ -10,9 +10,11 @@
 
 .. _mascheroni-10-book-10-03-sec-150-three-points-notes:
 
-===========================================================================
-§ 150: Circumcenter Through Three Points & Steiner Duality — Critical Notes
-===========================================================================
+======================
+§ 150 — Critical Notes
+======================
+
+.. rubric:: Circumcenter Through Three Points & Steiner Duality
 
 Witness & Folio Provenance
 --------------------------

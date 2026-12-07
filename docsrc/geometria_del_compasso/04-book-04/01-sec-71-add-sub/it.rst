@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0065
 :folios: 0065, 0066, 0067
-:title: §§ 71–75: Addizione e sottrazione delle distanze in linea retta
-:nav_title: §§ 71–75: Add & Subtract
-:breadcrumb_title: §§ 71–75: Add & Subtract
+:title: §§ 71–75
+:nav_title: §§ 71–75
+:breadcrumb_title: §§ 71–75
 :page: 40
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-04-book-04-01-sec-71-add-sub-it:
 
-§§ 71–75: Addizione e sottrazione delle distanze in linea retta
-===============================================================
+§§ 71–75
+========
 
 **LIBRO QUARTO**
 

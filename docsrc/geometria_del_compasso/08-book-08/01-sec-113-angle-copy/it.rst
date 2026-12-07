@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0088
 :folios: 0088, 0089, 0090
-:title: §§ 113–117: Trasporto, moltiplicazione e verifica degli angoli (Fig. 51–53)
-:nav_title: §§ 113–117: Angle Operations
-:breadcrumb_title: §§ 113–117: Angle Operations
+:title: §§ 113–117
+:nav_title: §§ 113–117
+:breadcrumb_title: §§ 113–117
 :page: 63
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-08-book-08-01-sec-113-angle-copy-it:
 
-§§ 113–117: Trasporto, moltiplicazione e verifica degli angoli (Fig. 51–53)
-===========================================================================
+§§ 113–117
+==========
 
 **LIBRO OTTAVO**
 

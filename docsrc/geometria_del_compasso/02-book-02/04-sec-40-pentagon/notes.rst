@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 40–44: Regular Pentagon, Decagon & 120-Part Circle — Critical Notes
-:nav_title: §§ 40–44: Pentagon & Decagon
-:breadcrumb_title: §§ 40–44: Pentagon & Decagon
+:title: §§ 40–44 — Critical Notes
+:nav_title: §§ 40–44
+:breadcrumb_title: §§ 40–44
 :folio: 0053
 :folios: 0053, 0054
 :page: 24
@@ -10,9 +10,11 @@
 
 .. _mascheroni-02-book-02-04-sec-40-pentagon-notes:
 
-======================================================================
-§§ 40–44: Regular Pentagon, Decagon & 120-Part Circle — Critical Notes
-======================================================================
+=========================
+§§ 40–44 — Critical Notes
+=========================
+
+.. rubric:: Regular Pentagon, Decagon & 120-Part Circle
 
 Witness & Folio Provenance
 --------------------------
@@ -32,36 +34,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0052``
-     - 23
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0052.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0052.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0052.notes.rst>`_
-   * - ``0053``
-     - 24
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0053.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0053.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0053.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0053.json>`_
-   * - ``0054``
-     - 25
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0054.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0054.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0054.notes.rst>`_
-   * - ``0055``
-     - 26
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0055.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0055.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0055.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/02-book-02/04-sec-40-pentagon <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/02-book-02/04-sec-40-pentagon>`_.
+   **Archival Provenance:** Folios ``0052``–``0055`` (pp. 23–26) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/02-book-02/04-sec-40-pentagon>`_.
 
 .. END_FOLIO_PROVENANCE

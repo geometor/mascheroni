@@ -1,8 +1,8 @@
 :order: 6
 :layout: book
-:title: Mascheroni's Preface: Architecture of the Twelve Books — Critical Notes
-:nav_title: Mascheroni Preface (II)
-:breadcrumb_title: Mascheroni Preface (II)
+:title: Preface (II) — Critical Notes
+:nav_title: Preface (II)
+:breadcrumb_title: Preface (II)
 :folio: 0036
 :folios: 0036, 0037, 0038, 0039
 :page: 7
@@ -10,9 +10,11 @@
 
 .. _mascheroni-00-preface-06-mascheroni-preface-ii-notes:
 
-=======================================================================
-Mascheroni's Preface: Architecture of the Twelve Books — Critical Notes
-=======================================================================
+=============================
+Preface (II) — Critical Notes
+=============================
+
+.. rubric:: Architecture of the Twelve Books, Decimal Circle & Editorial Note
 
 Witness & Folio Provenance
 --------------------------

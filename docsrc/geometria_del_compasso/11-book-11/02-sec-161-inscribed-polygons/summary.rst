@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 161–169: Inscribed Squares, Octagons & Area Scaling — Summary
-:nav_title: §§ 161–169: Inscribed Polygons
-:breadcrumb_title: §§ 161–169: Inscribed Polygons
+:title: §§ 161–169 — Summary
+:nav_title: §§ 161–169
+:breadcrumb_title: §§ 161–169
 :folio: 0115
 :folios: 0115
 :page: 90
@@ -10,8 +10,10 @@
 
 .. _mascheroni-11-book-11-02-sec-161-inscribed-polygons-summary:
 
-================================================================
-§§ 161–169: Inscribed Squares, Octagons & Area Scaling — Summary
-================================================================
+====================
+§§ 161–169 — Summary
+====================
+
+.. rubric:: Inscribed Squares, Octagons & Area Scaling
 
 Compass-only inscribed square in an equilateral triangle (§ 161, Fig. 79) and double/triple area regular octagons (§ 165, Fig. 83).

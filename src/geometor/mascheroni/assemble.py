@@ -12,7 +12,7 @@ canonical source-first tree under ``resources/geometria_del_compasso/``:
 - ``summaries/`` — 70 summary sources (book root ``index.rst``, 14 section
   container ``<section>/index.rst``, and 55 leaf ``<section>/<leaf>.rst``)
 - ``notes/`` — 55 critical notes prose sources (``<section>/<leaf>.rst``)
-  augmented at assembly time with live GitHub scholar-audit provenance tables
+  augmented at assembly time with compact GitHub archival provenance colophons
 - ``frontmatter/`` — standalone native book frontmatter (``title-it.rst``)
 
 Usage::
@@ -43,7 +43,7 @@ try:
         matte_dark_portrait,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -61,7 +61,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         matte_dark_portrait,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -262,13 +262,15 @@ def compile_unit_italian(
         track_type="it",
         rst_class="",
         anchor="",
-        skip_leading_headings=False,
+        skip_leading_headings=True,
     )
 
+    nav_title_it = str(leaf_spec.get("nav_title_it") or heading)
+    breadcrumb_title_it = str(leaf_spec.get("breadcrumb_title_it") or nav_title_it)
     meta_fields = {
         "title": heading,
-        "nav_title": str(leaf_spec.get("nav_title") or ""),
-        "breadcrumb_title": str(leaf_spec.get("breadcrumb_title") or ""),
+        "nav_title": nav_title_it,
+        "breadcrumb_title": breadcrumb_title_it,
         "page": str(leaf_spec.get("page") or ""),
         "tracks": str(
             leaf_spec.get("tracks")
@@ -300,9 +302,9 @@ def compile_unit_notes(
     repo_root: Path,
     unit_rel_docsrc: str,
 ) -> str:
-    """Compile a leaf's ``notes.rst`` from source prose and live GitHub provenance table."""
+    """Compile a leaf's ``notes.rst`` from source prose and compact GitHub provenance colophon."""
     cleaned_prose = _clean_aux_track(notes_prose)
-    table_rst = render_provenance_table(
+    colophon_rst = render_provenance_colophon(
         folios,
         repo_root=repo_root,
         gh_org="geometor",
@@ -310,7 +312,7 @@ def compile_unit_notes(
         gh_branch="main",
         unit_rel_docsrc=unit_rel_docsrc,
     ).strip()
-    block = f"{PROVENANCE_BEGIN}\n\n{table_rst}\n\n{PROVENANCE_END}\n"
+    block = f"{PROVENANCE_BEGIN}\n\n{colophon_rst}\n\n{PROVENANCE_END}\n"
     if PROVENANCE_BEGIN in cleaned_prose and PROVENANCE_END in cleaned_prose:
         pattern = re.compile(
             re.escape(PROVENANCE_BEGIN) + r".*?" + re.escape(PROVENANCE_END) + r"\n?",

@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0086
 :folios: 0086, 0087, 0088
-:title: § 112: Intersezione di due rette virtuali e inversione circolare (Fig. 49–50)
-:nav_title: § 112: Line–Line & Inversion
-:breadcrumb_title: § 112: Line–Line & Inversion
+:title: § 112
+:nav_title: § 112
+:breadcrumb_title: § 112
 :page: 61
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-07-book-07-03-sec-112-line-line-it:
 
-§ 112: Intersezione di due rette virtuali e inversione circolare (Fig. 49–50)
-=============================================================================
+§ 112
+=====
 
 **112.** *Prob.* Dati due punti :math:`A, B` d'una retta (fig. 49 e 50), e due punti :math:`C, D` d'un'altra; trovare il punto :math:`S` dove si tagliano.
 

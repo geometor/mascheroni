@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 69–70: Division into Any Number of Equal Parts — Summary
-:nav_title: §§ 69–70: n-Part Division
-:breadcrumb_title: §§ 69–70: n-Part Division
+:title: §§ 69–70 — Summary
+:nav_title: §§ 69–70
+:breadcrumb_title: §§ 69–70
 :folio: 0062
 :folios: 0062
 :page: 37
@@ -10,8 +10,10 @@
 
 .. _mascheroni-03-book-03-05-sec-69-n-division-summary:
 
-===========================================================
-§§ 69–70: Division into Any Number of Equal Parts — Summary
-===========================================================
+==================
+§§ 69–70 — Summary
+==================
+
+.. rubric:: Division into Any Number of Equal Parts
 
 General compass-only :math:`n`-section of any segment (§§ 69–70, Figs. 21–23) completing linear rational arithmetic along virtual lines.

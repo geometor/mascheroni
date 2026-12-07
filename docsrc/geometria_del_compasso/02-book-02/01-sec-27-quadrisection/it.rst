@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0048
 :folios: 0048, 0049
-:title: §§ 27–29: Divisione della circonferenza in quattro parti eguali
-:nav_title: §§ 27–29: Circle Quadrisection
-:breadcrumb_title: §§ 27–29: Circle Quadrisection
+:title: §§ 27–29
+:nav_title: §§ 27–29
+:breadcrumb_title: §§ 27–29
 :page: 19
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-02-book-02-01-sec-27-quadrisection-it:
 
-§§ 27–29: Divisione della circonferenza in quattro parti eguali
-===============================================================
+§§ 27–29
+========
 
 **LIBRO SECONDO**
 

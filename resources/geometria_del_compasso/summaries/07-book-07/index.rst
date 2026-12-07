@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book VII: Intersections of Lines & Circles (§§ 110–112)
+:title: Book VII: Of the Intersection of Straight Lines with Circular Arcs and with One Another — Summary
 
 .. _geometria_del_compasso-07-book-07-summary:
 
-Summary — Book VII: Intersections of Lines & Circles (§§ 110–112)
-=================================================================
+Book VII: Of the Intersection of Straight Lines with Circular Arcs and with One Another — Summary
+=================================================================================================
+
+.. rubric:: Line–Circle & Line–Line Intersections and Mohr–Mascheroni Completeness (§§ 110–112)
 
 .. summary::
 

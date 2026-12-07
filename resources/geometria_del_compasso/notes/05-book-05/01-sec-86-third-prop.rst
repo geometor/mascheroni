@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 86–92: Third Proportional & Iterative Doubling — Critical Notes
-:nav_title: §§ 86–92: Third Proportional
-:breadcrumb_title: §§ 86–92: Third Proportional
+:title: §§ 86–92 — Critical Notes
+:nav_title: §§ 86–92
+:breadcrumb_title: §§ 86–92
 :folio: 0071
 :folios: 0071, 0072, 0073
 :page: 46
@@ -10,9 +10,11 @@
 
 .. _mascheroni-05-book-05-01-sec-86-third-prop-notes:
 
-==================================================================
-§§ 86–92: Third Proportional & Iterative Doubling — Critical Notes
-==================================================================
+=========================
+§§ 86–92 — Critical Notes
+=========================
+
+.. rubric:: Third Proportional & Iterative Doubling
 
 Witness & Folio Provenance
 --------------------------

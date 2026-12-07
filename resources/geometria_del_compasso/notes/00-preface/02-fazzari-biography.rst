@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: Fazzari's Biographical Preface (pp. III–IX) — Critical Notes
-:nav_title: Fazzari Biography (I)
-:breadcrumb_title: Fazzari Biography (I)
+:title: Lorenzo Mascheroni and His Mathematical Works (I) — Critical Notes
+:nav_title: Mascheroni and His Works (I)
+:breadcrumb_title: Mascheroni and His Works (I)
 :folio: 0016
 :folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
 :page: III
@@ -11,9 +11,11 @@
 .. _mascheroni-00-preface-02-fazzari-biography-notes:
 .. _mascheroni-prefazione-fazzari-notes:
 
-============================================================
-Fazzari's Biographical Preface (pp. III–IX) — Critical Notes
-============================================================
+==================================================================
+Lorenzo Mascheroni and His Mathematical Works (I) — Critical Notes
+==================================================================
+
+.. rubric:: Gaetano Fazzari's Biographical Preface & Catalog of Works (1750–1797)
 
 Witness & Folio Provenance
 --------------------------

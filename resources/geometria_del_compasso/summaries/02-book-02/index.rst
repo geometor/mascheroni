@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book II: Division of the Circumference (§§ 27–63)
+:title: Book II: Of the Division of the Circumference and of Circular Arcs — Summary
 
 .. _geometria_del_compasso-02-book-02-summary:
 
-Summary — Book II: Division of the Circumference (§§ 27–63)
-===========================================================
+Book II: Of the Division of the Circumference and of Circular Arcs — Summary
+============================================================================
+
+.. rubric:: Quadrisection, Regular Pentagon, Golden Ratio & 240-Part Circle (§§ 27–63)
 
 .. summary::
 

@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 78–79: Dropping a Perpendicular & Orthogonal Reflection — Critical Notes
-:nav_title: §§ 78–79: Drop Perpendicular
-:breadcrumb_title: §§ 78–79: Drop Perpendicular
+:title: §§ 78–79 — Critical Notes
+:nav_title: §§ 78–79
+:breadcrumb_title: §§ 78–79
 :folio: 0068
 :folios: 0068
 :page: 43
@@ -10,9 +10,11 @@
 
 .. _mascheroni-04-book-04-03-sec-78-drop-perp-notes:
 
-===========================================================================
-§§ 78–79: Dropping a Perpendicular & Orthogonal Reflection — Critical Notes
-===========================================================================
+=========================
+§§ 78–79 — Critical Notes
+=========================
+
+.. rubric:: Dropping a Perpendicular & Orthogonal Reflection
 
 Witness & Folio Provenance
 --------------------------

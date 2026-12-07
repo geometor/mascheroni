@@ -3,16 +3,16 @@
 :order: 4
 :folio: 0131
 :folios: 0131, 0132, 0133, 0134, 0135, 0136, 0137, 0138
-:title: §§ 180–185: Triangolo rettangolo aureo (Keplero) e raggi dei cinque poliedri regolari (Fig. 91–93)
-:nav_title: §§ 180–185: Kepler & Platonic Solids
-:breadcrumb_title: §§ 180–185: Kepler & Platonic Solids
+:title: §§ 180–185
+:nav_title: §§ 180–185
+:breadcrumb_title: §§ 180–185
 :page: 106
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-11-book-11-04-sec-180-kepler-platonic-it:
 
-§§ 180–185: Triangolo rettangolo aureo (Keplero) e raggi dei cinque poliedri regolari (Fig. 91–93)
-==================================================================================================
+§§ 180–185
+==========
 
 **180.** *Prob.* Descrivere (fig. 90) un triangolo rettangolo i di cui lati siano in proporzione aritmetica.
 

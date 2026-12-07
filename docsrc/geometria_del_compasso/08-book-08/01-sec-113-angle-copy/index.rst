@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 113–117: Copying, Multiplying & Testing Angles
-:nav_title: §§ 113–117: Angle Operations
-:breadcrumb_title: §§ 113–117: Angle Operations
+:title: §§ 113–117
+:nav_title: §§ 113–117
+:breadcrumb_title: §§ 113–117
 :folio: 0088
 :folios: 0088, 0089, 0090
 :page: 63
@@ -11,9 +11,9 @@
 
 .. _mascheroni-08-book-08-01-sec-113-angle-copy-en:
 
-=================================================
-§§ 113–117: Copying, Multiplying & Testing Angles
-=================================================
+==========
+§§ 113–117
+==========
 
 **BOOK EIGHT**
 
