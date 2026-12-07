@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 151–160: Compass Proofs of Trigonometric Identities — Critical Notes
-:nav_title: §§ 151–160: Trig Identities
-:breadcrumb_title: §§ 151–160: Trig Identities
+:title: §§ 151–160 — Critical Notes
+:nav_title: §§ 151–160
+:breadcrumb_title: §§ 151–160
 :folio: 0111
 :folios: 0111, 0112, 0113, 0114
 :page: 86
@@ -10,9 +10,11 @@
 
 .. _mascheroni-11-book-11-01-sec-151-trigonometry-notes:
 
-=======================================================================
-§§ 151–160: Compass Proofs of Trigonometric Identities — Critical Notes
-=======================================================================
+===========================
+§§ 151–160 — Critical Notes
+===========================
+
+.. rubric:: Compass Proofs of Trigonometric Identities
 
 Witness & Folio Provenance
 --------------------------
@@ -33,40 +35,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0111``
-     - 86
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0111.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0111.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0111.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0111.json>`_
-   * - ``0112``
-     - 87
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0112.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0112.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0112.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0112.json>`_
-   * - ``0113``
-     - 88
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0113.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0113.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0113.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0113.json>`_
-   * - ``0114``
-     - 89
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0114.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0114.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0114.notes.rst>`_
-   * - ``0115``
-     - 90
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0115.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0115.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0115.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0115.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/11-book-11/01-sec-151-trigonometry <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/11-book-11/01-sec-151-trigonometry>`_.
+   **Archival Provenance:** Folios ``0111``–``0115`` (pp. 86–90) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/11-book-11/01-sec-151-trigonometry>`_.
 
 .. END_FOLIO_PROVENANCE

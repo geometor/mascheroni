@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0158
 :folios: 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168
-:title: §§ 236–266: Minuti d'arco e divisione decimale francese in 400 gradi (pp. 134–142)
-:nav_title: §§ 236–266: Minutes & 400-Grad
-:breadcrumb_title: §§ 236–266: Minutes & 400-Grad
+:title: §§ 236–266
+:nav_title: §§ 236–266
+:breadcrumb_title: §§ 236–266
 :page: 134
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-12-book-12-03-sec-236-minutes-decimal-it:
 
-§§ 236–266: Minuti d'arco e divisione decimale francese in 400 gradi (pp. 134–142)
-==================================================================================
+§§ 236–266
+==========
 
 **236. Prob.** Trovare l'arco di un quarto di grado, ossia di :math:`15'`, senza l'errore di un minuto terzo.
 

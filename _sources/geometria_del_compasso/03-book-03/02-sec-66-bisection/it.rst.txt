@@ -3,17 +3,17 @@
 :order: 2
 :folio: 0057
 :folios: 0057, 0058, 0059
-:title: § 66: Dividere per metà una distanza data (Soluzioni I–V)
-:nav_title: § 66: Segment Bisection
-:breadcrumb_title: § 66: Segment Bisection
+:title: § 66
+:nav_title: § 66
+:breadcrumb_title: § 66
 :page: 32
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-03-book-03-02-sec-66-bisection-it:
 .. _mascheroni-libro-3-sec-66-it:
 
-§ 66: Dividere per metà una distanza data (Soluzioni I–V)
-=========================================================
+§ 66
+====
 
 *[Il testo riprende a p. 32 dopo la lacuna delle pp. 28–31.]*
 

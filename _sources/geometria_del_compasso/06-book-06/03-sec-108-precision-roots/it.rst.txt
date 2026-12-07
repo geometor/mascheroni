@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0084
 :folios: 0084, 0085
-:title: §§ 108–109: Miglioramento degli angoli d'intersezione della Fig. 45
-:nav_title: §§ 108–109: Precision Refinement
-:breadcrumb_title: §§ 108–109: Precision Refinement
+:title: §§ 108–109
+:nav_title: §§ 108–109
+:breadcrumb_title: §§ 108–109
 :page: 58
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-06-book-06-03-sec-108-precision-roots-it:
 
-§§ 108–109: Miglioramento degli angoli d'intersezione della Fig. 45
-===================================================================
+§§ 108–109
+==========
 
 **108.** Nella costruzione precedente si ha avuto riguardo ad impiegare più che fosse possibile il primo compasso di apertura :math:`= 1`, col quale si è descritta la circonferenza :math:`BDd`, il quale conservando l'apertura fondamentale, merita più degli altri fiducia. Così pure non si è voluto impiegare che i tre primi compassi più rimarcabili (§ 107). Ciò ha fatto, che alcune poche sezioni degli archi sono riuscite di angoli alquanto acuti, come quelle dei punti :math:`S, s, O, o` e più quelle dei punti :math:`L` ed :math:`l`. Chi volesse avere tutti gli angoli d'intersezione più vicini all'angolo retto si potrà servire della seguente
 

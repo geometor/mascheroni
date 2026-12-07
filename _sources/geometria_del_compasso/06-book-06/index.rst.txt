@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 7
-:nav_title: Book VI: Square Roots
-:breadcrumb_title: Book VI: Square Roots
-:title: Book VI: Square Roots
+:nav_title: Book VI: Of Roots
+:breadcrumb_title: Book VI: Of Roots
+:title: Book VI: Of Roots
 :folios: 0076
 :folio: 0076
 :page: 51
@@ -16,10 +16,10 @@
 .. _mascheroni-libro-6-summary:
 .. _mascheroni-libro-6-notes:
 
-Book VI: Square Roots
-=====================
+Book VI: Of Roots
+=================
 
-.. rubric:: *Libro Sesto: Delle radici (§§ 100–109)*
+.. rubric:: *Libro Sesto: Delle radici*
 
 .. collection::
    :sort: order

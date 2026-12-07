@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 112: Intersection of Two Virtual Lines & Circular Inversion — Critical Notes
-:nav_title: § 112: Line–Line & Inversion
-:breadcrumb_title: § 112: Line–Line & Inversion
+:title: § 112 — Critical Notes
+:nav_title: § 112
+:breadcrumb_title: § 112
 :folio: 0086
 :folios: 0086, 0087, 0088
 :page: 61
@@ -10,9 +10,11 @@
 
 .. _mascheroni-07-book-07-03-sec-112-line-line-notes:
 
-==============================================================================
-§ 112: Intersection of Two Virtual Lines & Circular Inversion — Critical Notes
-==============================================================================
+======================
+§ 112 — Critical Notes
+======================
+
+.. rubric:: Intersection of Two Virtual Lines & Circular Inversion
 
 Witness & Folio Provenance
 --------------------------
@@ -33,32 +35,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0086``
-     - 61
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0086.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0086.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0086.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0086.json>`_
-   * - ``0087``
-     - 62
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0087.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0087.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0087.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0087.json>`_
-   * - ``0088``
-     - 63
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0088.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0088.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0088.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0088.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/07-book-07/03-sec-112-line-line <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/07-book-07/03-sec-112-line-line>`_.
+   **Archival Provenance:** Folios ``0086``–``0088`` (pp. 61–63) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/07-book-07/03-sec-112-line-line>`_.
 
 .. END_FOLIO_PROVENANCE

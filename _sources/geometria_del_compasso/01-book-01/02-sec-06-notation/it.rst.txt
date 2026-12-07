@@ -3,17 +3,17 @@
 :order: 2
 :folio: 0041
 :folios: 0041, 0042, 0043, 0044
-:title: §§ 6–14: Notazioni del compasso e lemmi di simmetria
-:nav_title: §§ 6–14: Notation & Symmetry
-:breadcrumb_title: §§ 6–14: Notation & Symmetry
+:title: §§ 6–14
+:nav_title: §§ 6–14
+:breadcrumb_title: §§ 6–14
 :page: 13
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-01-book-01-02-sec-06-notation-it:
 .. _mascheroni-libro-1-sec-2-it:
 
-§§ 6–14: Notazioni del compasso e lemmi di simmetria
-====================================================
+§§ 6–14
+=======
 
 **6.** Così poi verremo a capo di questo trattato, che non abbia a mancare alcun elemento, perchè col solo compasso si possano determinare tutti que' punti di qualsivoglia Problema, che fino adesso col cerchio e colla riga solevansi determinare.
 

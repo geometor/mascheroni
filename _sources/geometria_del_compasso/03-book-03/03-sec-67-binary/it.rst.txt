@@ -3,17 +3,17 @@
 :order: 3
 :folio: 0059
 :folios: 0059, 0060, 0061
-:title: § 67: Suddivisione binaria in 4, 8, 16 parti eguali
-:nav_title: § 67: Binary Subdivision
-:breadcrumb_title: § 67: Binary Subdivision
+:title: § 67
+:nav_title: § 67
+:breadcrumb_title: § 67
 :page: 34
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-03-book-03-03-sec-67-binary-it:
 .. _mascheroni-libro-3-sec-67-it:
 
-§ 67: Suddivisione binaria in 4, 8, 16 parti eguali
-===================================================
+§ 67
+====
 
 **67.** *Prob.* Proseguire a suddividere in due parti eguali colla più semplice costruzione (fig. 18), la :math:`AM` in :math:`N`; la :math:`AN` in :math:`O`; ecc. all'infinito.
 

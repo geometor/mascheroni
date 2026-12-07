@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: Mascheroni's Preface: Purpose & Precision — Critical Notes
-:nav_title: Mascheroni Preface (I)
-:breadcrumb_title: Mascheroni Preface (I)
+:title: Preface (I) — Critical Notes
+:nav_title: Preface (I)
+:breadcrumb_title: Preface (I)
 :folio: 0032
 :folios: 0032, 0033, 0034, 0035
 :page: 3
@@ -11,9 +11,11 @@
 .. _mascheroni-00-preface-05-mascheroni-preface-i-notes:
 .. _mascheroni-prefazione-orig-notes:
 
-==========================================================
-Mascheroni's Preface: Purpose & Precision — Critical Notes
-==========================================================
+============================
+Preface (I) — Critical Notes
+============================
+
+.. rubric:: Purpose, Instrumental Precision & Astronomical Quadrants
 
 Witness & Folio Provenance
 --------------------------
@@ -27,36 +29,8 @@ Folios ``0032``–``0035`` correspond to printed pages ``3``–``6`` (:cite:`faz
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0032``
-     - 3
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0032.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0032.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0032.notes.rst>`_
-   * - ``0033``
-     - 4
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0033.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0033.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0033.notes.rst>`_
-   * - ``0034``
-     - 5
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0034.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0034.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0034.notes.rst>`_
-   * - ``0035``
-     - 6
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0035.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0035.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0035.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/00-preface/05-mascheroni-preface-i <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/00-preface/05-mascheroni-preface-i>`_.
+   **Archival Provenance:** Folios ``0032``–``0035`` (pp. 3–6) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/00-preface/05-mascheroni-preface-i>`_.
 
 .. END_FOLIO_PROVENANCE

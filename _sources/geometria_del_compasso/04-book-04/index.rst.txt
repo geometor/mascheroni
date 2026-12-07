@@ -3,7 +3,7 @@
 :order: 5
 :nav_title: Book IV: Perpendiculars & Parallels
 :breadcrumb_title: Book IV: Perpendiculars & Parallels
-:title: Book IV: Addition, Perpendiculars & Parallels
+:title: Book IV: Of the Addition and Subtraction of Distances; of the Position of Perpendiculars and Parallels
 :folios: 0065
 :folio: 0065
 :page: 40
@@ -16,10 +16,10 @@
 .. _mascheroni-libro-4-summary:
 .. _mascheroni-libro-4-notes:
 
-Book IV: Addition, Perpendiculars & Parallels
-=============================================
+Book IV: Of the Addition and Subtraction of Distances; of the Position of Perpendiculars and Parallels
+======================================================================================================
 
-.. rubric:: *Libro Quarto: Dell'addizione e sottrazione delle distanze; delle perpendicolari e delle parallele (§§ 71–85)*
+.. rubric:: *Libro Quarto: Dell'addizione e sottrazione delle distanze; della situazione delle perpendicolari e delle parallele*
 
 .. collection::
    :sort: order

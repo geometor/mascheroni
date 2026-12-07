@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0068
 :folios: 0068
-:title: §§ 78–79: Abbassare una perpendicolare e riflessione ortogonale
-:nav_title: §§ 78–79: Drop Perpendicular
-:breadcrumb_title: §§ 78–79: Drop Perpendicular
+:title: §§ 78–79
+:nav_title: §§ 78–79
+:breadcrumb_title: §§ 78–79
 :page: 43
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-04-book-04-03-sec-78-drop-perp-it:
 
-§§ 78–79: Abbassare una perpendicolare e riflessione ortogonale
-===============================================================
+§§ 78–79
+========
 
 **78.** *Prob.* Dati i due estremi d'una retta :math:`AB` e un punto :math:`D` fuori di essa, trovare un altro punto :math:`E` (fig. 28), che determini la posizione della :math:`DE` perpendicolare alla :math:`AB`, e il punto :math:`M`, dove la taglia.
 

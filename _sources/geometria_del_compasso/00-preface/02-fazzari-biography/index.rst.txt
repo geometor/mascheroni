@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: Fazzari's Biographical Preface (pp. III–IX)
-:nav_title: Fazzari Biography (I)
-:breadcrumb_title: Fazzari Biography (I)
+:title: Lorenzo Mascheroni and His Mathematical Works (I)
+:nav_title: Mascheroni and His Works (I)
+:breadcrumb_title: Mascheroni and His Works (I)
 :folio: 0016
 :folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
 :page: III
@@ -12,9 +12,9 @@
 .. _mascheroni-00-preface-02-fazzari-biography-en:
 .. _mascheroni-prefazione-fazzari-en:
 
-===========================================
-Fazzari's Biographical Preface (pp. III–IX)
-===========================================
+=================================================
+Lorenzo Mascheroni and His Mathematical Works (I)
+=================================================
 
 Lorenzo Mario Mascheroni dell'Olmo was born at Castagneta near Bergamo on May 13, 1750, to Paolo and Maria Ceribelli (1). Having entered the Seminary schools of Bergamo as a boy, he attended them until his eighteenth year as a lay pupil,
 always earning the applause of his teachers both for his talent and for his diligence: in 1768 he took the habit of a cleric, and six years later he was ordained a priest.

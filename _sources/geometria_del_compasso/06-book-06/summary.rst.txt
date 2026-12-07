@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book VI: Square Roots (§§ 100–109)
+:title: Book VI: Of Roots — Summary
 
 .. _geometria_del_compasso-06-book-06-summary:
 
-Summary — Book VI: Square Roots (§§ 100–109)
-============================================
+Book VI: Of Roots — Summary
+===========================
+
+.. rubric:: Square Roots √1–√36, Half-Roots ½√1–½√25 & Precision Refinement (§§ 100–109)
 
 .. summary::
 

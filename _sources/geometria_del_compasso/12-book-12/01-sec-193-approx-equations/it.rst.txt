@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0145
 :folios: 0145, 0146, 0147, 0148, 0149, 0150, 0151, 0152
-:title: §§ 193–214: Equazioni fondamentali delle corde e divisione in gradi (pp. 120–126)
-:nav_title: §§ 193–214: Chord Equations
-:breadcrumb_title: §§ 193–214: Chord Equations
+:title: §§ 193–214
+:nav_title: §§ 193–214
+:breadcrumb_title: §§ 193–214
 :page: 120
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-12-book-12-01-sec-193-approx-equations-it:
 
-§§ 193–214: Equazioni fondamentali delle corde e divisione in gradi (pp. 120–126)
-=================================================================================
+§§ 193–214
+==========
 
 **LIBRO DUODECIMO**
 

@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0085
 :folios: 0085, 0086
-:title: § 110: Intersezione di una retta con un cerchio (caso generale, Fig. 46–47)
-:nav_title: § 110: Line–Circle (General)
-:breadcrumb_title: § 110: Line–Circle (General)
+:title: § 110
+:nav_title: § 110
+:breadcrumb_title: § 110
 :page: 60
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-07-book-07-01-sec-110-line-circle-it:
 
-§ 110: Intersezione di una retta con un cerchio (caso generale, Fig. 46–47)
-===========================================================================
+§ 110
+=====
 
 **LIBRO SETTIMO**
 

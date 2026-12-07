@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 108–109: Acute-Angle Refinement & Alternative Root Scheme — Critical Notes
-:nav_title: §§ 108–109: Precision Refinement
-:breadcrumb_title: §§ 108–109: Precision Refinement
+:title: §§ 108–109 — Critical Notes
+:nav_title: §§ 108–109
+:breadcrumb_title: §§ 108–109
 :folio: 0083
 :folios: 0083, 0084, 0085
 :page: 58
@@ -10,9 +10,11 @@
 
 .. _mascheroni-06-book-06-03-sec-108-precision-roots-notes:
 
-=============================================================================
-§§ 108–109: Acute-Angle Refinement & Alternative Root Scheme — Critical Notes
-=============================================================================
+===========================
+§§ 108–109 — Critical Notes
+===========================
+
+.. rubric:: Acute-Angle Refinement & Alternative Root Scheme
 
 Witness & Folio Provenance
 --------------------------
@@ -26,28 +28,8 @@ Folios ``0083``–``0085`` correspond to printed pages ``58``–``60`` (:cite:`f
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0084``
-     - 59
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0084.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0084.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0084.notes.rst>`_
-   * - ``0085``
-     - 60
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0085.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0085.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0085.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0085.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/06-book-06/03-sec-108-precision-roots <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/06-book-06/03-sec-108-precision-roots>`_.
+   **Archival Provenance:** Folios ``0084``–``0085`` (pp. 59–60) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/06-book-06/03-sec-108-precision-roots>`_.
 
 .. END_FOLIO_PROVENANCE

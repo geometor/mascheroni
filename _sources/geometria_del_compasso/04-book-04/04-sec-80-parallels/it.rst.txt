@@ -3,16 +3,16 @@
 :order: 4
 :folio: 0068
 :folios: 0068, 0069
-:title: §§ 80–81: Condurre una parallela per un punto dato (Fig. 29–30)
-:nav_title: §§ 80–81: Parallels
-:breadcrumb_title: §§ 80–81: Parallels
+:title: §§ 80–81
+:nav_title: §§ 80–81
+:breadcrumb_title: §§ 80–81
 :page: 43
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-04-book-04-04-sec-80-parallels-it:
 
-§§ 80–81: Condurre una parallela per un punto dato (Fig. 29–30)
-===============================================================
+§§ 80–81
+========
 
 **80.** *Prob.* Dati due punti :math:`A` e :math:`B` d'una retta, e un punto :math:`C` fuori di essa (fig. 29), pel quale si voglia condurre una parallela alla :math:`AB`; trovare un altro punto :math:`D`, che ne determini la posizione.
 

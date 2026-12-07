@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 161–169: Inscribed Squares, Octagons & Area Scaling
-:nav_title: §§ 161–169: Inscribed Polygons
-:breadcrumb_title: §§ 161–169: Inscribed Polygons
+:title: §§ 161–169
+:nav_title: §§ 161–169
+:breadcrumb_title: §§ 161–169
 :folio: 0115
 :folios: 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124
 :page: 90
@@ -11,9 +11,9 @@
 
 .. _mascheroni-11-book-11-02-sec-161-inscribed-polygons-en:
 
-======================================================
-§§ 161–169: Inscribed Squares, Octagons & Area Scaling
-======================================================
+==========
+§§ 161–169
+==========
 
 **161.** *Problem. In a given equilateral triangle* :math:`ABC` *(fig. 79), to inscribe a square* :math:`becd` *(§ 124).*
 

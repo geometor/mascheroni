@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 118–123: Angle Bisection & Trigonometric Lines — Summary
-:nav_title: §§ 118–123: Sine, Cosine, Tangent
-:breadcrumb_title: §§ 118–123: Sine, Cosine, Tangent
+:title: §§ 118–123 — Summary
+:nav_title: §§ 118–123
+:breadcrumb_title: §§ 118–123
 :folio: 0090
 :folios: 0090
 :page: 65
@@ -10,8 +10,10 @@
 
 .. _mascheroni-08-book-08-02-sec-118-trig-lines-summary:
 
-===========================================================
-§§ 118–123: Angle Bisection & Trigonometric Lines — Summary
-===========================================================
+====================
+§§ 118–123 — Summary
+====================
+
+.. rubric:: Angle Bisection & Trigonometric Lines
 
 Angle bisection for unequal arms (§ 118) and complete bidirectional compass constructions between circular arcs and sine, cosine, tangent, and secant (§§ 119–123, Figs. 54–57).

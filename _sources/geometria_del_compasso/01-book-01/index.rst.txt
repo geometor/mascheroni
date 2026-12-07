@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 2
-:nav_title: Book I: Preliminaries
-:breadcrumb_title: Book I: Preliminaries
-:title: Book I: Preliminaries
+:nav_title: Book I: Preliminary
+:breadcrumb_title: Book I: Preliminary
+:title: Book I: Preliminary
 :folios: 0040
 :folio: 0040
 :page: 11
@@ -17,10 +17,10 @@
 .. _mascheroni-libro-1-notes:
 .. _mascheroni-libro-1-container:
 
-Book I: Preliminaries
-=====================
+Book I: Preliminary
+===================
 
-.. rubric:: *Libro Primo: Preliminare (§§ 1–26)*
+.. rubric:: *Libro Primo: Preliminare*
 
 .. collection::
    :sort: order

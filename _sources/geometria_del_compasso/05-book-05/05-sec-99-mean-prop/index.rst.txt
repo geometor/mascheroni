@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: § 99: Mean Proportional by Compass Alone
-:nav_title: § 99: Mean Proportional
-:breadcrumb_title: § 99: Mean Proportional
+:title: § 99
+:nav_title: § 99
+:breadcrumb_title: § 99
 :folio: 0075
 :folios: 0075
 :page: 50
@@ -11,9 +11,9 @@
 
 .. _mascheroni-05-book-05-05-sec-99-mean-prop-en:
 
-========================================
-§ 99: Mean Proportional by Compass Alone
-========================================
+====
+§ 99
+====
 
 **99.** *Prob.* Between the two given distances :math:`AB` and :math:`CD` (fig. 42) to find the mean proportional.
 

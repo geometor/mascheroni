@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0111
 :folios: 0111
-:title: § 150: Centro del cerchio per tre punti e dualità Mascheroni–Steiner (Fig. 75)
-:nav_title: § 150: Circumcenter & Duality
-:breadcrumb_title: § 150: Circumcenter & Duality
+:title: § 150
+:nav_title: § 150
+:breadcrumb_title: § 150
 :page: 86
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-10-book-10-03-sec-150-three-points-it:
 
-§ 150: Centro del cerchio per tre punti e dualità Mascheroni–Steiner (Fig. 75)
-==============================================================================
+§ 150
+=====
 
 **150.** *Prob.* Trovare il centro :math:`S` d'un cerchio (fig. 75), che passi per tre punti dati :math:`PQR`.
 

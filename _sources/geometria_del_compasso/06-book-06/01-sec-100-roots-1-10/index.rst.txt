@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 100–103: Square Roots √1 through √10 & √36
-:nav_title: §§ 100–103: Roots √1–√36
-:breadcrumb_title: §§ 100–103: Roots √1–√36
+:title: §§ 100–103
+:nav_title: §§ 100–103
+:breadcrumb_title: §§ 100–103
 :folio: 0076
 :folios: 0076, 0077, 0078
 :page: 51
@@ -11,9 +11,9 @@
 
 .. _mascheroni-06-book-06-01-sec-100-roots-1-10-en:
 
-=============================================
-§§ 100–103: Square Roots √1 through √10 & √36
-=============================================
+==========
+§§ 100–103
+==========
 
 **BOOK SIX**
 

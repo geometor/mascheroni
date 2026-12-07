@@ -3,20 +3,17 @@
 :order: 5
 :folio: 0032
 :folios: 0032, 0033, 0034, 0035
-:title: Prefazione dell'Autore: Scopo e precisione del compasso (pp. 3–6)
-:nav_title: Mascheroni Preface (I)
-:breadcrumb_title: Mascheroni Preface (I)
+:title: Prefazione (I)
+:nav_title: Prefazione (I)
+:breadcrumb_title: Prefazione (I)
 :page: 3
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-00-preface-05-mascheroni-preface-i-it:
 .. _mascheroni-prefazione-orig-it:
 
-Prefazione dell'Autore: Scopo e precisione del compasso (pp. 3–6)
-=================================================================
-
-PREFAZIONE
-----------
+Prefazione (I)
+==============
 
 Il primo pensiero, che mi invitò a tentare le strade nuove di questa **Geometria del Compasso**, fu questo: mentre si trovano tante cose nuove progredendo nelle matematiche, non si potrebbe forse trovare qualche luogo ancora incognito retrocedendo? Finora le più semplici soluzioni della geometria sono state giudicate quelle, che altro non impiegano, che il compasso e la riga; ossia, ciò che è lo stesso, la retta, che è la più semplice tra le linee, e il cerchio, che è la più semplice fra le curve. A questi due stromenti, per così dire, de' problemi, che un tempo determinavano e costituivano la geometria elementare, furono aggiunte in progresso le curve coniche; quindi le superiori al secondo grado e le trascendenti di varie spezie. Si sono continuate ad arricchire queste profonde indagini geometriche coi nuovi soccorsi dell'algebra sì finita, che infinitesima a tale, che ormai que' ritrovati, i quali dapprima parvero maravigliosi agli antichi, e degni de' sagrifizj di Talete e di Pitagora, sono l'appannaggio dei fanciulli dei nostri giorni. Or dissi: non potresti tu retrocedere dagli elementi, come da una linea di demarcazione, e cercar qualche cosa rimasta addietro a guisa di trascurata? È egli vero che i problemi elementari d'Euclide sieno della più semplice costruzione? O non si potrebbe l'elemento matematico risolvere ne' suoi elementi fondamentali riga e compasso, a guisa di chi ha separata l'acqua in due arie, e qualche aria pure stimata semplice, in due altre sostanze? A questo punto m'avvidi, che non potendosi far uso della riga sola se non per condurre una retta; si poteva però forse far uso del solo compasso non per descrivere solamente un cerchio, o un arco d'esso; ma descrivendone più con più centri, e con diverse aperture, trovare per via delle loro sezioni mutue più punti, che fossero utili, e appunto i cercati di posizione in qualche problema.
 

@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 45–63: Golden Ratio Proof, 240-Part Circle & Arc Bisection — Critical Notes
-:nav_title: §§ 45–63: Golden Ratio & Arc Bisection
-:breadcrumb_title: §§ 45–63: Golden Ratio & Arc Bisection
+:title: §§ 45–63 — Critical Notes
+:nav_title: §§ 45–63
+:breadcrumb_title: §§ 45–63
 :folio: 0055
 :folios: 0055, 0056
 :page: 26
@@ -10,9 +10,11 @@
 
 .. _mascheroni-02-book-02-05-sec-45-golden-arc-notes:
 
-==============================================================================
-§§ 45–63: Golden Ratio Proof, 240-Part Circle & Arc Bisection — Critical Notes
-==============================================================================
+=========================
+§§ 45–63 — Critical Notes
+=========================
+
+.. rubric:: Golden Ratio Proof, 240-Part Circle & Arc Bisection
 
 Witness & Folio Provenance
 --------------------------
@@ -26,28 +28,8 @@ Witness & Folio Provenance
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0055``
-     - 26
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0055.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0055.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0055.notes.rst>`_
-   * - ``0056``
-     - 27
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0056.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0056.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0056.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/02-book-02/05-sec-45-golden-arc <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/02-book-02/05-sec-45-golden-arc>`_.
+   **Archival Provenance:** Folios ``0055``–``0056`` (pp. 26–27) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/02-book-02/05-sec-45-golden-arc>`_.
 
 .. END_FOLIO_PROVENANCE

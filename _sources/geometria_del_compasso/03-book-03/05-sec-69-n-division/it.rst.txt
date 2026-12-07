@@ -3,16 +3,16 @@
 :order: 5
 :folio: 0062
 :folios: 0062, 0063, 0064
-:title: §§ 69–70: Divisione d'una distanza in un numero qualunque di parti eguali
-:nav_title: §§ 69–70: n-Part Division
-:breadcrumb_title: §§ 69–70: n-Part Division
+:title: §§ 69–70
+:nav_title: §§ 69–70
+:breadcrumb_title: §§ 69–70
 :page: 37
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-03-book-03-05-sec-69-n-division-it:
 
-§§ 69–70: Divisione d'una distanza in un numero qualunque di parti eguali
-=========================================================================
+§§ 69–70
+========
 
 **69.** *Prob.* Dividere una distanza :math:`AB` in un qualunque numero di parti eguali.
 

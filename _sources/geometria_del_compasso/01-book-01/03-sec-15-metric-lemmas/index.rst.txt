@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 15–22: Isosceles & Chord Metric Identities
-:nav_title: §§ 15–22: Metric Identities
-:breadcrumb_title: §§ 15–22: Metric Identities
+:title: §§ 15–22
+:nav_title: §§ 15–22
+:breadcrumb_title: §§ 15–22
 :folio: 0044
 :folios: 0044, 0045, 0046
 :page: 16
@@ -11,9 +11,9 @@
 
 .. _mascheroni-01-book-01-03-sec-15-metric-lemmas-en:
 
-=============================================
-§§ 15–22: Isosceles & Chord Metric Identities
-=============================================
+========
+§§ 15–22
+========
 
 **15.** *Cor.* Therefore :math:`(QM)^2 = (AQ)^2 - (AM)^2` (:ref:`I.47 <euclid:i.47>`).
 

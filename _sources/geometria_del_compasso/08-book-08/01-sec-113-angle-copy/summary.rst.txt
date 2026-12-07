@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 113–117: Copying, Multiplying & Testing Angles — Summary
-:nav_title: §§ 113–117: Angle Operations
-:breadcrumb_title: §§ 113–117: Angle Operations
+:title: §§ 113–117 — Summary
+:nav_title: §§ 113–117
+:breadcrumb_title: §§ 113–117
 :folio: 0088
 :folios: 0088
 :page: 63
@@ -10,8 +10,10 @@
 
 .. _mascheroni-08-book-08-01-sec-113-angle-copy-summary:
 
-===========================================================
-§§ 113–117: Copying, Multiplying & Testing Angles — Summary
-===========================================================
+====================
+§§ 113–117 — Summary
+====================
+
+.. rubric:: Copying, Multiplying & Testing Angles
 
 Compass-only angle copying, triangle similarity transfer, angle multiplication, and :math:`45^\circ` verification (§§ 113–117, Figs. 51–53).

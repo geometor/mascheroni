@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 124–127: Similar Figures & Area Ratios
-:nav_title: §§ 124–127: Similar Figures
-:breadcrumb_title: §§ 124–127: Similar Figures
+:title: §§ 124–127
+:nav_title: §§ 124–127
+:breadcrumb_title: §§ 124–127
 :folio: 0093
 :folios: 0093, 0094, 0095
 :page: 68
@@ -11,9 +11,9 @@
 
 .. _mascheroni-09-book-09-01-sec-124-similar-en:
 
-=========================================
-§§ 124–127: Similar Figures & Area Ratios
-=========================================
+==========
+§§ 124–127
+==========
 
 **BOOK NINTH** — *OF SIMILAR FIGURES AND REGULAR POLYGONS*
 

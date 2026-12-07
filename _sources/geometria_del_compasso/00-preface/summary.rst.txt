@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Preface & Dedication to Bonaparte
+:title: Preface & Dedication to Bonaparte — Summary
 
 .. _geometria_del_compasso-00-preface-summary:
 
-Summary — Preface & Dedication to Bonaparte
+Preface & Dedication to Bonaparte — Summary
 ===========================================
+
+.. rubric:: Frontmatter, Fazzari's Biography, Dedication & Author's Preface
 
 .. summary::
 

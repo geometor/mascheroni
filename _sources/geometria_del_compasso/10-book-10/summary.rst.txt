@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book X: Determination of Centers & Napoleon's Problem (§§ 143–150)
+:title: Book X: Of Centers — Summary
 
 .. _geometria_del_compasso-10-book-10-summary:
 
-Summary — Book X: Determination of Centers & Napoleon's Problem (§§ 143–150)
-============================================================================
+Book X: Of Centers — Summary
+============================
+
+.. rubric:: Determination of Centers, Napoleon's Problem & Three-Point Circumcenters (§§ 143–150)
 
 .. summary::
 

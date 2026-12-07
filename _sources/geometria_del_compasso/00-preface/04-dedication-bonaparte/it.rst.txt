@@ -3,16 +3,16 @@
 :order: 4
 :folio: 0030
 :folios: 0030
-:title: A Bonaparte l'Italico
-:nav_title: Dedication to Bonaparte
-:breadcrumb_title: Dedication to Bonaparte
+:title: A Bonaparte l'italico
+:nav_title: A Bonaparte l'italico
+:breadcrumb_title: A Bonaparte l'italico
 :page: 1
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-00-preface-04-dedication-bonaparte-it:
 .. _mascheroni-dedica-it:
 
-A Bonaparte l'Italico
+A Bonaparte l'italico
 =====================
 
 **A BONAPARTE L'ITALICO**

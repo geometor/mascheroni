@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 150: Circumcenter Through Three Points & Steiner Duality
-:nav_title: § 150: Circumcenter & Duality
-:breadcrumb_title: § 150: Circumcenter & Duality
+:title: § 150
+:nav_title: § 150
+:breadcrumb_title: § 150
 :folio: 0111
 :folios: 0111
 :page: 86
@@ -11,9 +11,9 @@
 
 .. _mascheroni-10-book-10-03-sec-150-three-points-en:
 
-==========================================================
-§ 150: Circumcenter Through Three Points & Steiner Duality
-==========================================================
+=====
+§ 150
+=====
 
 **150.** *Problem. To find the center* :math:`S` *of a circle (fig. 75) passing through three given points* :math:`PQR`.
 

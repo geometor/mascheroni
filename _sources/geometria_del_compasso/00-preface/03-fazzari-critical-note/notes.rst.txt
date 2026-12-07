@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: Fazzari on Geometrography & Legacy (pp. X–XVI) — Critical Notes
-:nav_title: Fazzari on Geometrography (II)
-:breadcrumb_title: Fazzari on Geometrography (II)
+:title: Lorenzo Mascheroni and His Mathematical Works (II) — Critical Notes
+:nav_title: Mascheroni and His Works (II)
+:breadcrumb_title: Mascheroni and His Works (II)
 :folio: 0023
 :folios: 0023, 0024, 0025, 0026, 0027, 0028, 0029
 :page: X
@@ -10,9 +10,11 @@
 
 .. _mascheroni-00-preface-03-fazzari-critical-note-notes:
 
-===============================================================
-Fazzari on Geometrography & Legacy (pp. X–XVI) — Critical Notes
-===============================================================
+===================================================================
+Lorenzo Mascheroni and His Mathematical Works (II) — Critical Notes
+===================================================================
+
+.. rubric:: Fazzari on Geometrography, Reception, Legacy & Endnotes
 
 Witness & Folio Provenance
 --------------------------
@@ -26,48 +28,8 @@ Folios ``0023``–``0029`` correspond to Roman pages ``X``–``XVI`` of :cite:`f
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0023``
-     - X
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0023.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0023.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0023.notes.rst>`_
-   * - ``0024``
-     - XI
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0024.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0024.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0024.notes.rst>`_
-   * - ``0025``
-     - XII
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0025.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0025.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0025.notes.rst>`_
-   * - ``0026``
-     - XIII
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0026.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0026.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0026.notes.rst>`_
-   * - ``0027``
-     - XIV
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0027.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0027.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0027.notes.rst>`_
-   * - ``0028``
-     - XV
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0028.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0028.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0028.notes.rst>`_
-   * - ``0029``
-     - XVI
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0029.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0029.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0029.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/00-preface/03-fazzari-critical-note <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/00-preface/03-fazzari-critical-note>`_.
+   **Archival Provenance:** Folios ``0023``–``0029`` (pp. X–XVI) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/00-preface/03-fazzari-critical-note>`_.
 
 .. END_FOLIO_PROVENANCE

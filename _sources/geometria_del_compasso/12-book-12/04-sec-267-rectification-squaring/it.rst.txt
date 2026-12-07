@@ -3,16 +3,16 @@
 :order: 4
 :folio: 0168
 :folios: 0168, 0169, 0170, 0171
-:title: §§ 267–272: Rettificazione del quadrante, arco radiante e quadratura del cerchio (Fig. 101–104)
-:nav_title: §§ 267–272: Rectification & √π
-:breadcrumb_title: §§ 267–272: Rectification & √π
+:title: §§ 267–272
+:nav_title: §§ 267–272
+:breadcrumb_title: §§ 267–272
 :page: 143
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-12-book-12-04-sec-267-rectification-squaring-it:
 
-§§ 267–272: Rettificazione del quadrante, arco radiante e quadratura del cerchio (Fig. 101–104)
-===============================================================================================
+§§ 267–272
+==========
 
 **267.** *Prob.* In un cerchio (fig. 101) di dato raggio :math:`AB` trovare una corda :math:`Bb` eguale prossimamente ad un quarto della circonferenza.
 

@@ -19,7 +19,7 @@ src.geometor.mascheroni.assemble
    - ``summaries/`` — 70 summary sources (book root ``index.rst``, 14 section
      container ``<section>/index.rst``, and 55 leaf ``<section>/<leaf>.rst``)
    - ``notes/`` — 55 critical notes prose sources (``<section>/<leaf>.rst``)
-     augmented at assembly time with live GitHub scholar-audit provenance tables
+     augmented at assembly time with compact GitHub archival provenance colophons
    - ``frontmatter/`` — standalone native book frontmatter (``title-it.rst``)
 
    Usage::
@@ -97,7 +97,7 @@ Module Contents
 
 .. py:function:: compile_unit_notes(notes_prose: str, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str) -> str
 
-   Compile a leaf's ``notes.rst`` from source prose and live GitHub provenance table.
+   Compile a leaf's ``notes.rst`` from source prose and compact GitHub provenance colophon.
 
 
 .. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str

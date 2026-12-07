@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0023
 :folios: 0023, 0024, 0025, 0026, 0027, 0028, 0029
-:title: Fazzari sulla Geometrografia e la fortuna dell'opera (pp. X–XVI)
-:nav_title: Fazzari on Geometrography (II)
-:breadcrumb_title: Fazzari on Geometrography (II)
+:title: Lorenzo Mascheroni e le sue opere matematiche (II)
+:nav_title: Mascheroni e le sue opere (II)
+:breadcrumb_title: Mascheroni e le sue opere (II)
 :page: X
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-00-preface-03-fazzari-critical-note-it:
 
-Fazzari sulla Geometrografia e la fortuna dell'opera (pp. X–XVI)
-================================================================
+Lorenzo Mascheroni e le sue opere matematiche (II)
+==================================================
 
 liani del sec. XVI, si proposero e riuscirono nell'intento, di costruire tutti i problemi euclidei, cioè di 1° e di 2° grado, mediante la riga ed il compasso di apertura costante, geometria del resto non ignorata dai Greci come rilevasi da un passo di Pappo Alessandrino nella sua *Collezione matematica*, e che già avea destato l'interesse degli Arabi, come risulta da un *Libro di costruzioni geometriche* di Abû 'l Wafâ (9); il Poncelet (10) e lo Steiner (11) han poi dimostrato che i detti problemi possono altresì essere costruiti con la riga e con una circonferenza fissa di noto centro nel foglio di disegno. Il Brianchon (12) invece al principio del sec. XIX ha coltivato un altro ramo della Geometria, proponendosi la risoluzione di alcuni problemi mediante l'uso della sola riga. Pria del Brianchon si occuparono però della *Geometria della riga*, avendo specialmente di mira i problemi pratici che interessano gli agrimensori e gli artiglieri, quei problemi cioè che si propongono di eseguire sul terreno diverse operazioni geometriche, come *misurare distanze, tracciare parallele*, ecc., lo Schooten (13), il Lambert (14), il Servois (15), ed il nostro Mascheroni nell'opera qui precedentemente accennata (v. n. 9). Inoltre la *Geometria della riga*, la quale si collega alla *Geometria proiettiva* che pone fra tutte le linee in evidenza la *retta*, fu molto coltivata nel secolo or ora spirato da una schiera di valenti geometri di tutti i paesi (16).
 
@@ -62,8 +62,8 @@ Pria di finire questi appunti sulle opere matematiche del Mascheroni sentiamo il
 
 **Prof. Gaetano Fazzari.**
 
-NOTE.
------
+Note
+----
 
 \(1) Alcuni biografi, fra' quali il Savioli ed il Mangili pongono la nascita del M. il 14 maggio e il 14 marzo, mentre essa avvenne il 13 maggio. Vedi Fiammazzo, *Nel XIV luglio XCM Primo centenario della morte di Lorenzo Mascheroni* [Bergamo 1900, pag. 78].
 

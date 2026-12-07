@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book XI: Miscellaneous Problems & Platonic Solids (§§ 151–192)
+:title: Book XI: Miscellaneous Problems — Summary
 
 .. _geometria_del_compasso-11-book-11-summary:
 
-Summary — Book XI: Miscellaneous Problems & Platonic Solids (§§ 151–192)
-========================================================================
+Book XI: Miscellaneous Problems — Summary
+=========================================
+
+.. rubric:: Trigonometric Identities, Inscribed Polygons, Four-Center Ovals, Kepler Triangle, Platonic Solids & Tilings (§§ 151–192)
 
 .. summary::
 

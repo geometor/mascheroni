@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0044
 :folios: 0044, 0045, 0046
-:title: §§ 15–22: Identità metriche dei triangoli isosceli e delle corde
-:nav_title: §§ 15–22: Metric Identities
-:breadcrumb_title: §§ 15–22: Metric Identities
+:title: §§ 15–22
+:nav_title: §§ 15–22
+:breadcrumb_title: §§ 15–22
 :page: 16
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-01-book-01-03-sec-15-metric-lemmas-it:
 
-§§ 15–22: Identità metriche dei triangoli isosceli e delle corde
-================================================================
+§§ 15–22
+========
 
 **15.** *Cor.* Sarà dunque :math:`(QM)^2 = (AQ)^2 - (AM)^2` (:ref:`47, lib. I <euclid:i.47>`).
 

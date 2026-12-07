@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 76–77: Erecting a Perpendicular at an Endpoint
-:nav_title: §§ 76–77: Erect Perpendicular
-:breadcrumb_title: §§ 76–77: Erect Perpendicular
+:title: §§ 76–77
+:nav_title: §§ 76–77
+:breadcrumb_title: §§ 76–77
 :folio: 0067
 :folios: 0067, 0068
 :page: 42
@@ -12,9 +12,9 @@
 .. _mascheroni-04-book-04-02-sec-76-perpendiculars-en:
 .. _mascheroni-libro-4-sec-76-en:
 
-=================================================
-§§ 76–77: Erecting a Perpendicular at an Endpoint
-=================================================
+========
+§§ 76–77
+========
 
 **76.** *Prob.* Given the two points :math:`A` and :math:`B`, to find a point :math:`H` such that the straight line :math:`BH` is perpendicular to :math:`AB` at :math:`B` and equal to a given distance :math:`CD` (fig. 26).
 

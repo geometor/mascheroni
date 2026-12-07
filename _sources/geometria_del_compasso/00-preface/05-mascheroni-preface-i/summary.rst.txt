@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: Mascheroni's Preface: Purpose & Precision — Summary
-:nav_title: Mascheroni Preface (I)
-:breadcrumb_title: Mascheroni Preface (I)
+:title: Preface (I) — Summary
+:nav_title: Preface (I)
+:breadcrumb_title: Preface (I)
 :folio: 0032
 :folios: 0032
 :page: 3
@@ -11,8 +11,10 @@
 .. _mascheroni-00-preface-05-mascheroni-preface-i-summary:
 .. _mascheroni-prefazione-orig-summary:
 
-===================================================
-Mascheroni's Preface: Purpose & Precision — Summary
-===================================================
+=====================
+Preface (I) — Summary
+=====================
+
+.. rubric:: Purpose, Instrumental Precision & Astronomical Quadrants
 
 Mascheroni's practical and theoretical manifesto (pp. 3–6): why compass-only point determinations achieve higher instrumental precision than straightedge alignments in dividing astronomical circles and solving Euclidean constructions.

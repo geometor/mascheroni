@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8)
-:nav_title: §§ 273–280: Sphere & Cube ∛2–∛8
-:breadcrumb_title: §§ 273–280: Sphere & Cube ∛2–∛8
+:title: §§ 273–280
+:nav_title: §§ 273–280
+:breadcrumb_title: §§ 273–280
 :folio: 0171
 :folios: 0171, 0172, 0173, 0174, 0175, 0176
 :page: 147
@@ -11,9 +11,9 @@
 
 .. _mascheroni-12-book-12-05-sec-273-sphere-cube-en:
 
-==============================================================
-§§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8)
-==============================================================
+==========
+§§ 273–280
+==========
 
 **273. Problem.** Given (Fig. 105) the radius :math:`AB` of a sphere, to find the side of a cube approximately equal in volume to the same.
 

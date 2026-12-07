@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 186–192: Five-Square Cross & Seven-Hexagon Flower
-:nav_title: §§ 186–192: Circle Packings
-:breadcrumb_title: §§ 186–192: Circle Packings
+:title: §§ 186–192
+:nav_title: §§ 186–192
+:breadcrumb_title: §§ 186–192
 :folio: 0138
 :folios: 0138, 0139, 0140, 0141, 0142, 0143, 0144, 0145
 :page: 113
@@ -11,9 +11,9 @@
 
 .. _mascheroni-11-book-11-05-sec-186-tessellations-en:
 
-====================================================
-§§ 186–192: Five-Square Cross & Seven-Hexagon Flower
-====================================================
+==========
+§§ 186–192
+==========
 
 **186. Problem.** In a circle (Fig. 96) of given radius :math:`AB`, to inscribe five equal squares, of which one is concentric with the circle and the others touch it, each having one side in common with the central square.
 
