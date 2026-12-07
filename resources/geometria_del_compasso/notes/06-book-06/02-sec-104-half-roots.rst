@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 104–107: Half-Roots ½√1 through ½√25 — Critical Notes
-:nav_title: §§ 104–107: Half-Roots
-:breadcrumb_title: §§ 104–107: Half-Roots
+:title: §§ 104–107 — Critical Notes
+:nav_title: §§ 104–107
+:breadcrumb_title: §§ 104–107
 :folio: 0078
 :folios: 0078, 0079, 0080, 0081, 0082
 :page: 53
@@ -10,9 +10,11 @@
 
 .. _mascheroni-06-book-06-02-sec-104-half-roots-notes:
 
-========================================================
-§§ 104–107: Half-Roots ½√1 through ½√25 — Critical Notes
-========================================================
+===========================
+§§ 104–107 — Critical Notes
+===========================
+
+.. rubric:: Half-Roots ½√1 through ½√25
 
 Witness & Folio Provenance
 --------------------------

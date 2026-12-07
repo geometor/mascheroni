@@ -1,8 +1,8 @@
 :layout: book
 :type: chapter
 :order: 13
-:nav_title: Book XII: Approximations
-:breadcrumb_title: Book XII: Approximations
+:nav_title: Book XII: Problems by Approximation
+:breadcrumb_title: Book XII: Problems by Approximation
 :title: Book XII: Problems by Approximation
 :folios: 0145
 :folio: 0145
@@ -19,7 +19,7 @@
 Book XII: Problems by Approximation
 ===================================
 
-.. rubric:: *Libro Duodecimo: Problemi per approssimazione (§§ 193–280)*
+.. rubric:: *Libro Duodecimo: Problemi per approssimazione*
 
 .. collection::
    :sort: order

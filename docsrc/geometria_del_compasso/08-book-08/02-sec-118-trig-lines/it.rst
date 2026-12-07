@@ -3,16 +3,16 @@
 :order: 2
 :folio: 0090
 :folios: 0090, 0091, 0092, 0093
-:title: §§ 118–123: Bisezione dell'angolo e linee trigonometriche (Fig. 54–57)
-:nav_title: §§ 118–123: Sine, Cosine, Tangent
-:breadcrumb_title: §§ 118–123: Sine, Cosine, Tangent
+:title: §§ 118–123
+:nav_title: §§ 118–123
+:breadcrumb_title: §§ 118–123
 :page: 65
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-08-book-08-02-sec-118-trig-lines-it:
 
-§§ 118–123: Bisezione dell'angolo e linee trigonometriche (Fig. 54–57)
-======================================================================
+§§ 118–123
+==========
 
 **118.** *Prob.* Dividere per metà l'angolo :math:`BAC` (fig. 54) dato pei tre soli punti :math:`B, A, C` nei quali :math:`A` è disugualmente lontano da :math:`B` e da :math:`C`.
 

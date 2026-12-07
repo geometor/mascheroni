@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8) — Critical Notes
-:nav_title: §§ 273–280: Sphere & Cube ∛2–∛8
-:breadcrumb_title: §§ 273–280: Sphere & Cube ∛2–∛8
+:title: §§ 273–280 — Critical Notes
+:nav_title: §§ 273–280
+:breadcrumb_title: §§ 273–280
 :folio: 0172
 :folios: 0172, 0173, 0174, 0175, 0176
 :page: 147
@@ -10,9 +10,11 @@
 
 .. _mascheroni-12-book-12-05-sec-273-sphere-cube-notes:
 
-===============================================================================
-§§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8) — Critical Notes
-===============================================================================
+===========================
+§§ 273–280 — Critical Notes
+===========================
+
+.. rubric:: Sphere Cubature & Cube Duplication (∛2 through ∛8)
 
 Witness & Folio Provenance
 --------------------------

@@ -3,16 +3,16 @@
 :order: 2
 :folio: 0049
 :folios: 0049, 0050
-:title: §§ 30–35: Divisione in 8, 12 e 24 parti eguali
-:nav_title: §§ 30–35: 8, 12, 24 Parts
-:breadcrumb_title: §§ 30–35: 8, 12, 24 Parts
+:title: §§ 30–35
+:nav_title: §§ 30–35
+:breadcrumb_title: §§ 30–35
 :page: 20
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-02-book-02-02-sec-30-octants-it:
 
-§§ 30–35: Divisione in 8, 12 e 24 parti eguali
-==============================================
+§§ 30–35
+========
 
 **30.** *Prob.* Dividere una circonferenza in otto parti eguali.
 

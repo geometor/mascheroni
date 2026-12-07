@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 78–79: Dropping a Perpendicular & Orthogonal Reflection — Critical Notes
-:nav_title: §§ 78–79: Drop Perpendicular
-:breadcrumb_title: §§ 78–79: Drop Perpendicular
+:title: §§ 78–79 — Critical Notes
+:nav_title: §§ 78–79
+:breadcrumb_title: §§ 78–79
 :folio: 0068
 :folios: 0068
 :page: 43
@@ -10,9 +10,11 @@
 
 .. _mascheroni-04-book-04-03-sec-78-drop-perp-notes:
 
-===========================================================================
-§§ 78–79: Dropping a Perpendicular & Orthogonal Reflection — Critical Notes
-===========================================================================
+=========================
+§§ 78–79 — Critical Notes
+=========================
+
+.. rubric:: Dropping a Perpendicular & Orthogonal Reflection
 
 Witness & Folio Provenance
 --------------------------
@@ -31,24 +33,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0068``
-     - 43
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0068.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0068.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0068.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0068.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/04-book-04/03-sec-78-drop-perp <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/04-book-04/03-sec-78-drop-perp>`_.
+   **Archival Provenance:** Folio ``0068`` (p. 43) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/04-book-04/03-sec-78-drop-perp>`_.
 
 .. END_FOLIO_PROVENANCE

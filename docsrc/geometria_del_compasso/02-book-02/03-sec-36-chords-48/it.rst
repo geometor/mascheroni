@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0050
 :folios: 0050, 0051, 0052
-:title: §§ 36–39: Lemmi sulle corde e divisione in 48 parti
-:nav_title: §§ 36–39: 48-Part Division
-:breadcrumb_title: §§ 36–39: 48-Part Division
+:title: §§ 36–39
+:nav_title: §§ 36–39
+:breadcrumb_title: §§ 36–39
 :page: 22
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-02-book-02-03-sec-36-chords-48-it:
 
-§§ 36–39: Lemmi sulle corde e divisione in 48 parti
-===================================================
+§§ 36–39
+========
 
 **36.** *Lemma.* Se nel cerchio :math:`BGE` sia il raggio :math:`AB = 1`; sia poi l'arco :math:`BG` un'ottava parte della circonferenza; sarà il quadrato della sua corda :math:`BG`, ossia :math:`(BG)^2 = 2 - \sqrt{2}` (fig. 10).
 

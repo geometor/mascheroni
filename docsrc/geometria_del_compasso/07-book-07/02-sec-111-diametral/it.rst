@@ -3,16 +3,16 @@
 :order: 2
 :folio: 0086
 :folios: 0086
-:title: § 111: Intersezione di un diametro virtuale col cerchio (Fig. 48)
-:nav_title: § 111: Diametral Intersection
-:breadcrumb_title: § 111: Diametral Intersection
+:title: § 111
+:nav_title: § 111
+:breadcrumb_title: § 111
 :page: 61
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-07-book-07-02-sec-111-diametral-it:
 
-§ 111: Intersezione di un diametro virtuale col cerchio (Fig. 48)
-=================================================================
+§ 111
+=====
 
 **111.** *Prob.* Dato un arco :math:`BCD` descritto col centro :math:`A` (fig. 48); trovare i due punti, dove taglia la circonferenza la retta, che passa per :math:`A` e per un altro punto dato :math:`L`.
 

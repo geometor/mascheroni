@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: § 110: Line–Circle Intersection (Non-Diametral) — Critical Notes
-:nav_title: § 110: Line–Circle (General)
-:breadcrumb_title: § 110: Line–Circle (General)
+:title: § 110 — Critical Notes
+:nav_title: § 110
+:breadcrumb_title: § 110
 :folio: 0085
 :folios: 0085, 0086
 :page: 60
@@ -10,9 +10,11 @@
 
 .. _mascheroni-07-book-07-01-sec-110-line-circle-notes:
 
-================================================================
-§ 110: Line–Circle Intersection (Non-Diametral) — Critical Notes
-================================================================
+======================
+§ 110 — Critical Notes
+======================
+
+.. rubric:: Line–Circle Intersection (Non-Diametral)
 
 Witness & Folio Provenance
 --------------------------

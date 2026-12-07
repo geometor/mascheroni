@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 146–149: Inscribing & Circumscribing Circles to Polygons — Critical Notes
-:nav_title: §§ 146–149: Polygon Centers
-:breadcrumb_title: §§ 146–149: Polygon Centers
+:title: §§ 146–149 — Critical Notes
+:nav_title: §§ 146–149
+:breadcrumb_title: §§ 146–149
 :folio: 0108
 :folios: 0108, 0109, 0110
 :page: 83
@@ -10,9 +10,11 @@
 
 .. _mascheroni-10-book-10-02-sec-146-polygon-centers-notes:
 
-============================================================================
-§§ 146–149: Inscribing & Circumscribing Circles to Polygons — Critical Notes
-============================================================================
+===========================
+§§ 146–149 — Critical Notes
+===========================
+
+.. rubric:: Inscribing & Circumscribing Circles to Polygons
 
 Witness & Folio Provenance
 --------------------------

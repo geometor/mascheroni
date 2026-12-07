@@ -3,16 +3,16 @@
 :order: 6
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038
-:title: Prefazione dell'Autore: Disegno dei dodici Libri (pp. 7–9)
-:nav_title: Mascheroni Preface (II)
-:breadcrumb_title: Mascheroni Preface (II)
+:title: Prefazione (II)
+:nav_title: Prefazione (II)
+:breadcrumb_title: Prefazione (II)
 :page: 7
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-00-preface-06-mascheroni-preface-ii-it:
 
-Prefazione dell'Autore: Disegno dei dodici Libri (pp. 7–9)
-==========================================================
+Prefazione (II)
+===============
 
 Ora io sono giunto, come si vedrà dal libro, a dividere prontamente la circonferenza in dugento quaranta parti con esattezza geometrica per via del solo compasso e non adoperando altro che tre punti presi fuori della circonferenza stessa. Ciascuna di queste parti riesce di un grado e mezzo della divisione usata fin qui in gradi trecento sessanta. Divido, qualora piaccia, ogni arco in due. Ciò geometricamente. Per via di approssimazione divido la circonferenza col solo mezzo di quei tali tre punti in gradi e quarti di gradi senza l'errore d'una sesta parte di minuto secondo. Cogli stessi tre punti divido pure in minuti primi stando sempre al di sotto dell'error d'un secondo. Che di questa precisione possano essere contenti gli astronomi, mi ha lusingato a crederlo il leggere, che nemmeno gli artisti più celebri sieno passati oltre.
 

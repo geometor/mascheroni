@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 36–39: Chord Lemmas & 48-Part Division
-:nav_title: §§ 36–39: 48-Part Division
-:breadcrumb_title: §§ 36–39: 48-Part Division
+:title: §§ 36–39
+:nav_title: §§ 36–39
+:breadcrumb_title: §§ 36–39
 :folio: 0050
 :folios: 0050, 0051, 0052
 :page: 22
@@ -11,9 +11,9 @@
 
 .. _mascheroni-02-book-02-03-sec-36-chords-48-en:
 
-=========================================
-§§ 36–39: Chord Lemmas & 48-Part Division
-=========================================
+========
+§§ 36–39
+========
 
 **36.** *Lemma.* If in the circle :math:`BGE` the radius be :math:`AB = 1`, and the arc :math:`BG` be an eighth part of the circumference, the square of its chord :math:`BG` will be :math:`(BG)^2 = 2 - \sqrt{2}` (fig. 10).
 

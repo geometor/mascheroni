@@ -1,8 +1,8 @@
 :layout: book
 :type: chapter
 :order: 1
-:nav_title: Preface
-:breadcrumb_title: Preface
+:nav_title: Preface & Dedication
+:breadcrumb_title: Preface & Dedication
 :title: Preface & Dedication to Bonaparte
 :folios: 0013
 :folio: 0013
@@ -20,7 +20,7 @@
 Preface & Dedication to Bonaparte
 =================================
 
-.. rubric:: *Prefazione e Dedica a Bonaparte*
+.. rubric:: *Prefazione e dedica a Bonaparte*
 
 .. collection::
    :sort: order

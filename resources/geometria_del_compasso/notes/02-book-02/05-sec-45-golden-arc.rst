@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 45–63: Golden Ratio Proof, 240-Part Circle & Arc Bisection — Critical Notes
-:nav_title: §§ 45–63: Golden Ratio & Arc Bisection
-:breadcrumb_title: §§ 45–63: Golden Ratio & Arc Bisection
+:title: §§ 45–63 — Critical Notes
+:nav_title: §§ 45–63
+:breadcrumb_title: §§ 45–63
 :folio: 0055
 :folios: 0055, 0056
 :page: 26
@@ -10,9 +10,11 @@
 
 .. _mascheroni-02-book-02-05-sec-45-golden-arc-notes:
 
-==============================================================================
-§§ 45–63: Golden Ratio Proof, 240-Part Circle & Arc Bisection — Critical Notes
-==============================================================================
+=========================
+§§ 45–63 — Critical Notes
+=========================
+
+.. rubric:: Golden Ratio Proof, 240-Part Circle & Arc Bisection
 
 Witness & Folio Provenance
 --------------------------

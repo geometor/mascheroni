@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: § 99: Mean Proportional by Compass Alone — Critical Notes
-:nav_title: § 99: Mean Proportional
-:breadcrumb_title: § 99: Mean Proportional
+:title: § 99 — Critical Notes
+:nav_title: § 99
+:breadcrumb_title: § 99
 :folio: 0075
 :folios: 0075
 :page: 50
@@ -10,9 +10,11 @@
 
 .. _mascheroni-05-book-05-05-sec-99-mean-prop-notes:
 
-=========================================================
-§ 99: Mean Proportional by Compass Alone — Critical Notes
-=========================================================
+=====================
+§ 99 — Critical Notes
+=====================
+
+.. rubric:: Mean Proportional by Compass Alone
 
 Witness & Folio Provenance
 --------------------------

@@ -3,16 +3,16 @@
 :order: 3
 :folio: 0074
 :folios: 0074, 0075
-:title: § 96: Dividere una distanza in una ragione data (Fig. 40)
-:nav_title: § 96: Proportional Division
-:breadcrumb_title: § 96: Proportional Division
+:title: § 96
+:nav_title: § 96
+:breadcrumb_title: § 96
 :page: 49
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-05-book-05-03-sec-96-div-ratio-it:
 
-§ 96: Dividere una distanza in una ragione data (Fig. 40)
-=========================================================
+§ 96
+====
 
 **96.** *Prob.* Dividere la :math:`MN` in :math:`P` in parti proporzionali alle due distanze date :math:`PQ, RS` (fig. 40).
 

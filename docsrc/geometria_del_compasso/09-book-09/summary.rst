@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book IX: Similar Figures & Regular Polygons (§§ 124–142)
+:title: Book IX: Of Similar Figures and Regular Polygons — Summary
 
 .. _geometria_del_compasso-09-book-09-summary:
 
-Summary — Book IX: Similar Figures & Regular Polygons (§§ 124–142)
-==================================================================
+Book IX: Of Similar Figures and Regular Polygons — Summary
+==========================================================
+
+.. rubric:: Area Scaling, Inscribed & Circumscribed Polygons and Polygons on a Given Side (§§ 124–142)
 
 .. summary::
 

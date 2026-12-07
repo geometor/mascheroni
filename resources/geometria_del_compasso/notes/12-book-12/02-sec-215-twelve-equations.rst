@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 215–235: The Twelve Logarithmic Graduation Equations — Critical Notes
-:nav_title: §§ 215–235: Twelve Equations
-:breadcrumb_title: §§ 215–235: Twelve Equations
+:title: §§ 215–235 — Critical Notes
+:nav_title: §§ 215–235
+:breadcrumb_title: §§ 215–235
 :folio: 0152
 :folios: 0152, 0153, 0154, 0155, 0156, 0157, 0158
 :page: 127
@@ -10,9 +10,11 @@
 
 .. _mascheroni-12-book-12-02-sec-215-twelve-equations-notes:
 
-========================================================================
-§§ 215–235: The Twelve Logarithmic Graduation Equations — Critical Notes
-========================================================================
+===========================
+§§ 215–235 — Critical Notes
+===========================
+
+.. rubric:: The Twelve Logarithmic Graduation Equations
 
 Witness & Folio Provenance
 --------------------------

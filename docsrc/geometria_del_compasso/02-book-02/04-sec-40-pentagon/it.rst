@@ -3,16 +3,16 @@
 :order: 4
 :folio: 0052
 :folios: 0052, 0053, 0054, 0055
-:title: §§ 40–44: Pentagono regolare, decagono e divisione in 120 parti
-:nav_title: §§ 40–44: Pentagon & Decagon
-:breadcrumb_title: §§ 40–44: Pentagon & Decagon
+:title: §§ 40–44
+:nav_title: §§ 40–44
+:breadcrumb_title: §§ 40–44
 :page: 24
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-02-book-02-04-sec-40-pentagon-it:
 
-§§ 40–44: Pentagono regolare, decagono e divisione in 120 parti
-===============================================================
+§§ 40–44
+========
 
 **40.** *Prob.* Dividere la circonferenza :math:`BDd` in cinque parti eguali.
 

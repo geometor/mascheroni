@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 6
-:nav_title: Book V: Proportions
-:breadcrumb_title: Book V: Proportions
-:title: Book V: Proportional Distances
+:nav_title: Book V: Proportional Distances
+:breadcrumb_title: Book V: Proportional Distances
+:title: Book V: Of Proportional Distances
 :folios: 0071
 :folio: 0071
 :page: 46
@@ -16,10 +16,10 @@
 .. _mascheroni-libro-5-summary:
 .. _mascheroni-libro-5-notes:
 
-Book V: Proportional Distances
-==============================
+Book V: Of Proportional Distances
+=================================
 
-.. rubric:: *Libro Quinto: Delle distanze proporzionali (§§ 86–99)*
+.. rubric:: *Libro Quinto: Delle distanze proporzionali*
 
 .. collection::
    :sort: order

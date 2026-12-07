@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8) — Critical Notes
-:nav_title: §§ 273–280: Sphere & Cube ∛2–∛8
-:breadcrumb_title: §§ 273–280: Sphere & Cube ∛2–∛8
+:title: §§ 273–280 — Critical Notes
+:nav_title: §§ 273–280
+:breadcrumb_title: §§ 273–280
 :folio: 0172
 :folios: 0172, 0173, 0174, 0175, 0176
 :page: 147
@@ -10,9 +10,11 @@
 
 .. _mascheroni-12-book-12-05-sec-273-sphere-cube-notes:
 
-===============================================================================
-§§ 273–280: Sphere Cubature & Cube Duplication (∛2 through ∛8) — Critical Notes
-===============================================================================
+===========================
+§§ 273–280 — Critical Notes
+===========================
+
+.. rubric:: Sphere Cubature & Cube Duplication (∛2 through ∛8)
 
 Witness & Folio Provenance
 --------------------------
@@ -34,44 +36,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0171``
-     - 146
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0171.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0171.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0171.notes.rst>`_
-   * - ``0172``
-     - 147
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0172.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0172.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0172.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0172.json>`_
-   * - ``0173``
-     - 148
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0173.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0173.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0173.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0173.json>`_
-   * - ``0174``
-     - 149
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0174.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0174.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0174.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0174.json>`_
-   * - ``0175``
-     - 150
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0175.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0175.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0175.notes.rst>`_
-   * - ``0176``
-     - 151
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0176.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0176.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0176.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/12-book-12/05-sec-273-sphere-cube <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/12-book-12/05-sec-273-sphere-cube>`_.
+   **Archival Provenance:** Folios ``0171``–``0176`` (pp. 146–151) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/12-book-12/05-sec-273-sphere-cube>`_.
 
 .. END_FOLIO_PROVENANCE

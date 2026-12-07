@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book V: Proportional Distances (§§ 86–99)
+:title: Book V: Of Proportional Distances — Summary
 
 .. _geometria_del_compasso-05-book-05-summary:
 
-Summary — Book V: Proportional Distances (§§ 86–99)
-===================================================
+Book V: Of Proportional Distances — Summary
+===========================================
+
+.. rubric:: Third, Fourth & Mean Proportionals and the Golden Section (§§ 86–99)
 
 .. summary::
 

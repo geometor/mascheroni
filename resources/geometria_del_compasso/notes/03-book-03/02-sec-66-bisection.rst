@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: § 66: Segment Bisection Without Straightedge — Critical Notes
-:nav_title: § 66: Segment Bisection
-:breadcrumb_title: § 66: Segment Bisection
+:title: § 66 — Critical Notes
+:nav_title: § 66
+:breadcrumb_title: § 66
 :folio: 0057
 :folios: 0057, 0058, 0059
 :page: 32
@@ -11,9 +11,11 @@
 .. _mascheroni-03-book-03-02-sec-66-bisection-notes:
 .. _mascheroni-libro-3-sec-66-notes:
 
-=============================================================
-§ 66: Segment Bisection Without Straightedge — Critical Notes
-=============================================================
+=====================
+§ 66 — Critical Notes
+=====================
+
+.. rubric:: Segment Bisection Without Straightedge
 
 Witness & Folio Provenance
 --------------------------

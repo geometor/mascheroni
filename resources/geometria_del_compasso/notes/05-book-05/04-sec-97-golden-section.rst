@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 97–98: Golden Section by Compass Alone — Critical Notes
-:nav_title: §§ 97–98: Golden Section
-:breadcrumb_title: §§ 97–98: Golden Section
+:title: §§ 97–98 — Critical Notes
+:nav_title: §§ 97–98
+:breadcrumb_title: §§ 97–98
 :folio: 0075
 :folios: 0075
 :page: 50
@@ -10,9 +10,11 @@
 
 .. _mascheroni-05-book-05-04-sec-97-golden-section-notes:
 
-==========================================================
-§§ 97–98: Golden Section by Compass Alone — Critical Notes
-==========================================================
+=========================
+§§ 97–98 — Critical Notes
+=========================
+
+.. rubric:: Golden Section by Compass Alone
 
 Witness & Folio Provenance
 --------------------------

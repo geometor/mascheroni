@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 67: Repeated Binary Subdivision
-:nav_title: § 67: Binary Subdivision
-:breadcrumb_title: § 67: Binary Subdivision
+:title: § 67
+:nav_title: § 67
+:breadcrumb_title: § 67
 :folio: 0059
 :folios: 0059, 0060, 0061
 :page: 34
@@ -12,9 +12,9 @@
 .. _mascheroni-03-book-03-03-sec-67-binary-en:
 .. _mascheroni-libro-3-sec-67-en:
 
-=================================
-§ 67: Repeated Binary Subdivision
-=================================
+====
+§ 67
+====
 
 **67.** *Prob.* To continue subdividing into two equal parts by the simplest construction (fig. 18), :math:`AM` at :math:`N`, :math:`AN` at :math:`O`, etc., to infinity.
 

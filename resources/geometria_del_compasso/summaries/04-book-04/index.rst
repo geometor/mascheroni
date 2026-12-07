@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book IV: Addition, Perpendiculars & Parallels (§§ 71–85)
+:title: Book IV: Of the Addition and Subtraction of Distances; of the Position of Perpendiculars and Parallels — Summary
 
 .. _geometria_del_compasso-04-book-04-summary:
 
-Summary — Book IV: Addition, Perpendiculars & Parallels (§§ 71–85)
-==================================================================
+Book IV: Of the Addition and Subtraction of Distances; of the Position of Perpendiculars and Parallels — Summary
+================================================================================================================
+
+.. rubric:: Collinear Arithmetic, Perpendiculars, Parallels & Incidence Tests (§§ 71–85)
 
 .. summary::
 

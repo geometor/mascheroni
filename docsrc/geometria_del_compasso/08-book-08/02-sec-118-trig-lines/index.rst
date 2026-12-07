@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 118–123: Angle Bisection & Trigonometric Lines
-:nav_title: §§ 118–123: Sine, Cosine, Tangent
-:breadcrumb_title: §§ 118–123: Sine, Cosine, Tangent
+:title: §§ 118–123
+:nav_title: §§ 118–123
+:breadcrumb_title: §§ 118–123
 :folio: 0090
 :folios: 0090, 0091, 0092, 0093
 :page: 65
@@ -11,9 +11,9 @@
 
 .. _mascheroni-08-book-08-02-sec-118-trig-lines-en:
 
-=================================================
-§§ 118–123: Angle Bisection & Trigonometric Lines
-=================================================
+==========
+§§ 118–123
+==========
 
 **118. Problem.** To bisect the angle :math:`BAC` (fig. 54) given only by the three points :math:`B, A, C` in which :math:`A` is unequally distant from :math:`B` and from :math:`C`.
 

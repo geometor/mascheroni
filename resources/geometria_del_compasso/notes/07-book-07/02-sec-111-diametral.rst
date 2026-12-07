@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: § 111: Line–Circle Intersection Through the Center — Critical Notes
-:nav_title: § 111: Diametral Intersection
-:breadcrumb_title: § 111: Diametral Intersection
+:title: § 111 — Critical Notes
+:nav_title: § 111
+:breadcrumb_title: § 111
 :folio: 0086
 :folios: 0086
 :page: 61
@@ -10,9 +10,11 @@
 
 .. _mascheroni-07-book-07-02-sec-111-diametral-notes:
 
-===================================================================
-§ 111: Line–Circle Intersection Through the Center — Critical Notes
-===================================================================
+======================
+§ 111 — Critical Notes
+======================
+
+.. rubric:: Line–Circle Intersection Through the Center
 
 Witness & Folio Provenance
 --------------------------

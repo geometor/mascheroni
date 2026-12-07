@@ -99,7 +99,16 @@ def test_source_first_resources_completeness() -> None:
 
     for sec in smap["sections"]:
         for leaf in sec["leaves"]:
-            for key in ("order", "nav_title", "breadcrumb_title", "page", "tracks", "anchors_it"):
+            for key in (
+                "order",
+                "nav_title",
+                "breadcrumb_title",
+                "nav_title_it",
+                "breadcrumb_title_it",
+                "page",
+                "tracks",
+                "anchors_it",
+            ):
                 assert key in leaf and leaf[key], f"Missing {key!r} on leaf {leaf['path']}"
 
 

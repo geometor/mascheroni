@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 108–109: Acute-Angle Refinement & Alternative Root Scheme
-:nav_title: §§ 108–109: Precision Refinement
-:breadcrumb_title: §§ 108–109: Precision Refinement
+:title: §§ 108–109
+:nav_title: §§ 108–109
+:breadcrumb_title: §§ 108–109
 :folio: 0084
 :folios: 0084, 0085
 :page: 58
@@ -11,9 +11,9 @@
 
 .. _mascheroni-06-book-06-03-sec-108-precision-roots-en:
 
-============================================================
-§§ 108–109: Acute-Angle Refinement & Alternative Root Scheme
-============================================================
+==========
+§§ 108–109
+==========
 
 **108.** In the preceding construction, care was taken to employ as much as possible the first compass of opening :math:`= 1`, with which the circumference :math:`BDd` was described, which, preserving the fundamental opening, deserves more trust than the others.
 Likewise, it was desired to employ only the three most notable first compasses (§ 107). This caused a few intersections of the arcs to turn out at somewhat acute angles, such as those of points :math:`S, s, O, o`, and even more those of points :math:`L` and :math:`l`. Whoever wishes to have all angles of intersection closer to a right angle may use the following

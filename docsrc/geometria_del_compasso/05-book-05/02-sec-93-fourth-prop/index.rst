@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 93–95: Concentric Fourth Proportional
-:nav_title: §§ 93–95: Fourth Proportional
-:breadcrumb_title: §§ 93–95: Fourth Proportional
+:title: §§ 93–95
+:nav_title: §§ 93–95
+:breadcrumb_title: §§ 93–95
 :folio: 0073
 :folios: 0073, 0074
 :page: 48
@@ -11,9 +11,9 @@
 
 .. _mascheroni-05-book-05-02-sec-93-fourth-prop-en:
 
-========================================
-§§ 93–95: Concentric Fourth Proportional
-========================================
+========
+§§ 93–95
+========
 
 **93.** To find the fourth proportional to the three distances :math:`PQ, RS, TV` (fig. 39).
 

@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: Archival Table of Contents (Indice)
-:nav_title: Archival Indice
-:breadcrumb_title: Archival Indice
+:title: Index
+:nav_title: Index
+:breadcrumb_title: Index
 :folio: 0177
 :folios: 0177
 :page: 152
@@ -11,11 +11,9 @@
 
 .. _mascheroni-13-index-01-indice-en:
 
-===================================
-Archival Table of Contents (Indice)
-===================================
-
-**INDEX**
+=====
+Index
+=====
 
 * *Lorenzo Mascheroni and his mathematical works* — Page III
 * *To Bonaparte the Italic* — Page 1

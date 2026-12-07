@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 82–85: Collinearity, Right-Angle & Parallel Tests — Critical Notes
-:nav_title: §§ 82–85: Incidence Tests
-:breadcrumb_title: §§ 82–85: Incidence Tests
+:title: §§ 82–85 — Critical Notes
+:nav_title: §§ 82–85
+:breadcrumb_title: §§ 82–85
 :folio: 0069
 :folios: 0069, 0070, 0071
 :page: 44
@@ -10,9 +10,11 @@
 
 .. _mascheroni-04-book-04-05-sec-82-tests-notes:
 
-=====================================================================
-§§ 82–85: Collinearity, Right-Angle & Parallel Tests — Critical Notes
-=====================================================================
+=========================
+§§ 82–85 — Critical Notes
+=========================
+
+.. rubric:: Collinearity, Right-Angle & Parallel Tests
 
 Witness & Folio Provenance
 --------------------------

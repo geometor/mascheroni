@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: § 111: Line–Circle Intersection Through the Center
-:nav_title: § 111: Diametral Intersection
-:breadcrumb_title: § 111: Diametral Intersection
+:title: § 111
+:nav_title: § 111
+:breadcrumb_title: § 111
 :folio: 0086
 :folios: 0086
 :page: 61
@@ -11,9 +11,9 @@
 
 .. _mascheroni-07-book-07-02-sec-111-diametral-en:
 
-==================================================
-§ 111: Line–Circle Intersection Through the Center
-==================================================
+=====
+§ 111
+=====
 
 **111. Problem.** Given an arc :math:`BCD` described with center :math:`A` (fig. 48); to find the two points where the straight line passing through :math:`A` and another given point :math:`L` cuts the circumference.
 

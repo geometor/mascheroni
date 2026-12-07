@@ -3,16 +3,16 @@
 :order: 4
 :folio: 0046
 :folios: 0046, 0047
-:title: §§ 23–26: Parallelogrammi e teorema della mediana (Apollonio)
-:nav_title: §§ 23–26: Parallelograms & Medians
-:breadcrumb_title: §§ 23–26: Parallelograms & Medians
+:title: §§ 23–26
+:nav_title: §§ 23–26
+:breadcrumb_title: §§ 23–26
 :page: 17
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-01-book-01-04-sec-23-parallelograms-it:
 
-§§ 23–26: Parallelogrammi e teorema della mediana (Apollonio)
-=============================================================
+§§ 23–26
+========
 
 **23.** *Lemma.* Se si :math:`AB = AC = BD`; e :math:`AD = BC`; sarà (fig. 5) :math:`DC \cdot AB = (AB)^2 - (AD)^2`.
 

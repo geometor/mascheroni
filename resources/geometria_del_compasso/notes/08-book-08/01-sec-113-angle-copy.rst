@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 113–117: Copying, Multiplying & Testing Angles — Critical Notes
-:nav_title: §§ 113–117: Angle Operations
-:breadcrumb_title: §§ 113–117: Angle Operations
+:title: §§ 113–117 — Critical Notes
+:nav_title: §§ 113–117
+:breadcrumb_title: §§ 113–117
 :folio: 0088
 :folios: 0088, 0089
 :page: 63
@@ -10,9 +10,11 @@
 
 .. _mascheroni-08-book-08-01-sec-113-angle-copy-notes:
 
-==================================================================
-§§ 113–117: Copying, Multiplying & Testing Angles — Critical Notes
-==================================================================
+===========================
+§§ 113–117 — Critical Notes
+===========================
+
+.. rubric:: Copying, Multiplying & Testing Angles
 
 Witness & Folio Provenance
 --------------------------

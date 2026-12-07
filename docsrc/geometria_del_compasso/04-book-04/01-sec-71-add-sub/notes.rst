@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 71–75: Addition & Subtraction of Distances — Critical Notes
-:nav_title: §§ 71–75: Add & Subtract
-:breadcrumb_title: §§ 71–75: Add & Subtract
+:title: §§ 71–75 — Critical Notes
+:nav_title: §§ 71–75
+:breadcrumb_title: §§ 71–75
 :folio: 0065
 :folios: 0065, 0066
 :page: 40
@@ -10,9 +10,11 @@
 
 .. _mascheroni-04-book-04-01-sec-71-add-sub-notes:
 
-==============================================================
-§§ 71–75: Addition & Subtraction of Distances — Critical Notes
-==============================================================
+=========================
+§§ 71–75 — Critical Notes
+=========================
+
+.. rubric:: Addition & Subtraction of Distances
 
 Witness & Folio Provenance
 --------------------------
@@ -32,32 +34,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0065``
-     - 40
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0065.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0065.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0065.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0065.json>`_
-   * - ``0066``
-     - 41
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0066.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0066.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0066.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0066.json>`_
-   * - ``0067``
-     - 42
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0067.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0067.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0067.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0067.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/04-book-04/01-sec-71-add-sub <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/04-book-04/01-sec-71-add-sub>`_.
+   **Archival Provenance:** Folios ``0065``–``0067`` (pp. 40–42) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/04-book-04/01-sec-71-add-sub>`_.
 
 .. END_FOLIO_PROVENANCE

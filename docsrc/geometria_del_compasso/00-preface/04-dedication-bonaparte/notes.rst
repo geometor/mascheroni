@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: Dedication to Bonaparte — Critical Notes
-:nav_title: Dedication to Bonaparte
-:breadcrumb_title: Dedication to Bonaparte
+:title: To Bonaparte the Italic — Critical Notes
+:nav_title: To Bonaparte the Italic
+:breadcrumb_title: To Bonaparte the Italic
 :folio: 0030
 :folios: 0030, 0031
 :page: 1
@@ -12,8 +12,10 @@
 .. _mascheroni-dedica-notes:
 
 ========================================
-Dedication to Bonaparte — Critical Notes
+To Bonaparte the Italic — Critical Notes
 ========================================
+
+.. rubric:: Mascheroni's Hendecasyllabic Verse Dedication to Napoleon Bonaparte
 
 Witness & Folio Provenance
 --------------------------
@@ -27,24 +29,8 @@ Folio ``0030`` is printed page ``1`` (beginning the exact offset ``F = P + 29`` 
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0030``
-     - 1
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0030.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0030.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0030.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/00-preface/04-dedication-bonaparte <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/00-preface/04-dedication-bonaparte>`_.
+   **Archival Provenance:** Folio ``0030`` (p. 1) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/00-preface/04-dedication-bonaparte>`_.
 
 .. END_FOLIO_PROVENANCE

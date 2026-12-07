@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 23–26: Parallelograms & Apollonius's Theorem — Critical Notes
-:nav_title: §§ 23–26: Parallelograms & Medians
-:breadcrumb_title: §§ 23–26: Parallelograms & Medians
+:title: §§ 23–26 — Critical Notes
+:nav_title: §§ 23–26
+:breadcrumb_title: §§ 23–26
 :folio: 0046
 :folios: 0046, 0047
 :page: 17
@@ -10,9 +10,11 @@
 
 .. _mascheroni-01-book-01-04-sec-23-parallelograms-notes:
 
-================================================================
-§§ 23–26: Parallelograms & Apollonius's Theorem — Critical Notes
-================================================================
+=========================
+§§ 23–26 — Critical Notes
+=========================
+
+.. rubric:: Parallelograms & Apollonius's Theorem
 
 Witness & Folio Provenance
 --------------------------

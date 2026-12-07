@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: § 111: Line–Circle Intersection Through the Center — Critical Notes
-:nav_title: § 111: Diametral Intersection
-:breadcrumb_title: § 111: Diametral Intersection
+:title: § 111 — Critical Notes
+:nav_title: § 111
+:breadcrumb_title: § 111
 :folio: 0086
 :folios: 0086
 :page: 61
@@ -10,9 +10,11 @@
 
 .. _mascheroni-07-book-07-02-sec-111-diametral-notes:
 
-===================================================================
-§ 111: Line–Circle Intersection Through the Center — Critical Notes
-===================================================================
+======================
+§ 111 — Critical Notes
+======================
+
+.. rubric:: Line–Circle Intersection Through the Center
 
 Witness & Folio Provenance
 --------------------------
@@ -31,24 +33,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0086``
-     - 61
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0086.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0086.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0086.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0086.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/07-book-07/02-sec-111-diametral <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/07-book-07/02-sec-111-diametral>`_.
+   **Archival Provenance:** Folio ``0086`` (p. 61) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/07-book-07/02-sec-111-diametral>`_.
 
 .. END_FOLIO_PROVENANCE

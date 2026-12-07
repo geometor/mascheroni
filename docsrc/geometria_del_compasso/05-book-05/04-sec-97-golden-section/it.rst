@@ -3,16 +3,16 @@
 :order: 4
 :folio: 0075
 :folios: 0075
-:title: §§ 97–98: Dividere una distanza in estrema e media ragione (Fig. 41)
-:nav_title: §§ 97–98: Golden Section
-:breadcrumb_title: §§ 97–98: Golden Section
+:title: §§ 97–98
+:nav_title: §§ 97–98
+:breadcrumb_title: §§ 97–98
 :page: 50
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-05-book-05-04-sec-97-golden-section-it:
 
-§§ 97–98: Dividere una distanza in estrema e media ragione (Fig. 41)
-====================================================================
+§§ 97–98
+========
 
 **97.** *Prob.* Dividere la :math:`AB` (fig. 41) in estrema e media ragione.
 

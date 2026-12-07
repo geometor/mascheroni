@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 151–160: Compass Proofs of Trigonometric Identities
-:nav_title: §§ 151–160: Trig Identities
-:breadcrumb_title: §§ 151–160: Trig Identities
+:title: §§ 151–160
+:nav_title: §§ 151–160
+:breadcrumb_title: §§ 151–160
 :folio: 0111
 :folios: 0111, 0112, 0113, 0114, 0115
 :page: 86
@@ -11,9 +11,9 @@
 
 .. _mascheroni-11-book-11-01-sec-151-trigonometry-en:
 
-======================================================
-§§ 151–160: Compass Proofs of Trigonometric Identities
-======================================================
+==========
+§§ 151–160
+==========
 
 **BOOK ELEVENTH** — *VARIOUS PROBLEMS*
 

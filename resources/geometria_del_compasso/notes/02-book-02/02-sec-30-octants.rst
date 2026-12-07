@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 30–35: Division into 8, 12, and 24 Parts — Critical Notes
-:nav_title: §§ 30–35: 8, 12, 24 Parts
-:breadcrumb_title: §§ 30–35: 8, 12, 24 Parts
+:title: §§ 30–35 — Critical Notes
+:nav_title: §§ 30–35
+:breadcrumb_title: §§ 30–35
 :folio: 0049
 :folios: 0049, 0050
 :page: 20
@@ -10,9 +10,11 @@
 
 .. _mascheroni-02-book-02-02-sec-30-octants-notes:
 
-============================================================
-§§ 30–35: Division into 8, 12, and 24 Parts — Critical Notes
-============================================================
+=========================
+§§ 30–35 — Critical Notes
+=========================
+
+.. rubric:: Division into 8, 12, and 24 Parts
 
 Witness & Folio Provenance
 --------------------------

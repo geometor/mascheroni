@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 67: Repeated Binary Subdivision — Critical Notes
-:nav_title: § 67: Binary Subdivision
-:breadcrumb_title: § 67: Binary Subdivision
+:title: § 67 — Critical Notes
+:nav_title: § 67
+:breadcrumb_title: § 67
 :folio: 0059
 :folios: 0059, 0060
 :page: 34
@@ -11,9 +11,11 @@
 .. _mascheroni-03-book-03-03-sec-67-binary-notes:
 .. _mascheroni-libro-3-sec-67-notes:
 
-==================================================
-§ 67: Repeated Binary Subdivision — Critical Notes
-==================================================
+=====================
+§ 67 — Critical Notes
+=====================
+
+.. rubric:: Repeated Binary Subdivision
 
 Witness & Folio Provenance
 --------------------------

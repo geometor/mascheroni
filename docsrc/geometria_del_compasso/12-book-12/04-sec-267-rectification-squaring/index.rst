@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 267–272: Circle Rectification, Radian Arc & Squaring (√π)
-:nav_title: §§ 267–272: Rectification & √π
-:breadcrumb_title: §§ 267–272: Rectification & √π
+:title: §§ 267–272
+:nav_title: §§ 267–272
+:breadcrumb_title: §§ 267–272
 :folio: 0168
 :folios: 0168, 0169, 0170, 0171
 :page: 143
@@ -11,9 +11,9 @@
 
 .. _mascheroni-12-book-12-04-sec-267-rectification-squaring-en:
 
-============================================================
-§§ 267–272: Circle Rectification, Radian Arc & Squaring (√π)
-============================================================
+==========
+§§ 267–272
+==========
 
 **267. Problem.** In a circle (Fig. 101) of given radius :math:`AB`, to find a chord :math:`Bb` approximately equal to one quarter of the circumference.
 

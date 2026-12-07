@@ -1,6 +1,6 @@
 :order: 1
 :layout: book
-:title: Portrait & Centenary Title Page — Critical Notes
+:title: Portrait & Title Page — Critical Notes
 :nav_title: Portrait & Title Page
 :breadcrumb_title: Portrait & Title Page
 :folio: 0001
@@ -10,9 +10,11 @@
 
 .. _mascheroni-00-preface-01-portrait-title-notes:
 
-================================================
-Portrait & Centenary Title Page — Critical Notes
-================================================
+======================================
+Portrait & Title Page — Critical Notes
+======================================
+
+.. rubric:: Frontispiece Portrait & 1901 Palermo Centenary Title Page
 
 Witness & Folio Provenance
 --------------------------

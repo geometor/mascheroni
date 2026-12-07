@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 71–75: Addition & Subtraction of Distances — Critical Notes
-:nav_title: §§ 71–75: Add & Subtract
-:breadcrumb_title: §§ 71–75: Add & Subtract
+:title: §§ 71–75 — Critical Notes
+:nav_title: §§ 71–75
+:breadcrumb_title: §§ 71–75
 :folio: 0065
 :folios: 0065, 0066
 :page: 40
@@ -10,9 +10,11 @@
 
 .. _mascheroni-04-book-04-01-sec-71-add-sub-notes:
 
-==============================================================
-§§ 71–75: Addition & Subtraction of Distances — Critical Notes
-==============================================================
+=========================
+§§ 71–75 — Critical Notes
+=========================
+
+.. rubric:: Addition & Subtraction of Distances
 
 Witness & Folio Provenance
 --------------------------

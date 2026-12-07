@@ -3,17 +3,17 @@
 :order: 1
 :folio: 0040
 :folios: 0040, 0041
-:title: §§ 1–5: Principî e operazioni fondamentali del compasso
-:nav_title: §§ 1–5: Principles
-:breadcrumb_title: §§ 1–5: Principles
+:title: §§ 1–5
+:nav_title: §§ 1–5
+:breadcrumb_title: §§ 1–5
 :page: 11
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-01-book-01-01-sec-01-definitions-it:
 .. _mascheroni-libro-1-sec-1-it:
 
-§§ 1–5: Principî e operazioni fondamentali del compasso
-=======================================================
+§§ 1–5
+======
 
 **LIBRO PRIMO**
 

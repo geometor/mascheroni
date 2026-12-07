@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 193–214: Fundamental Chord Equations & Sexagesimal Degrees — Critical Notes
-:nav_title: §§ 193–214: Chord Equations
-:breadcrumb_title: §§ 193–214: Chord Equations
+:title: §§ 193–214 — Critical Notes
+:nav_title: §§ 193–214
+:breadcrumb_title: §§ 193–214
 :folio: 0145
 :folios: 0145, 0146, 0147, 0148, 0149, 0150, 0151
 :page: 120
@@ -10,9 +10,11 @@
 
 .. _mascheroni-12-book-12-01-sec-193-approx-equations-notes:
 
-==============================================================================
-§§ 193–214: Fundamental Chord Equations & Sexagesimal Degrees — Critical Notes
-==============================================================================
+===========================
+§§ 193–214 — Critical Notes
+===========================
+
+.. rubric:: Fundamental Chord Equations & Sexagesimal Degrees
 
 Witness & Folio Provenance
 --------------------------

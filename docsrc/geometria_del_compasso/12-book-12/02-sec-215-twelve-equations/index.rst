@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 215–235: The Twelve Logarithmic Graduation Equations
-:nav_title: §§ 215–235: Twelve Equations
-:breadcrumb_title: §§ 215–235: Twelve Equations
+:title: §§ 215–235
+:nav_title: §§ 215–235
+:breadcrumb_title: §§ 215–235
 :folio: 0152
 :folios: 0152, 0153, 0154, 0155, 0156, 0157, 0158
 :page: 127
@@ -11,9 +11,9 @@
 
 .. _mascheroni-12-book-12-02-sec-215-twelve-equations-en:
 
-=======================================================
-§§ 215–235: The Twelve Logarithmic Graduation Equations
-=======================================================
+==========
+§§ 215–235
+==========
 
 **215.** More limited are equations (5) and (6). For in (5) one cannot employ arcs :math:`B'` whose chord is less than :math:`bf`, nor greater than :math:`bF`; likewise in (6) all arcs :math:`E'` of chord less than :math:`eF` and greater than :math:`ef` are excluded.
 

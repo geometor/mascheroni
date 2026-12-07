@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: Dedication to Bonaparte
-:nav_title: Dedication to Bonaparte
-:breadcrumb_title: Dedication to Bonaparte
+:title: To Bonaparte the Italic
+:nav_title: To Bonaparte the Italic
+:breadcrumb_title: To Bonaparte the Italic
 :folio: 0030
 :folios: 0030
 :page: 1
@@ -13,7 +13,7 @@
 .. _mascheroni-dedica-en:
 
 =======================
-Dedication to Bonaparte
+To Bonaparte the Italic
 =======================
 
 **TO BONAPARTE THE ITALIC**

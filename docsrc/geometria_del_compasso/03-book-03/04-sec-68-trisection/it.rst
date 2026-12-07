@@ -3,17 +3,17 @@
 :order: 4
 :folio: 0061
 :folios: 0061, 0062
-:title: § 68: Dividere in tre parti eguali una distanza data (Fig. 20)
-:nav_title: § 68: Distance Trisection
-:breadcrumb_title: § 68: Distance Trisection
+:title: § 68
+:nav_title: § 68
+:breadcrumb_title: § 68
 :page: 36
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-03-book-03-04-sec-68-trisection-it:
 .. _mascheroni-libro-3-sec-68-it:
 
-§ 68: Dividere in tre parti eguali una distanza data (Fig. 20)
-==============================================================
+§ 68
+====
 
 **68.** *Prob.* Dividere in tre parti eguali la distanza :math:`AB`.
 

@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book VIII: Angles & Trigonometric Lines (§§ 113–123)
+:title: Book VIII: Of the Construction, Multiplication, and Division of Angles and of Trigonometric Lines — Summary
 
 .. _geometria_del_compasso-08-book-08-summary:
 
-Summary — Book VIII: Angles & Trigonometric Lines (§§ 113–123)
-==============================================================
+Book VIII: Of the Construction, Multiplication, and Division of Angles and of Trigonometric Lines — Summary
+===========================================================================================================
+
+.. rubric:: Angle Transfer, Bisection & Sine, Cosine, Tangent, Secant Constructions (§§ 113–123)
 
 .. summary::
 

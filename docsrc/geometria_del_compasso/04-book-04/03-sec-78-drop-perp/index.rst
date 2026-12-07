@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 78–79: Dropping a Perpendicular & Orthogonal Reflection
-:nav_title: §§ 78–79: Drop Perpendicular
-:breadcrumb_title: §§ 78–79: Drop Perpendicular
+:title: §§ 78–79
+:nav_title: §§ 78–79
+:breadcrumb_title: §§ 78–79
 :folio: 0068
 :folios: 0068
 :page: 43
@@ -11,9 +11,9 @@
 
 .. _mascheroni-04-book-04-03-sec-78-drop-perp-en:
 
-==========================================================
-§§ 78–79: Dropping a Perpendicular & Orthogonal Reflection
-==========================================================
+========
+§§ 78–79
+========
 
 **78.** *Prob.* Given the two endpoints of a straight line :math:`AB` and a point :math:`D` outside it, to find another point :math:`E` (fig. 28) which determines the position of :math:`DE` perpendicular to :math:`AB`, and the point :math:`M` where it cuts it.
 

@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0093
 :folios: 0093, 0094, 0095
-:title: §§ 124–127: Costruzione di figure simili in data ragione di aree (Fig. 58)
-:nav_title: §§ 124–127: Similar Figures
-:breadcrumb_title: §§ 124–127: Similar Figures
+:title: §§ 124–127
+:nav_title: §§ 124–127
+:breadcrumb_title: §§ 124–127
 :page: 68
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-09-book-09-01-sec-124-similar-it:
 
-§§ 124–127: Costruzione di figure simili in data ragione di aree (Fig. 58)
-==========================================================================
+§§ 124–127
+==========
 
 **LIBRO NONO**
 

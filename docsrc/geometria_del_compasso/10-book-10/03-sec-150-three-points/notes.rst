@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 150: Circumcenter Through Three Points & Steiner Duality — Critical Notes
-:nav_title: § 150: Circumcenter & Duality
-:breadcrumb_title: § 150: Circumcenter & Duality
+:title: § 150 — Critical Notes
+:nav_title: § 150
+:breadcrumb_title: § 150
 :folio: 0111
 :folios: 0111
 :page: 86
@@ -10,9 +10,11 @@
 
 .. _mascheroni-10-book-10-03-sec-150-three-points-notes:
 
-===========================================================================
-§ 150: Circumcenter Through Three Points & Steiner Duality — Critical Notes
-===========================================================================
+======================
+§ 150 — Critical Notes
+======================
+
+.. rubric:: Circumcenter Through Three Points & Steiner Duality
 
 Witness & Folio Provenance
 --------------------------
@@ -32,24 +34,8 @@ Paired Visual Assets
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0111``
-     - 86
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/mascheroni/main/resources/geometria_del_compasso/folios/0111.png>`_ · `Transcription (.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0111.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0111.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/mascheroni/blob/main/resources/geometria_del_compasso/folios/0111.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometria_del_compasso/10-book-10/03-sec-150-three-points <https://github.com/geometor/mascheroni/blob/main/docsrc/geometria_del_compasso/10-book-10/03-sec-150-three-points>`_.
+   **Archival Provenance:** Folio ``0111`` (p. 86) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/mascheroni/tree/main/resources/geometria_del_compasso/folios>`_ · `Edit this unit <https://github.com/geometor/mascheroni/tree/main/docsrc/geometria_del_compasso/10-book-10/03-sec-150-three-points>`_.
 
 .. END_FOLIO_PROVENANCE

@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 36–39: Chord Lemmas & 48-Part Division — Critical Notes
-:nav_title: §§ 36–39: 48-Part Division
-:breadcrumb_title: §§ 36–39: 48-Part Division
+:title: §§ 36–39 — Critical Notes
+:nav_title: §§ 36–39
+:breadcrumb_title: §§ 36–39
 :folio: 0051
 :folios: 0051, 0052
 :page: 22
@@ -10,9 +10,11 @@
 
 .. _mascheroni-02-book-02-03-sec-36-chords-48-notes:
 
-==========================================================
-§§ 36–39: Chord Lemmas & 48-Part Division — Critical Notes
-==========================================================
+=========================
+§§ 36–39 — Critical Notes
+=========================
+
+.. rubric:: Chord Lemmas & 48-Part Division
 
 Witness & Folio Provenance
 --------------------------

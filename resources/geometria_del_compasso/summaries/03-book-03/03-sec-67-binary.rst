@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: § 67: Repeated Binary Subdivision — Summary
-:nav_title: § 67: Binary Subdivision
-:breadcrumb_title: § 67: Binary Subdivision
+:title: § 67 — Summary
+:nav_title: § 67
+:breadcrumb_title: § 67
 :folio: 0059
 :folios: 0059
 :page: 34
@@ -11,8 +11,10 @@
 .. _mascheroni-03-book-03-03-sec-67-binary-summary:
 .. _mascheroni-libro-3-sec-67-summary:
 
-===========================================
-§ 67: Repeated Binary Subdivision — Summary
-===========================================
+==============
+§ 67 — Summary
+==============
+
+.. rubric:: Repeated Binary Subdivision
 
 Efficient dyadic subdivision (:math:`2^{-k}\,AB`, § 67, Fig. 19) reusing a shared doubling axis across Solutions I–III.

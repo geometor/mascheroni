@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 86–92: Third Proportional & Iterative Doubling — Summary
-:nav_title: §§ 86–92: Third Proportional
-:breadcrumb_title: §§ 86–92: Third Proportional
+:title: §§ 86–92 — Summary
+:nav_title: §§ 86–92
+:breadcrumb_title: §§ 86–92
 :folio: 0071
 :folios: 0071
 :page: 46
@@ -10,8 +10,10 @@
 
 .. _mascheroni-05-book-05-01-sec-86-third-prop-summary:
 
-===========================================================
-§§ 86–92: Third Proportional & Iterative Doubling — Summary
-===========================================================
+==================
+§§ 86–92 — Summary
+==================
+
+.. rubric:: Third Proportional & Iterative Doubling
 
 Complete compass-only construction of the third proportional :math:`x = b^2/a` across all magnitude regimes (§§ 86–92, Figs. 35–38), directly anticipating circular inversion.

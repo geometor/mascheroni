@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: §§ 69–70: Division into Any Number of Equal Parts
-:nav_title: §§ 69–70: n-Part Division
-:breadcrumb_title: §§ 69–70: n-Part Division
+:title: §§ 69–70
+:nav_title: §§ 69–70
+:breadcrumb_title: §§ 69–70
 :folio: 0062
 :folios: 0062, 0063, 0064
 :page: 37
@@ -11,9 +11,9 @@
 
 .. _mascheroni-03-book-03-05-sec-69-n-division-en:
 
-=================================================
-§§ 69–70: Division into Any Number of Equal Parts
-=================================================
+========
+§§ 69–70
+========
 
 **69.** *Prob.* To divide a distance :math:`AB` into any number of equal parts.
 

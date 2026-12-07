@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 128–134: Inscribed & Circumscribed Regular Polygons — Summary
-:nav_title: §§ 128–134: Inscribed & Circumscribed
-:breadcrumb_title: §§ 128–134: Inscribed & Circumscribed
+:title: §§ 128–134 — Summary
+:nav_title: §§ 128–134
+:breadcrumb_title: §§ 128–134
 :folio: 0095
 :folios: 0095
 :page: 70
@@ -10,8 +10,10 @@
 
 .. _mascheroni-09-book-09-02-sec-128-inscribed-summary:
 
-================================================================
-§§ 128–134: Inscribed & Circumscribed Regular Polygons — Summary
-================================================================
+====================
+§§ 128–134 — Summary
+====================
+
+.. rubric:: Inscribed & Circumscribed Regular Polygons
 
 Inscribed and circumscribed regular polygons by compass alone (§§ 128–134, Figs. 59–62), including 4-arc square circumscription (§ 132).

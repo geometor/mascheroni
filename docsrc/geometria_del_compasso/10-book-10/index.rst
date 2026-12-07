@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 11
-:nav_title: Book X: Centers
-:breadcrumb_title: Book X: Centers
-:title: Book X: Determination of Centers & Napoleon's Problem
+:nav_title: Book X: Of Centers
+:breadcrumb_title: Book X: Of Centers
+:title: Book X: Of Centers
 :folios: 0107
 :folio: 0107
 :page: 82
@@ -16,10 +16,10 @@
 .. _mascheroni-libro-10-summary:
 .. _mascheroni-libro-10-notes:
 
-Book X: Determination of Centers & Napoleon's Problem
-=====================================================
+Book X: Of Centers
+==================
 
-.. rubric:: *Libro Decimo: Dei centri (§§ 143–150)*
+.. rubric:: *Libro Decimo: Dei centri*
 
 .. collection::
    :sort: order

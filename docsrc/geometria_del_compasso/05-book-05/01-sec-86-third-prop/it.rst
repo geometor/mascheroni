@@ -3,16 +3,16 @@
 :order: 1
 :folio: 0071
 :folios: 0071, 0072, 0073
-:title: §§ 86–92: Terza proporzionale e casi di raddoppiamento iterativo
-:nav_title: §§ 86–92: Third Proportional
-:breadcrumb_title: §§ 86–92: Third Proportional
+:title: §§ 86–92
+:nav_title: §§ 86–92
+:breadcrumb_title: §§ 86–92
 :page: 46
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
 
 .. _mascheroni-05-book-05-01-sec-86-third-prop-it:
 
-§§ 86–92: Terza proporzionale e casi di raddoppiamento iterativo
-================================================================
+§§ 86–92
+========
 
 **LIBRO QUINTO**
 

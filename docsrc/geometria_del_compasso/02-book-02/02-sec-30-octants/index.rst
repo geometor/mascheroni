@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 30–35: Division into 8, 12, and 24 Parts
-:nav_title: §§ 30–35: 8, 12, 24 Parts
-:breadcrumb_title: §§ 30–35: 8, 12, 24 Parts
+:title: §§ 30–35
+:nav_title: §§ 30–35
+:breadcrumb_title: §§ 30–35
 :folio: 0049
 :folios: 0049, 0050
 :page: 20
@@ -11,9 +11,9 @@
 
 .. _mascheroni-02-book-02-02-sec-30-octants-en:
 
-===========================================
-§§ 30–35: Division into 8, 12, and 24 Parts
-===========================================
+========
+§§ 30–35
+========
 
 **30.** *Prob.* To divide a circumference into eight equal parts.
 

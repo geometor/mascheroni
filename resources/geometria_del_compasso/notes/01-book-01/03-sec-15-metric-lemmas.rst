@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 15–22: Isosceles & Chord Metric Identities — Critical Notes
-:nav_title: §§ 15–22: Metric Identities
-:breadcrumb_title: §§ 15–22: Metric Identities
+:title: §§ 15–22 — Critical Notes
+:nav_title: §§ 15–22
+:breadcrumb_title: §§ 15–22
 :folio: 0045
 :folios: 0045, 0046
 :page: 16
@@ -10,9 +10,11 @@
 
 .. _mascheroni-01-book-01-03-sec-15-metric-lemmas-notes:
 
-==============================================================
-§§ 15–22: Isosceles & Chord Metric Identities — Critical Notes
-==============================================================
+=========================
+§§ 15–22 — Critical Notes
+=========================
+
+.. rubric:: Isosceles & Chord Metric Identities
 
 Witness & Folio Provenance
 --------------------------

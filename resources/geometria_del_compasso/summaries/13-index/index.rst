@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Archival Table of Contents (Indice)
+:title: Index — Summary
 
 .. _geometria_del_compasso-13-index-summary:
 
-Summary — Archival Table of Contents (Indice)
-=============================================
+Index — Summary
+===============
+
+.. rubric:: Original Table of Contents of the 1901 Palermo Centenary Edition
 
 .. summary::
 

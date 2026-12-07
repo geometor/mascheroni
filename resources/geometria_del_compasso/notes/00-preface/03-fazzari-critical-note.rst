@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: Fazzari on Geometrography & Legacy (pp. X–XVI) — Critical Notes
-:nav_title: Fazzari on Geometrography (II)
-:breadcrumb_title: Fazzari on Geometrography (II)
+:title: Lorenzo Mascheroni and His Mathematical Works (II) — Critical Notes
+:nav_title: Mascheroni and His Works (II)
+:breadcrumb_title: Mascheroni and His Works (II)
 :folio: 0023
 :folios: 0023, 0024, 0025, 0026, 0027, 0028, 0029
 :page: X
@@ -10,9 +10,11 @@
 
 .. _mascheroni-00-preface-03-fazzari-critical-note-notes:
 
-===============================================================
-Fazzari on Geometrography & Legacy (pp. X–XVI) — Critical Notes
-===============================================================
+===================================================================
+Lorenzo Mascheroni and His Mathematical Works (II) — Critical Notes
+===================================================================
+
+.. rubric:: Fazzari on Geometrography, Reception, Legacy & Endnotes
 
 Witness & Folio Provenance
 --------------------------

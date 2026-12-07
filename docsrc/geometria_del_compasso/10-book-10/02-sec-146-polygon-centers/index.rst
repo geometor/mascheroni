@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 146–149: Inscribing & Circumscribing Circles to Polygons
-:nav_title: §§ 146–149: Polygon Centers
-:breadcrumb_title: §§ 146–149: Polygon Centers
+:title: §§ 146–149
+:nav_title: §§ 146–149
+:breadcrumb_title: §§ 146–149
 :folio: 0108
 :folios: 0108, 0109, 0110, 0111
 :page: 83
@@ -11,9 +11,9 @@
 
 .. _mascheroni-10-book-10-02-sec-146-polygon-centers-en:
 
-===========================================================
-§§ 146–149: Inscribing & Circumscribing Circles to Polygons
-===========================================================
+==========
+§§ 146–149
+==========
 
 **146.** *Problem. To circumscribe and inscribe a circle to a given equilateral triangle (fig. 72).*
 

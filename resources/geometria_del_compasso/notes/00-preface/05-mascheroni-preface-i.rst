@@ -1,8 +1,8 @@
 :order: 5
 :layout: book
-:title: Mascheroni's Preface: Purpose & Precision — Critical Notes
-:nav_title: Mascheroni Preface (I)
-:breadcrumb_title: Mascheroni Preface (I)
+:title: Preface (I) — Critical Notes
+:nav_title: Preface (I)
+:breadcrumb_title: Preface (I)
 :folio: 0032
 :folios: 0032, 0033, 0034, 0035
 :page: 3
@@ -11,9 +11,11 @@
 .. _mascheroni-00-preface-05-mascheroni-preface-i-notes:
 .. _mascheroni-prefazione-orig-notes:
 
-==========================================================
-Mascheroni's Preface: Purpose & Precision — Critical Notes
-==========================================================
+============================
+Preface (I) — Critical Notes
+============================
+
+.. rubric:: Purpose, Instrumental Precision & Astronomical Quadrants
 
 Witness & Folio Provenance
 --------------------------

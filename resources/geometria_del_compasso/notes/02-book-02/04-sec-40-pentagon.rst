@@ -1,8 +1,8 @@
 :order: 4
 :layout: book
-:title: §§ 40–44: Regular Pentagon, Decagon & 120-Part Circle — Critical Notes
-:nav_title: §§ 40–44: Pentagon & Decagon
-:breadcrumb_title: §§ 40–44: Pentagon & Decagon
+:title: §§ 40–44 — Critical Notes
+:nav_title: §§ 40–44
+:breadcrumb_title: §§ 40–44
 :folio: 0053
 :folios: 0053, 0054
 :page: 24
@@ -10,9 +10,11 @@
 
 .. _mascheroni-02-book-02-04-sec-40-pentagon-notes:
 
-======================================================================
-§§ 40–44: Regular Pentagon, Decagon & 120-Part Circle — Critical Notes
-======================================================================
+=========================
+§§ 40–44 — Critical Notes
+=========================
+
+.. rubric:: Regular Pentagon, Decagon & 120-Part Circle
 
 Witness & Folio Provenance
 --------------------------

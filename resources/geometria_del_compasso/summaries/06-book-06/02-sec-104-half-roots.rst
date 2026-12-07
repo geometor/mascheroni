@@ -1,8 +1,8 @@
 :order: 2
 :layout: book
-:title: §§ 104–107: Half-Roots ½√1 through ½√25 — Summary
-:nav_title: §§ 104–107: Half-Roots
-:breadcrumb_title: §§ 104–107: Half-Roots
+:title: §§ 104–107 — Summary
+:nav_title: §§ 104–107
+:breadcrumb_title: §§ 104–107
 :folio: 0078
 :folios: 0078
 :page: 53
@@ -10,8 +10,10 @@
 
 .. _mascheroni-06-book-06-02-sec-104-half-roots-summary:
 
-=================================================
-§§ 104–107: Half-Roots ½√1 through ½√25 — Summary
-=================================================
+====================
+§§ 104–107 — Summary
+====================
+
+.. rubric:: Half-Roots ½√1 through ½√25
 
 Compact compass lattice generating all 25 half-roots :math:`\frac{1}{2}\sqrt{1}` through :math:`\frac{1}{2}\sqrt{25}` (§§ 104–107, Fig. 45) using only apertures :math:`1, \sqrt{3}, 2`.

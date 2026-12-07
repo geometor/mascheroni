@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Book XII: Problems by Approximation (§§ 193–280)
+:title: Book XII: Problems by Approximation — Summary
 
 .. _geometria_del_compasso-12-book-12-summary:
 
-Summary — Book XII: Problems by Approximation (§§ 193–280)
-==========================================================
+Book XII: Problems by Approximation — Summary
+=============================================
+
+.. rubric:: Circle Graduation, 400-Grad Decimal Division, Rectification, Squaring & Cube Duplication (§§ 193–280)
 
 .. summary::
 

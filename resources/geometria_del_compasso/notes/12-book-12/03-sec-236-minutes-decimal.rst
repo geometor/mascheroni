@@ -1,8 +1,8 @@
 :order: 3
 :layout: book
-:title: §§ 236–266: Arc-Minutes & French 400-Grad Decimal Circle — Critical Notes
-:nav_title: §§ 236–266: Minutes & 400-Grad
-:breadcrumb_title: §§ 236–266: Minutes & 400-Grad
+:title: §§ 236–266 — Critical Notes
+:nav_title: §§ 236–266
+:breadcrumb_title: §§ 236–266
 :folio: 0159
 :folios: 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167
 :page: 134
@@ -10,9 +10,11 @@
 
 .. _mascheroni-12-book-12-03-sec-236-minutes-decimal-notes:
 
-=========================================================================
-§§ 236–266: Arc-Minutes & French 400-Grad Decimal Circle — Critical Notes
-=========================================================================
+===========================
+§§ 236–266 — Critical Notes
+===========================
+
+.. rubric:: Arc-Minutes & French 400-Grad Decimal Circle
 
 Witness & Folio Provenance
 --------------------------

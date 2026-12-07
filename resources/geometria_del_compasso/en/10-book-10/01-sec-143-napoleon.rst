@@ -1,8 +1,8 @@
 :order: 1
 :layout: book
-:title: §§ 143–145: Center of a Given Circle (Napoleon's Problem)
-:nav_title: §§ 143–145: Napoleon's Problem
-:breadcrumb_title: §§ 143–145: Napoleon's Problem
+:title: §§ 143–145
+:nav_title: §§ 143–145
+:breadcrumb_title: §§ 143–145
 :folio: 0107
 :folios: 0107, 0108
 :page: 82
@@ -11,9 +11,9 @@
 
 .. _mascheroni-10-book-10-01-sec-143-napoleon-en:
 
-=========================================================
-§§ 143–145: Center of a Given Circle (Napoleon's Problem)
-=========================================================
+==========
+§§ 143–145
+==========
 
 **BOOK TENTH** — *OF CENTERS*
 
