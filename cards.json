@@ -5610,12 +5610,11 @@
     "geometria_del_compasso/title-it": {
       "id": "geometria_del_compasso/title-it",
       "docname": "geometria_del_compasso/title-it",
-      "type": "book",
+      "type": "witness",
       "title": "La Geometria del Compasso",
       "url": "https://geometor.github.io/mascheroni/geometria_del_compasso/title-it.html",
       "subtitle": "La Geometria del Compasso — Lorenzo Mascheroni (Pavia, 1797 / Palermo, 1901)",
       "kicker": "GEOMETOR • mascheroni",
-      "hero_kicker": "1797",
       "description": "Questa edizione digitale dello Scriptorium GEOMETOR raccoglie integralmente tutti i dodici Libri (§§ 1–280) e l’Indice originale del testimone centenario di Palermo (1901), ripartiti in 55 unità atomiche sincronizzate su quattro tracce…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
