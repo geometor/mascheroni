@@ -1,5 +1,5 @@
 :order: 1
-:type: book
+:type: witness
 :title: La Geometria del Compasso
 :nav_title: La Geometria del Compasso
 :breadcrumb_title: La Geometria del Compasso
