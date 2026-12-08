@@ -243,6 +243,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_6c14b459.webp",
+      "image_thumb": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_300w_6c14b459_thumb_4afe90ce56.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 298,
+      "image_hero": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_300w_6c14b459_hero_99fe453159.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 298,
       "image_alt": "Medallion portrait of Lorenzo Mascheroni (1750–1800), frontispiece of the 1901 Palermo centenary edition",
       "facets": {
         "languages": [
@@ -264,6 +270,12 @@
       "description_source": "empty",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_6c14b459.webp",
+      "image_thumb": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_300w_6c14b459_thumb_4afe90ce56.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 298,
+      "image_hero": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_300w_6c14b459_hero_99fe453159.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 298,
       "image_alt": "Ritratto di Lorenzo Mascheroni (1750–1800), frontespizio dell'edizione centenaria (Palermo, 1901)",
       "facets": {
         "languages": [
@@ -286,6 +298,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_6c14b459.webp",
+      "image_thumb": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_300w_6c14b459_thumb_4afe90ce56.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 298,
+      "image_hero": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_300w_6c14b459_hero_99fe453159.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 298,
       "image_alt": "Medallion portrait of Lorenzo Mascheroni (1750–1800), frontispiece of the 1901 Palermo centenary edition",
       "facets": {
         "languages": [
@@ -308,6 +326,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1_300w_6c14b459.webp",
+      "image_thumb": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_300w_6c14b459_thumb_4afe90ce56.webp",
+      "image_thumb_width": 300,
+      "image_thumb_height": 298,
+      "image_hero": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_300w_6c14b459_hero_99fe453159.webp",
+      "image_hero_width": 300,
+      "image_hero_height": 298,
       "image_alt": "Medallion portrait of Lorenzo Mascheroni (1750–1800), frontispiece of the 1901 Palermo centenary edition",
       "facets": {
         "languages": [
@@ -762,6 +786,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/mascheroni/_static/medallion.svg",
       "image": "https://geometor.github.io/mascheroni/geometria_del_compasso/00-preface/01-portrait-title/0013.g1.png",
+      "image_thumb": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_thumb_7c6005f6f6.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 477,
+      "image_hero": "https://geometor.github.io/mascheroni/_thumbs/0013_g1_hero_c7485c5c6d.webp",
+      "image_hero_width": 688,
+      "image_hero_height": 684,
       "image_alt": "Preface & Dedication to Bonaparte",
       "media_style": "matted-plate",
       "labels": [
