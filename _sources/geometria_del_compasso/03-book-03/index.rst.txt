@@ -4,10 +4,11 @@
 :nav_title: Book III: Distances in a Straight Line
 :breadcrumb_title: Book III: Distances in a Straight Line
 :title: Book III: Of the Multiplication and Division of Distances in a Straight Line
+:subtitle: Collinear Multiples, Bisection & n-Part Division
 :folios: 0057
 :folio: 0057
 :page: 32
-:excerpt: Linear arithmetic along an un-drawn straight line (§§ 64–70): collinear doubling and integer multiples, five compass-only segment bisection solutions, binary subdivision, exact trisection, and general n-part division.
+:excerpt: Along an un-drawn straight line given by two points, I construct integer multiples, five ways to bisect a distance, trisection, and division into any n parts.
 :card_image: 02-sec-66-bisection/0058.g1.svg
 :media_style: vector
 

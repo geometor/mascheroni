@@ -1,13 +1,14 @@
 :order: 4
 :layout: book
 :title: §§ 97–98
+:subtitle: Golden Section by Compass Alone
 :nav_title: §§ 97–98
 :breadcrumb_title: §§ 97–98
 :folio: 0075
 :folios: 0075
 :page: 50
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Divides any given segment in extreme and mean ratio (the Golden Section) by compass alone (§§ 97–98), pairing Mascheroni's construction with Euclid II.11 and VI.30.
+:excerpt: I divide any given straight distance in extreme and mean ratio—so the whole is to the greater part as the greater is to the lesser—by compass alone.
 
 .. _mascheroni-05-book-05-04-sec-97-golden-section-en:
 
@@ -15,7 +16,11 @@
 §§ 97–98
 ========
 
-**97.** *Prob.* To divide :math:`AB` (fig. 41) in extreme and mean ratio.
+.. rubric:: *Libro Quinto · Sezione aurea (§§ 97–98)*
+
+.. enunciation::
+
+   **97.** *Prob.* To divide :math:`AB` (fig. 41) in extreme and mean ratio.
 
 *Sol.* With center :math:`A` and radius :math:`AB`, describe the circle :math:`BDd`. Make :math:`AB = BC = CD = DE = Ed` along its circumference.
 Make :math:`BD = Ba = Ea`. Make :math:`Aa = Db = db`. Then :math:`AB` will be divided at :math:`b` in extreme and mean ratio, and we shall have :math:`BA : Ab :: Ab : bB`.

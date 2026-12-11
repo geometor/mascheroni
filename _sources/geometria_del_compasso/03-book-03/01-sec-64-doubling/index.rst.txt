@@ -1,13 +1,14 @@
 :order: 1
 :layout: book
 :title: §§ 64–65
+:subtitle: Collinear Doubling & Integer Multiples
 :nav_title: §§ 64–65
 :breadcrumb_title: §§ 64–65
 :folio: 0057
 :folios: 0057
 :page: 32
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Doubles a straight distance collinearly (§ 64) in four circles via three hexagon-chord steps around a circle, and iterates the operation to construct arbitrary integer multiples (§ 65).
+:excerpt: By stepping three chords equal to the radius around a circle, I double any distance along the same straight line (§ 64) and build arbitrary integer multiples (§ 65).
 
 .. _mascheroni-03-book-03-01-sec-64-doubling-en:
 .. _mascheroni-libro-3-sec-64-en:
@@ -15,6 +16,8 @@
 ========
 §§ 64–65
 ========
+
+.. rubric:: *Libro Terzo · Multipli in linea retta (§§ 64–65)*
 
 *[Physical lacuna in the digitized 1901 witness: the opening of Book Three and §§ 64–65 stood on printed p. 31, which is absent from the digitized Harvard copy between folios 0056 and 0057. For the mathematical reconstruction, see the Summary and Notes tracks.]*
 

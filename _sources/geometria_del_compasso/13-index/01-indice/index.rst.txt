@@ -1,19 +1,22 @@
 :order: 1
 :layout: book
 :title: Index
+:subtitle: Original Table of Contents (Palermo, 1901)
 :nav_title: Index
 :breadcrumb_title: Index
 :folio: 0177
 :folios: 0177
 :page: 152
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Complete archival Indice (folio 0177, p. 152) and trailing endpapers of the 1901 Palermo centenary witness, indexing all twelve books of La Geometria del Compasso.
+:excerpt: Original table of contents from folio 0177 (p. 152) summarizing all twelve books of Lorenzo Mascheroni's La Geometria del Compasso.
 
 .. _mascheroni-13-index-01-indice-en:
 
 =====
 Index
 =====
+
+.. rubric:: *Indice dell'edizione di Palermo (1901)*
 
 * *Lorenzo Mascheroni and his mathematical works* — Page III
 * *To Bonaparte the Italic* — Page 1

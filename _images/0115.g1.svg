@@ -1,84 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" class="euclid-graphic" data-graphic-id="0115.g1" data-folio="0115" data-graphic="g1">
-  <title>Mascheroni Book XI § 161 (Fig. 79): Square Inscribed in Triangle</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 744" width="664" height="744" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0115.g1" data-folio="0115" data-graphic="g1">
+  <title>Mascheroni Book XI § 161 (Fig. 79): Inscribed Square in Equilateral Triangle</title>
   <style>
     :root {
-      --geom-fg: #1b222c;
-      --geom-bg: transparent;
-      --geom-muted: #6c7788;
-      --geom-accent: #1d5fa7;
-      --geom-assert: #b83b24;
-      --geom-gold: #b07d1a;
-      --geom-point-fill: #ffffff;
+      --geom-fg: #1b222c; --geom-bg: transparent; --geom-muted: #6c7788;
+      --geom-accent: #1d5fa7; --geom-assert: #b83b24; --geom-gold: #b07d1a; --geom-point-fill: #ffffff;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --geom-fg: #e6edf3;
-        --geom-bg: transparent;
-        --geom-muted: #8b949e;
-        --geom-accent: #68b0ff;
-        --geom-assert: #ff7b63;
-        --geom-gold: #f0b849;
-        --geom-point-fill: #0d1117;
+        --geom-fg: #e6edf3; --geom-bg: transparent; --geom-muted: #8b949e;
+        --geom-accent: #68b0ff; --geom-assert: #ff7b63; --geom-gold: #f0b849; --geom-point-fill: #0d1117;
       }
     }
-    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72; }
-    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2; }
-    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2; }
-    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.3; stroke-dasharray: 4 4; }
-    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2; stroke-linecap: round; }
-    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; stroke-linecap: round; }
-    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.6; stroke-linecap: round; }
-    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round; }
-    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2; }
-    .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8; }
-    .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none; }
-    .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none; }
-    .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted); }
+    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.99; stroke-dasharray: 5 4; opacity: 0.78; }
+    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.79; }
+    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 3.45; }
+    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.73; stroke-dasharray: 4 4; }
+    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.79; stroke-linecap: round; }
+    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 3.45; stroke-linecap: round; }
+    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 3.45; stroke-linecap: round; }
+    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2.79; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2.79; }
+    .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 2.79; }
+    .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 21.3px; fill: var(--geom-fg); user-select: none; }
+    .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 22.6px; fill: var(--geom-assert); user-select: none; }
   </style>
   <defs>
-    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" />
-    </marker>
-    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" />
-    </marker>
-    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
-    </marker>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="15.9" markerHeight="15.9" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" /></marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="15.9" markerHeight="15.9" orient="auto" markerUnits="userSpaceOnUse"><path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" /></marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="15.9" markerHeight="15.9" orient="auto" markerUnits="userSpaceOnUse"><path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" /></marker>
   </defs>
-  <g id="elements">
-    <path class="geom-seg-guide" d="M 285.00 225.00 L 195.00 225.00 L 105.00 225.00" data-ref="/ A B /" />
-    <path class="geom-seg-guide" d="M 105.00 225.00 L 150.00 147.06 L 195.00 69.12" data-ref="/ B C /" />
-    <path class="geom-seg-guide" d="M 195.00 69.12 L 240.00 147.06 L 285.00 225.00" data-ref="/ C A /" />
+  <g data-layer="graphics" id="graphics">
+    <circle class="geom-arc-solid" cx="336.00" cy="408.00" r="232.00" data-ref="( A B )" data-aliases="( B C D E )" />
+    <polygon class="geom-poly" points="166.16,408.00 273.84,408.00 273.84,300.33 166.16,300.33" data-ref="b e c d" />
   </g>
-  <g id="graphics">
-    <circle class="geom-arc-solid" cx="355.00" cy="225.00" r="155.00" data-ref="( R E )" />
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <path class="geom-seg-hl" d="M 166.16 408.00 L 220.00 408.00 L 273.84 408.00" data-ref="/ b e /" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <path class="geom-seg-hl" d="M 153.23 141.46 L 195.00 141.46 L 236.77 141.46" data-ref="/ c d /" marker-mid="url(#geom-tick-1)" />
-    <path class="geom-seg-hl" d="M 236.77 141.46 L 236.77 183.23 L 236.77 225.00" data-ref="/ d b /" marker-mid="url(#geom-tick-1)" />
-    <path class="geom-seg-hl" d="M 236.77 225.00 L 195.00 225.00 L 153.23 225.00" data-ref="/ b e /" marker-mid="url(#geom-tick-1)" />
-    <path class="geom-seg-hl" d="M 153.23 225.00 L 153.23 183.23 L 153.23 141.46" data-ref="/ e c /" marker-mid="url(#geom-tick-1)" />
+  <g data-layer="elements" id="elements">
+    <path class="geom-seg-guide" d="M 336.00 408.00 L 220.00 408.00 L 104.00 408.00" data-ref="/ A B /" />
+    <path class="geom-seg-guide" d="M 104.00 408.00 L 162.00 307.54 L 220.00 207.08" data-ref="/ B C /" />
+    <path class="geom-seg-guide" d="M 220.00 207.08 L 278.00 307.54 L 336.00 408.00" data-ref="/ C A /" />
+    <path class="geom-seg-guide" d="M 336.00 408.00 L 452.00 408.00 L 568.00 408.00" data-ref="/ A E /" />
   </g>
-  <g id="points">
-    <circle class="geom-point" cx="355.00" cy="225.00" r="3.8" data-ref="R" />
-    <circle class="geom-point" cx="285.00" cy="225.00" r="3.8" data-ref="A" />
-    <circle class="geom-point" cx="105.00" cy="225.00" r="3.8" data-ref="B" />
-    <circle class="geom-point" cx="195.00" cy="69.12" r="3.8" data-ref="C" />
-    <circle class="geom-point-hl" cx="153.23" cy="141.46" r="4.6" data-ref="c" />
-    <circle class="geom-point-hl" cx="236.77" cy="141.46" r="4.6" data-ref="d" />
-    <circle class="geom-point-hl" cx="153.23" cy="225.00" r="4.6" data-ref="e" />
-    <circle class="geom-point-hl" cx="236.77" cy="225.00" r="4.6" data-ref="b" />
+  <g data-layer="points" id="points">
+    <circle class="geom-point" cx="336.00" cy="408.00" r="5.05" data-ref="A" />
+    <circle class="geom-point" cx="104.00" cy="408.00" r="5.05" data-ref="B" />
+    <circle class="geom-point" cx="220.00" cy="207.08" r="5.05" data-ref="C" />
+    <circle class="geom-point" cx="452.00" cy="207.08" r="5.05" data-ref="D" />
+    <circle class="geom-point" cx="568.00" cy="408.00" r="5.05" data-ref="E" />
+    <circle class="geom-point" cx="135.08" cy="292.00" r="5.05" data-ref="K" />
+    <circle class="geom-point" cx="536.92" cy="292.00" r="5.05" data-ref="H" />
+    <circle class="geom-point-hl" cx="273.84" cy="408.00" r="6.11" data-ref="b" />
+    <circle class="geom-point-hl" cx="166.16" cy="408.00" r="6.11" data-ref="e" />
+    <circle class="geom-point-hl" cx="166.16" cy="300.33" r="6.11" data-ref="c" />
+    <circle class="geom-point-hl" cx="273.84" cy="300.33" r="6.11" data-ref="d" />
+    <circle class="geom-point" cx="220.00" cy="408.00" r="5.05" data-ref="T" />
   </g>
-  <g id="labels">
-    <text class="geom-label" x="349.0" y="213.0" data-ref="R">R</text>
-    <text class="geom-label" x="295.0" y="231.0" data-ref="A">A</text>
-    <text class="geom-label" x="83.0" y="231.0" data-ref="B">B</text>
-    <text class="geom-label" x="189.0" y="55.1" data-ref="C">C</text>
-    <text class="geom-label-hl" x="137.2" y="135.5" data-ref="c">c</text>
-    <text class="geom-label-hl" x="244.8" y="135.5" data-ref="d">d</text>
-    <text class="geom-label-hl" x="147.2" y="245.0" data-ref="e">e</text>
-    <text class="geom-label-hl" x="230.8" y="245.0" data-ref="b">b</text>
-    <text class="geom-caption" x="16" y="404">Book XI, § 161 (Fig. 79): Square cdbe inscribed in triangle ABC within circle (R)</text>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="345.6" y="434.4" data-ref="A">A</text>
+    <text class="geom-label" x="75.2" y="415.2" data-ref="B">B</text>
+    <text class="geom-label" x="200.8" y="192.7" data-ref="C">C</text>
+    <text class="geom-label" x="461.6" y="192.7" data-ref="D">D</text>
+    <text class="geom-label" x="580.0" y="415.2" data-ref="E">E</text>
+    <text class="geom-label" x="108.7" y="296.8" data-ref="K">K</text>
+    <text class="geom-label" x="548.9" y="296.8" data-ref="H">H</text>
+    <text class="geom-label-hl" x="269.0" y="434.4" data-ref="b">b</text>
+    <text class="geom-label-hl" x="161.4" y="434.4" data-ref="e">e</text>
+    <text class="geom-label-hl" x="147.0" y="290.7" data-ref="c">c</text>
+    <text class="geom-label-hl" x="283.4" y="290.7" data-ref="d">d</text>
+    <text class="geom-label" x="215.2" y="434.4" data-ref="T">T</text>
   </g>
 </svg>

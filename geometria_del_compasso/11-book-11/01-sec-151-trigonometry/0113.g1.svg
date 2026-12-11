@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 380" width="540" height="380" class="euclid-graphic" data-graphic-id="0113.g1" data-folio="0113" data-graphic="g1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 564" width="616" height="564" class="geometor-svg euclid-graphic" data-graphic-id="0113.g1" data-folio="0113" data-graphic="g1" data-coord-space="pixel">
   <title>Mascheroni Book XI § 158 (Fig. 78): Tetrahedral Altitude &amp; Spherical Triangle</title>
   <style>
     :root {
@@ -21,19 +21,18 @@
         --geom-point-fill: #0d1117;
       }
     }
-    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72; }
-    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2; }
-    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2; }
-    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.3; stroke-dasharray: 4 4; }
-    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2; stroke-linecap: round; }
-    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; stroke-linecap: round; }
-    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.6; stroke-linecap: round; }
-    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round; }
-    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2; }
+    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.65; stroke-dasharray: 5 4; opacity: 0.72; }
+    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.31; }
+    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.31; }
+    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.43; stroke-dasharray: 4 4; }
+    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.31; stroke-linecap: round; }
+    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.86; stroke-linecap: round; }
+    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.86; stroke-linecap: round; }
+    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2.31; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2.31; }
     .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8; }
-    .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none; }
-    .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none; }
-    .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted); }
+    .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 17.6px; fill: var(--geom-fg); user-select: none; }
+    .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 18.7px; fill: var(--geom-assert); user-select: none; }
   </style>
   <defs>
     <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
@@ -46,37 +45,36 @@
       <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
     </marker>
   </defs>
-  <g id="elements">
-    <path class="geom-seg-guide" d="M 275.00 70.00 L 367.50 192.50 L 460.00 315.00" data-ref="/ S A /" />
-    <path class="geom-seg-guide" d="M 275.00 70.00 L 187.50 182.50 L 100.00 295.00" data-ref="/ S B /" />
-    <path class="geom-seg-guide" d="M 275.00 70.00 L 202.50 102.50 L 130.00 135.00" data-ref="/ S C /" />
-    <path class="geom-seg-guide" d="M 275.00 70.00 L 195.00 142.50 L 115.00 215.00" data-ref="/ S d1 /" />
-    <path class="geom-seg-guide" d="M 275.00 70.00 L 287.50 145.00 L 300.00 220.00" data-ref="/ S e2 /" />
-    <path class="geom-seg-guide" d="M 130.00 135.00 L 200.00 187.50 L 270.00 240.00" data-ref="/ C P /" />
+  <g id="graphics" data-layer="graphics">
+    <path class="geom-seg" d="M 564.22 461.64 L 314.91 447.79 L 65.60 433.94" data-ref="/ A B /" />
+    <path class="geom-seg" d="M 65.60 433.94 L 86.37 323.13 L 107.15 212.34" data-ref="/ B C /" />
+    <path class="geom-seg" d="M 107.15 212.34 L 335.68 336.99 L 564.22 461.64" data-ref="/ C A /" />
   </g>
-  <g id="graphics">
-    <path class="geom-seg" d="M 460.00 315.00 L 280.00 305.00 L 100.00 295.00" data-ref="/ A B /" />
-    <path class="geom-seg" d="M 100.00 295.00 L 115.00 215.00 L 130.00 135.00" data-ref="/ B C /" />
-    <path class="geom-seg" d="M 130.00 135.00 L 295.00 225.00 L 460.00 315.00" data-ref="/ C A /" />
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <path class="geom-seg-hl" d="M 307.98 122.31 L 304.52 240.04 L 301.06 357.76" data-ref="/ S P /" />
+    <path class="geom-seg-hl" d="M 86.37 323.13 L 217.96 343.91 L 349.54 364.69" data-ref="/ d d1 /" />
+    <path class="geom-seg-hl" d="M 217.96 406.24 L 280.29 368.15 L 342.62 330.07" data-ref="/ e e1 /" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <path class="geom-seg-hl" d="M 275.00 70.00 L 272.50 155.00 L 270.00 240.00" data-ref="/ S P /" />
-    <path class="geom-seg-hl" d="M 115.00 215.00 L 210.00 230.00 L 305.00 245.00" data-ref="/ d d1 /" />
-    <path class="geom-seg-hl" d="M 210.00 275.00 L 255.00 247.50 L 300.00 220.00" data-ref="/ e e1 /" />
+  <g id="elements" data-layer="elements">
+    <path class="geom-seg-guide" d="M 307.98 122.31 L 436.10 291.97 L 564.22 461.64" data-ref="/ S A /" />
+    <path class="geom-seg-guide" d="M 307.98 122.31 L 186.79 278.12 L 65.60 433.94" data-ref="/ S B /" />
+    <path class="geom-seg-guide" d="M 307.98 122.31 L 207.57 167.32 L 107.15 212.34" data-ref="/ S C /" />
+    <path class="geom-seg-guide" d="M 307.98 122.31 L 197.18 222.72 L 86.37 323.13" data-ref="/ S d1 /" />
+    <path class="geom-seg-guide" d="M 307.98 122.31 L 325.30 226.18 L 342.62 330.07" data-ref="/ S e2 /" />
+    <path class="geom-seg-guide" d="M 107.15 212.34 L 204.11 285.05 L 301.06 357.76" data-ref="/ C P /" />
   </g>
-  <g id="points">
-    <circle class="geom-point-hl" cx="275.00" cy="70.00" r="4.6" data-ref="S" />
-    <circle class="geom-point" cx="460.00" cy="315.00" r="3.8" data-ref="A" />
-    <circle class="geom-point" cx="100.00" cy="295.00" r="3.8" data-ref="B" />
-    <circle class="geom-point" cx="130.00" cy="135.00" r="3.8" data-ref="C" />
-    <circle class="geom-point-hl" cx="270.00" cy="240.00" r="4.6" data-ref="P" />
+  <g id="points" data-layer="points">
+    <circle class="geom-point-hl" cx="307.98" cy="122.31" r="5.06" data-ref="S" />
+    <circle class="geom-point" cx="564.22" cy="461.64" r="4.18" data-ref="A" />
+    <circle class="geom-point" cx="65.60" cy="433.94" r="4.18" data-ref="B" />
+    <circle class="geom-point" cx="107.15" cy="212.34" r="4.18" data-ref="C" />
+    <circle class="geom-point-hl" cx="301.06" cy="357.76" r="5.06" data-ref="P" />
   </g>
-  <g id="labels">
-    <text class="geom-label-hl" x="269.0" y="58.0" data-ref="S">S</text>
-    <text class="geom-label" x="470.0" y="327.0" data-ref="A">A</text>
-    <text class="geom-label" x="78.0" y="301.0" data-ref="B">B</text>
-    <text class="geom-label" x="110.0" y="129.0" data-ref="C">C</text>
-    <text class="geom-label-hl" x="264.0" y="262.0" data-ref="P">P</text>
-    <text class="geom-caption" x="16" y="364">Book XI, § 158 (Fig. 78): Tetrahedron SABC with altitude SP onto base ABC</text>
+  <g id="labels" data-layer="labels">
+    <text class="geom-label-hl" x="299.68" y="105.68" data-ref="S">S</text>
+    <text class="geom-label" x="578.07" y="478.27" data-ref="A">A</text>
+    <text class="geom-label" x="35.13" y="442.25" data-ref="B">B</text>
+    <text class="geom-label" x="79.45" y="204.02" data-ref="C">C</text>
+    <text class="geom-label-hl" x="292.75" y="388.24" data-ref="P">P</text>
   </g>
 </svg>

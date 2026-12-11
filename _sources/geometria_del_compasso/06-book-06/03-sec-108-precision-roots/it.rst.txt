@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Raffinamento degli angoli d'intersezione per le radici
 :order: 3
 :folio: 0084
 :folios: 0084, 0085

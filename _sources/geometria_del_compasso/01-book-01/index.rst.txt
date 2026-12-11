@@ -4,10 +4,11 @@
 :nav_title: Book I: Preliminary
 :breadcrumb_title: Book I: Preliminary
 :title: Book I: Preliminary
+:subtitle: Definitions, Compass Notation & Metric Lemmas
 :folios: 0040
 :folio: 0040
 :page: 11
-:excerpt: Foundations of compass-only geometry (§§ 1–26): equilateral circle intersections, point-pair representation of lines, orthogonal symmetry lemmas, isosceles metric identities, and parallelogram and Apollonius median theorems.
+:excerpt: I define the Geometry of the Compass, establish our compact arc notation, and prove the fundamental collinearity and isosceles metric lemmas.
 :card_image: 01-sec-01-definitions/0040.g1.svg
 :media_style: vector
 

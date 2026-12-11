@@ -1,19 +1,22 @@
 :order: 3
 :layout: book
 :title: Lorenzo Mascheroni and His Mathematical Works (II)
+:subtitle: Geometrography, Reception, Legacy & Endnotes
 :nav_title: Mascheroni and His Works (II)
 :breadcrumb_title: Mascheroni and His Works (II)
 :folio: 0023
 :folios: 0023, 0024, 0025, 0026, 0027, 0028, 0029
 :page: X
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Fazzari's critical survey of the reception of La Geometria del Compasso, recounting Bonaparte's session at the Institut National, Carette's 1798 French edition, and Lemoine's geometrographic praise.
+:excerpt: I examine how Bonaparte presented Mascheroni's problems in Paris and how Lemoine's Geometrography confirms their unmatched economy.
 
 .. _mascheroni-00-preface-03-fazzari-critical-note-en:
 
 ==================================================
 Lorenzo Mascheroni and His Mathematical Works (II)
 ==================================================
+
+.. rubric:: *Prefazione storica · Parte II (Gaetano Fazzari)*
 
 Cardano (6), Tartaglia (7), and Benedetti (8), sixteenth-century Italian geometers, proposed and succeeded in constructing all Euclidean problems—that is, those of the first and second degree—by means of the straightedge and the compass of constant opening, a geometry moreover not unknown to the Greeks, as appears from a passage of Pappus of Alexandria in his *Mathematical Collection*,
 and which had already aroused the interest of the Arabs, as appears from a *Book of Geometric Constructions* by Abū al-Wafā' (9); Poncelet (10) and Steiner (11) then proved that these problems can likewise be constructed with the straightedge and a fixed circle of known center on the drawing sheet. Brianchon (12), instead, at the beginning of the nineteenth century cultivated another branch of Geometry, proposing the solution of certain problems by the use of the straightedge alone.
@@ -49,13 +52,13 @@ We then have a brief study by Adler (21), who proves the same by means of the pr
 One cannot therefore say that "the researches carried out by the author of the *Geometry of the Compass* have given geometers much occasion to press on to further studies on the subject. This is a pity, because this kind of research could not only lead to interesting results as a scientific curiosity,
 but could also render good service in the field of instruction" (24). Perhaps the rarity of the edition of Mascheroni's work contributed to this, and it is for this reason that we were moved to republish it.
 
-12. Let us continue the enumeration of Mascheroni's works. *General Notices of the New System of Weights and Measures Deduced from the Magnitude of the Earth* (Milan, 1798, in-8vo).
+**12.** Let us continue the enumeration of Mascheroni's works. *General Notices of the New System of Weights and Measures Deduced from the Magnitude of the Earth* (Milan, 1798, in-8vo).
 
 Cesare Beccaria as early as January 25, 1780, had presented a report to the Cameral Magistrate for the State of Milan on the uniformity of measures of length, proposing to divide these measures into decimal fractions; yet the proposal of the author of the celebrated book *On Crimes and Punishments* remained unheeded
 until the legislative council of the Cisalpine Republic on March 11, 1798, approved the election of a special Commission to establish a decimal system of weights, measures, and coins analogous to that of the French Republic. Among the Commissioners was Mascheroni, who, to make the new system acceptable to the public by explaining its full practical utility,
 published the said pamphlet, which earned him the honor of being called among the delegates of the French Republic and the allied or neutral States on the Commission that was to establish the new common measures; an honor he paid for with his death.
 
-13. In vol. IX of the *Memorie di Matematica e Fisica della Società Italiana delle scienze* (Modena, 1802) is inserted a posthumous work of Mascheroni entitled
+**13.** In vol. IX of the *Memorie di Matematica e Fisica della Società Italiana delle scienze* (Modena, 1802) is inserted a posthumous work of Mascheroni entitled
 *Popular Explanation of the Manner in Which the Leap or Intercalary Year and the Beginning of the Republican Year Are Regulated*, which he had sent on 24 Germinal Year VII (April 13, 1799) to Serbelloni, ambassador of the Cisalpine Republic to the French Republic.
 
 Of this study Reullier wrote thus to Serbelloni: "This work appeared to me infinitely well suited to make familiar these naturally abstract ideas. In my opinion it cannot fail to be very useful to Italy, and to do honor to its Author."

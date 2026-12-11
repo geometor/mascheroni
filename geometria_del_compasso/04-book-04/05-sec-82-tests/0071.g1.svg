@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 370" width="560" height="370" class="euclid-graphic" data-graphic-id="0071.g1" data-folio="0071" data-graphic="g1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 392" width="616" height="392" class="geometor-svg euclid-graphic" data-graphic-id="0071.g1" data-folio="0071" data-graphic="g1" data-coord-space="pixel">
   <title>Mascheroni Book IV § 85 (Fig. 34): Parallelism Test via Equal Perpendiculars</title>
   <style>
     :root {
@@ -21,19 +21,18 @@
         --geom-point-fill: #0d1117;
       }
     }
-    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72; }
-    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2; }
-    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2; }
-    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.3; stroke-dasharray: 4 4; }
-    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2; stroke-linecap: round; }
-    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; stroke-linecap: round; }
-    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.6; stroke-linecap: round; }
-    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round; }
-    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2; }
+    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.65; stroke-dasharray: 5 4; opacity: 0.72; }
+    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.31; }
+    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.31; }
+    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.43; stroke-dasharray: 4 4; }
+    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.31; stroke-linecap: round; }
+    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.86; stroke-linecap: round; }
+    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.86; stroke-linecap: round; }
+    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2.31; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2.31; }
     .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8; }
-    .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none; }
-    .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none; }
-    .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted); }
+    .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 17.6px; fill: var(--geom-fg); user-select: none; }
+    .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 18.7px; fill: var(--geom-assert); user-select: none; }
   </style>
   <defs>
     <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
@@ -46,37 +45,36 @@
       <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
     </marker>
   </defs>
-  <g id="elements">
-    <path class="geom-seg-guide" d="M 165.00 90.00 L 165.00 200.00 L 165.00 310.00" data-ref="/ D E /" />
-    <path class="geom-seg-guide" d="M 365.00 90.00 L 365.00 200.00 L 365.00 310.00" data-ref="/ C F /" />
+  <g id="graphics" data-layer="graphics">
+    <path class="geom-seg" d="M 60.08 184.36 L 301.88 184.36 L 543.68 184.36" data-ref="/ A B /" />
   </g>
-  <g id="graphics">
-    <path class="geom-seg" d="M 70.00 200.00 L 280.00 200.00 L 490.00 200.00" data-ref="/ A B /" />
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <path class="geom-seg-hl" d="M 169.46 57.70 L 284.60 57.70 L 399.75 57.70" data-ref="/ D C /" />
+    <path class="geom-seg-hl" d="M 169.46 57.70 L 169.46 121.03 L 169.46 184.36" data-ref="/ D M /" marker-mid="url(#geom-tick-1)" />
+    <path class="geom-seg-hl" d="M 399.75 57.70 L 399.75 121.03 L 399.75 184.36" data-ref="/ C N /" marker-mid="url(#geom-tick-1)" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <path class="geom-seg-hl" d="M 165.00 90.00 L 265.00 90.00 L 365.00 90.00" data-ref="/ D C /" />
-    <path class="geom-seg-hl" d="M 165.00 90.00 L 165.00 145.00 L 165.00 200.00" data-ref="/ D M /" marker-mid="url(#geom-tick-1)" />
-    <path class="geom-seg-hl" d="M 365.00 90.00 L 365.00 145.00 L 365.00 200.00" data-ref="/ C N /" marker-mid="url(#geom-tick-1)" />
+  <g id="elements" data-layer="elements">
+    <path class="geom-seg-guide" d="M 169.46 57.70 L 169.46 184.36 L 169.46 311.02" data-ref="/ D E /" />
+    <path class="geom-seg-guide" d="M 399.75 57.70 L 399.75 184.36 L 399.75 311.02" data-ref="/ C F /" />
   </g>
-  <g id="points">
-    <circle class="geom-point" cx="70.00" cy="200.00" r="3.8" data-ref="A" />
-    <circle class="geom-point" cx="165.00" cy="200.00" r="3.8" data-ref="M" />
-    <circle class="geom-point" cx="365.00" cy="200.00" r="3.8" data-ref="N" />
-    <circle class="geom-point" cx="490.00" cy="200.00" r="3.8" data-ref="B" />
-    <circle class="geom-point-hl" cx="165.00" cy="90.00" r="4.6" data-ref="D" />
-    <circle class="geom-point-hl" cx="365.00" cy="90.00" r="4.6" data-ref="C" />
-    <circle class="geom-point" cx="165.00" cy="310.00" r="3.8" data-ref="E" />
-    <circle class="geom-point" cx="365.00" cy="310.00" r="3.8" data-ref="F" />
+  <g id="points" data-layer="points">
+    <circle class="geom-point" cx="60.08" cy="184.36" r="4.18" data-ref="A" />
+    <circle class="geom-point" cx="169.46" cy="184.36" r="4.18" data-ref="M" />
+    <circle class="geom-point" cx="399.75" cy="184.36" r="4.18" data-ref="N" />
+    <circle class="geom-point" cx="543.68" cy="184.36" r="4.18" data-ref="B" />
+    <circle class="geom-point-hl" cx="169.46" cy="57.70" r="5.06" data-ref="D" />
+    <circle class="geom-point-hl" cx="399.75" cy="57.70" r="5.06" data-ref="C" />
+    <circle class="geom-point" cx="169.46" cy="311.02" r="4.18" data-ref="E" />
+    <circle class="geom-point" cx="399.75" cy="311.02" r="4.18" data-ref="F" />
   </g>
-  <g id="labels">
-    <text class="geom-label" x="64.0" y="222.0" data-ref="A">A</text>
-    <text class="geom-label" x="173.0" y="192.0" data-ref="M">M</text>
-    <text class="geom-label" x="343.0" y="192.0" data-ref="N">N</text>
-    <text class="geom-label" x="484.0" y="222.0" data-ref="B">B</text>
-    <text class="geom-label-hl" x="159.0" y="76.0" data-ref="D">D</text>
-    <text class="geom-label-hl" x="359.0" y="76.0" data-ref="C">C</text>
-    <text class="geom-label" x="159.0" y="332.0" data-ref="E">E</text>
-    <text class="geom-label" x="359.0" y="332.0" data-ref="F">F</text>
-    <text class="geom-caption" x="16" y="354">Book IV, § 85 (Fig. 34): Testing CD ∥ AB via symmetric perpendiculars DME and CNF</text>
+  <g id="labels" data-layer="labels">
+    <text class="geom-label" x="53.17" y="209.69" data-ref="A">A</text>
+    <text class="geom-label" x="178.68" y="175.14" data-ref="M">M</text>
+    <text class="geom-label" x="374.42" y="175.14" data-ref="N">N</text>
+    <text class="geom-label" x="536.77" y="209.69" data-ref="B">B</text>
+    <text class="geom-label-hl" x="162.56" y="41.58" data-ref="D">D</text>
+    <text class="geom-label-hl" x="392.83" y="41.58" data-ref="C">C</text>
+    <text class="geom-label" x="162.56" y="336.35" data-ref="E">E</text>
+    <text class="geom-label" x="392.83" y="336.35" data-ref="F">F</text>
   </g>
 </svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 626 787" width="626" height="787" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0131.g1" data-folio="0131" data-graphic="g1">
+  <title>Mascheroni Book XI § 180 (Fig. 90): 3-4-5 Arithmetic Right Triangle BNE</title>
+  <style>
+    :root {
+      --geom-fg: #1b222c; --geom-bg: transparent; --geom-muted: #6c7788;
+      --geom-accent: #1d5fa7; --geom-assert: #b83b24; --geom-gold: #b07d1a; --geom-point-fill: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #e6edf3; --geom-bg: transparent; --geom-muted: #8b949e;
+        --geom-accent: #68b0ff; --geom-assert: #ff7b63; --geom-gold: #f0b849; --geom-point-fill: #0d1117;
+      }
+    }
+    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 2.11; stroke-dasharray: 5 4; opacity: 0.78; }
+    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.95; }
+    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 3.65; }
+    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.83; stroke-dasharray: 4 4; }
+    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.95; stroke-linecap: round; }
+    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 3.65; stroke-linecap: round; }
+    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 3.65; stroke-linecap: round; }
+    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2.95; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2.95; }
+    .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 2.95; }
+    .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 22.5px; fill: var(--geom-fg); user-select: none; }
+    .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 23.9px; fill: var(--geom-assert); user-select: none; }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="16.9" markerHeight="16.9" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" /></marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="16.9" markerHeight="16.9" orient="auto" markerUnits="userSpaceOnUse"><path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" /></marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="16.9" markerHeight="16.9" orient="auto" markerUnits="userSpaceOnUse"><path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" /></marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <circle class="geom-arc-solid" cx="314.00" cy="344.00" r="216.00" data-ref="( A B )" />
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <path class="geom-seg-hl" d="M 98.00 344.00 L 175.76 240.32 L 253.52 136.64" />
+    <path class="geom-seg-hl" d="M 253.52 136.64 L 391.76 240.32 L 530.00 344.00" />
+    <path class="geom-seg-hl" d="M 530.00 344.00 L 314.00 344.00 L 98.00 344.00" />
+  </g>
+  <g data-layer="elements" id="elements">
+  </g>
+  <g data-layer="points" id="points">
+    <circle class="geom-point" cx="314.00" cy="344.00" r="5.34" data-ref="A" />
+    <circle class="geom-point" cx="530.00" cy="344.00" r="5.34" data-ref="B" />
+    <circle class="geom-point" cx="98.00" cy="344.00" r="5.34" data-ref="E" />
+    <circle class="geom-point" cx="206.00" cy="156.94" r="5.34" data-ref="D" />
+    <circle class="geom-point" cx="422.00" cy="156.94" r="5.34" data-ref="C" />
+    <circle class="geom-point-hl" cx="253.52" cy="136.64" r="6.46" data-ref="N" />
+    <circle class="geom-point" cx="357.20" cy="344.00" r="5.34" data-ref="Q" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="303.6" y="331.0" data-ref="A">A</text>
+    <text class="geom-label" x="543.0" y="351.8" data-ref="B">B</text>
+    <text class="geom-label" x="66.8" y="351.8" data-ref="E">E</text>
+    <text class="geom-label" x="182.6" y="143.9" data-ref="D">D</text>
+    <text class="geom-label" x="432.4" y="143.9" data-ref="C">C</text>
+    <text class="geom-label-hl" x="243.1" y="118.4" data-ref="N">N</text>
+    <text class="geom-label" x="365.0" y="331.0" data-ref="Q">Q</text>
+  </g>
+</svg>

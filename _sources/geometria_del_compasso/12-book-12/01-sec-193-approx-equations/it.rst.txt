@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Equazioni fondamentali delle corde e gradi sessagesimali
 :order: 1
 :folio: 0145
 :folios: 0145, 0146, 0147, 0148, 0149, 0150, 0151, 0152

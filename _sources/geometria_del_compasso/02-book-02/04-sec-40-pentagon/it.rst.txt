@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Pentagono regolare, decagono e divisione in 120 parti
 :order: 4
 :folio: 0052
 :folios: 0052, 0053, 0054, 0055
@@ -14,26 +15,32 @@
 §§ 40–44
 ========
 
-**40.** *Prob.* Dividere la circonferenza :math:`BDd` in cinque parti eguali.
+.. enunciation::
+
+   **40.** *Prob.* Dividere la circonferenza :math:`BDd` in cinque parti eguali.
 
 .. picture:: 0053.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0053, 0053.g1)
 
 *Sol.* Stanti le cose come nel Problema § 31, si faccia ad :math:`Aa = Nb = Ob`, compasso 3° (fig. 12). Si faccia a :math:`Bb = BQ`.
 
-Sarà larco :math:`BQ` la quinta parte della circonferenza.
+Sarà larco :g:`BQ <0053.g1:/ B Q />` la quinta parte della circonferenza.
 
-*Dim.* Se si concepiscano condotte due rette :math:`NO`, :math:`AF`, che si tagliano in :math:`X`; a cagione dei triangoli equilateri :math:`FNA`, :math:`FOA` la retta :math:`FA` sarà bipartita in :math:`X` (:ref:`10, lib. I <euclid:i.10>`); così pure :math:`NO` (§ 14). Essendo poi l'arco :math:`NFO` eguale all'arco :math:`BCD` (§ 31), sarà il quadrato della sua corda :math:`NO` eguale al quadrato della corda :math:`BD = 3` (§ 2), il quadrato poi della sua metà :math:`NX`, ovvero :math:`(NX)^2 = \frac{3}{4}` (per :ref:`Coroll. della Prop. 4, lib. II <euclid:ii.4>`). Sono poi nella stessa retta i punti :math:`b`, :math:`A`, :math:`X`, e il triangolo :math:`NbX` rettangolo (§ 12, 13, 14); così :math:`(Nb)^2 = (Aa)^2 = 2` (§ 27). Laonde :math:`(Xb)^2 = (Nb)^2 - (NX)^2` (:ref:`47, lib. I <euclid:i.47>`) :math:`= 2 - \frac{3}{4} = \frac{8}{4} - \frac{3}{4} = \frac{5}{4}`. Ma per l'angolo retto :math:`XAB` lo stesso che :math:`FAB` si ha :math:`(BX)^2 = (AB)^2 + (AX)^2` (:ref:`47, lib. I <euclid:i.47>`).
+*Dim.* Se si concepiscano condotte due rette :g:`NO <0053.g1:/ O N />`, :math:`AF`, che si tagliano in :g:`X <0053.g1:X>`; a cagione dei triangoli equilateri :math:`FNA`, :math:`FOA` la retta :math:`FA` sarà bipartita in :g:`X <0053.g1:X>` (:just:`[10, lib. I] <euclid:i.10>`); così pure :g:`NO <0053.g1:/ O N />` (§ 14). Essendo poi l'arco :math:`NFO` eguale all'arco :math:`BCD` (§ 31), sarà il quadrato della sua corda :g:`NO <0053.g1:/ O N />` eguale al quadrato della corda :math:`BD = 3` (§ 2), il quadrato poi della sua metà :math:`NX`, ovvero :math:`(NX)^2 = \frac{3}{4}` (per :just:`[Coroll. della Prop. 4, lib. II] <euclid:ii.4>`). Sono poi nella stessa retta i punti :g:`b <0053.g1:b>`, :g:`A <0053.g1:A>`, :g:`X <0053.g1:X>`, e il triangolo :math:`NbX` rettangolo (§ 12, 13, 14); così :math:`(Nb)^2 = (Aa)^2 = 2` (§ 27). Laonde :math:`(Xb)^2 = (Nb)^2 - (NX)^2` (:just:`[47, lib. I] <euclid:i.47>`) :math:`= 2 - \frac{3}{4} = \frac{8}{4} - \frac{3}{4} = \frac{5}{4}`. Ma per l'angolo retto :math:`XAB` lo stesso che :math:`FAB` si ha :math:`(BX)^2 = (AB)^2 + (AX)^2` (:just:`[47, lib. I] <euclid:i.47>`).
 
-Ed è :math:`(AX)^2 = \frac{1}{4}(AF)^2` (per :ref:`Coroll. Prop. 4 del II <euclid:ii.4>`). Sarà dunque :math:`(BX)^2 = 1 + \frac{1}{4} = \frac{5}{4} = (Xb)^2`. Dunque le rette :math:`BX`, :math:`Xb` sono eguali. Sarà dunque questo punto :math:`b` quello stesso, che adopera Tolommeo nel primo Libro dell'Almagesto per iscrivere un pentagono, e un decagono equilatero ed equiangolo nel cerchio. Vedi la dimostrazione del Clavio nello Scolio alla :ref:`Prop. 10 del Libro XIII d'Euclide <euclid:xiii.10>`. Vedi ancora i numeri seguenti (§ 45 ecc.), dai quali risulterà la dimostrazione intera di questa Proposizione e delle seguenti.
+Ed è :math:`(AX)^2 = \frac{1}{4}(AF)^2` (per :just:`[Coroll. Prop. 4 del II] <euclid:ii.4>`). Sarà dunque :math:`(BX)^2 = 1 + \frac{1}{4} = \frac{5}{4} = (Xb)^2`. Dunque le rette :math:`BX`, :math:`Xb` sono eguali. Sarà dunque questo punto :math:`b` quello stesso, che adopera Tolommeo nel primo Libro dell'Almagesto per iscrivere un pentagono, e un decagono equilatero ed equiangolo nel cerchio. Vedi la dimostrazione del Clavio nello Scolio alla :just:`[Prop. 10 del Libro XIII d'Euclide] <euclid:xiii.10>`. Vedi ancora i numeri seguenti (§ 45 ecc.), dai quali risulterà la dimostrazione intera di questa Proposizione e delle seguenti.
 
-**41.** *Prob.* Dividere la circonferenza in dieci parti eguali.
+.. enunciation::
+
+   **41.** *Prob.* Dividere la circonferenza in dieci parti eguali.
 
 *Sol.* Stanti le cose come nel Problema precedente (§ 40), si faccia ad :math:`Ab = BP`, sarà :math:`BP = PQ`, archi eguali alla decima parte della circonferenza (fig. 12).
 
-*Dim.* Vedi :ref:`10, lib. XIII d'Eucl. <euclid:xiii.10>`
+*Dim.* Vedi :just:`[10, lib. XIII d'Eucl.] <euclid:xiii.10>`
 
-**42.** *Prob.* Dividere la circonferenza in centoventi parti eguali.
+.. enunciation::
+
+   **42.** *Prob.* Dividere la circonferenza in centoventi parti eguali.
 
 *Sol.* Stanti le cose come ne' Problemi §§ 32 e 40, sarà :math:`QI` la centoventesima parte della circonferenza (fig. 12).
 

@@ -4,10 +4,11 @@
 :nav_title: Book XII: Problems by Approximation
 :breadcrumb_title: Book XII: Problems by Approximation
 :title: Book XII: Problems by Approximation
+:subtitle: Logarithmic Chord Equations & Geometric Approximations
 :folios: 0145
 :folio: 0145
 :page: 120
-:excerpt: Applied precision geometry by compass alone (§§ 193–280): twelve chord equations for sexagesimal and 400-grad decimal circle graduation, plus ultra-accurate circle rectification, squaring, sphere cubature, and Delian cube duplication.
+:excerpt: I reduce astronomical degree and arc-minute graduation—both sexagesimal and 400-grad decimal—along with circle squaring and cube duplication to compass arcs.
 :card_image: 05-sec-273-sphere-cube/0172.g1.svg
 :media_style: vector
 

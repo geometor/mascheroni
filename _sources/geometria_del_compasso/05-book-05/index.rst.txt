@@ -4,10 +4,11 @@
 :nav_title: Book V: Proportional Distances
 :breadcrumb_title: Book V: Proportional Distances
 :title: Book V: Of Proportional Distances
+:subtitle: Third, Fourth & Mean Proportionals and the Golden Section
 :folios: 0071
 :folio: 0071
 :page: 46
-:excerpt: Compass-only ratio and proportion calculus (§§ 86–99): third proportionals across all magnitude regimes, the celebrated four-circle concentric fourth proportional, proportional segment division, Golden Section, and mean proportional.
+:excerpt: I construct third and fourth proportionals via concentric circles, divide segments in any ratio, and divide a distance in extreme and mean ratio.
 :card_image: 02-sec-93-fourth-prop/0073.g1.svg
 :media_style: vector
 

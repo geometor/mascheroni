@@ -31,9 +31,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../../_static/favicon.ico" />
 </head>
@@ -87,11 +87,11 @@
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
-            <a class="book-section-home-link" href="../../index.html">Geometry of the Compass</a>
+            <a class="book-section-home-link" href="../../title-it.html">La Geometria del Compasso</a>
             <span class="book-crumb-sep" aria-hidden="true">/</span>
             <a class="book-crumb-link" href="../index.html">Book V: Proportional Distances</a>
             <span class="book-crumb-sep" aria-hidden="true">/</span>
-            <a class="book-crumb-link" href="index.html">§§ 86</a>
+            <a class="book-crumb-link" href="index.html">§§ 86–92</a>
           </nav>
         </div>
         <div class="book-header-nav">
@@ -118,166 +118,150 @@
           </div>
         </div>
       </header>
-      <div class="content body book-content folio-book-page" role="main">
+      <div class="content body book-content folio-book-page has-margin-rail" role="main">
         <section class="level-1" id="mascheroni-05-book-05-01-sec-86-third-prop-it">
         <span id="id1"></span><h1>§§ 86–92<a class="headerlink" href="#mascheroni-05-book-05-01-sec-86-third-prop-it" title="Link to this heading">¶</a></h1>
+        <p class="book-page-subtitle">Terza proporzionale e raddoppiamento iterativo</p>
         <p><strong>LIBRO QUINTO</strong></p>
         <p><strong>DELLE DISTANZE PROPORZIONALI</strong></p>
-        <p><strong>86.</strong> <em>Prob.</em> Trovare una terza proporzionale alle due distanze <span class="math notranslate nohighlight">\(Qp, MN\)</span> (fig. 35), delle quali la prima <span class="math notranslate nohighlight">\(Qp\)</span> è maggiore della seconda <span class="math notranslate nohighlight">\(MN\)</span>.</p>
+        <div class="enunciation"><strong>86.</strong> <em>Prob.</em> Trovare una terza proporzionale alle due distanze <span class="math notranslate nohighlight">\(Qp, MN\)</span> (fig. 35), delle quali la prima <span class="geom-ref" data-ref="0071.g2:/ Q p /" title="/ Q p /">Qp</span> è maggiore della seconda <span class="geom-ref" data-ref="0071.g2:/ M N /" title="/ M N /">MN</span>.</div>
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" width="540" height="360" data-graphic-id="0071.g2" data-folio="0071" data-graphic="g2" data-svg-scope="s-3ba1b229">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 452" width="540" height="452" data-coord-space="pixel" data-graphic-id="0071.g2" data-folio="0071" data-graphic="g2" data-svg-scope="s-3ba1b229">
           <style>
-            svg[data-svg-scope="s-3ba1b229"] { --geom-muted: #6c7788; --geom-gold: #b07d1a; --geom-point-fill: #ffffff }
-            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-3ba1b229"] { --geom-muted: #8b949e; --geom-gold: #f0b849; --geom-point-fill: #0d1117 }
-            svg[data-svg-scope="s-3ba1b229"] .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72 }
-            svg[data-svg-scope="s-3ba1b229"] .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2 }
-            svg[data-svg-scope="s-3ba1b229"] .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2 }
+            svg[data-svg-scope="s-3ba1b229"] { --geom-gold: #b07d1a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-3ba1b229"] { --geom-gold: #f0b849 }
+            svg[data-svg-scope="s-3ba1b229"] .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.78 }
+            svg[data-svg-scope="s-3ba1b229"] .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.1 }
+            svg[data-svg-scope="s-3ba1b229"] .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6 }
             svg[data-svg-scope="s-3ba1b229"] .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.3; stroke-dasharray: 4 4 }
-            svg[data-svg-scope="s-3ba1b229"] .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2; stroke-linecap: round }
+            svg[data-svg-scope="s-3ba1b229"] .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.1; stroke-linecap: round }
             svg[data-svg-scope="s-3ba1b229"] .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; stroke-linecap: round }
             svg[data-svg-scope="s-3ba1b229"] .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.6; stroke-linecap: round }
-            svg[data-svg-scope="s-3ba1b229"] .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round }
-            svg[data-svg-scope="s-3ba1b229"] .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2 }
-            svg[data-svg-scope="s-3ba1b229"] .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8 }
-            svg[data-svg-scope="s-3ba1b229"] .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none }
-            svg[data-svg-scope="s-3ba1b229"] .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none }
-            svg[data-svg-scope="s-3ba1b229"] .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted) }
+            svg[data-svg-scope="s-3ba1b229"] .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2.1; stroke-linejoin: round }
+            svg[data-svg-scope="s-3ba1b229"] .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2.1 }
+            svg[data-svg-scope="s-3ba1b229"] .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 2.1 }
+            svg[data-svg-scope="s-3ba1b229"] .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 16.0px; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-3ba1b229"] .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 17.0px; fill: var(--geom-assert); user-select: none }
           </style>
-          <title>Mascheroni Book V § 86 (Fig. 35): Third Proportional (Case 1)</title>
+          <title>Mascheroni Book V § 86 (Fig. 35): Third Proportional (Qp &gt; MN/2)</title>
           <defs>
-            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-              <path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" />
-            </marker>
-            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-              <path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" />
-            </marker>
-            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-              <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
-            </marker>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12.0" markerHeight="12.0" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" /></marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12.0" markerHeight="12.0" orient="auto" markerUnits="userSpaceOnUse"><path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" /></marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12.0" markerHeight="12.0" orient="auto" markerUnits="userSpaceOnUse"><path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" /></marker>
           </defs>
-          <g id="elements">
-            <path class="geom-arc" d="M 455.65 241.99 A 155.00 155.00 0 0 0 164.35 241.99" data-ref="( P B )" />
-            <path class="geom-seg-guide" d="M 310.00 100.00 L 310.00 197.50 L 310.00 295.00" data-ref="/ Q P /" />
+          <g data-layer="graphics" id="graphics">
+            <path class="geom-arc-solid" d="M 142.09 315.51 A 292.00 292.00 0 0 0 517.91 315.51" data-ref="( Q p )" data-aliases="( A p B )" />
+            <path class="geom-arc-solid" d="M 517.91 315.51 A 200.00 200.00 0 0 0 142.09 315.51" data-ref="( p M )" />
+            <path class="geom-arc" d="M 389.35 468.72 A 200.00 200.00 0 0 1 320.94 350.24" data-ref="( A S )" />
           </g>
-          <g id="graphics">
-            <path class="geom-arc-solid" d="M 150.27 211.85 A 195.00 195.00 0 0 0 469.73 211.85" data-ref="( Q P )" />
-            <path class="geom-seg" d="M 70.00 155.00 L 130.00 155.00 L 190.00 155.00" data-ref="/ N M /" />
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path class="geom-seg-hl" d="M 34.00 154.00 L 110.00 154.00 L 186.00 154.00" data-ref="/ M N /" />
           </g>
-          <g id="highlights" style="pointer-events: none;">
-            <path class="geom-seg-hl" d="M 310.00 100.00 L 310.00 120.00 L 310.00 140.00" data-ref="/ Q R /" />
+          <g data-layer="elements" id="elements">
+            <path class="geom-seg-guide" d="M 330.00 92.00 L 330.00 238.00 L 330.00 384.00" data-ref="/ Q p /" />
+            <path class="geom-seg-guide" d="M 330.00 384.00 L 236.05 349.75 L 142.09 315.51" data-ref="/ p B /" />
           </g>
-          <g id="points">
-            <circle class="geom-point" cx="310.00" cy="100.00" r="3.8" data-ref="Q" />
-            <circle class="geom-point-hl" cx="310.00" cy="295.00" r="4.6" data-ref="P" />
-            <circle class="geom-point" cx="155.00" cy="250.00" r="3.8" data-ref="B" />
-            <circle class="geom-point" cx="465.00" cy="250.00" r="3.8" data-ref="A" />
-            <circle class="geom-point" cx="190.00" cy="155.00" r="3.8" data-ref="M" />
-            <circle class="geom-point" cx="70.00" cy="155.00" r="3.8" data-ref="N" />
+          <g data-layer="points" id="points">
+            <circle class="geom-point" cx="34.00" cy="154.00" r="3.8" data-ref="N" />
+            <circle class="geom-point" cx="186.00" cy="154.00" r="3.8" data-ref="M" />
+            <circle class="geom-point" cx="330.00" cy="92.00" r="3.8" data-ref="Q" />
+            <circle class="geom-point" cx="330.00" cy="384.00" r="3.8" data-ref="p" />
+            <circle class="geom-point" cx="142.09" cy="315.51" r="3.8" data-ref="B" />
+            <circle class="geom-point-hl" cx="517.91" cy="315.51" r="4.6" data-ref="A" />
           </g>
-          <g id="labels">
-            <text class="geom-label" x="304.0" y="88.0" data-ref="Q">Q</text>
-            <text class="geom-label-hl" x="304.0" y="317.0" data-ref="P">P</text>
-            <text class="geom-label" x="139.0" y="270.0" data-ref="B">B</text>
-            <text class="geom-label" x="475.0" y="244.0" data-ref="A">A</text>
-            <text class="geom-label" x="184.0" y="143.0" data-ref="M">M</text>
-            <text class="geom-label" x="64.0" y="143.0" data-ref="N">N</text>
-            <text class="geom-caption" x="16" y="344">Book V, § 86 (Fig. 35): Intersecting arcs through A, B, P with reference segment NM</text>
+          <g data-layer="labels" id="labels">
+            <text class="geom-label" x="22.0" y="142.0" data-ref="N">N</text>
+            <text class="geom-label" x="182.0" y="142.0" data-ref="M">M</text>
+            <text class="geom-label" x="322.0" y="78.0" data-ref="Q">Q</text>
+            <text class="geom-label" x="324.0" y="406.0" data-ref="p">p</text>
+            <text class="geom-label" x="118.1" y="325.5" data-ref="B">B</text>
+            <text class="geom-label-hl" x="527.9" y="311.5" data-ref="A">A</text>
           </g>
         </svg>
         </figure>
-        <p><em>Sol.</em> Col centro <span class="math notranslate nohighlight">\(Q\)</span>, e col raggio <span class="math notranslate nohighlight">\(Qp\)</span> si descriva un arco indefinito <span class="math notranslate nohighlight">\(ApB\)</span>. Col centro <span class="math notranslate nohighlight">\(p\)</span>, e col raggio <span class="math notranslate nohighlight">\(MN\)</span> si descriva la semicirconferenza <span class="math notranslate nohighlight">\(BAS\)</span>. Sarà <span class="math notranslate nohighlight">\(AS\)</span> la terza proporzionale.</p>
-        <p><em>Dim.</em> Pel Lemma del § 22 sarà <span class="math notranslate nohighlight">\(AS \cdot pQ = (Ap)^2\)</span>. Dunque <span class="math notranslate nohighlight">\(AS \cdot pQ = (MN)^2\)</span>. Quindi (<span class="xref std std-ref">17, lib. VI</span>) <span class="math notranslate nohighlight">\(pQ : MN :: MN : AS\)</span>.</p>
+        <p><em>Sol.</em> Col centro <span class="geom-ref" data-ref="0071.g2:Q" title="Q">Q</span>, e col raggio <span class="geom-ref" data-ref="0071.g2:/ Q p /" title="/ Q p /">Qp</span> si descriva un arco indefinito <span class="math notranslate nohighlight">\(ApB\)</span>. Col centro <span class="geom-ref" data-ref="0071.g2:p" title="p">p</span>, e col raggio <span class="geom-ref" data-ref="0071.g2:/ M N /" title="/ M N /">MN</span> si descriva la semicirconferenza <span class="math notranslate nohighlight">\(BAS\)</span>. Sarà <span class="math notranslate nohighlight">\(AS\)</span> la terza proporzionale.</p>
+        <p><em>Dim.</em> Pel Lemma del § 22 sarà <span class="math notranslate nohighlight">\(AS \cdot pQ = (Ap)^2\)</span>. Dunque <span class="math notranslate nohighlight">\(AS \cdot pQ = (MN)^2\)</span>. Quindi (<span class="justification margin-just" data-ref-target="euclid:vi.17" title="euclid:vi.17">[17, lib. VI]</span>) <span class="math notranslate nohighlight">\(pQ : MN :: MN : AS\)</span>.</p>
         <p><strong>87.</strong> Trovare una terza proporzionale alle due distanze <span class="math notranslate nohighlight">\(Qp, MN\)</span> (fig. 36), delle quali la prima è minore della seconda, ma però maggiore della metà di quella.</p>
-        <p><em>Avv.</em> Ci accorgeremo, che la <span class="math notranslate nohighlight">\(Qp\)</span> sia maggiore della metà della <span class="math notranslate nohighlight">\(MN\)</span>, se i due circoli descritti coi centri <span class="math notranslate nohighlight">\(Q\)</span> e <span class="math notranslate nohighlight">\(p\)</span>, che sono gli estremi della prima distanza, e coi raggi <span class="math notranslate nohighlight">\(Qp\)</span> ed <span class="math notranslate nohighlight">\(MN\)</span>, che sono le due distanze date, si taglino tra loro come nella figura.</p>
+        <p><em>Avv.</em> Ci accorgeremo, che la <span class="geom-ref" data-ref="0071.g2:/ Q p /" title="/ Q p /">Qp</span> sia maggiore della metà della <span class="geom-ref" data-ref="0071.g2:/ M N /" title="/ M N /">MN</span>, se i due circoli descritti coi centri <span class="geom-ref" data-ref="0071.g2:Q" title="Q">Q</span> e <span class="geom-ref" data-ref="0071.g2:p" title="p">p</span>, che sono gli estremi della prima distanza, e coi raggi <span class="geom-ref" data-ref="0071.g2:/ Q p /" title="/ Q p /">Qp</span> ed <span class="geom-ref" data-ref="0071.g2:/ M N /" title="/ M N /">MN</span>, che sono le due distanze date, si taglino tra loro come nella figura.</p>
         <p><em>Sol.</em> È la stessa, che la precedente applicata alla fig. 36.</p>
         <p><em>Dim.</em> È la stessa, che la precedente.</p>
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400" width="540" height="400" data-graphic-id="0072.g1" data-folio="0072" data-graphic="g1" data-svg-scope="s-522a7694">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 524" width="496" height="524" data-coord-space="pixel" data-graphic-id="0072.g1" data-folio="0072" data-graphic="g1" data-svg-scope="s-522a7694">
           <style>
-            svg[data-svg-scope="s-522a7694"] { --geom-muted: #6c7788; --geom-gold: #b07d1a; --geom-point-fill: #ffffff }
-            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-522a7694"] { --geom-muted: #8b949e; --geom-gold: #f0b849; --geom-point-fill: #0d1117 }
-            svg[data-svg-scope="s-522a7694"] .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72 }
-            svg[data-svg-scope="s-522a7694"] .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2 }
-            svg[data-svg-scope="s-522a7694"] .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2 }
+            svg[data-svg-scope="s-522a7694"] { --geom-gold: #b07d1a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-522a7694"] { --geom-gold: #f0b849 }
+            svg[data-svg-scope="s-522a7694"] .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.78 }
+            svg[data-svg-scope="s-522a7694"] .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.1 }
+            svg[data-svg-scope="s-522a7694"] .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6 }
             svg[data-svg-scope="s-522a7694"] .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.3; stroke-dasharray: 4 4 }
-            svg[data-svg-scope="s-522a7694"] .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2; stroke-linecap: round }
+            svg[data-svg-scope="s-522a7694"] .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.1; stroke-linecap: round }
             svg[data-svg-scope="s-522a7694"] .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; stroke-linecap: round }
             svg[data-svg-scope="s-522a7694"] .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.6; stroke-linecap: round }
-            svg[data-svg-scope="s-522a7694"] .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round }
-            svg[data-svg-scope="s-522a7694"] .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2 }
-            svg[data-svg-scope="s-522a7694"] .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8 }
-            svg[data-svg-scope="s-522a7694"] .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none }
-            svg[data-svg-scope="s-522a7694"] .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none }
-            svg[data-svg-scope="s-522a7694"] .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted) }
+            svg[data-svg-scope="s-522a7694"] .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2.1; stroke-linejoin: round }
+            svg[data-svg-scope="s-522a7694"] .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2.1 }
+            svg[data-svg-scope="s-522a7694"] .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 2.1 }
+            svg[data-svg-scope="s-522a7694"] .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 16.0px; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-522a7694"] .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 17.0px; fill: var(--geom-assert); user-select: none }
           </style>
-          <title>Mascheroni Book V § 87 (Fig. 36): Third Proportional (Case 2)</title>
+          <title>Mascheroni Book V § 87 (Fig. 36): Third Proportional (Qp &lt; MN/2)</title>
           <defs>
-            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-              <path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" />
-            </marker>
-            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-              <path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" />
-            </marker>
-            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-              <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
-            </marker>
+            <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12.0" markerHeight="12.0" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" /></marker>
+            <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12.0" markerHeight="12.0" orient="auto" markerUnits="userSpaceOnUse"><path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" /></marker>
+            <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12.0" markerHeight="12.0" orient="auto" markerUnits="userSpaceOnUse"><path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" /></marker>
           </defs>
-          <g id="elements">
-            <path class="geom-seg-guide" d="M 300.00 125.00 L 300.00 180.00 L 300.00 235.00" data-ref="/ Q p /" />
-            <path class="geom-seg-guide" d="M 130.00 125.00 L 130.00 240.00 L 130.00 355.00" data-ref="/ A S /" />
-            <path class="geom-arc" d="M 136.17 10.28 A 200.00 200.00 0 0 0 185.28 288.83" data-ref="( Q S )" />
+          <g data-layer="graphics" id="graphics">
+            <path class="geom-arc-solid" d="M 430.00 94.00 A 172.00 172.00 0 0 1 86.00 94.00" data-ref="( Q p )" />
+            <path class="geom-arc-solid" d="M 86.00 94.00 A 243.24 243.24 0 0 1 430.00 94.00" data-ref="( p A )" />
+            <path class="geom-arc" d="M 317.73 432.77 A 344.00 344.00 0 0 1 -84.69 64.02" data-ref="( Q S )" />
           </g>
-          <g id="graphics">
-            <path class="geom-arc-solid" d="M 469.89 126.57 A 210.00 210.00 0 0 0 130.11 126.57" data-ref="( p A )" />
-            <path class="geom-arc-solid" d="M 122.46 132.50 A 205.00 205.00 0 0 0 477.54 132.50" data-ref="( Q A )" />
-            <path class="geom-seg" d="M 180.00 315.00 L 295.00 315.00 L 410.00 315.00" data-ref="/ M N /" />
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path class="geom-seg-hl" d="M 168.00 366.00 L 262.00 366.00 L 356.00 366.00" data-ref="/ M N /" />
           </g>
-          <g id="highlights" style="pointer-events: none;">
-            <path class="geom-seg-hl" d="M 130.00 125.00 L 215.00 125.00 L 300.00 125.00" data-ref="/ A Q /" />
+          <g data-layer="elements" id="elements">
+            <path class="geom-seg-guide" d="M 86.00 94.00 L 110.00 259.00 L 134.00 424.00" data-ref="/ A S /" />
+            <path class="geom-seg-guide" d="M 258.00 94.00 L 258.00 180.00 L 258.00 266.00" data-ref="/ Q p /" />
           </g>
-          <g id="points">
-            <circle class="geom-point" cx="300.00" cy="125.00" r="3.8" data-ref="Q" />
-            <circle class="geom-point" cx="130.00" cy="125.00" r="3.8" data-ref="A" />
-            <circle class="geom-point" cx="470.00" cy="125.00" r="3.8" data-ref="B" />
-            <circle class="geom-point-hl" cx="300.00" cy="235.00" r="4.6" data-ref="p" />
-            <circle class="geom-point" cx="130.00" cy="355.00" r="3.8" data-ref="S" />
-            <circle class="geom-point" cx="180.00" cy="315.00" r="3.8" data-ref="M" />
-            <circle class="geom-point" cx="410.00" cy="315.00" r="3.8" data-ref="N" />
+          <g data-layer="points" id="points">
+            <circle class="geom-point" cx="86.00" cy="94.00" r="3.8" data-ref="A" />
+            <circle class="geom-point" cx="430.00" cy="94.00" r="3.8" data-ref="B" />
+            <circle class="geom-point" cx="258.00" cy="94.00" r="3.8" data-ref="Q" />
+            <circle class="geom-point" cx="258.00" cy="266.00" r="3.8" data-ref="p" />
+            <circle class="geom-point" cx="168.00" cy="366.00" r="3.8" data-ref="M" />
+            <circle class="geom-point" cx="356.00" cy="366.00" r="3.8" data-ref="N" />
+            <circle class="geom-point-hl" cx="134.00" cy="424.00" r="4.6" data-ref="S" />
           </g>
-          <g id="labels">
-            <text class="geom-label" x="294.0" y="113.0" data-ref="Q">Q</text>
-            <text class="geom-label" x="114.0" y="115.0" data-ref="A">A</text>
-            <text class="geom-label" x="480.0" y="131.0" data-ref="B">B</text>
-            <text class="geom-label-hl" x="294.0" y="257.0" data-ref="p">p</text>
-            <text class="geom-label" x="124.0" y="377.0" data-ref="S">S</text>
-            <text class="geom-label" x="174.0" y="303.0" data-ref="M">M</text>
-            <text class="geom-label" x="404.0" y="303.0" data-ref="N">N</text>
-            <text class="geom-caption" x="16" y="384">Book V, § 87 (Fig. 36): Symmetric lens A-B with vertical Qp and auxiliary arc AS</text>
+          <g data-layer="labels" id="labels">
+            <text class="geom-label" x="64.4" y="84.4" data-ref="A">A</text>
+            <text class="geom-label" x="442.0" y="101.2" data-ref="B">B</text>
+            <text class="geom-label" x="250.8" y="120.4" data-ref="Q">Q</text>
+            <text class="geom-label" x="250.8" y="292.4" data-ref="p">p</text>
+            <text class="geom-label" x="160.8" y="351.6" data-ref="M">M</text>
+            <text class="geom-label" x="348.8" y="351.6" data-ref="N">N</text>
+            <text class="geom-label-hl" x="126.8" y="450.4" data-ref="S">S</text>
           </g>
         </svg>
         </figure>
-        <p><strong>88.</strong> Se il circolo <span class="math notranslate nohighlight">\(pbQ'\)</span> descritto col centro <span class="math notranslate nohighlight">\(Q\)</span>, e col raggio <span class="math notranslate nohighlight">\(Qp\)</span> non si tagliasse in alcun punto col circolo descritto col centro <span class="math notranslate nohighlight">\(p\)</span>, e col raggio <span class="math notranslate nohighlight">\(MN\)</span>, come nella fig. 37; servirà il problema seguente.</p>
-        <p><strong>89.</strong> <em>Prob.</em> Trovare una terza proporzionale alle due distanze (fig. 37) <span class="math notranslate nohighlight">\(Qp, MN\)</span>, delle quali la prima è minore della metà della seconda.</p>
+        <p><strong>88.</strong> Se il circolo <span class="math notranslate nohighlight">\(pbQ'\)</span> descritto col centro <span class="geom-ref" data-ref="0072.g1:Q" title="Q">Q</span>, e col raggio <span class="geom-ref" data-ref="0072.g1:/ Q p /" title="/ Q p /">Qp</span> non si tagliasse in alcun punto col circolo descritto col centro <span class="geom-ref" data-ref="0072.g1:p" title="p">p</span>, e col raggio <span class="geom-ref" data-ref="0072.g1:/ M N /" title="/ M N /">MN</span>, come nella fig. 37; servirà il problema seguente.</p>
+        <div class="enunciation"><strong>89.</strong> <em>Prob.</em> Trovare una terza proporzionale alle due distanze (fig. 37) <span class="math notranslate nohighlight">\(Qp, MN\)</span>, delle quali la prima è minore della metà della seconda.</div>
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 410" width="540" height="410" data-graphic-id="0072.g2" data-folio="0072" data-graphic="g2" data-svg-scope="s-ed8f413a">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 636" width="456" height="636" data-coord-space="pixel" data-graphic-id="0072.g2" data-folio="0072" data-graphic="g2" data-svg-scope="s-ed8f413a">
           <style>
-            svg[data-svg-scope="s-ed8f413a"] { --geom-muted: #6c7788; --geom-gold: #b07d1a; --geom-point-fill: #ffffff }
-            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-ed8f413a"] { --geom-muted: #8b949e; --geom-gold: #f0b849; --geom-point-fill: #0d1117 }
-            svg[data-svg-scope="s-ed8f413a"] .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72 }
-            svg[data-svg-scope="s-ed8f413a"] .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2 }
-            svg[data-svg-scope="s-ed8f413a"] .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2 }
-            svg[data-svg-scope="s-ed8f413a"] .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.3; stroke-dasharray: 4 4 }
-            svg[data-svg-scope="s-ed8f413a"] .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2; stroke-linecap: round }
-            svg[data-svg-scope="s-ed8f413a"] .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; stroke-linecap: round }
+            svg[data-svg-scope="s-ed8f413a"] { --geom-gold: #b07d1a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-ed8f413a"] { --geom-gold: #f0b849 }
+            svg[data-svg-scope="s-ed8f413a"] .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.8; stroke-dasharray: 6 5; opacity: 0.78 }
+            svg[data-svg-scope="s-ed8f413a"] .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.2 }
+            svg[data-svg-scope="s-ed8f413a"] .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.4 }
+            svg[data-svg-scope="s-ed8f413a"] .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.5; stroke-dasharray: 5 4 }
+            svg[data-svg-scope="s-ed8f413a"] .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.2; stroke-linecap: round }
+            svg[data-svg-scope="s-ed8f413a"] .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.8; stroke-linecap: round }
             svg[data-svg-scope="s-ed8f413a"] .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.6; stroke-linecap: round }
-            svg[data-svg-scope="s-ed8f413a"] .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round }
+            svg[data-svg-scope="s-ed8f413a"] .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2; stroke-linejoin: round }
             svg[data-svg-scope="s-ed8f413a"] .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2 }
-            svg[data-svg-scope="s-ed8f413a"] .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8 }
-            svg[data-svg-scope="s-ed8f413a"] .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none }
-            svg[data-svg-scope="s-ed8f413a"] .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none }
-            svg[data-svg-scope="s-ed8f413a"] .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted) }
+            svg[data-svg-scope="s-ed8f413a"] .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 2 }
+            svg[data-svg-scope="s-ed8f413a"] .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 16px; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-ed8f413a"] .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 17px; fill: var(--geom-assert); user-select: none }
           </style>
-          <title>Mascheroni Book V § 88 (Fig. 37): Repeated Third Proportional</title>
+          <title>Mascheroni Book V §§ 88–89 (Fig. 37): Repeated Third Proportional</title>
           <defs>
             <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
               <path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" />
@@ -289,67 +273,67 @@
               <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
             </marker>
           </defs>
-          <g id="elements">
-            <path class="geom-seg-guide" d="M 280.00 130.00 L 280.00 172.50 L 280.00 215.00" data-ref="/ Q p /" />
-            <path class="geom-seg-guide" d="M 90.00 130.00 L 90.00 250.00 L 90.00 370.00" data-ref="/ A Sp /" />
-            <path class="geom-arc" d="M 91.53 128.05 A 108.00 108.00 0 0 0 103.63 266.37" data-ref="( Q S )" />
+          <g data-layer="graphics" id="graphics">
+            <circle class="geom-arc-solid" cx="218.00" cy="107.00" r="86.00" data-ref="( Q p )" />
+            <path class="geom-arc-solid" d="M 388.00 86.00 A 182.00 182.00 0 0 1 48.00 86.00" data-ref="( Qp A )" />
+            <path class="geom-arc-solid" d="M 48.00 86.00 A 254.81 254.81 0 0 1 388.00 86.00" data-ref="( p A )" />
+            <path class="geom-seg" d="M 164.00 267.00 L 264.44 267.00 L 364.87 267.00" data-ref="/ M N /" />
           </g>
-          <g id="graphics">
-            <circle class="geom-arc-solid" cx="280.00" cy="130.00" r="85.00" data-ref="( Q p )" />
-            <path class="geom-arc-solid" d="M 468.40 128.08 A 230.00 230.00 0 0 0 91.60 128.08" data-ref="( p A )" />
-            <path class="geom-arc-solid" d="M 103.88 123.32 A 215.00 215.00 0 0 0 456.12 123.32" data-ref="( Qp A )" />
-            <path class="geom-seg" d="M 200.00 260.00 L 300.00 260.00 L 400.00 260.00" data-ref="/ M N /" />
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path class="geom-seg-hl" d="M 51.36 305.16 L 53.46 442.14 L 55.56 579.11" data-ref="/ S Sp /" />
           </g>
-          <g id="highlights" style="pointer-events: none;">
-            <path class="geom-seg-hl" d="M 90.00 250.00 L 90.00 310.00 L 90.00 370.00" data-ref="/ S Sp /" />
+          <g data-layer="elements" id="elements">
+            <path class="geom-arc" d="M 48.00 86.00 A 200.87 200.87 0 0 0 51.36 305.16" data-ref="( p M N )" />
+            <path class="geom-seg-guide" d="M 218.00 107.00 L 218.00 150.00 L 218.00 193.00" data-ref="/ Q p /" />
+            <path class="geom-seg-guide" d="M 48.00 86.00 L 49.68 195.58 L 51.36 305.16" data-ref="/ A S /" />
           </g>
-          <g id="points">
-            <circle class="geom-point" cx="280.00" cy="130.00" r="3.8" data-ref="Q" />
-            <circle class="geom-point-hl" cx="280.00" cy="45.00" r="4.6" data-ref="Q'" />
-            <circle class="geom-point" cx="280.00" cy="215.00" r="3.8" data-ref="p" />
-            <circle class="geom-point" cx="90.00" cy="130.00" r="3.8" data-ref="A" />
-            <circle class="geom-point" cx="470.00" cy="130.00" r="3.8" data-ref="B" />
-            <circle class="geom-point" cx="90.00" cy="250.00" r="3.8" data-ref="S" />
-            <circle class="geom-point-hl" cx="90.00" cy="370.00" r="4.6" data-ref="S'" />
-            <circle class="geom-point" cx="200.00" cy="260.00" r="3.8" data-ref="M" />
-            <circle class="geom-point" cx="400.00" cy="260.00" r="3.8" data-ref="N" />
+          <g data-layer="points" id="points">
+            <circle class="geom-point" cx="218.00" cy="107.00" r="3.8" data-ref="Q" />
+            <circle class="geom-point-hl" cx="218.00" cy="21.00" r="4.5" data-ref="Q'" />
+            <circle class="geom-point" cx="218.00" cy="193.00" r="3.8" data-ref="p" />
+            <circle class="geom-point" cx="132.00" cy="107.00" r="3.5" data-ref="b" />
+            <circle class="geom-point" cx="48.00" cy="86.00" r="3.8" data-ref="A" />
+            <circle class="geom-point" cx="388.00" cy="86.00" r="3.8" data-ref="B" />
+            <circle class="geom-point" cx="164.00" cy="267.00" r="3.8" data-ref="M" />
+            <circle class="geom-point" cx="364.87" cy="267.00" r="3.8" data-ref="N" />
+            <circle class="geom-point" cx="51.36" cy="305.16" r="3.8" data-ref="S" />
+            <circle class="geom-point-hl" cx="55.56" cy="579.11" r="4.5" data-ref="S'" />
           </g>
-          <g id="labels">
-            <text class="geom-label" x="260.0" y="134.0" data-ref="Q">Q</text>
-            <text class="geom-label-hl" x="266.0" y="65.0" data-ref="Q'">Q'</text>
-            <text class="geom-label" x="274.0" y="237.0" data-ref="p">p</text>
-            <text class="geom-label" x="70.0" y="134.0" data-ref="A">A</text>
-            <text class="geom-label" x="480.0" y="136.0" data-ref="B">B</text>
-            <text class="geom-label" x="100.0" y="256.0" data-ref="S">S</text>
-            <text class="geom-label-hl" x="100.0" y="376.0" data-ref="S'">S'</text>
-            <text class="geom-label" x="194.0" y="248.0" data-ref="M">M</text>
-            <text class="geom-label" x="394.0" y="248.0" data-ref="N">N</text>
-            <text class="geom-caption" x="16" y="394">Book V, § 88 (Fig. 37): Inner circle (Q, Q'p) and iterated vertical projection S, S'</text>
+          <g data-layer="labels" id="labels">
+            <text class="geom-label" x="198.0" y="113.0" data-ref="Q">Q</text>
+            <text class="geom-label-hl" x="198.0" y="43.0" data-ref="Q'">Q'</text>
+            <text class="geom-label" x="214.0" y="215.0" data-ref="p">p</text>
+            <text class="geom-label" x="112.0" y="113.0" data-ref="b">b</text>
+            <text class="geom-label" x="28.0" y="80.0" data-ref="A">A</text>
+            <text class="geom-label" x="398.0" y="92.0" data-ref="B">B</text>
+            <text class="geom-label" x="156.0" y="255.0" data-ref="M">M</text>
+            <text class="geom-label" x="358.9" y="255.0" data-ref="N">N</text>
+            <text class="geom-label" x="61.4" y="321.2" data-ref="S">S</text>
+            <text class="geom-label-hl" x="65.6" y="593.1" data-ref="S'">S'</text>
           </g>
         </svg>
         </figure>
-        <p><em>Sol.</em> Col centro <span class="math notranslate nohighlight">\(p\)</span>, raggio <span class="math notranslate nohighlight">\(MN\)</span> si descriva un arco indefinito <span class="math notranslate nohighlight">\(BAS\)</span>. Col centro <span class="math notranslate nohighlight">\(Q\)</span>, raggio <span class="math notranslate nohighlight">\(Qp\)</span> si descriva la semicirconferenza <span class="math notranslate nohighlight">\(pbQ'\)</span> (§ 64). Col centro <span class="math notranslate nohighlight">\(Q'\)</span>, raggio <span class="math notranslate nohighlight">\(Q'p\)</span> si descriva un arco indefinito. Se quest’arco taglia l’arco <span class="math notranslate nohighlight">\(BAS\)</span> in due punti <span class="math notranslate nohighlight">\(B\)</span> ed <span class="math notranslate nohighlight">\(A\)</span>; si determini la semicirconferenza <span class="math notranslate nohighlight">\(BAS'\)</span> (§ 64). Col metodo dello stesso § 64 alla <span class="math notranslate nohighlight">\(AS'\)</span> si aggiunga in linea retta un’eguale <span class="math notranslate nohighlight">\(S'S\)</span>. Sarà <span class="math notranslate nohighlight">\(AS\)</span> la terza proporzionale cercata.</p>
-        <p><em>Dim.</em> Si ha (§ 22) <span class="math notranslate nohighlight">\(AS' \cdot pQ' = (Ap)^2 = (MN)^2\)</span>. Ma <span class="math notranslate nohighlight">\(pQ' = 2pQ\)</span>. Dunque <span class="math notranslate nohighlight">\(2AS' \cdot pQ = (MN)^2\)</span>; ossia <span class="math notranslate nohighlight">\(AS \cdot pQ = (MN)^2\)</span>. Quindi (<span class="xref std std-ref">17, lib. I</span>) <span class="math notranslate nohighlight">\(pQ : MN :: MN : AS\)</span>.</p>
+        <p><em>Sol.</em> Col centro <span class="geom-ref" data-ref="0072.g2:p" title="p">p</span>, raggio <span class="geom-ref" data-ref="0072.g2:/ M N /" title="/ M N /">MN</span> si descriva un arco indefinito <span class="math notranslate nohighlight">\(BAS\)</span>. Col centro <span class="geom-ref" data-ref="0072.g2:Q" title="Q">Q</span>, raggio <span class="geom-ref" data-ref="0072.g2:/ Q p /" title="/ Q p /">Qp</span> si descriva la semicirconferenza <span class="math notranslate nohighlight">\(pbQ'\)</span> (§ 64). Col centro <span class="geom-ref" data-ref="0072.g2:Q'" title="Q&#x27;">Q'</span>, raggio <span class="math notranslate nohighlight">\(Q'p\)</span> si descriva un arco indefinito. Se quest’arco taglia l’arco <span class="math notranslate nohighlight">\(BAS\)</span> in due punti <span class="geom-ref" data-ref="0072.g2:B" title="B">B</span> ed <span class="geom-ref" data-ref="0072.g2:A" title="A">A</span>; si determini la semicirconferenza <span class="math notranslate nohighlight">\(BAS'\)</span> (§ 64). Col metodo dello stesso § 64 alla <span class="math notranslate nohighlight">\(AS'\)</span> si aggiunga in linea retta un’eguale <span class="math notranslate nohighlight">\(S'S\)</span>. Sarà <span class="geom-ref" data-ref="0072.g2:/ A S /" title="/ A S /">AS</span> la terza proporzionale cercata.</p>
+        <p><em>Dim.</em> Si ha (§ 22) <span class="math notranslate nohighlight">\(AS' \cdot pQ' = (Ap)^2 = (MN)^2\)</span>. Ma <span class="math notranslate nohighlight">\(pQ' = 2pQ\)</span>. Dunque <span class="math notranslate nohighlight">\(2AS' \cdot pQ = (MN)^2\)</span>; ossia <span class="math notranslate nohighlight">\(AS \cdot pQ = (MN)^2\)</span>. Quindi (<span class="justification margin-just" data-ref-target="euclid:vi.17" title="euclid:vi.17">[17, lib. I]</span>) <span class="math notranslate nohighlight">\(pQ : MN :: MN : AS\)</span>.</p>
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 390" width="540" height="390" data-graphic-id="0072.g3" data-folio="0072" data-graphic="g3" data-svg-scope="s-1de234fa">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 892" width="468" height="892" data-coord-space="pixel" data-graphic-id="0072.g3" data-folio="0072" data-graphic="g3" data-svg-scope="s-1de234fa">
           <style>
-            svg[data-svg-scope="s-1de234fa"] { --geom-muted: #6c7788; --geom-gold: #b07d1a; --geom-point-fill: #ffffff }
-            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-1de234fa"] { --geom-muted: #8b949e; --geom-gold: #f0b849; --geom-point-fill: #0d1117 }
-            svg[data-svg-scope="s-1de234fa"] .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72 }
-            svg[data-svg-scope="s-1de234fa"] .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2 }
-            svg[data-svg-scope="s-1de234fa"] .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2 }
-            svg[data-svg-scope="s-1de234fa"] .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.3; stroke-dasharray: 4 4 }
-            svg[data-svg-scope="s-1de234fa"] .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2; stroke-linecap: round }
-            svg[data-svg-scope="s-1de234fa"] .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; stroke-linecap: round }
+            svg[data-svg-scope="s-1de234fa"] { --geom-gold: #b07d1a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-1de234fa"] { --geom-gold: #f0b849 }
+            svg[data-svg-scope="s-1de234fa"] .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.8; stroke-dasharray: 6 5; opacity: 0.78 }
+            svg[data-svg-scope="s-1de234fa"] .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.2 }
+            svg[data-svg-scope="s-1de234fa"] .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.4 }
+            svg[data-svg-scope="s-1de234fa"] .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.5; stroke-dasharray: 5 4 }
+            svg[data-svg-scope="s-1de234fa"] .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.2; stroke-linecap: round }
+            svg[data-svg-scope="s-1de234fa"] .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.8; stroke-linecap: round }
             svg[data-svg-scope="s-1de234fa"] .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.6; stroke-linecap: round }
-            svg[data-svg-scope="s-1de234fa"] .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round }
+            svg[data-svg-scope="s-1de234fa"] .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2; stroke-linejoin: round }
             svg[data-svg-scope="s-1de234fa"] .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2 }
-            svg[data-svg-scope="s-1de234fa"] .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8 }
-            svg[data-svg-scope="s-1de234fa"] .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none }
-            svg[data-svg-scope="s-1de234fa"] .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none }
-            svg[data-svg-scope="s-1de234fa"] .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted) }
+            svg[data-svg-scope="s-1de234fa"] .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 2 }
+            svg[data-svg-scope="s-1de234fa"] .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 16px; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-1de234fa"] .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 17px; fill: var(--geom-assert); user-select: none }
           </style>
-          <title>Mascheroni Book V § 90 (Fig. 38): Concentric Circle Construction</title>
+          <title>Mascheroni Book V § 90 (Fig. 38): Iterated Doubling for Third Proportional</title>
           <defs>
             <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
               <path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" />
@@ -361,40 +345,39 @@
               <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
             </marker>
           </defs>
-          <g id="elements">
-            <path class="geom-seg-guide" d="M 85.00 200.00 L 85.00 277.50 L 85.00 355.00" data-ref="/ S Sp /" />
-            <path class="geom-arc" d="M 80.41 62.50 A 115.00 115.00 0 0 0 98.68 201.32" data-ref="( Q S )" />
+          <g data-layer="graphics" id="graphics">
+            <circle class="geom-arc-solid" cx="232.00" cy="28.00" r="46.00" data-ref="( Q p )" />
+            <path class="geom-arc-solid" d="M 319.50 10.43 A 92.00 92.00 0 0 1 144.50 10.43" data-ref="( Qp p )" />
+            <path class="geom-arc-solid" d="M 354.12 6.31 A 144.00 144.00 0 0 1 109.88 6.31" data-ref="( Qpp A )" />
+            <path class="geom-seg" d="M 172.00 165.00 L 269.00 165.00 L 366.00 165.00" data-ref="/ M N /" />
           </g>
-          <g id="graphics">
-            <circle class="geom-arc-solid" cx="280.00" cy="115.00" r="55.00" data-ref="( Q P )" />
-            <circle class="geom-arc-solid" cx="280.00" cy="115.00" r="85.00" data-ref="( Q P1 )" />
-            <path class="geom-arc-solid" d="M 124.36 118.98 A 190.00 190.00 0 0 0 435.64 118.98" data-ref="( Qp A )" />
-            <path class="geom-seg" d="M 210.00 265.00 L 310.00 265.00 L 410.00 265.00" data-ref="/ M N /" />
+          <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+            <path class="geom-seg-hl" d="M 56.00 204.00 L 62.00 532.00 L 68.00 860.00" data-ref="/ S Spp /" />
           </g>
-          <g id="highlights" style="pointer-events: none;">
-            <path class="geom-seg-hl" d="M 280.00 115.00 L 280.00 157.50 L 280.00 200.00" data-ref="/ Q P /" />
+          <g data-layer="elements" id="elements">
+            <path class="geom-arc" d="M 48.00 4.00 A 196.87 196.87 0 0 0 73.65 190.96" data-ref="( p M N )" />
+            <path class="geom-seg-guide" d="M 48.00 4.00 L 52.00 104.00 L 56.00 204.00" data-ref="/ A S /" />
           </g>
-          <g id="points">
-            <circle class="geom-point" cx="280.00" cy="115.00" r="3.8" data-ref="Q" />
-            <circle class="geom-point-hl" cx="280.00" cy="200.00" r="4.6" data-ref="P" />
-            <circle class="geom-point" cx="85.00" cy="200.00" r="3.8" data-ref="S" />
-            <circle class="geom-point" cx="85.00" cy="355.00" r="3.8" data-ref="S'" />
-            <circle class="geom-point" cx="210.00" cy="265.00" r="3.8" data-ref="M" />
-            <circle class="geom-point" cx="410.00" cy="265.00" r="3.8" data-ref="N" />
+          <g data-layer="points" id="points">
+            <circle class="geom-point" cx="232.00" cy="28.00" r="3.8" data-ref="Q" />
+            <circle class="geom-point" cx="232.00" cy="74.00" r="3.8" data-ref="p" />
+            <circle class="geom-point" cx="172.00" cy="165.00" r="3.8" data-ref="M" />
+            <circle class="geom-point" cx="366.00" cy="165.00" r="3.8" data-ref="N" />
+            <circle class="geom-point" cx="56.00" cy="204.00" r="3.8" data-ref="S" />
+            <circle class="geom-point-hl" cx="68.00" cy="860.00" r="4.5" data-ref="S''" />
           </g>
-          <g id="labels">
-            <text class="geom-label" x="262.0" y="121.0" data-ref="Q">Q</text>
-            <text class="geom-label-hl" x="274.0" y="222.0" data-ref="P">P</text>
-            <text class="geom-label" x="63.0" y="206.0" data-ref="S">S</text>
-            <text class="geom-label" x="63.0" y="361.0" data-ref="S'">S'</text>
-            <text class="geom-label" x="204.0" y="253.0" data-ref="M">M</text>
-            <text class="geom-label" x="404.0" y="253.0" data-ref="N">N</text>
-            <text class="geom-caption" x="16" y="374">Book V, § 90 (Fig. 38): Nested circles about Q with auxiliary segment MN and line SS'</text>
+          <g data-layer="labels" id="labels">
+            <text class="geom-label" x="208.0" y="34.0" data-ref="Q">Q</text>
+            <text class="geom-label" x="228.0" y="98.0" data-ref="p">p</text>
+            <text class="geom-label" x="166.0" y="153.0" data-ref="M">M</text>
+            <text class="geom-label" x="360.0" y="153.0" data-ref="N">N</text>
+            <text class="geom-label" x="32.0" y="222.0" data-ref="S">S</text>
+            <text class="geom-label-hl" x="36.0" y="866.0" data-ref="S''">S''</text>
           </g>
         </svg>
         </figure>
-        <p><strong>90.</strong> Se nemmeno l’arco <span class="math notranslate nohighlight">\(pcQ''\)</span> descritto col centro <span class="math notranslate nohighlight">\(Q'\)</span>, e col raggio <span class="math notranslate nohighlight">\(Q'p\)</span> tagliasse l’arco <span class="math notranslate nohighlight">\(BAS\)</span> descritto col centro <span class="math notranslate nohighlight">\(p\)</span>, e col raggio <span class="math notranslate nohighlight">\(MN\)</span>; si determini la semicirconferenza <span class="math notranslate nohighlight">\(pcQ''\)</span>; col centro <span class="math notranslate nohighlight">\(Q''\)</span>, e col raggio <span class="math notranslate nohighlight">\(Q''p\)</span> si descriva un arco indefinito. Se questo taglia l’arco <span class="math notranslate nohighlight">\(BAS\)</span> in due punti <span class="math notranslate nohighlight">\(A\)</span> e <span class="math notranslate nohighlight">\(B\)</span>; si determini la semicirconferenza <span class="math notranslate nohighlight">\(BAS'\)</span> (§ 64). Si quadruplichi <span class="math notranslate nohighlight">\(AS'\)</span> (§ 65), e sia <span class="math notranslate nohighlight">\(AS = 4\,AS'\)</span>. Sarà questa la terza proporzionale cercata.</p>
-        <p><em>Dim.</em> Poichè si ha (§ 22) <span class="math notranslate nohighlight">\(AS' \cdot pQ'' = (Ap)^2 = (MN)^2\)</span>. Quindi <span class="math notranslate nohighlight">\(4\,AS' \cdot pQ = (MN)^2 = AS \cdot pQ\)</span>. Quindi (<span class="xref std std-ref">17, lib. VI</span>) <span class="math notranslate nohighlight">\(pQ : MN :: MN : AS\)</span>.</p>
+        <p><strong>90.</strong> Se nemmeno l’arco <span class="math notranslate nohighlight">\(pcQ''\)</span> descritto col centro <span class="math notranslate nohighlight">\(Q'\)</span>, e col raggio <span class="math notranslate nohighlight">\(Q'p\)</span> tagliasse l’arco <span class="math notranslate nohighlight">\(BAS\)</span> descritto col centro <span class="geom-ref" data-ref="0072.g3:p" title="p">p</span>, e col raggio <span class="geom-ref" data-ref="0072.g3:/ M N /" title="/ M N /">MN</span>; si determini la semicirconferenza <span class="math notranslate nohighlight">\(pcQ''\)</span>; col centro <span class="math notranslate nohighlight">\(Q''\)</span>, e col raggio <span class="math notranslate nohighlight">\(Q''p\)</span> si descriva un arco indefinito. Se questo taglia l’arco <span class="math notranslate nohighlight">\(BAS\)</span> in due punti <span class="math notranslate nohighlight">\(A\)</span> e <span class="math notranslate nohighlight">\(B\)</span>; si determini la semicirconferenza <span class="math notranslate nohighlight">\(BAS'\)</span> (§ 64). Si quadruplichi <span class="math notranslate nohighlight">\(AS'\)</span> (§ 65), e sia <span class="math notranslate nohighlight">\(AS = 4\,AS'\)</span>. Sarà questa la terza proporzionale cercata.</p>
+        <p><em>Dim.</em> Poichè si ha (§ 22) <span class="math notranslate nohighlight">\(AS' \cdot pQ'' = (Ap)^2 = (MN)^2\)</span>. Quindi <span class="math notranslate nohighlight">\(4\,AS' \cdot pQ = (MN)^2 = AS \cdot pQ\)</span>. Quindi (<span class="justification margin-just" data-ref-target="euclid:vi.17" title="euclid:vi.17">[17, lib. VI]</span>) <span class="math notranslate nohighlight">\(pQ : MN :: MN : AS\)</span>.</p>
         <p><strong>91.</strong> Nella stessa guisa si procederebbe oltre, se nemmeno la distanza <span class="math notranslate nohighlight">\(Q''p\)</span> fosse maggiore della metà della <span class="math notranslate nohighlight">\(MN\)</span>; cioè si prenderebbe una distanza dupla di essa, e ottupla di <span class="math notranslate nohighlight">\(Qp\)</span>, e si ottuplicherebbe la <span class="math notranslate nohighlight">\(AS''\)</span>, che ne venisse determinata. Questa distanza ottupla della <span class="math notranslate nohighlight">\(AS''\)</span> sarebbe la terza proporzionale cercata; e così via via.</p>
         <p>La dimostrazione è come le precedenti.</p>
         <p><strong>92.</strong> Anche nel caso che la prima distanza <span class="math notranslate nohighlight">\(Qp\)</span> fosse bensì maggiore della metà della seconda <span class="math notranslate nohighlight">\(MN\)</span>, ma di poco, gioverà duplicarla, perchè le intersezioni de’ due cerchj si facciano ad angoli non tanto acuti, ma più vicini al retto (§ 9).</p>
@@ -536,7 +519,7 @@
   <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../../_static/js/search_highlight.js"></script>

@@ -4,10 +4,11 @@
 :nav_title: Book VI: Of Roots
 :breadcrumb_title: Book VI: Of Roots
 :title: Book VI: Of Roots
+:subtitle: Square Roots √1–√36 & Half-Root Lattices
 :folios: 0076
 :folio: 0076
 :page: 51
-:excerpt: Unified compass-only radical lattices (§§ 100–109): generating square roots 1 through 10 in one compact figure, extending to square root 36, constructing all 25 half-roots, and refining acute arc intersection angles.
+:excerpt: From a single unit radius, I generate the square roots from 1 through 10 and up to √36, along with all twenty-five half-roots in one compass figure.
 :card_image: 01-sec-100-roots-1-10/0076.g1.svg
 :media_style: vector
 

@@ -1,88 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 340" width="620" height="340" class="euclid-graphic" data-graphic-id="0111.g1" data-folio="0111" data-graphic="g1">
-  <title>Mascheroni (1797) vs. Steiner (1833): Minimal-Instrument Duality</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 532 520" width="532" height="520" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0111.g1" data-folio="0111" data-graphic="g1">
+  <title>Mascheroni Book X § 150 (Fig. 75): Circumcenter Through Three Points</title>
   <style>
     :root {
-      --geom-fg: #1b222c;
-      --geom-bg: transparent;
-      --geom-muted: #6c7788;
-      --geom-accent: #1d5fa7;
-      --geom-assert: #b83b24;
-      --geom-gold: #b07d1a;
-      --geom-point-fill: #ffffff;
+      --geom-fg: #1b222c; --geom-bg: transparent; --geom-muted: #6c7788;
+      --geom-accent: #1d5fa7; --geom-assert: #b83b24; --geom-gold: #b07d1a; --geom-point-fill: #ffffff;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --geom-fg: #e6edf3;
-        --geom-bg: transparent;
-        --geom-muted: #8b949e;
-        --geom-accent: #68b0ff;
-        --geom-assert: #ff7b63;
-        --geom-gold: #f0b849;
-        --geom-point-fill: #0d1117;
+        --geom-fg: #e6edf3; --geom-bg: transparent; --geom-muted: #8b949e;
+        --geom-accent: #68b0ff; --geom-assert: #ff7b63; --geom-gold: #f0b849; --geom-point-fill: #0d1117;
       }
     }
-    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72; }
-    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2; }
-    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2; }
+    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.78; }
+    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.1; }
+    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; }
     .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.3; stroke-dasharray: 4 4; }
-    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2; stroke-linecap: round; }
+    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.1; stroke-linecap: round; }
     .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; stroke-linecap: round; }
     .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.6; stroke-linecap: round; }
-    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round; }
-    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2; }
-    .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8; }
-    .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none; }
-    .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none; }
-    .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted); }
+    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2.1; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2.1; }
+    .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 2.1; }
+    .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 16.0px; fill: var(--geom-fg); user-select: none; }
+    .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 17.0px; fill: var(--geom-assert); user-select: none; }
   </style>
   <defs>
-    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" />
-    </marker>
-    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" />
-    </marker>
-    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
-    </marker>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12.0" markerHeight="12.0" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" /></marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12.0" markerHeight="12.0" orient="auto" markerUnits="userSpaceOnUse"><path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" /></marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12.0" markerHeight="12.0" orient="auto" markerUnits="userSpaceOnUse"><path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" /></marker>
   </defs>
-  <g id="elements">
-    <path class="geom-seg-guide" d="M 118.75 170.0 L 161.25 170.0 L 203.75 170.0" data-ref="/ A B /" />
-    <path class="geom-seg-guide" d="M 373.75 170.0 L 458.75 170.0 L 543.75 170.0" data-ref="/ D1 D2 /" />
+  <g data-layer="graphics" id="graphics">
+    <circle class="geom-arc" cx="261.16" cy="276.95" r="191.16" data-ref="( S P )" />
   </g>
-  <g id="graphics">
-    <circle class="geom-arc-solid" cx="118.75" cy="170.0" r="85.0" data-ref="( A B )" />
-    <circle class="geom-arc" cx="203.75" cy="170.0" r="85.0" data-ref="( B A )" />
-    <circle class="geom-arc-solid" cx="458.75" cy="170.0" r="85.0" data-ref="( M R )" />
-    <path class="geom-seg" d="M 407.75 102.0 L 458.75 170.0 L 509.75 238.0" data-ref="/ U V /" />
-    <path class="geom-seg" d="M 509.75 102.0 L 458.75 170.0 L 407.75 238.0" data-ref="/ W Z /" />
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <path class="geom-seg-hl" d="M 161.25 96.39 L 161.25 170.0 L 161.25 243.61" data-ref="/ P Q /" />
-    <path class="geom-seg-gold" d="M 407.75 102.0 L 458.75 102.0 L 509.75 102.0" data-ref="/ U W /" />
-    <path class="geom-seg-gold" d="M 407.75 238.0 L 458.75 238.0 L 509.75 238.0" data-ref="/ Z V /" />
+  <g data-layer="elements" id="elements">
+    <path class="geom-arc" d="M 84.25 69.78 A 168.53 168.53 0 0 1 241.75 254.22" data-ref="( P A )" />
+    <path class="geom-arc" d="M 241.75 254.22 A 168.53 168.53 0 0 1 84.25 69.78" data-ref="( Q A )" />
+    <path class="geom-arc" d="M 456.65 83.39 A 204.67 204.67 0 0 1 247.35 290.61" data-ref="( Q C )" />
+    <path class="geom-arc" d="M 247.35 290.61 A 204.67 204.67 0 0 1 456.65 83.39" data-ref="( R C )" />
+    <path class="geom-seg-guide" d="M 84.25 69.78 L 163.00 162.00 L 241.75 254.22" data-ref="/ A B /" />
+    <path class="geom-seg-guide" d="M 456.65 83.39 L 352.00 187.00 L 247.35 290.61" data-ref="/ C D /" />
   </g>
-  <g id="points">
-    <circle class="geom-point" cx="118.75" cy="170.0" r="3.8" data-ref="A" />
-    <circle class="geom-point" cx="203.75" cy="170.0" r="3.8" data-ref="B" />
-    <circle class="geom-point-hl" cx="161.25" cy="96.39" r="4.6" data-ref="P" />
-    <circle class="geom-point-hl" cx="161.25" cy="243.61" r="4.6" data-ref="Q" />
-    <circle class="geom-point-hl" cx="458.75" cy="170.0" r="4.6" data-ref="M" />
-    <circle class="geom-point" cx="407.75" cy="102.0" r="3.8" data-ref="U" />
-    <circle class="geom-point" cx="509.75" cy="102.0" r="3.8" data-ref="W" />
-    <circle class="geom-point" cx="407.75" cy="238.0" r="3.8" data-ref="Z" />
-    <circle class="geom-point" cx="509.75" cy="238.0" r="3.8" data-ref="V" />
+  <g data-layer="points" id="points">
+    <circle class="geom-point" cx="74.00" cy="238.00" r="3.8" data-ref="P" />
+    <circle class="geom-point" cx="252.00" cy="86.00" r="3.8" data-ref="Q" />
+    <circle class="geom-point" cx="452.00" cy="288.00" r="3.8" data-ref="R" />
+    <circle class="geom-point" cx="84.25" cy="69.78" r="3.8" data-ref="A" />
+    <circle class="geom-point" cx="241.75" cy="254.22" r="3.8" data-ref="B" />
+    <circle class="geom-point" cx="456.65" cy="83.39" r="3.8" data-ref="C" />
+    <circle class="geom-point" cx="247.35" cy="290.61" r="3.8" data-ref="D" />
+    <circle class="geom-point-hl" cx="261.16" cy="276.95" r="4.6" data-ref="S" />
   </g>
-  <g id="labels">
-    <text class="geom-label" x="98.8" y="176.0" data-ref="A">A</text>
-    <text class="geom-label" x="213.8" y="176.0" data-ref="B">B</text>
-    <text class="geom-label-hl" x="157.2" y="84.4" data-ref="P">P</text>
-    <text class="geom-label-hl" x="157.2" y="265.6" data-ref="Q">Q</text>
-    <text class="geom-label-hl" x="466.8" y="186.0" data-ref="M">M</text>
-    <text class="geom-label" x="389.8" y="94.0" data-ref="U">U</text>
-    <text class="geom-label" x="519.8" y="94.0" data-ref="W">W</text>
-    <text class="geom-label" x="389.8" y="256.0" data-ref="Z">Z</text>
-    <text class="geom-label" x="519.8" y="256.0" data-ref="V">V</text>
-    <text class="geom-caption" x="36" y="322">Mascheroni (1797): Compass only (C₁, C₂, C₃)  ⇄  Steiner (1833): Straightedge + 1 fixed circle (M, R)</text>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="52.0" y="242.0" data-ref="P">P</text>
+    <text class="geom-label" x="246.0" y="72.0" data-ref="Q">Q</text>
+    <text class="geom-label" x="462.0" y="292.0" data-ref="R">R</text>
+    <text class="geom-label" x="72.3" y="59.8" data-ref="A">A</text>
+    <text class="geom-label" x="235.7" y="276.2" data-ref="B">B</text>
+    <text class="geom-label" x="462.7" y="73.4" data-ref="C">C</text>
+    <text class="geom-label" x="255.3" y="308.6" data-ref="D">D</text>
+    <text class="geom-label-hl" x="271.2" y="284.9" data-ref="S">S</text>
   </g>
 </svg>

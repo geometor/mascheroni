@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Raddoppiamento e moltiplicazione delle distanze in linea retta
 :order: 1
 :folio: 0057
 :folios: 0057

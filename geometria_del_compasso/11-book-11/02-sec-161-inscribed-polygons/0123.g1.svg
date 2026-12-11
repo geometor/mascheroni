@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 969" width="875" height="969" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0123.g1" data-folio="0123" data-graphic="g1">
+  <title>Mascheroni Book XI § 169 (Fig. 84): Four Mutually Tangent Inscribed Circles</title>
+  <style>
+    :root {
+      --geom-fg: #1b222c; --geom-bg: transparent; --geom-muted: #6c7788;
+      --geom-accent: #1d5fa7; --geom-assert: #b83b24; --geom-gold: #b07d1a; --geom-point-fill: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #e6edf3; --geom-bg: transparent; --geom-muted: #8b949e;
+        --geom-accent: #68b0ff; --geom-assert: #ff7b63; --geom-gold: #f0b849; --geom-point-fill: #0d1117;
+      }
+    }
+    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 2.6; stroke-dasharray: 5 4; opacity: 0.78; }
+    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 3.63; }
+    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 4.5; }
+    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 2.25; stroke-dasharray: 4 4; }
+    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 3.63; stroke-linecap: round; }
+    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 4.5; stroke-linecap: round; }
+    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 4.5; stroke-linecap: round; }
+    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 3.63; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 3.63; }
+    .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 3.63; }
+    .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 27.7px; fill: var(--geom-fg); user-select: none; }
+    .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 29.4px; fill: var(--geom-assert); user-select: none; }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="20.8" markerHeight="20.8" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" /></marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="20.8" markerHeight="20.8" orient="auto" markerUnits="userSpaceOnUse"><path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" /></marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="20.8" markerHeight="20.8" orient="auto" markerUnits="userSpaceOnUse"><path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" /></marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <circle class="geom-arc-solid" cx="438.00" cy="488.00" r="368.00" data-ref="( A B )" />
+    <circle class="geom-arc-hl" cx="438.00" cy="272.43" r="152.43" />
+    <circle class="geom-arc-hl" cx="438.00" cy="703.57" r="152.43" />
+    <circle class="geom-arc-hl" cx="222.43" cy="488.00" r="152.43" />
+    <circle class="geom-arc-hl" cx="653.57" cy="488.00" r="152.43" />
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+  </g>
+  <g data-layer="elements" id="elements">
+    <path class="geom-seg-guide" d="M 70.00 488.00 L 438.00 488.00 L 806.00 488.00" data-ref="/ B E /" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle class="geom-point" cx="438.00" cy="488.00" r="6.58" data-ref="A" />
+    <circle class="geom-point" cx="70.00" cy="488.00" r="6.58" data-ref="B" />
+    <circle class="geom-point" cx="806.00" cy="488.00" r="6.58" data-ref="E" />
+    <circle class="geom-point" cx="438.00" cy="120.00" r="6.58" data-ref="F" />
+    <circle class="geom-point-hl" cx="438.00" cy="272.43" r="7.96" data-ref="O" />
+    <circle class="geom-point-hl" cx="438.00" cy="703.57" r="7.96" data-ref="S" />
+    <circle class="geom-point-hl" cx="222.43" cy="488.00" r="7.96" data-ref="T" />
+    <circle class="geom-point-hl" cx="653.57" cy="488.00" r="7.96" data-ref="R" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="420.0" y="527.0" data-ref="A">A</text>
+    <text class="geom-label" x="28.0" y="500.0" data-ref="B">B</text>
+    <text class="geom-label" x="827.0" y="500.0" data-ref="E">E</text>
+    <text class="geom-label" x="426.0" y="96.0" data-ref="F">F</text>
+    <text class="geom-label-hl" x="426.0" y="254.4" data-ref="O">O</text>
+    <text class="geom-label-hl" x="426.0" y="742.6" data-ref="S">S</text>
+    <text class="geom-label-hl" x="186.4" y="500.0" data-ref="T">T</text>
+    <text class="geom-label-hl" x="671.6" y="500.0" data-ref="R">R</text>
+  </g>
+</svg>

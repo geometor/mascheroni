@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Abbassare una perpendicolare e riflessione ortogonale
 :order: 3
 :folio: 0068
 :folios: 0068
@@ -14,17 +15,21 @@
 §§ 78–79
 ========
 
-**78.** *Prob.* Dati i due estremi d'una retta :math:`AB` e un punto :math:`D` fuori di essa, trovare un altro punto :math:`E` (fig. 28), che determini la posizione della :math:`DE` perpendicolare alla :math:`AB`, e il punto :math:`M`, dove la taglia.
+.. enunciation::
+
+   **78.** *Prob.* Dati i due estremi d'una retta :g:`AB <0068.g2:/ A B />` e un punto :g:`D <0068.g2:D>` fuori di essa, trovare un altro punto :g:`E <0068.g2:E>` (fig. 28), che determini la posizione della :g:`DE <0068.g2:/ D E />` perpendicolare alla :g:`AB <0068.g2:/ A B />`, e il punto :g:`M <0068.g2:M>`, dove la taglia.
 
 .. picture:: 0068.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0068, 0068.g2)
 
-*Sol.* Si faccia ad :math:`AD = AE`, a :math:`BD = BE` (§ 11). Sarà :math:`E` il primo punto cercato. Si divida :math:`DE` per metà in :math:`M` (§ 66). Sarà :math:`M` il secondo.
+*Sol.* Si faccia ad :math:`AD = AE`, a :math:`BD = BE` (§ 11). Sarà :g:`E <0068.g2:E>` il primo punto cercato. Si divida :g:`DE <0068.g2:/ D E />` per metà in :g:`M <0068.g2:M>` (§ 66). Sarà :g:`M <0068.g2:M>` il secondo.
 
 *Dim.* Resta dimostrata questa Soluzione dal § 14.
 
-**79.** *Prob.* Trovare due punti di una retta, che sia perpendicolare al mezzo della :math:`DE` (fig. 28).
+.. enunciation::
 
-*Sol.* Preso un raggio arbitrario, si faccia a questo :math:`= DA = EA`. Preso lo stesso raggio, o un altro arbitrario, si faccia a questo dall'altra parte :math:`= DB = EB`. Saranno :math:`A` e :math:`B` i due punti cercati.
+   **79.** *Prob.* Trovare due punti di una retta, che sia perpendicolare al mezzo della :g:`DE <0068.g2:/ D E />` (fig. 28).
+
+*Sol.* Preso un raggio arbitrario, si faccia a questo :math:`= DA = EA`. Preso lo stesso raggio, o un altro arbitrario, si faccia a questo dall'altra parte :math:`= DB = EB`. Saranno :g:`A <0068.g2:A>` e :g:`B <0068.g2:B>` i due punti cercati.
 
 *Dim.* Resta dimostrata questa Soluzione dal § 14.

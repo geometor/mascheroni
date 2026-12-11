@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Disegno dei dodici Libri, circolo decimale e nota editoriale
 :order: 6
 :folio: 0035
 :folios: 0035, 0036, 0037, 0038

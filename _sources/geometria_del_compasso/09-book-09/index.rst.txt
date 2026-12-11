@@ -4,10 +4,11 @@
 :nav_title: Book IX: Similar Figures & Polygons
 :breadcrumb_title: Book IX: Similar Figures & Polygons
 :title: Book IX: Of Similar Figures and Regular Polygons
+:subtitle: Similar Figures & Regular Polygons
 :folios: 0093
 :folio: 0093
 :page: 68
-:excerpt: Compass-only similarity, area scaling, and regular polygon synthesis (§§ 124–142): scaling arbitrary polygons in prescribed area ratios, inscribing and circumscribing regular polygons, and constructing regular polygons on a given side.
+:excerpt: I scale polygons in any prescribed area ratio, inscribe and circumscribe regular polygons, and erect regular polygons upon a given side by compass alone.
 :card_image: 02-sec-128-inscribed/0097.g1.svg
 :media_style: vector
 

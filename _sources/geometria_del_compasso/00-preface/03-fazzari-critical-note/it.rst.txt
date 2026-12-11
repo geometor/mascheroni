@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Geometrografia, fortuna storica e note critiche
 :order: 3
 :folio: 0023
 :folios: 0023, 0024, 0025, 0026, 0027, 0028, 0029

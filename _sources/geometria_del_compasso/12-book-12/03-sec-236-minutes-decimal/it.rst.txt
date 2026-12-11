@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Minuti primi e divisione decimale del circolo in 400 gradi
 :order: 3
 :folio: 0158
 :folios: 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168
@@ -62,13 +63,17 @@ Si ha dunque per :math:`1''` la differenza 584. Se 584 dà di differenza :math:`
 
 **241.** Sottraendo dall'arco di :math:`6'` (§ 240) l'arco di :math:`5'` (§ 239), rimarrà l'arco di :math:`1'` coll'errore di pochi minuti terzi. Ma si può trovare quest'arco immediatamente col seguente
 
-**242.** *Prob.* Trovare immediatamente l'arco di :math:`1'` senza l'errore di 22 minuti terzi.
+.. enunciation::
+
+   **242.** *Prob.* Trovare immediatamente l'arco di :math:`1'` senza l'errore di 22 minuti terzi.
 
 *Sol.* Sia l'arco :math:`Bz = -27^\circ`. Si prenda sul compasso la distanza :math:`bz` coma raggio, e fatto centro in :math:`e` si tagli la circonferenza in :math:`Z`. Sarà l'arco :math:`BZ = 29^\circ\,59'` coll'eccesso di 10 minuti terzi. Essendo dunque l'arco :math:`BN = 30^\circ` (§ 31) sarà l'arco :math:`ZN = 1'` mancante di :math:`10'''`.
 
 *Dim.* Se nell'equazione (12) si ponga :math:`B = -27^\circ`, si avrà :math:`\mathrm{sen}\,E = 0{,}4997496 = \mathrm{sen}\,29^\circ\,59'\,\frac{15}{2519}`. Dunque ecc.
 
-**243.** *Prob.* Trovare l'arco di :math:`9'` senza l'errore di 7 minuti terzi.
+.. enunciation::
+
+   **243.** *Prob.* Trovare l'arco di :math:`9'` senza l'errore di 7 minuti terzi.
 
 *Sol.* Colla distanza :math:`bK` presa per raggio, e col centro :math:`e` si segni un arco, che tagli la circonferenza in :math:`z`. Sarà l'arco :math:`Bz = -4^\circ\,21'` coll'eccesso di 6 minuti terzi che sottratto da :math:`-4^\circ\,30'` lascia :math:`9'` senza l'errore indicato.
 
@@ -82,7 +87,9 @@ Sottraendo ora quest'arco dall'arco di :math:`15'` mancante meno di :math:`1'''`
 
 Si potrebbero anche combinare questi, o altri archi cavati dalle dodici equazioni superiori, in guisa che si venisse a commettere minore errore, e noi impiegheremmo in questo alquanti Problemi, se per una parte questa divisione del cerchio in :math:`360^\circ` non dovesse antiquarsi, e se per l'altra credessimo, che gli artefici, che ancora la volessero usare, trovassero opportune per la pratica tali ricerche. Non vogliamo però ommettere i seguenti Problemi, supponendo adesso, che si sia diviso il cerchio intero in gradi antichi e minuti, che per semplicità supporremo esatti.
 
-**245.** *Prob.* Trovare l'arco di :math:`20''`, ossia un terzo di minuto, crescente di :math:`1'''` appena.
+.. enunciation::
+
+   **245.** *Prob.* Trovare l'arco di :math:`20''`, ossia un terzo di minuto, crescente di :math:`1'''` appena.
 
 *Sol. I.* Pel § 202 si trova l'arco di :math:`40''` crescente meno di un minuto terzo. Quindi anche l'arco di :math:`20''` complemento al :math:`1'` mancante meno di un minuto terzo.
 
@@ -108,13 +115,17 @@ Si potrebbero anche combinare questi, o altri archi cavati dalle dodici equazion
 
 Dunque :math:`E` crescerà sopra l'arco :math:`20^\circ\,39'\,40''` di :math:`\frac{10''}{558}` circa, cioè di :math:`1'''` e poco più.
 
-**246.** *Prob.* Trovare l'arco di :math:`15''`, ossia un quarto di minuto, mancante di :math:`10'''` circa.
+.. enunciation::
+
+   **246.** *Prob.* Trovare l'arco di :math:`15''`, ossia un quarto di minuto, mancante di :math:`10'''` circa.
 
 *Sol.* Si prenda per raggio sul compasso la corda di :math:`31^\circ\,30'`, e fatto centro in :math:`e` si tagli la circonferenza in punto :math:`Z`. Sarà l'arco :math:`BZ = 57^\circ\,30'\,15''` mancante di :math:`9'''`.
 
 *Dim.* Se nell'equazione (6) s'introduca :math:`E' = 31^\circ\,30'`, si trova :math:`E = 57^\circ\,30'\,\frac{386}{1563}`. Ma si ha :math:`\frac{392'}{1568} = \frac{1}{4}`. Dunque la mancanza è di :math:`\frac{4}{1563}` circa, cioè di :math:`10'''` circa.
 
-**247.** *Prob.* Trovare l'arco di :math:`12''`, ossia un quinto di minuto, mancante di :math:`1'''` circa.
+.. enunciation::
+
+   **247.** *Prob.* Trovare l'arco di :math:`12''`, ossia un quinto di minuto, mancante di :math:`1'''` circa.
 
 *Sol.* Sia l'arco :math:`Bz = -10^\circ\,30'`. Presa sul compasso per raggio la distanza :math:`bz`, e fatto centro in :math:`a` si tagli la circonferenza in :math:`Z`. Sarà l'arco :math:`BZ = 40^\circ\,40'\,12''` colla mancanza di :math:`1'''` circa.
 
@@ -122,13 +133,17 @@ Dunque :math:`E` crescerà sopra l'arco :math:`20^\circ\,39'\,40''` di :math:`\f
 
 Se si calcolasse con tavole più copiose, si rileverebbe più precisamente l'errore.
 
-**248.** *Prob.* Trovare l'arco di :math:`10''`, ossia di un sesto di minuto primo, crescente di :math:`1'''` circa.
+.. enunciation::
+
+   **248.** *Prob.* Trovare l'arco di :math:`10''`, ossia di un sesto di minuto primo, crescente di :math:`1'''` circa.
 
 *Sol.* Sia l'arco :math:`Bz = -24^\circ`. Presa sul compasso per raggio la distanza :math:`ez`, e fatto centro in :math:`a` si segni un arco, che tagli la circonferenza in :math:`Z`. Sarà l'arco :math:`BZ = 16^\circ\,15'\,10''` coll'errore indicato.
 
 *Dim.* Se nell'equazione (9) si ponga :math:`E = -24^\circ`, ne verrà per risultato :math:`\log\mathrm{sen}\,A = 9{,}4469652`. Questo si trova essere logaritmo del seno di :math:`16^\circ\,15'\,10''\,\frac{20}{722}`. L'eccesso dunque non arriva a due minuti terzi.
 
-**249.** *Prob.* Trovare l'arco di :math:`5''`, ossia d'una duodecima di minuto primo, senza l'errore sensibile alle tavole comuni e minore di :math:`2'''`.
+.. enunciation::
+
+   **249.** *Prob.* Trovare l'arco di :math:`5''`, ossia d'una duodecima di minuto primo, senza l'errore sensibile alle tavole comuni e minore di :math:`2'''`.
 
 *Sol. I.* Sia l'arco :math:`BZ = 4^\circ\,30'`. Si prenda sul compasso per raggio la distanza :math:`eZ`, e fatto centro in :math:`a` si segni un arco, che tagli la circonferenza in un altro punto :math:`Z'`. Sarà l'arco :math:`BZ' = 32^\circ\,51'\,5''` senza l'errore indicato.
 
@@ -150,7 +165,9 @@ Ma è tempo di passare a dimostrare qual uso si possa fare delle dodici equazion
 
 **253.** Si potrebbe, se si volesse, colla bissezione degli archi (§ 60) dividere in seguito la circonferenza in archi di due gradi e mezzo ciascuno, ossia di :math:`0{,}025`, quindi proseguire la bissezione, ma con essa non si potrà avere, come è chiaro, un grado precisamente. Non resta dunque mezzo alla Geometria per ottenere l'arco d'un grado (§ 63), e solo è da cercarsi qualche costruzione, che lo dia almeno prossimamente.
 
-**254.** *Prob.* Trovare l'arco d'un nuovo grado, ossia di :math:`0{,}01` senza l'eccesso d'un sesto di minuto secondo della nuova divisione, ossia di tre minuti terzi della vecchia.
+.. enunciation::
+
+   **254.** *Prob.* Trovare l'arco d'un nuovo grado, ossia di :math:`0{,}01` senza l'eccesso d'un sesto di minuto secondo della nuova divisione, ossia di tre minuti terzi della vecchia.
 
 *Sol.* Si pigli sul compasso la corda di :math:`138^\circ` gradi della divisione vecchia, ossia di quarantasei centoventesime parti della circonferenza (§ 42), e fatto centro in :math:`a` si segni un arco, che tagli il quadrante :math:`Bf` in un punto :math:`z`. Sarà l'arco :math:`Bz` undici gradi della nuova divisione, dal quale sottraendo l'arco di :math:`9^\circ = 0{,}10` (§ 252), resterà un :math:`\text{arco} = 0{,}01` coll'eccesso piccolissimo indicato.
 
@@ -182,43 +199,57 @@ Abbiamo dunque l'arco :math:`Bz = A = 9^\circ\,57'` col solo eccesso di :math:`\
 
 **256.** In vigore di questo Problema si supporrà ora divisa la circonferenza nei 400 gradi della nuova divisione.
 
-**257.** *Prob.* Trovare l'arco di un nuovo mezzo grado senza l'eccesso di sette minuti terzi della divisione vecchia, ossia di un terzo di minuto secondo della nuova.
+.. enunciation::
+
+   **257.** *Prob.* Trovare l'arco di un nuovo mezzo grado senza l'eccesso di sette minuti terzi della divisione vecchia, ossia di un terzo di minuto secondo della nuova.
 
 *Sol.* Si prenda sul compasso la distanza del punto :math:`b` dal punto :math:`K`, e con questo raggio :math:`bK` fatto centro in :math:`e` si segni un arco, che tagli la circonferenza in un punto :math:`z`. Sarà l'arco :math:`Bz = -4^\circ\,21'` coll'eccesso minore di :math:`7'''`. Si sottragga da esso un arco di :math:`3^\circ = Np` (§ 43). Si avrà di residuo :math:`1^\circ\,21'`, cioè un grado e mezzo della nuova divisione, colla corda del quale presa per raggio, e facendo centro in tutti i punti dei gradi (§ 256) si potranno dividere per metà tutti gli stessi gradi.
 
 *Dim.* Se nell'equazione (12) s'introduca :math:`B = BK = 15^\circ` (§ 32): risulterà :math:`E = -4^\circ\,21'\,\frac{5}{2901}`. Dunque ecc. (§ 243).
 
-**258.** *Prob.* Trovare l'arco di un quinto di grado nuovo senza l'eccesso di un minuto secondo vecchio.
+.. enunciation::
+
+   **258.** *Prob.* Trovare l'arco di un quinto di grado nuovo senza l'eccesso di un minuto secondo vecchio.
 
 *Sol.* Presa sul compasso la corda di :math:`51^\circ`, e fatto centro in :math:`e` si segni un arco, che tagli il quadrante in :math:`Z`; sarà l'arco :math:`BZ` di trentasette gradi nuovi coll'aggiunta di un quinto di grado col piccolo errore indicato.
 
 *Dim.* Se nell'equazione (6) si faccia :math:`E' = 51^\circ`, si avrà :math:`E = 33^\circ\,28'\,\frac{1968}{2426} = 33^\circ\,28'\,48''\,\frac{1632}{2426}`. Ma :math:`33^\circ\,28'\,48'' = 0{,}372`. Dunque ecc.
 
-**259.** *Prob.* Trovare l'arco di quattro decime di un nuovo grado senza l'eccesso di :math:`16'''` antichi.
+.. enunciation::
+
+   **259.** *Prob.* Trovare l'arco di quattro decime di un nuovo grado senza l'eccesso di :math:`16'''` antichi.
 
 *Sol.* Sia l'arco :math:`BV = 76^\circ\,30'`, e si prenda un'apertura di compasso :math:`= bZ`, colla quale fatto centro in :math:`a` si segni un arco, che tagli il quadrante in un punto :math:`Z'`. Sarà l'arco :math:`BZ' = 0{,}094`, cioè a nove gradi nuovi, e quattro decime coll'eccesso indicato.
 
 *Dim.* Se nell'equazione (7) s'introduca :math:`B = 76^\circ\,30'`; ne verrà :math:`A = 8^\circ\,27'\,\frac{1738}{2877}`. Ma :math:`8^\circ\,27'\,\frac{1726}{2877} = 0{,}094`. Dunque ecc.
 
-**260.** *Prob.* Dividere un grado della nuova divisione in dieci parti eguali.
+.. enunciation::
+
+   **260.** *Prob.* Dividere un grado della nuova divisione in dieci parti eguali.
 
 *Sol.* Avendolo diviso per metà per via del § 257, si sottraggono dall'arco di :math:`0{,}005` gli archi di :math:`0{,}004` (§ 259) e di :math:`0{,}002` (§ 258), e si avranno gli archi di :math:`0{,}001`, e di :math:`0{,}003` con l'errore di soli minuti terzi della vecchia divisione. Si avranno dunque tutti gli archi per la divisione dell'arco di :math:`0{,}005` in cinque parti, e quindi dividendo similmente l'altra metà del grado, resterà diviso tutto in dieci parti eguali.
 
 **361.** Si potranno fare sottrazioni e somme de' suddetti archi in modo, che contrapponendo gli eccessi ai difetti ne risulti una millesima quasi esatta. Si potrà quindi innanzi supporre diviso il quadrante in millesime, ossia di dieci in dieci nuovi minuti. Questi si supporranno esatti per semplicità del calcolo.
 
-**262.** *Prob.* Trovare l'arco d'un nuovo minuto senza l'errore di un vecchio minuto terzo.
+.. enunciation::
+
+   **262.** *Prob.* Trovare l'arco d'un nuovo minuto senza l'errore di un vecchio minuto terzo.
 
 *Sol.* Sia un arco :math:`Bz = -1^\circ\,30'`. La distanza :math:`az` sarà corda di un arco di :math:`1{,}3609` senza l'errore indicato. Sottraendo quest'arco dall'arco di :math:`1{,}361` (§ 260), si avrà l'arco di :math:`0{,}0001`.
 
 *Dim.* Se nell'equazione (1) si ponga :math:`A = -1^\circ\,30'`, risulta :math:`A' = 122^\circ\,28'\,\frac{2111}{2454} = 122^\circ\,28'\,51'\,36'' = 1{,}3609` (§ 251). Dunque ecc.
 
-**263.** *Prob.* Trovare l'arco di due nuovi minuti senza l'errore di un vecchio minuto terzo.
+.. enunciation::
+
+   **263.** *Prob.* Trovare l'arco di due nuovi minuti senza l'errore di un vecchio minuto terzo.
 
 *Sol.* Sia l'arco :math:`Bz = -48^\circ`. La distanza :math:`bz` sarà corda di un arco di :math:`0{,}4422` colla precisione indicata. Da quest'arco sottraendo l'arco di :math:`0{,}442` (§ 260), resterà l'arco di :math:`0{,}0002`.
 
 *Dim.* Se nell'equazione (2) si ponga :math:`B = -48^\circ`, risulta :math:`B' = 39^\circ\,47'\,\frac{1639}{1862} = 39^\circ\,47'\,52'\,48'' = 0{,}4422` (§ 251). Dunque ecc.
 
-**264.** *Prob.* Trovare l'arco di tre nuovi minuti senza l'errore di un nuovo minuto terzo.
+.. enunciation::
+
+   **264.** *Prob.* Trovare l'arco di tre nuovi minuti senza l'errore di un nuovo minuto terzo.
 
 *Sol.* Sia un arco :math:`Bz = -78^\circ`. Colla distanza :math:`ez` presa per raggio, e fatto centro in :math:`a` si segni un arco, che tagli il quadrante :math:`Bf` in un punto :math:`z'`. Sarà l'arco :math:`Bz' = -0{,}0187` senza l'errore indicato. Se si sottrae quest'arco dall'arco :math:`= -0{,}019` (§ 260), resterà l'arco :math:`= -0{,}0003`.
 

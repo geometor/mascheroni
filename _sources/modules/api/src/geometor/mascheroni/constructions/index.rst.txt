@@ -1,0 +1,183 @@
+src.geometor.mascheroni.constructions
+=====================================
+
+.. py:module:: src.geometor.mascheroni.constructions
+
+.. autoapi-nested-parse::
+
+   Exact symbolic compass-only geometric constructions using ``geometor.model``.
+
+   Every theorem and problem in this module operates strictly over exact SymPy
+   algebraic fields with ``Model(..., auto_intersect=False)``, ``@proposition``
+   subconstruction scoping, and Rational Trigonometry invariants. Pure
+   collapsing-compass propositions execute exclusively via ``construct_circle`` and
+   ``intersect`` with zero straightedge intersections.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.mascheroni.constructions.prop_001_equilateral
+   src.geometor.mascheroni.constructions.prop_064_double_segment
+   src.geometor.mascheroni.constructions.prop_066_bisect_segment
+   src.geometor.mascheroni.constructions.prop_068_trisect_segment
+   src.geometor.mascheroni.constructions.compass_circle
+   src.geometor.mascheroni.constructions.prop_080_parallel_point
+   src.geometor.mascheroni.constructions.prop_093_fourth_proportional
+   src.geometor.mascheroni.constructions.prop_110_line_circle_intersection
+   src.geometor.mascheroni.constructions.prop_143_napoleon_center
+
+
+Module Contents
+---------------
+
+.. py:function:: prop_001_equilateral(model: geometor.model.Model, pt_a: sympy.geometry.Point, pt_e: sympy.geometry.Point) -> tuple[sympy.geometry.Point, sympy.geometry.Point]
+
+   Construct vertices ``D, d`` equidistant from ``A`` and ``E`` (§ 1, Fig. 1).
+
+   Uses pure collapsing compass: ``(A, AE) ∩ (E, EA) -> {D, d}``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param pt_a: First given point.
+   :param pt_e: Second given point.
+
+   :returns: Tuple ``(D, d)`` of the upper and lower equilateral vertices.
+
+
+.. py:function:: prop_064_double_segment(model: geometor.model.Model, pt_a: sympy.geometry.Point, pt_b: sympy.geometry.Point) -> tuple[sympy.geometry.Point, sympy.geometry.Point, sympy.geometry.Point]
+
+   Construct collinear point ``E`` with ``BE = 2·AB`` and ``A`` mid of ``BE`` (§ 64).
+
+   Executes three pure collapsing-compass hexagon steps around ``(A, AB)``:
+   ``B -> C -> D -> E``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param pt_a: Circle center (becomes midpoint of ``BE``).
+   :param pt_b: Radius anchor point on circle ``(A, AB)``.
+
+   :returns: Tuple ``(C, D, E)`` along the upper semicircle from ``B`` to ``E``.
+
+
+.. py:function:: prop_066_bisect_segment(model: geometor.model.Model, pt_a: sympy.geometry.Point, pt_b: sympy.geometry.Point) -> sympy.geometry.Point
+
+   Construct exact midpoint ``M`` of segment ``AB`` using compasses alone (§ 66 Sol. V).
+
+   Executes Book III § 66 Solution V via seven collapsing-compass circles:
+   doubles ``BA`` to ``E`` via § 64, intersects ``(E, EB) ∩ (B, BA) -> {P, p}``,
+   and intersects ``(P, PB) ∩ (p, pB) -> M``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param pt_a: First endpoint of the segment to bisect.
+   :param pt_b: Second endpoint of the segment to bisect.
+
+   :returns: Exact midpoint ``M`` of ``AB``.
+
+
+.. py:function:: prop_068_trisect_segment(model: geometor.model.Model, pt_a: sympy.geometry.Point, pt_b: sympy.geometry.Point) -> tuple[sympy.geometry.Point, sympy.geometry.Point]
+
+   Construct exact trisection points ``T, t`` dividing ``AB`` into thirds (§ 68, Fig. 20).
+
+   Pure collapsing-compass construction: extends ``AB`` on both ends to ``E``
+   and ``V`` via § 64 (so ``EV = 3·AB``), locates ``Q, q`` on ``(V, VE) ∩ (E, EB)``
+   and ``P, p`` on ``(E, EV) ∩ (V, VA)``, then intersects ``(Q, E) ∩ (q, E) -> T``
+   and ``(P, V) ∩ (p, V) -> t``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param pt_a: Left endpoint of ``AB``.
+   :param pt_b: Right endpoint of ``AB``.
+
+   :returns: Tuple ``(T, t)`` where ``AT = Tt = tB = AB / 3``.
+
+
+.. py:function:: compass_circle(model: geometor.model.Model, center: sympy.geometry.Point, rad_p1: sympy.geometry.Point, rad_p2: sympy.geometry.Point, *, ID: str = '', guide: bool = False) -> sympy.geometry.Circle
+
+   Construct circle centered at ``center`` with radius ``|rad_p1 rad_p2|`` (§ 11 / I.2).
+
+   Uses an auxiliary exact Euclid I.2 construction inside a hidden scope when
+   ``center`` does not coincide with ``rad_p1`` or ``rad_p2``, keeping all
+   coordinates purely symbolic in ``model``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param center: Desired circle center.
+   :param rad_p1: First endpoint of the compass opening interval.
+   :param rad_p2: Second endpoint of the compass opening interval.
+   :param ID: Optional element identifier.
+   :param guide: Whether to mark the final circle as a guide.
+
+   :returns: Constructed :class:`sympy.geometry.Circle`.
+
+
+.. py:function:: prop_080_parallel_point(model: geometor.model.Model, pt_a: sympy.geometry.Point, pt_b: sympy.geometry.Point, pt_c: sympy.geometry.Point) -> sympy.geometry.Point
+
+   Construct point ``D`` such that ``CD || AB`` and ``CD = AB`` (§ 80, Fig. 29).
+
+   Constructs circles ``(B, CA)`` and ``(C, BA)`` intersecting on the same side
+   of ``BC`` opposite ``A``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param pt_a: First anchor on reference line ``AB``.
+   :param pt_b: Second anchor on reference line ``AB``.
+   :param pt_c: External point through which the parallel passes.
+
+   :returns: Exact point ``D`` completing parallelogram ``ABDC``.
+
+
+.. py:function:: prop_093_fourth_proportional(model: geometor.model.Model, pt_o: sympy.geometry.Point, pt_a: sympy.geometry.Point, pt_b: sympy.geometry.Point, pt_p: sympy.geometry.Point) -> tuple[sympy.geometry.Point, sympy.geometry.Point]
+
+   Construct chord ``DE = (OB / OA) · AP`` on concentric circle ``(O, B)`` (§ 93).
+
+   Given concentric circles ``(O, A)`` of radius ``a`` and ``(O, B)`` of radius
+   ``b``, and chord ``AP = c`` on ``(O, A)``: constructs chord ``BD`` (selecting
+   ``D`` on ``(O, B)``) and lays off ``PE = AD``? Actually uses Mascheroni's
+   congruent-triangle chord rule: ``|A - D| = |P - E|`` with ``D, E`` on ``(O, B)``
+   so ``ΔOAD ≅ ΔOPE`` and ``|D - E| = (b / a) · |A - P|``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param pt_o: Common center of both concentric circles.
+   :param pt_a: Point on the first circle (radius ``a``).
+   :param pt_b: Point on the second circle (radius ``b``).
+   :param pt_p: Second chord endpoint on the first circle (chord ``c = |AP|``).
+
+   :returns: Tuple ``(D, E)`` on ``(O, B)`` with ``|DE| = (b / a) · |AP|``.
+
+
+.. py:function:: prop_110_line_circle_intersection(model: geometor.model.Model, pt_a: sympy.geometry.Point, pt_b: sympy.geometry.Point, pt_o: sympy.geometry.Point, pt_r: sympy.geometry.Point) -> list[sympy.geometry.Point]
+
+   Intersect implicit line ``AB`` with circle ``(O, R)`` using compasses alone (§ 110).
+
+   Reflects center ``O`` across ``AB`` via ``(A, O) ∩ (B, O) -> O'`` and returns
+   ``(O, R) ∩ (O', R)``.
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param pt_a: First anchor of the implicit line ``AB``.
+   :param pt_b: Second anchor of the implicit line ``AB``.
+   :param pt_o: Center of the target circle.
+   :param pt_r: Boundary point on the target circle (radius ``R = |OR|``).
+
+   :returns: List of the intersection points of line ``AB`` and circle ``(O, R)``.
+
+
+.. py:function:: prop_143_napoleon_center(model: geometor.model.Model, circle_0: sympy.geometry.Circle, pt_b: sympy.geometry.Point, pt_c: sympy.geometry.Point) -> sympy.geometry.Point
+
+   Find the unknown center ``O`` of ``circle_0`` using compasses alone (§ 143, Fig. 72).
+
+   Pure six-circle collapsing-compass proof (zero straightedge lines, zero
+   opening-preserving transfers): given two points ``B`` and ``C`` on
+   ``circle_0`` with ``R/2 < |BC| < 2R``:
+
+   1. ``c1 = (B, C)`` cuts ``circle_0`` at ``C`` and ``D``.
+   2. ``c2 = (C, B)`` and ``c3 = (D, B)`` intersect at ``E`` (inverted image).
+   3. ``c4 = (E, B)`` cuts ``c1`` at ``F`` and ``G``.
+   4. ``c5 = (F, B)`` and ``c6 = (G, B)`` intersect at ``O`` (exact center!).
+
+   :param model: Target :class:`geometor.model.Model`.
+   :param circle_0: Given circle whose center is sought.
+   :param pt_b: Arbitrary point on ``circle_0``.
+   :param pt_c: Second point on ``circle_0`` satisfying ``R/2 < |BC| < 2R``.
+
+   :returns: Exact symbolic center ``O`` of ``circle_0``.
+
+

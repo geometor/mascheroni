@@ -31,9 +31,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
 </head>
@@ -94,7 +94,6 @@
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../index.html" title="Lorenzo Mascheroni">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -146,10 +145,10 @@
         astronomical circles into degrees and minutes.</p></li>
         </ul>
         <figure class="photon-picture photon-svg">
-            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" data-graphic-id="mascheroni.midpoint" data-folio="0058" data-graphic="g1" data-svg-scope="s-35d0afab">
+            <svg class="euclid-graphic geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" data-graphic-id="mascheroni.midpoint" data-folio="0058" data-graphic="g1" data-coord-space="pixel" data-svg-scope="s-35d0afab">
           <style>
-            svg[data-svg-scope="s-35d0afab"] { --geom-muted: #6c7788; --geom-gold: #b07d1a; --geom-point-fill: #ffffff }
-            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-35d0afab"] { --geom-muted: #8b949e; --geom-gold: #f0b849; --geom-point-fill: #0d1117 }
+            svg[data-svg-scope="s-35d0afab"] { --geom-gold: #b07d1a }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-35d0afab"] { --geom-gold: #f0b849 }
             svg[data-svg-scope="s-35d0afab"] .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72 }
             svg[data-svg-scope="s-35d0afab"] .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2 }
             svg[data-svg-scope="s-35d0afab"] .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2 }
@@ -160,9 +159,8 @@
             svg[data-svg-scope="s-35d0afab"] .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round }
             svg[data-svg-scope="s-35d0afab"] .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2 }
             svg[data-svg-scope="s-35d0afab"] .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8 }
-            svg[data-svg-scope="s-35d0afab"] .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none }
-            svg[data-svg-scope="s-35d0afab"] .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none }
-            svg[data-svg-scope="s-35d0afab"] .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted) }
+            svg[data-svg-scope="s-35d0afab"] .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 16px; fill: var(--geom-fg); user-select: none }
+            svg[data-svg-scope="s-35d0afab"] .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 17px; fill: var(--geom-assert); user-select: none }
           </style>
           <title>Mascheroni Book III § 66 (Sol. V): Midpoint Bisection Without Straightedge</title>
           <defs>
@@ -176,7 +174,14 @@
               <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
             </marker>
           </defs>
-          <g id="elements">
+          <g id="graphics" data-layer="graphics">
+            <circle class="geom-arc-solid" cx="405.0" cy="210.0" r="105.0" data-ref="( B A )" />
+            <path class="geom-seg" d="M 300.0 210.0 L 326.25 210.0 L 352.5 210.0" data-ref="/ A M /" marker-mid="url(#geom-tick-1)" />
+          </g>
+          <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+            <path class="geom-seg-hl" d="M 352.5 210.0 L 378.75 210.0 L 405.0 210.0" data-ref="/ M B /" marker-mid="url(#geom-tick-1)" />
+          </g>
+          <g id="elements" data-layer="elements">
             <circle class="geom-arc" cx="300.0" cy="210.0" r="105.0" data-ref="( A B )" />
             <path class="geom-arc" d="M 343.49 358.49 A 210.0 210.0 0 0 0 343.49 61.51" data-ref="( E B )" />
             <path class="geom-arc-hl" d="M 304.5 182.58 A 105.0 105.0 0 0 0 438.98 194.35" data-ref="( P B )" />
@@ -184,14 +189,7 @@
             <path class="geom-seg-guide" d="M 195.0 210.0 L 247.5 210.0 L 300.0 210.0" data-ref="/ E A /" />
             <path class="geom-seg-guide" d="M 378.75 108.33 L 378.75 210.0 L 378.75 311.67" data-ref="/ P p /" />
           </g>
-          <g id="graphics">
-            <circle class="geom-arc-solid" cx="405.0" cy="210.0" r="105.0" data-ref="( B A )" />
-            <path class="geom-seg" d="M 300.0 210.0 L 326.25 210.0 L 352.5 210.0" data-ref="/ A M /" marker-mid="url(#geom-tick-1)" />
-          </g>
-          <g id="highlights" style="pointer-events: none;">
-            <path class="geom-seg-hl" d="M 352.5 210.0 L 378.75 210.0 L 405.0 210.0" data-ref="/ M B /" marker-mid="url(#geom-tick-1)" />
-          </g>
-          <g id="points">
+          <g id="points" data-layer="points">
             <circle class="geom-point" cx="195.0" cy="210.0" r="3.8" data-ref="E" />
             <circle class="geom-point" cx="300.0" cy="210.0" r="3.8" data-ref="A" />
             <circle class="geom-point" cx="405.0" cy="210.0" r="3.8" data-ref="B" />
@@ -199,14 +197,13 @@
             <circle class="geom-point" cx="378.75" cy="311.67" r="3.8" data-ref="p" />
             <circle class="geom-point-hl" cx="352.5" cy="210.0" r="4.6" data-ref="M" />
           </g>
-          <g id="labels">
+          <g id="labels" data-layer="labels">
             <text class="geom-label" x="173.0" y="216.0" data-ref="E">E</text>
             <text class="geom-label" x="282.0" y="228.0" data-ref="A">A</text>
             <text class="geom-label" x="417.0" y="216.0" data-ref="B">B</text>
             <text class="geom-label" x="386.8" y="98.3" data-ref="P">P</text>
             <text class="geom-label" x="386.8" y="329.7" data-ref="p">p</text>
             <text class="geom-label-hl" x="348.5" y="234.0" data-ref="M">M</text>
-            <text class="geom-caption" x="16" y="404">Book III, § 66 (Sol. V): E(EB) ∩ B(BA) = {P, p}; P(BA) ∩ p(BA) = {B, M} (10C₁ + 7C₃, S = 17)</text>
           </g>
         </svg>
         </figure>
@@ -218,7 +215,6 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../index.html" title="Lorenzo Mascheroni">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -347,7 +343,7 @@
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../_static/js/search_highlight.js"></script>

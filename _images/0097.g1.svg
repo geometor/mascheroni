@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380" class="euclid-graphic" data-graphic-id="0097.g1" data-folio="0097" data-graphic="g1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 732 696" width="732" height="696" class="geometor-svg euclid-graphic" data-graphic-id="0097.g1" data-folio="0097" data-graphic="g1" data-coord-space="pixel">
   <title>Mascheroni Book IX § 128 (Fig. 59): Circumscribed Equilateral Triangle</title>
   <style>
     :root {
@@ -21,61 +21,59 @@
         --geom-point-fill: #0d1117;
       }
     }
-    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.5; stroke-dasharray: 5 4; opacity: 0.72; }
-    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2; }
-    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.2; }
-    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.3; stroke-dasharray: 4 4; }
-    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2; stroke-linecap: round; }
-    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.6; stroke-linecap: round; }
-    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 2.6; stroke-linecap: round; }
-    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round; }
-    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2; }
+    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.96; stroke-dasharray: 5 4; opacity: 0.72; }
+    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.75; }
+    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 2.75; }
+    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.7; stroke-dasharray: 4 4; }
+    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.75; stroke-linecap: round; }
+    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 3.4; stroke-linecap: round; }
+    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 3.4; stroke-linecap: round; }
+    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2.75; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2.75; }
     .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8; }
-    .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none; }
-    .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none; }
-    .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted); }
+    .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 20.9px; fill: var(--geom-fg); user-select: none; }
+    .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 22.2px; fill: var(--geom-assert); user-select: none; }
   </style>
   <defs>
-    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="15.7" markerHeight="15.7" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" />
     </marker>
-    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="15.7" markerHeight="15.7" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" />
     </marker>
-    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="15.7" markerHeight="15.7" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
     </marker>
   </defs>
-  <g id="elements">
-    <path class="geom-seg-guide" d="M 202.06 185.00 L 280.00 185.00 L 357.94 185.00" data-ref="/ D d /" />
-    <path class="geom-seg-guide" d="M 202.06 185.00 L 241.03 252.50 L 280.00 320.00" data-ref="/ D P /" />
-    <path class="geom-seg-guide" d="M 357.94 185.00 L 318.97 252.50 L 280.00 320.00" data-ref="/ d P /" />
+  <g id="graphics" data-layer="graphics">
+    <circle class="geom-arc-solid" cx="367.22" cy="421.33" r="167.41" data-ref="( A P )" />
   </g>
-  <g id="graphics">
-    <circle class="geom-arc-solid" cx="280.00" cy="230.00" r="90.00" data-ref="( A P )" />
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <path class="geom-seg-hl" d="M 77.27 588.74 L 367.22 588.74 L 657.18 588.74" data-ref="/ L M /" marker-mid="url(#geom-tick-1)" />
+    <path class="geom-seg-hl" d="M 657.18 588.74 L 512.20 337.63 L 367.22 86.52" data-ref="/ M N /" marker-mid="url(#geom-tick-1)" />
+    <path class="geom-seg-hl" d="M 367.22 86.52 L 222.25 337.63 L 77.27 588.74" data-ref="/ N L /" marker-mid="url(#geom-tick-1)" />
   </g>
-  <g id="highlights" style="pointer-events: none;">
-    <path class="geom-seg-hl" d="M 124.12 320.00 L 280.00 320.00 L 435.88 320.00" data-ref="/ L M /" marker-mid="url(#geom-tick-1)" />
-    <path class="geom-seg-hl" d="M 435.88 320.00 L 357.94 185.00 L 280.00 50.00" data-ref="/ M N /" marker-mid="url(#geom-tick-1)" />
-    <path class="geom-seg-hl" d="M 280.00 50.00 L 202.06 185.00 L 124.12 320.00" data-ref="/ N L /" marker-mid="url(#geom-tick-1)" />
+  <g id="elements" data-layer="elements">
+    <path class="geom-seg-guide" d="M 222.25 337.63 L 367.22 337.63 L 512.20 337.63" data-ref="/ D d /" />
+    <path class="geom-seg-guide" d="M 222.25 337.63 L 294.74 463.18 L 367.22 588.74" data-ref="/ D P /" />
+    <path class="geom-seg-guide" d="M 512.20 337.63 L 439.71 463.18 L 367.22 588.74" data-ref="/ d P /" />
   </g>
-  <g id="points">
-    <circle class="geom-point" cx="280.00" cy="230.00" r="3.8" data-ref="A" />
-    <circle class="geom-point" cx="280.00" cy="320.00" r="3.8" data-ref="P" />
-    <circle class="geom-point" cx="202.06" cy="185.00" r="3.8" data-ref="D" />
-    <circle class="geom-point" cx="357.94" cy="185.00" r="3.8" data-ref="d" />
-    <circle class="geom-point-hl" cx="124.12" cy="320.00" r="4.6" data-ref="L" />
-    <circle class="geom-point-hl" cx="435.88" cy="320.00" r="4.6" data-ref="M" />
-    <circle class="geom-point-hl" cx="280.00" cy="50.00" r="4.6" data-ref="N" />
+  <g id="points" data-layer="points">
+    <circle class="geom-point" cx="367.22" cy="421.33" r="4.97" data-ref="A" />
+    <circle class="geom-point" cx="367.22" cy="588.74" r="4.97" data-ref="P" />
+    <circle class="geom-point" cx="222.25" cy="337.63" r="4.97" data-ref="D" />
+    <circle class="geom-point" cx="512.20" cy="337.63" r="4.97" data-ref="d" />
+    <circle class="geom-point-hl" cx="77.27" cy="588.74" r="6.01" data-ref="L" />
+    <circle class="geom-point-hl" cx="657.18" cy="588.74" r="6.01" data-ref="M" />
+    <circle class="geom-point-hl" cx="367.22" cy="86.52" r="6.01" data-ref="N" />
   </g>
-  <g id="labels">
-    <text class="geom-label" x="274.0" y="218.0" data-ref="A">A</text>
-    <text class="geom-label" x="274.0" y="342.0" data-ref="P">P</text>
-    <text class="geom-label" x="180.1" y="181.0" data-ref="D">D</text>
-    <text class="geom-label" x="367.9" y="181.0" data-ref="d">d</text>
-    <text class="geom-label-hl" x="104.1" y="330.0" data-ref="L">L</text>
-    <text class="geom-label-hl" x="445.9" y="330.0" data-ref="M">M</text>
-    <text class="geom-label-hl" x="274.0" y="36.0" data-ref="N">N</text>
-    <text class="geom-caption" x="16" y="364">Book IX, § 128 (Fig. 59): Circumscribed equilateral triangle LMN about circle (A, P)</text>
+  <g id="labels" data-layer="labels">
+    <text class="geom-label" x="356.06" y="399.01" data-ref="A">A</text>
+    <text class="geom-label" x="356.06" y="629.66" data-ref="P">P</text>
+    <text class="geom-label" x="181.40" y="330.19" data-ref="D">D</text>
+    <text class="geom-label" x="530.72" y="330.19" data-ref="d">d</text>
+    <text class="geom-label-hl" x="40.03" y="607.34" data-ref="L">L</text>
+    <text class="geom-label-hl" x="675.81" y="607.34" data-ref="M">M</text>
+    <text class="geom-label-hl" x="356.06" y="60.47" data-ref="N">N</text>
   </g>
 </svg>

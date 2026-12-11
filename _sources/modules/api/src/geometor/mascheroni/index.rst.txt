@@ -19,6 +19,7 @@ Submodules
    /modules/api/src/geometor/mascheroni/app/index
    /modules/api/src/geometor/mascheroni/assemble/index
    /modules/api/src/geometor/mascheroni/compass/index
+   /modules/api/src/geometor/mascheroni/constructions/index
 
 
 Attributes
