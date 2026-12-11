@@ -5,8 +5,21 @@
 :language: it
 :status: transcribed
 
-circonferenza :math:`BCDE` (§ 64) (fig. 67), e fatto a :math:`BD = Ba = Ea`; col raggio :math:`AB`, centro :math:`a` si segni un arco, che tagli l'arco :math:`DE` in :math:`H`, e passi per :math:`F`. Col raggio :math:`aA`, centro :math:`a` si segni un arco, che passi per :math:`f`. Col raggio :math:`aB`, centro :math:`a` si segni un arco, che passi per :math:`g`. Col raggio :math:`BH`, centro :math:`a` si segni un arco, che passi per :math:`h`. Col raggio :math:`HE`, centro :math:`a` si segni un arco, che passi per :math:`G`. Si faccia ad :math:`AB = Bh = hg = gf = fF = FG`. Sarà anche :math:`FG = GH`, ecc.
+circonferenza :math:`BCDE` (§ 64) (fig. 67), e fatto a :math:`BD = Ba = Ea`; col raggio :g:`AB <0104.g1:/ A B />`, centro :math:`a` si segni un arco, che tagli l'arco :math:`DE` in :g:`H <0104.g1:H>`, e passi per :g:`F <0104.g1:F>`. Col raggio :math:`aA`, centro :math:`a` si segni un arco, che passi per :g:`f <0104.g1:f>`. Col raggio :math:`aB`, centro :math:`a` si segni un arco, che passi per :g:`g <0104.g1:g>`. Col raggio :math:`BH`, centro :math:`a` si segni un arco, che passi per :g:`h <0104.g1:h>`. Col raggio :math:`HE`, centro :math:`a` si segni un arco, che passi per :g:`G <0104.g1:G>`. Si faccia ad :math:`AB = Bh = hg = gf = fF = FG`. Sarà anche :math:`FG = GH`, ecc.
 
-*Dim.* I triangoli :math:`aAB, aBh, ahg, agf`, ecc. che hanno il vertice in :math:`a` e le basi sui lati della Figura, hanno tutti i loro lati eguali rispettivamente ai lati dei triangoli delle stesse lettere nella Figura 66. (Vedi le due dimostrazioni antecedenti). Dunque avranno anche gli angoli eguali (:ref:`8, lib. I <euclid:i.8>`). Ed essendo similmente posti per ordine; anche gli angoli della Figura, che sono composti degli angoli di questi triangoli presi a due a due, saranno eguali agli angoli dell'altra Figura. Dunque ecc.
+.. picture:: 0104.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0104, 0104.g1)
 
-*Sol. IV.* Col raggio :math:`AB`, e col centro :math:`A` (fig. 68) descritta la semicirconferenza :math:`BCDE` col fare in essa ad :math:`AB = BC = CD = DE`, e fatto a :math:`BD = Ba = Ea`, e col raggio :math:`AB`, centro :math:`a` avendo tagliata la semicirconferenza in :math:`H`, col raggio :math:`EH`, e coi centri :math:`E` ed :math:`A` si segnino due archi, che si taglino in :math:`P`. Collo stesso raggio :math:`PA`, centro :math:`P` si tagli la semicirconferenza in :math:`Q`. Col raggio :math:`BQ`, e coi centri :math:`B` ed :math:`H` si segnino due archi, che si taglino in :math:`O`. Ora col centro :math:`O`, e collo stesso raggio :math:`OH` si descriva un cerchio, che passerà per :math:`A`. Nella sua circonferenza si faccia ad :math:`AB = Bh =`
+.. picture:: 0104.g1.png
+   :alt: Figura archivistica (Palermo 1901, 0104, 0104.g1)
+
+*Dim.* I triangoli :math:`aAB, aBh, ahg, agf`, ecc. che hanno il vertice in :math:`a` e le basi sui lati della Figura, hanno tutti i loro lati eguali rispettivamente ai lati dei triangoli delle stesse lettere nella Figura 66. (Vedi le due dimostrazioni antecedenti). Dunque avranno anche gli angoli eguali (:just:`[8, lib. I] <euclid:i.8>`). Ed essendo similmente posti per ordine; anche gli angoli della Figura, che sono composti degli angoli di questi triangoli presi a due a due, saranno eguali agli angoli dell'altra Figura. Dunque ecc.
+
+*Sol. IV.* Col raggio :g:`AB <0104.g2:/ A B />`, e col centro :g:`A <0104.g2:A>` (fig. 68) descritta la semicirconferenza :math:`BCDE` col fare in essa ad :math:`AB = BC = CD = DE`, e fatto a :math:`BD = Ba = Ea`, e col raggio :g:`AB <0104.g2:/ A B />`, centro :math:`a` avendo tagliata la semicirconferenza in :g:`H <0104.g2:H>`, col raggio :math:`EH`, e coi centri :g:`E <0104.g2:E>` ed :g:`A <0104.g2:A>` si segnino due archi, che si taglino in :math:`P`. Collo stesso raggio :math:`PA`, centro :math:`P` si tagli la semicirconferenza in :math:`Q`. Col raggio :math:`BQ`, e coi centri :g:`B <0104.g2:B>` ed :g:`H <0104.g2:H>` si segnino due archi, che si taglino in :g:`O <0104.g2:O>`. Ora col centro :g:`O <0104.g2:O>`, e collo stesso raggio :math:`OH` si descriva un cerchio, che passerà per :g:`A <0104.g2:A>`. Nella sua circonferenza si faccia ad :math:`AB = Bh =`
+
+
+.. picture:: 0104.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0104, 0104.g2)
+
+.. picture:: 0104.g2.png
+   :alt: Figura archivistica (Palermo 1901, 0104, 0104.g2)

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 636 719" width="636" height="719" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0142.g1" data-folio="0142" data-graphic="g1">
+  <title>Mascheroni Book XI § 190 (Fig. 99): Hexagram Diagonal Intersections</title>
+  <style>
+    :root {
+      --geom-fg: #1b222c; --geom-bg: transparent; --geom-muted: #6c7788;
+      --geom-accent: #1d5fa7; --geom-assert: #b83b24; --geom-gold: #b07d1a; --geom-point-fill: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #e6edf3; --geom-bg: transparent; --geom-muted: #8b949e;
+        --geom-accent: #68b0ff; --geom-assert: #ff7b63; --geom-gold: #f0b849; --geom-point-fill: #0d1117;
+      }
+    }
+    .geom-arc { fill: none; stroke: var(--geom-accent); stroke-width: 1.93; stroke-dasharray: 5 4; opacity: 0.78; }
+    .geom-arc-solid { fill: none; stroke: var(--geom-fg); stroke-width: 2.7; }
+    .geom-arc-hl { fill: none; stroke: var(--geom-assert); stroke-width: 3.34; }
+    .geom-seg-guide { fill: none; stroke: var(--geom-muted); stroke-width: 1.67; stroke-dasharray: 4 4; }
+    .geom-seg { fill: none; stroke: var(--geom-fg); stroke-width: 2.7; stroke-linecap: round; }
+    .geom-seg-hl { fill: none; stroke: var(--geom-assert); stroke-width: 3.34; stroke-linecap: round; }
+    .geom-seg-gold { fill: none; stroke: var(--geom-gold); stroke-width: 3.34; stroke-linecap: round; }
+    .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 2.7; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2.7; }
+    .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 2.7; }
+    .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 20.5px; fill: var(--geom-fg); user-select: none; }
+    .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 21.8px; fill: var(--geom-assert); user-select: none; }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="15.4" markerHeight="15.4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 -5 L 0 5" stroke="currentColor" stroke-width="1.6" fill="none" /></marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="15.4" markerHeight="15.4" orient="auto" markerUnits="userSpaceOnUse"><path d="M -2.2 -5 L -2.2 5 M 2.2 -5 L 2.2 5" stroke="currentColor" stroke-width="1.5" fill="none" /></marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="15.4" markerHeight="15.4" orient="auto" markerUnits="userSpaceOnUse"><path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" /></marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon class="geom-poly" points="164.6,385.6 254.7,274.3 396.1,296.7 447.4,430.4 357.3,541.7 215.9,519.3" data-ref="l m n g p q" />
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+  </g>
+  <g data-layer="elements" id="elements">
+    <path class="geom-seg-guide" d="M 74.47 496.88 L 209.63 329.96 L 344.80 163.05" />
+    <path class="geom-seg-guide" d="M 344.80 163.05 L 421.76 363.56 L 498.73 564.07" />
+    <path class="geom-seg-guide" d="M 498.73 564.07 L 286.60 530.47 L 74.47 496.88" />
+    <path class="geom-seg-guide" d="M 113.27 251.93 L 325.40 285.53 L 537.53 319.12" />
+    <path class="geom-seg-guide" d="M 537.53 319.12 L 402.37 486.04 L 267.20 652.95" />
+    <path class="geom-seg-guide" d="M 267.20 652.95 L 190.24 452.44 L 113.27 251.93" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle class="geom-point" cx="74.47" cy="496.88" r="4.88" data-ref="B" />
+    <circle class="geom-point" cx="113.27" cy="251.93" r="4.88" data-ref="C" />
+    <circle class="geom-point" cx="344.80" cy="163.05" r="4.88" data-ref="D" />
+    <circle class="geom-point" cx="537.53" cy="319.12" r="4.88" data-ref="E" />
+    <circle class="geom-point" cx="498.73" cy="564.07" r="4.88" data-ref="d" />
+    <circle class="geom-point" cx="267.20" cy="652.95" r="4.88" data-ref="c" />
+    <circle class="geom-point-hl" cx="164.58" cy="385.60" r="5.91" data-ref="l" />
+    <circle class="geom-point-hl" cx="254.69" cy="274.33" r="5.91" data-ref="m" />
+    <circle class="geom-point-hl" cx="396.11" cy="296.73" r="5.91" data-ref="n" />
+    <circle class="geom-point-hl" cx="447.42" cy="430.40" r="5.91" data-ref="g" />
+    <circle class="geom-point-hl" cx="357.31" cy="541.67" r="5.91" data-ref="p" />
+    <circle class="geom-point-hl" cx="215.89" cy="519.27" r="5.91" data-ref="q" />
+    <circle class="geom-point" cx="306.00" cy="408.00" r="4.88" data-ref="A" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text class="geom-label" x="298.2" y="434.0" data-ref="A">A</text>
+    <text class="geom-label" x="43.3" y="504.7" data-ref="B">B</text>
+    <text class="geom-label" x="89.9" y="236.3" data-ref="C">C</text>
+    <text class="geom-label" x="355.2" y="147.5" data-ref="D">D</text>
+    <text class="geom-label" x="553.1" y="326.9" data-ref="E">E</text>
+    <text class="geom-label" x="509.1" y="592.7" data-ref="d">d</text>
+    <text class="geom-label" x="241.2" y="681.5" data-ref="c">c</text>
+    <text class="geom-label-hl" x="141.2" y="377.8" data-ref="l">l</text>
+    <text class="geom-label-hl" x="249.5" y="256.1" data-ref="m">m</text>
+    <text class="geom-label-hl" x="409.1" y="291.5" data-ref="n">n</text>
+    <text class="geom-label-hl" x="460.4" y="448.6" data-ref="g">g</text>
+    <text class="geom-label-hl" x="352.1" y="570.3" data-ref="p">p</text>
+    <text class="geom-label-hl" x="189.9" y="534.9" data-ref="q">q</text>
+  </g>
+</svg>

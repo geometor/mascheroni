@@ -10,7 +10,7 @@
 
 gio :math:`Q''p` si descriva un arco indefinito. Se questo taglia l'arco :math:`BAS` in due punti :math:`A` e :math:`B`; si determini la semicirconferenza :math:`BAS'` (§ 64). Si quadruplichi :math:`AS'` (§ 65), e sia :math:`AS = 4\,AS'`. Sarà questa la terza proporzionale cercata.
 
-*Dim.* Poichè si ha (§ 22) :math:`AS' \cdot pQ'' = (Ap)^2 = (MN)^2`. Quindi :math:`4\,AS' \cdot pQ = (MN)^2 = AS \cdot pQ`. Quindi (:ref:`17, lib. VI <euclid:vi.17>`) :math:`pQ : MN :: MN : AS`.
+*Dim.* Poichè si ha (§ 22) :math:`AS' \cdot pQ'' = (Ap)^2 = (MN)^2`. Quindi :math:`4\,AS' \cdot pQ = (MN)^2 = AS \cdot pQ`. Quindi (:just:`[17, lib. VI] <euclid:vi.17>`) :math:`pQ : MN :: MN : AS`.
 
 **91.** Nella stessa guisa si procederebbe oltre, se nemmeno la distanza :math:`Q''p` fosse maggiore della metà della :math:`MN`; cioè si prenderebbe una distanza dupla di essa, e ottupla di :math:`Qp`, e si ottuplicherebbe la :math:`AS''`, che ne venisse determinata. Questa distanza ottupla della :math:`AS''` sarebbe la terza proporzionale cercata; e così via via.
 
@@ -28,4 +28,4 @@ La dimostrazione è come le precedenti.
 .. picture:: 0073.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0073, 0073.g1)
 
-*Sol.* Con un medesimo centro :math:`O`, e colle due prime distanze prese per raggi si descrivano due cerchj, cioè col raggio :math:`PQ` il cerchio :math:`BC`, e col raggio :math:`RS` il cerchio :math:`DE`. Colla terza distanza :math:`TV` presa per raggio, e fatto centro in qualche punto :math:`B` della prima circonferenza, si segni un arco, che la tagli in :math:`C`. Con un raggio arbitrario fatto centro in :math:`B` si segni un arco, che tagli la seconda circonferenza in :math:`D`. Collo stesso raggio :math:`BD` fatto centro in :math:`C` si tagli la stessa circonferenza in un prossimo punto :math:`E`. Sarà :math:`DE` la quarta proporzionale.
+*Sol.* Con un medesimo centro :g:`O <0073.g1:O>`, e colle due prime distanze prese per raggi si descrivano due cerchj, cioè col raggio :g:`PQ <0073.g1:/ P Q />` il cerchio :g:`BC <0073.g1:/ B C />`, e col raggio :g:`RS <0073.g1:/ R S />` il cerchio :g:`DE <0073.g1:/ D E />`. Colla terza distanza :g:`TV <0073.g1:/ T V />` presa per raggio, e fatto centro in qualche punto :g:`B <0073.g1:B>` della prima circonferenza, si segni un arco, che la tagli in :g:`C <0073.g1:C>`. Con un raggio arbitrario fatto centro in :g:`B <0073.g1:B>` si segni un arco, che tagli la seconda circonferenza in :g:`D <0073.g1:D>`. Collo stesso raggio :g:`BD <0073.g1:/ B D />` fatto centro in :g:`C <0073.g1:C>` si tagli la stessa circonferenza in un prossimo punto :g:`E <0073.g1:E>`. Sarà :g:`DE <0073.g1:/ D E />` la quarta proporzionale.

@@ -14,7 +14,7 @@
 
 **1.** Chiamo *Geometria del Compasso* quella, che per via del solo compasso senza la riga determina la posizione dei punti.
 
-Dati per esempio due punti :math:`A` ed :math:`E` (fig. 1); se si cerchi il terzo :math:`D`, che sia tanto lontano da ciascuno di essi, quanto essi lo sono tra loro; si descrivano coll'intervallo, ossia raggio :math:`AE`, e coi centri :math:`A`, ed :math:`E` i due cerchj :math:`EDB`, :math:`ADV`, che si tagliano nel punto :math:`D`; questo punto sarà il cercato; poichè sarà lontano dai punti :math:`A`, ed :math:`E` d'un intervallo eguale ad :math:`AE` (:ref:`Prop. 1, lib. I Eucl. <euclid:i.1>`). Questo punto :math:`D` si è trovato col solo compasso senza la riga.
+Dati per esempio due punti :g:`A <0040.g1:A>` ed :g:`E <0040.g1:E>` (fig. 1); se si cerchi il terzo :g:`D <0040.g1:D>`, che sia tanto lontano da ciascuno di essi, quanto essi lo sono tra loro; si descrivano coll'intervallo, ossia raggio :g:`AE <0040.g1:/ A E />`, e coi centri :g:`A <0040.g1:A>`, ed :g:`E <0040.g1:E>` i due cerchj :math:`EDB`, :math:`ADV`, che si tagliano nel punto :g:`D <0040.g1:D>`; questo punto sarà il cercato; poichè sarà lontano dai punti :g:`A <0040.g1:A>`, ed :g:`E <0040.g1:E>` d'un intervallo eguale ad :g:`AE <0040.g1:/ A E />` (:just:`[Prop. 1, lib. I Eucl.] <euclid:i.1>`). Questo punto :g:`D <0040.g1:D>` si è trovato col solo compasso senza la riga.
 
 .. picture:: 0040.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0040, 0040.g1)
@@ -24,4 +24,4 @@ Dati per esempio due punti :math:`A` ed :math:`E` (fig. 1); se si cerchi il terz
 
 **2.** Può accadere che la posizione di un punto si trovi col solo compasso; ma per dimostrare la proposizione ci sia bisogno di costruire la figura col mezzo della riga.
 
-Se per esempio, dati due punti :math:`A` e :math:`B`, che sieno lontani
+Se per esempio, dati due punti :g:`A <0040.g1:A>` e :g:`B <0040.g1:B>`, che sieno lontani

@@ -8,20 +8,24 @@
 :kind: body
 :status: ok
 
-sendo eguale a :math:`\frac{1}{2}AB \cdot Cm = \frac{1}{4}\sqrt{3}` (:ref:`41, lib. I <euclid:i.41>`), sarà la superficie della piramide :math:`= \sqrt{3}`. Quindi il lato del quadrato, che l'agguaglia :math:`= \sqrt{\sqrt{3}}`. Ma è (fig. 88) la :math:`QR = \sqrt{\sqrt{3}}` (§ 174). Dunque la :math:`QR` è il lato del quadrato cercato. Che era il secondo.
+sendo eguale a :math:`\frac{1}{2}AB \cdot Cm = \frac{1}{4}\sqrt{3}` (:just:`[41, lib. I] <euclid:i.41>`), sarà la superficie della piramide :math:`= \sqrt{3}`. Quindi il lato del quadrato, che l'agguaglia :math:`= \sqrt{\sqrt{3}}`. Ma è (fig. 88) la :math:`QR = \sqrt{\sqrt{3}}` (§ 174). Dunque la :math:`QR` è il lato del quadrato cercato. Che era il secondo.
 
-Essendo nelle piramidi eguali reciproche tra loro le basi e le altezze (:ref:`9, lib. XII <euclid:xii.9>`), si avrà :math:`1 : \sqrt{\frac{2}{3}} :: \frac{1}{4}\sqrt{3}` : alla base della piramide, che ha l'altezza :math:`= AB = 1`. Quindi sarà l'area di questa base :math:`= \frac{1}{4}\sqrt{2}`, e il lato del quadrato di quest'area :math:`= \frac{1}{2}\sqrt{\sqrt{2}} = Mm` (§ 174). Che era il terzo.
+Essendo nelle piramidi eguali reciproche tra loro le basi e le altezze (:just:`[9, lib. XII] <euclid:xii.9>`), si avrà :math:`1 : \sqrt{\frac{2}{3}} :: \frac{1}{4}\sqrt{3}` : alla base della piramide, che ha l'altezza :math:`= AB = 1`. Quindi sarà l'area di questa base :math:`= \frac{1}{4}\sqrt{2}`, e il lato del quadrato di quest'area :math:`= \frac{1}{2}\sqrt{\sqrt{2}} = Mm` (§ 174). Che era il terzo.
 
 Essendo le piramidi d'altezza eguale in ragione delle basi, il quadrato eguale al triangolo :math:`ABC = \frac{1}{4}\sqrt{3}` avrà per lato :math:`\frac{1}{2}\sqrt{\sqrt{3}} = Qq` (§ 173). Che era il quarto.
 
-È poi il diametro della sfera circoscritta alla piramide tetraedra la potenza sesquialtera del lato della piramide (:ref:`13, lib. XIII <euclid:xiii.13>`), cioè :math:`= \sqrt{\frac{3}{2}}`. È dunque :math:`= AN`. Che era il quinto.
+È poi il diametro della sfera circoscritta alla piramide tetraedra la potenza sesquialtera del lato della piramide (:just:`[13, lib. XIII] <euclid:xiii.13>`), cioè :math:`= \sqrt{\frac{3}{2}}`. È dunque :math:`= AN`. Che era il quinto.
 
-**177.** *Prob.* Data l'altezza :math:`ST` d'una piramide (fig. 88 e 89) tetraedra regolare, trovare il suo lato :math:`AB`.
+.. enunciation::
+
+   **177.** *Prob.* Data l'altezza :math:`ST` d'una piramide (fig. 88 e 89) tetraedra regolare, trovare il suo lato :math:`AB`.
 
 *Sol.* Con un raggio :math:`AB` (fig. 88) eguale ad :math:`ST` (fig. 89), si descriva il semicerchio :math:`BCDE` fatto ad :math:`AB = BC = CD = DE`. Col centro :math:`B`, e col raggio :math:`BD` si descriva l'arco :math:`DNa`, e collo stesso raggio, e col centro :math:`E` si tagli in :math:`a`. Col raggio :math:`Aa`, e collo stesso centro :math:`E` si tagli in :math:`N`. Sarà :math:`AN` il lato cercato eguale al lato :math:`AB` della fig. 89.
 
 *Dim.* Nella fig. 88 si ha :math:`AB : AN :: 1 : \sqrt{\frac{3}{2}}` (§ 176), ed essendo :math:`1 : \sqrt{\frac{3}{2}} :: \sqrt{\frac{2}{3}} : 1`, come resta dimostrato dall'eguaglianza del prodotto degli estremi e dei medj, sarà :math:`AB` ad :math:`AN` come :math:`\sqrt{\frac{2}{3}}` ad :math:`1`, cioè nel rapporto dell'altezza della piramide tetraedra al suo lato (§ 176). Dunque ecc.
 
-**178.** *Prob.* Dividere (fig. 90) la :math:`AB = 1` in cinque parti eguali anche nel caso, che non si possa avere una quintupla della :math:`AB`, come al § 69.
+.. enunciation::
+
+   **178.** *Prob.* Dividere (fig. 90) la :math:`AB = 1` in cinque parti eguali anche nel caso, che non si possa avere una quintupla della :math:`AB`, come al § 69.
 
 *Sol.* Col raggio :math:`AB`, e col centro :math:`A` descritto il cerchio :math:`BDp`, e fatto nella sua circonferenza ad :math:`AB = BC = CD = DE`, quindi a :math:`BD = Ba = B\alpha = Ea = E\alpha`, col raggio :math:`AB`, e col centro :math:`\alpha` si tagli la circonferenza in :math:`g`, e collo stesso raggio, e col centro :math:`g` si descriva l'arco :math:`An\alpha`. Ora col raggio :math:`BE`, e col centro :math:`a` si tagli quest'arco in :math:`n`. Col raggio :math:`\alpha n`, e col centro :math:`B` si tagli la cir-

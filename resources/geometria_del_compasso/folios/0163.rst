@@ -8,7 +8,9 @@
 :kind: body
 :status: ok
 
-**249.** *Prob.* Trovare l'arco di :math:`5''`, ossia d'una duodecima di minuto primo, senza l'errore sensibile alle tavole comuni e minore di :math:`2'''`.
+.. enunciation::
+
+   **249.** *Prob.* Trovare l'arco di :math:`5''`, ossia d'una duodecima di minuto primo, senza l'errore sensibile alle tavole comuni e minore di :math:`2'''`.
 
 *Sol. I.* Sia l'arco :math:`BZ = 4^\circ\,30'`. Si prenda sul compasso per raggio la distanza :math:`eZ`, e fatto centro in :math:`a` si segni un arco, che tagli la circonferenza in un altro punto :math:`Z'`. Sarà l'arco :math:`BZ' = 32^\circ\,51'\,5''` senza l'errore indicato.
 

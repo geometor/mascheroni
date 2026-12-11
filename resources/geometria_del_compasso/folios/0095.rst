@@ -17,10 +17,12 @@ Si sceglie poi un raggio :math:`AB`, che sia il possibile maggiore comodamente (
 
 .. unit-break:: 09-book-09/02-sec-128-inscribed
 
-**128.** *Prob.* Iscrivere ad un cerchio dato un poligono regolare tra quelli, che si possono iscrivere ad esso col compasso e colla riga.
+.. enunciation::
+
+   **128.** *Prob.* Iscrivere ad un cerchio dato un poligono regolare tra quelli, che si possono iscrivere ad esso col compasso e colla riga.
 
 *Sol.* Si divida la circonferenza in un numero di parti eguali al numero de' lati del poligono, che si vuole (§§ 27, 29, 30, 31, 32, 38, 40, 41, 42, 53, 57, 60, 63). I punti della divisione saranno i vertici del poligono regolare cercato (§ 124), e le corde degli archi saranno i lati.
 
-*Dim.* Tutti i lati sono eguali, perchè sono corde di archi eguali. Anche gli angoli sono eguali, poichè essendo alla circonferenza insistono ad un egual numero di archi eguali (:ref:`21, lib. III <euclid:iii.21>`). Dunque si ha un poligono regolare del numero che si voleva di lati iscritto al cerchio (:ref:`def. 1ª, lib. III <euclid:iii.def.1>`).
+*Dim.* Tutti i lati sono eguali, perchè sono corde di archi eguali. Anche gli angoli sono eguali, poichè essendo alla circonferenza insistono ad un egual numero di archi eguali (:just:`[21, lib. III] <euclid:iii.21>`). Dunque si ha un poligono regolare del numero che si voleva di lati iscritto al cerchio (:just:`[def. 1ª, lib. III] <euclid:iii.def.1>`).
 
 **129.** Essendo 240 le parti (§ 57), nelle quali con tre punti soli presi fuori della circonferenza si può dividere essa circon-

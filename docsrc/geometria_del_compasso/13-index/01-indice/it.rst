@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Indice originale dei dodici Libri (Palermo, 1901)
 :order: 1
 :folio: 0177
 :folios: 0177

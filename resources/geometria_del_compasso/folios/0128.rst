@@ -24,6 +24,8 @@ Essendo pure :math:`aQKR` un rombo, si avrà egualmente :math:`(QR)^2 = 4(aQ)^2 
 
 **175.** Con simili artifizj si potrebbero trovare le radici quarte degli altri numeri interi senza servirsi del metodo di trovare le medie proporzionali (§ 99). Con esso per avere :math:`\sqrt{\sqrt{2}}` si sarebbe dovuta trovare una media proporzionale tra :math:`1` e :math:`\sqrt{2}`, ovvero tra :math:`\frac{1}{2}` e :math:`2\sqrt{2}`, o tra altre due quantità, che moltiplicate una per l'altra dessero :math:`\sqrt{2}`. Ma la sua strada sarebbe molto più complicata. Se si coltiverà questa Geometria del Compasso, se ne avranno dei frutti utilissimi. Io tengo preparate sopra ciò altre ricerche, che potranno aver luogo in un'Opera più estesa di questa. Ecco un uso del Problema antecedente per rapporto alla piramide tetraedra regolare.
 
-**176.** *Prob.* Dato il lato :math:`AB` (fig. 89) d'una piramide tetraedra regolare :math:`SABC`; trovare : 1° la sua altezza; 2° il lato d'un quadrato, che ne agguagli la superficie; 3° il lato d'un quadrato, sul quale costruendo una piramide, che abbia per altezza il lato della proposta, la agguagli in solidità; 4° il lato d'un quadrato, sul quale costruendo una piramide d'altezza eguale alla proposta, l'agguagli anche in solidità; 5° il raggio d'una sfera circoscritta.
+.. enunciation::
+
+   **176.** *Prob.* Dato il lato :math:`AB` (fig. 89) d'una piramide tetraedra regolare :math:`SABC`; trovare : 1° la sua altezza; 2° il lato d'un quadrato, che ne agguagli la superficie; 3° il lato d'un quadrato, sul quale costruendo una piramide, che abbia per altezza il lato della proposta, la agguagli in solidità; 4° il lato d'un quadrato, sul quale costruendo una piramide d'altezza eguale alla proposta, l'agguagli anche in solidità; 5° il raggio d'una sfera circoscritta.
 
 *Sol.* Costruita col raggio :math:`AB` la figura 88, come nel Proble-

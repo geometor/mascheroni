@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Divisione in estrema e media ragione al solo compasso
 :order: 4
 :folio: 0075
 :folios: 0075
@@ -14,12 +15,14 @@
 §§ 97–98
 ========
 
-**97.** *Prob.* Dividere la :math:`AB` (fig. 41) in estrema e media ragione.
+.. enunciation::
+
+   **97.** *Prob.* Dividere la :math:`AB` (fig. 41) in estrema e media ragione.
 
 .. picture:: 0075.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0075, 0075.g1)
 
-*Sol.* Col centro :math:`A`, raggio :math:`AB` si descriva il cerchio :math:`BDd`. Si faccia nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed`. Si faccia a :math:`BD = Ba = Ea`. Si faccia ad :math:`Aa = Db = db`. Sarà la :math:`AB` divisa in :math:`b` in estrema, e media ragione, e si avrà :math:`BA : Ab :: Ab : bB`.
+*Sol.* Col centro :g:`A <0075.g1:A>`, raggio :math:`AB` si descriva il cerchio :math:`BDd`. Si faccia nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed`. Si faccia a :math:`BD = Ba = Ea`. Si faccia ad :math:`Aa = Db = db`. Sarà la :math:`AB` divisa in :g:`b <0075.g1:b>` in estrema, e media ragione, e si avrà :math:`BA : Ab :: Ab : bB`.
 
 *Dim.* Vedi il § 46.
 

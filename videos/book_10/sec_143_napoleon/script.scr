@@ -1,0 +1,76 @@
+prop: MASCHERONI 1797 • Book X § 143 (Fig. 72)
+title: napoleon's problem — center of a given circle
+g_id: M.X.143
+folio: Folio 0107 • p. 82 • Fig. 72
+enunciation: To find the center of a given circle using the compass alone.
+svg: sec_143_napoleon.svg
+next: M.XI.181 | Kepler Golden Right Triangle
+
+=== intro ===
+[bell:proposition]
+[style:brisk]
+
+[screen: INTRO]
+show: *
+active: ( circle_0 ), O, B, C
+say_wide: Lorenzo Mascheroni, seventeen ninety-seven. Book Ten, Section one hundred forty-three. Napoleon's Problem: finding the center of a circle with six pure arcs.
+say_short: Napoleon's Problem: recovering a circle's hidden center with six compass arcs alone.
+
+=== enunciation ===
+[style:brisk]
+
+[screen: GIVEN]
+show: ( circle_0 ), B, C
+active: ( circle_0 ), B, C
+symbolic: given: circle_0 with unknown center; points B, C on boundary
+clause: given(( circle_0 )) | R/2 < |BC| < 2R
+just: M.X.143 • Problem | Unknown Circle Center
+say: [sfx:circle] Given a circle whose center is hidden, choose any point B on its circumference and any second boundary point C. <pause>
+
+=== construction ===
+[bell:construction]
+[style:brisk]
+
+[screen: CONSTRUCT]
+show: ( circle_0 ), B, C, ( B C ), D
+active: ( B C ), D
+symbolic: circle(B, C) ∩ ( circle_0 ) → {C, D}
+clause: c1 = circle(B, C) | c1 ∩ ( circle_0 ) → D
+just: M.X.143 • Step 1 | Chord Circle (B, C)
+say: [sfx:circle] Centered at B with radius B C, cut the given circle again at D. <pause>
+
+[screen: CONSTRUCT]
+show: ( circle_0 ), B, C, ( B C ), D, ( C B ), ( D B ), E
+active: ( C B ), ( D B ), E
+symbolic: circle(C, B) ∩ circle(D, B) → E
+clause: |BE| = r² / R | E inverted image of symmetry axis
+just: M.X.143 • Steps 2–3 | Reflection Across CD
+say: [sfx:intersect] With the same radius from C and D, intersect at E opposite B. <pause>
+
+[screen: CONSTRUCT]
+show: ( circle_0 ), B, C, ( B C ), D, ( C B ), ( D B ), E, ( E B ), F, G
+active: ( E B ), F, G
+symbolic: circle(E, B) ∩ ( B C ) → {F, G}
+clause: circle(E, B) ∩ circle(B, C) → F, G
+just: M.X.143 • Step 4 | Harmonic Inversion Circle
+say: [sfx:circle] Swing radius E B from E back across our first circle at F and G. <pause>
+
+[screen: INTERSECT]
+show: *
+active: ( F B ), ( G B ), O
+symbolic: circle(F, B) ∩ circle(G, B) → O
+clause: circle(F, B) ∩ circle(G, B) → O
+just: M.X.143 • Steps 5–6 | Pure Collapsing-Compass Center
+say: [sfx:intersect] Finally, describe circles centered at F and G passing through B; their second intersection is O. <pause>
+
+=== demonstration ===
+[bell:insight]
+[style:brisk]
+
+[screen: PROVE | punchline: true]
+show: *
+active: O, ( circle_0 )
+symbolic: ΔBEF ~ ΔBOF → |BO| / |BF| = |BF| / |BE| → |BO| = R
+clause: |BO| = r² / (r² / R) = R | O = exact center of ( circle_0 )
+just: Eucl. VI.4 & M.I.13 • Similar Isosceles Inversion
+say: [sfx:qed] Isosceles triangles B E F and B O F share their base angle, forcing B O equals r squared over r squared over R, which equals R. Center O is exact. Q.E.F.

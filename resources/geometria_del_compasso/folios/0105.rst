@@ -7,9 +7,11 @@
 
 :math:`hg = gf = fF = FG`. Saranno i punti :math:`A, B, h, g, f`, ecc. i vertici dell'ottagono.
 
-*Dim.* Essendo :math:`QP = AP = EP`, così pure :math:`QA = AE = AB`, e la :math:`AB` sulla continuazione della :math:`AE` (:ref:`15, lib. VI <euclid:vi.15>`), si avrà (§ 22) :math:`BQ \cdot AP = (AQ)^2`. Quindi :math:`AP : AQ :: AQ : BQ` (:ref:`17, lib. VI <euclid:vi.17>`), ossia :math:`HE : AE :: AB : BO`. Ma :math:`HE` è un lato dell'ottagono inscritto al cerchio di raggio :math:`AE`. Dunque anche :math:`AB` sarà lato dell'ottagono inscritto al cerchio di raggio :math:`BO`.
+*Dim.* Essendo :math:`QP = AP = EP`, così pure :math:`QA = AE = AB`, e la :math:`AB` sulla continuazione della :math:`AE` (:just:`[15, lib. VI] <euclid:vi.15>`), si avrà (§ 22) :math:`BQ \cdot AP = (AQ)^2`. Quindi :math:`AP : AQ :: AQ : BQ` (:just:`[17, lib. VI] <euclid:vi.17>`), ossia :math:`HE : AE :: AB : BO`. Ma :math:`HE` è un lato dell'ottagono inscritto al cerchio di raggio :math:`AE`. Dunque anche :math:`AB` sarà lato dell'ottagono inscritto al cerchio di raggio :math:`BO`.
 
-**140.** *Prob.* Sopra un dato lato :math:`AB` costruire un decagono regolare (Fig. 69).
+.. enunciation::
+
+   **140.** *Prob.* Sopra un dato lato :math:`AB` costruire un decagono regolare (Fig. 69).
 
 *Sol.* Col centro :math:`A`, e col raggio :math:`AB` si descriva il cerchio :math:`BDd`. Si faccia nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed`. Si faccia a :math:`BD = Ba = Ea`. Si faccia poi ad :math:`Aa = Db = db`. Ora col raggio :math:`bE`, e coi centri :math:`A` e :math:`B` si descrivano due archi che si taglino in :math:`V`. Collo stesso raggio :math:`bE`, e col centro :math:`V` si descriva il cerchio :math:`BLMNOPQRSA`, e si faccia ad :math:`AB = BL = LM = MN = NO = OP = PQ = QR = RS`. Il punto :math:`S` sarà nella sezione delle due circonferenze e si avranno nei punti :math:`A, B, L, M`, ecc. i dieci vertici del decagono regolare cercato.
 
@@ -19,4 +21,4 @@
 .. picture:: 0105.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0105, 0105.g1)
 
-*Dim.* La :math:`bE` è un lato del triangolo isoscele, che avendo per base la :math:`AB`, ha gli angoli alla base ciascuno doppio dell'angolo al vertice (§ 137). Dunque nel triangolo :math:`VAB` sarà l'angolo :math:`BVA` eguale a un quinto di due retti (:ref:`32, lib. I <euclid:i.32>`). Sarà dunque l'arco :math:`BA`, che lo misura, eguale ad un decimo della circonferenza, come lo saranno gli altri archi :math:`BL, LM, MN`, ecc. Sarà dunque il poligono :math:`ABLMNOPQRS` un decagono regolare inscritto al cerchio di centro :math:`V` e costrutto sul lato :math:`AB`.
+*Dim.* La :math:`bE` è un lato del triangolo isoscele, che avendo per base la :g:`AB <0105.g1:/ B A />`, ha gli angoli alla base ciascuno doppio dell'angolo al vertice (§ 137). Dunque nel triangolo :math:`VAB` sarà l'angolo :math:`BVA` eguale a un quinto di due retti (:just:`[32, lib. I] <euclid:i.32>`). Sarà dunque l'arco :g:`BA <0105.g1:/ B A />`, che lo misura, eguale ad un decimo della circonferenza, come lo saranno gli altri archi :math:`BL, LM, MN`, ecc. Sarà dunque il poligono :math:`ABLMNOPQRS` un decagono regolare inscritto al cerchio di centro :g:`V <0105.g1:V>` e costrutto sul lato :g:`AB <0105.g1:/ B A />`.

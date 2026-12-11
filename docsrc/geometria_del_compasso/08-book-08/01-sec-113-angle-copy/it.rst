@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Trasportare, moltiplicare e verificare gli angoli
 :order: 1
 :folio: 0088
 :folios: 0088, 0089, 0090
@@ -18,20 +19,24 @@
 
 **DELLA COSTRUZIONE, MOLTIPLICAZIONE E DIVISIONE DEGLI ANGOLI E DELLE LINEE TRIGONOMETRICHE**
 
-**113.** *Avv.* Quando noi diremo: *costruire un angolo* :math:`abc` *col compasso* (fig. 51), intendiremo di dire: *trovare col compasso tre punti* :math:`a, b, c`; *ovvero dato, alcuno di essi, trovare gli altri in guisa che volendo poi guidare per due di essi* :math:`a, b` *una retta, e per uno di essi due* :math:`b` *e pel terzo* :math:`c` *un'altra retta; si abbia un angolo* :math:`abc` *della quantità che si vuole.* Benchè l'angolo :math:`abc` non sia veramente costrutto, se non quando si sono guidate attualmente le rette :math:`ab, bc`, per tirare le quali non può bastare il compasso solo; non ostante per brevità adopreremo spesso la prima frase, intendendo, che equivalga nel sentimento alla seconda.
+**113.** *Avv.* Quando noi diremo: *costruire un angolo* :math:`abc` *col compasso* (fig. 51), intendiremo di dire: *trovare col compasso tre punti* :math:`a, b, c`; *ovvero dato, alcuno di essi, trovare gli altri in guisa che volendo poi guidare per due di essi* :math:`a, b` *una retta, e per uno di essi due* :g:`b <0088.g1:b>` *e pel terzo* :g:`c <0088.g1:c>` *un'altra retta; si abbia un angolo* :math:`abc` *della quantità che si vuole.* Benchè l'angolo :math:`abc` non sia veramente costrutto, se non quando si sono guidate attualmente le rette :math:`ab, bc`, per tirare le quali non può bastare il compasso solo; non ostante per brevità adopreremo spesso la prima frase, intendendo, che equivalga nel sentimento alla seconda.
 
 .. picture:: 0088.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0088, 0088.g1)
 
-**114.** *Prob.* Essendo dato un angolo :math:`ABC` per via dei tre punti :math:`A, B, C` (fig. 51), e dati due altri punti :math:`b` ed :math:`a`; trovare un punto :math:`c`, cosicchè l'angolo :math:`abc` sia eguale ad :math:`ABC`.
+.. enunciation::
 
-*Sol.* Trovata (§ 93) una quarta proporzionale alle tre distanze :math:`AB, ab, BC`, con questa presa per raggio, e col centro :math:`b` si descriva un arco, che passi per :math:`c`. Trovata pure una quarta proporzionale alle tre :math:`AB, ab, AC`, con essa per raggio, e col centro :math:`a` si descriva un altro arco, che tagli il primo in :math:`c`. Sarà l'angolo :math:`abc = ABC`.
+   **114.** *Prob.* Essendo dato un angolo :math:`ABC` per via dei tre punti :math:`A, B, C` (fig. 51), e dati due altri punti :g:`b <0088.g1:b>` ed :g:`a <0088.g1:a>`; trovare un punto :g:`c <0088.g1:c>`, cosicchè l'angolo :math:`abc` sia eguale ad :math:`ABC`.
 
-*Dim.* Poichè i due triangoli :math:`ABC, abc` hanno i lati proporzionali, avranno eguali gli angoli opposti ai lati proporzionali (:ref:`5, lib. VI <euclid:vi.5>`).
+*Sol.* Trovata (§ 93) una quarta proporzionale alle tre distanze :math:`AB, ab, BC`, con questa presa per raggio, e col centro :g:`b <0088.g1:b>` si descriva un arco, che passi per :g:`c <0088.g1:c>`. Trovata pure una quarta proporzionale alle tre :math:`AB, ab, AC`, con essa per raggio, e col centro :math:`a` si descriva un altro arco, che tagli il primo in :math:`c`. Sarà l'angolo :math:`abc = ABC`.
+
+*Dim.* Poichè i due triangoli :math:`ABC, abc` hanno i lati proporzionali, avranno eguali gli angoli opposti ai lati proporzionali (:just:`[5, lib. VI] <euclid:vi.5>`).
 
 **115.** Servirà adunque la soluzione del Problema precedente (§ 114) a sciogliere anche il problema: Dati i tre punti (fig. 51) :math:`A, B, C` estremi agli angoli di un triangolo, e due :math:`a, b` estremi di un altro, trovare il terzo estremo :math:`c` in guisa, che il triangolo :math:`abc` riesca simile al triangolo :math:`ABC`.
 
-**116.** *Prob.* Duplicare, triplicare, quadruplicare ecc. (fig. 52) un angolo dato :math:`BAC` (§ 113).
+.. enunciation::
+
+   **116.** *Prob.* Duplicare, triplicare, quadruplicare ecc. (fig. 52) un angolo dato :math:`BAC` (§ 113).
 
 *Sol.* Col centro :math:`A`, e coi raggi :math:`AB, AC` si descrivano due archi indefiniti :math:`BDF, CE`. Si faccia a :math:`CB = CD`. Sarà l'angolo :math:`BAD` duplo di :math:`BAC`.
 
@@ -44,13 +49,15 @@ Per quadruplicarlo si poteva ancora fare a :math:`BD = DF`.
 .. picture:: 0089.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0089, 0089.g1)
 
-*Dim.* Avendo i triangoli :math:`BAC, CAD, DAE, EAF`, ecc. tutti i lati rispettivamente eguali, saranno eguali gli angoli :math:`BAC, CAD, DAE, EAF`, ecc. (:ref:`8, lib. I <euclid:i.8>`). Dunque ecc. Quindi essendo l'angolo :math:`BAD = DAF`, sarà anche :math:`BD = DF` (:ref:`4, lib. I <euclid:i.4>`).
+*Dim.* Avendo i triangoli :math:`BAC, CAD, DAE, EAF`, ecc. tutti i lati rispettivamente eguali, saranno eguali gli angoli :math:`BAC, CAD, DAE, EAF`, ecc. (:just:`[8, lib. I] <euclid:i.8>`). Dunque ecc. Quindi essendo l'angolo :math:`BAD = DAF`, sarà anche :math:`BD = DF` (:just:`[4, lib. I] <euclid:i.4>`).
 
-**117.** *Prob.* Esaminare se l'angolo :math:`BAG` (fig. 53) dato per via dei tre punti :math:`B, A, G` sia semiretto.
+.. enunciation::
 
-*Sol.* Col raggio :math:`AB`, centro :math:`A` si descriva la semicirconferenza :math:`BFE` (§ 64). Si faccia a :math:`GB = GF` (§ 10). Se sarà :math:`BF = FE`; l'angolo :math:`BAG` sarà semiretto. Se sarà :math:`BF` minore o maggiore di :math:`FE`; l'angolo :math:`BAG` sarà minore o maggiore di un semiretto.
+   **117.** *Prob.* Esaminare se l'angolo :math:`BAG` (fig. 53) dato per via dei tre punti :math:`B, A, G` sia semiretto.
+
+*Sol.* Col raggio :math:`AB`, centro :g:`A <0089.g1:A>` si descriva la semicirconferenza :math:`BFE` (§ 64). Si faccia a :math:`GB = GF` (§ 10). Se sarà :math:`BF = FE`; l'angolo :math:`BAG` sarà semiretto. Se sarà :math:`BF` minore o maggiore di :math:`FE`; l'angolo :math:`BAG` sarà minore o maggiore di un semiretto.
 
 .. picture:: 0089.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0089, 0089.g2)
 
-*Dim.* Poichè l'angolo :math:`BAF` è duplo dell'angolo :math:`BAG` (§ 116); se l'angolo :math:`BAG` è semiretto, sarà retto :math:`BAF`; quindi :math:`BF = FE` (§ 83). Altrimenti se :math:`BAG` è minore o maggiore di un semiretto, sarà :math:`BAF` minore o maggiore di un retto; quindi :math:`BF` minore o maggiore di :math:`FE` (:ref:`24, lib. I <euclid:i.24>`).
+*Dim.* Poichè l'angolo :math:`BAF` è duplo dell'angolo :math:`BAG` (§ 116); se l'angolo :math:`BAG` è semiretto, sarà retto :math:`BAF`; quindi :math:`BF = FE` (§ 83). Altrimenti se :math:`BAG` è minore o maggiore di un semiretto, sarà :math:`BAF` minore o maggiore di un retto; quindi :math:`BF` minore o maggiore di :math:`FE` (:just:`[24, lib. I] <euclid:i.24>`).

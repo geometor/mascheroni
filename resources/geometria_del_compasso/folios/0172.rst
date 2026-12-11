@@ -22,7 +22,7 @@ il lato di un cubo eguale prossimamente in solidità alla medesima.
 
 **274.** Dato (fig. 106) il lato :math:`AB` di un cubo, trovare il raggio d'una sfera, che gli sia prossimamente eguale in solidità.
 
-*Sol.* Col raggio :math:`AB`, centro :math:`A` si descriva la circonferenza :math:`BLCMFDE`. Si faccia ad :math:`AB = BC = CD = DE`. Quindi a :math:`BD = Ba = Ea`; quindi ad :math:`Aa = BF`; quindi ad :math:`Fa = FM`, ad :math:`FA = FL`. Sarà :math:`LM` il raggio cercato.
+*Sol.* Col raggio :math:`AB`, centro :g:`A <0172.g1:A>` si descriva la circonferenza :math:`BLCMFDE`. Si faccia ad :math:`AB = BC = CD = DE`. Quindi a :math:`BD = Ba = Ea`; quindi ad :math:`Aa = BF`; quindi ad :math:`Fa = FM`, ad :math:`FA = FL`. Sarà :math:`LM` il raggio cercato.
 
 .. picture:: 0172.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0172, 0172.g2)
@@ -30,4 +30,4 @@ il lato di un cubo eguale prossimamente in solidità alla medesima.
 .. picture:: 0172.g2.png
    :alt: Figura archivistica (Palermo 1901, Folio 0172, 0172.g2)
 
-*Dim.* Sarà l'arco :math:`FL = 60^\circ` (:ref:`15, lib. IV <euclid:iv.15>`). Si ha poi (posto :math:`AB = 1`) :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0{,}4142136`, che si trova
+*Dim.* Sarà l'arco :math:`FL = 60^\circ` (:just:`[15, lib. IV] <euclid:iv.15>`). Si ha poi (posto :math:`AB = 1`) :math:`aF = Aa - AF = \sqrt{2} - 1` (§ 27) :math:`= 0{,}4142136`, che si trova

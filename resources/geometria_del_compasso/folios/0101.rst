@@ -7,7 +7,9 @@
 
 :math:`2Bb \cdot AB = (NE)^2`. Ma :math:`2Bb \cdot AB = 2(Ab)^2` (§ 46). Dunque :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 + (Ab)^2 = (NE)^2`. Ma :math:`(Bb)^2 + 2Bb \cdot Ab + (Ab)^2 = (AB)^2`. Dunque :math:`(AB)^2 + (Ab)^2 = (NE)^2`. Sarà dunque :math:`NE` il lato del pentagono iscritto nel cerchio :math:`BDd` (§ 50) (:ref:`10, lib. XIII <euclid:xiii.10>`); quindi essendo l'arco :math:`NE` eguale a due decime della circonferenza, sarà l'arco :math:`BCN` eguale a tre decime, e l'angolo :math:`BAN` sarà l'angolo del pentagono regolare. Essendo poi la :math:`BN` sottesa ai due lati :math:`BA, AN` del pentagono regolare; sarà essa il lato del triangolo isoscele, che ha per base :math:`AB` e ciascuno degli angoli alla base duplo dell'angolo al vertice (:ref:`11, lib. IV <euclid:iv.11>`). Saranno dunque anche i punti :math:`L` ed :math:`M` vertici del pentagono regolare.
 
-**138.** *Prob.* Sopra un dato lato :math:`AB` costruire un esagono regolare (Fig. 65).
+.. enunciation::
+
+   **138.** *Prob.* Sopra un dato lato :math:`AB` costruire un esagono regolare (Fig. 65).
 
 *Sol.* Col raggio :math:`AB`, e coi centri :math:`A` e :math:`B` si segnino due archi, che si taglino in :math:`O`. Collo stesso raggio, e col centro :math:`O` si descriva un cerchio, e nella sua circonferenza si faccia ad :math:`AB = BC = CD = DE = EF`. Sarà :math:`ABCDEF` l'esagono regolare cercato.
 
@@ -17,9 +19,11 @@
 .. picture:: 0101.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0101, 0101.g1)
 
-Per la Dimostrazione vedi la :ref:`15, lib. IV <euclid:iv.15>`.
+Per la Dimostrazione vedi la :just:`[15, lib. IV] <euclid:iv.15>`.
 
-**139.** *Prob.* Sopra un dato lato :math:`AB` costruire un ottagono regolare (Fig. 66).
+.. enunciation::
+
+   **139.** *Prob.* Sopra un dato lato :g:`AB <0101.g2:/ A B />` costruire un ottagono regolare (Fig. 66).
 
 .. picture:: 0101.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0101, 0101.g2)
@@ -27,4 +31,4 @@ Per la Dimostrazione vedi la :ref:`15, lib. IV <euclid:iv.15>`.
 .. picture:: 0101.g2.png
    :alt: Figura archivistica (Palermo 1901, Folio 0101, 0101.g2)
 
-*Sol. I.* Col raggio :math:`AB`, e coi centri :math:`A` e :math:`B` si descrivano le due semicirconferenze :math:`BCDE, ACde` (§ 64). Si faccia a :math:`CE = Ea = Ba = A\alpha = e\alpha`. Col raggio :math:`AB`, centro :math:`a` si tagli l'arco :math:`DE` in :math:`H`. Collo stesso raggio, e centro :math:`\alpha` si tagli l'arco :math:`de` in :math:`h`. Collo stesso raggio, e coi centri :math:`H` ed :math:`h` si segnino due archi, che passino per :math:`G` e :math:`g`. Col
+*Sol. I.* Col raggio :g:`AB <0101.g2:/ A B />`, e coi centri :g:`A <0101.g2:A>` e :g:`B <0101.g2:B>` si descrivano le due semicirconferenze :math:`BCDE, ACde` (§ 64). Si faccia a :math:`CE = Ea = Ba = A\alpha = e\alpha`. Col raggio :g:`AB <0101.g2:/ A B />`, centro :g:`a <0101.g2:a>` si tagli l'arco :math:`DE` in :g:`H <0101.g2:H>`. Collo stesso raggio, e centro :g:`α <0101.g2:alpha>` si tagli l'arco :math:`de` in :g:`h <0101.g2:h>`. Collo stesso raggio, e coi centri :g:`H <0101.g2:H>` ed :g:`h <0101.g2:h>` si segnino due archi, che passino per :g:`G <0101.g2:G>` e :g:`g <0101.g2:g>`. Col

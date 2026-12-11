@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Ritratto in antiporta e frontespizio dell'edizione centenaria (1901)
 :order: 1
 :folio: 0013
 :folios: 0013, 0014

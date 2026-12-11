@@ -12,7 +12,9 @@
 
 Si ha poi :math:`BE = 2 = \sqrt[3]{8}`. Dunque ecc.
 
-**278.** *Prob.* Sudduplicare il cubo prossimamente.
+.. enunciation::
+
+   **278.** *Prob.* Sudduplicare il cubo prossimamente.
 
 *Sol.* Sia :math:`AB` il lato del cubo dato. (Fig. 108). Si descriva col centro :math:`A`, raggio :math:`AB` la circonferenza :math:`BCDEd`, e si faccia ad :math:`AB = BC = CD = DE = Ed`; quindi col raggio :math:`BD`, centro :math:`B` si segni l'arco :math:`D\delta d`. Col centro :math:`d`, raggio :math:`dA` si segni l'arco :math:`A\delta E`. Sarà :math:`D\delta` il lato cercato.
 

@@ -1,13 +1,14 @@
 :order: 2
 :layout: book
 :title: Lorenzo Mascheroni and His Mathematical Works (I)
+:subtitle: Biographical Sketch & Catalog of Works (1750–1797)
 :nav_title: Mascheroni and His Works (I)
 :breadcrumb_title: Mascheroni and His Works (I)
 :folio: 0016
 :folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
 :page: III
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Gaetano Fazzari's biographical sketch of Lorenzo Mascheroni (1750–1800), tracing his Bergamo origins, Pavia professorship, Adnotationes on Euler's integral calculus, and path to the 1797 Geometry of the Compass.
+:excerpt: I trace Lorenzo Mascheroni's life from Bergamo to his chair at Pavia, his Eulerian annotations, and the creation of La Geometria del Compasso.
 
 .. _mascheroni-00-preface-02-fazzari-biography-en:
 .. _mascheroni-prefazione-fazzari-en:
@@ -15,6 +16,8 @@
 =================================================
 Lorenzo Mascheroni and His Mathematical Works (I)
 =================================================
+
+.. rubric:: *Prefazione storica · Parte I (Gaetano Fazzari)*
 
 Lorenzo Mario Mascheroni dell'Olmo was born at Castagneta near Bergamo on May 13, 1750, to Paolo and Maria Ceribelli (1). Having entered the Seminary schools of Bergamo as a boy, he attended them until his eighteenth year as a lay pupil,
 always earning the applause of his teachers both for his talent and for his diligence: in 1768 he took the habit of a cleric, and six years later he was ordained a priest.

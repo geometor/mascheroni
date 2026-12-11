@@ -1,13 +1,14 @@
 :order: 1
 :layout: book
 :title: §§ 1–5
+:subtitle: Principles & Fundamental Compass Operations
 :nav_title: §§ 1–5
 :breadcrumb_title: §§ 1–5
 :folio: 0040
 :folios: 0040, 0041
 :page: 11
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Establishes the foundational compass primitive (§§ 1–5): two-circle equilateral intersection, six-step hexagon stepping around a circle, and the Euclidean proof that the alternate chord equals square root of 3.
+:excerpt: I call Geometry of the Compass that which determines the position of points by the compass alone without the straightedge, beginning from the equilateral intersection and the chord √3.
 
 .. _mascheroni-01-book-01-01-sec-01-definitions-en:
 .. _mascheroni-libro-1-sec-1-en:
@@ -16,31 +17,36 @@
 §§ 1–5
 ======
 
+.. rubric:: *Libro Primo · Preliminare (§§ 1–5)*
+
 **BOOK ONE**
 
 **PRELIMINARY**
 
 **1.** I call *Geometry of the Compass* that which, by means of the compass alone without the straightedge, determines the position of points.
 
-Given for example two points :g:`A` and :g:`E` (fig. 1);
-if the third point :g:`D` be sought, which is as far from each of them as they are from each other, let the two circles :math:`EDB`, :math:`ADV` be described with interval or radius :g:`/ A E /` and centers :g:`A` and :g:`E`, cutting each other at point :g:`D`; this point will be the one sought,
-since it will be distant from points :g:`A` and :g:`E` by an interval equal to :g:`/ A E /` (:ref:`Eucl. I.1 <euclid:i.1>`). This point :g:`D` has been found with the compass alone without the straightedge.
+Given for example two points :g:`A <0040.g1:A>` and :g:`E <0040.g1:E>` (fig. 1);
+if the third point :g:`D <0040.g1:D>` be sought, which is as far from each of them as they are from each other, let the two circles :g:`EDB <0040.g1:( A E )>`, :g:`ADV <0040.g1:( E A )>` be described with interval or radius :g:`AE <0040.g1:/ A E />` and centers :g:`A <0040.g1:A>` and :g:`E <0040.g1:E>`, cutting each other at point :g:`D <0040.g1:D>`; this point will be the one sought,
+since it will be distant from points :g:`A <0040.g1:A>` and :g:`E <0040.g1:E>` by an interval equal to :g:`AE <0040.g1:/ A E />` (:just:`[Eucl. I.1] <euclid:i.1>`). This point :g:`D <0040.g1:D>` has been found with the compass alone without the straightedge.
 
 .. picture:: 0040.g1.svg
    :alt: Calibrated 5-layer vector diagram of Book I § 1 (Fig. 1): circles (A, AE) and (E, EA) intersecting at D and d
 
 **2.** It may happen that the position of a point is found with the compass alone, yet to demonstrate the proposition there is need to construct the figure by means of the straightedge.
 
-If, for example, given two points :math:`A` and :math:`B` which are distant from each other by a certain interval,
-which is taken for unity, or set :math:`= 1`, let a point :math:`D` be sought which is distant from :math:`B` by the interval :math:`BD = \sqrt{3}`; the solution of the Problem will be as follows.
+If, for example, given two points :g:`A <0040.g1:A>` and :g:`B <0040.g1:B>` which are distant from each other by a certain interval,
+which is taken for unity, or set :math:`= 1`, let a point :g:`D <0040.g1:D>` be sought which is distant from :g:`B <0040.g1:B>` by the interval :math:`BD = \sqrt{3}`; the solution of the Problem will be as follows.
 
-With center :math:`A` (fig. 2), radius :math:`AB`, describe the circle :math:`BCD`. With the same radius, center :math:`B`,
-describe an arc cutting the circumference at :math:`C`. Again with the same radius, center :math:`C`, describe an arc cutting the circumference further on at :math:`D`. This will be the point sought, and found without the straightedge.
+With center :g:`A <0041.g1:A>` (fig. 2), radius :math:`AB`, describe the circle :math:`BCD`. With the same radius, center :g:`B <0041.g1:B>`,
+describe an arc cutting the circumference at :g:`C <0041.g1:C>`. Again with the same radius, center :g:`C <0041.g1:C>`, describe an arc cutting the circumference further on at :g:`D <0041.g1:D>`. This will be the point sought, and found without the straightedge.
 
-To demonstrate nevertheless that the interval is :math:`BD = \sqrt{3}`, straight lines will be needed, which are drawn with the straightedge. Let :math:`BE` be the diameter of the circle :math:`BCD`, and let straight lines :math:`BD`, :math:`DE` be drawn. Triangle :math:`BDE` will be right-angled at :math:`D` (:ref:`Eucl. III.31 <euclid:iii.31>`).
-Therefore the square on :math:`BE` will be equal to the sum of the two squares on the straight lines :math:`BD` and :math:`DE` (:ref:`Eucl. I.47 <euclid:i.47>`); and hence the square on :math:`BD` will be equal to the difference of the squares on :math:`BE` and :math:`DE`. But since the interval :math:`BC = CD = AB`,
-we shall also have :math:`DE = AB` (:ref:`Eucl. IV.15 <euclid:iv.15>`), or :math:`DE = 1`. Also :math:`BE = 2`. Therefore :math:`(BD)^2`, that is, the square on :math:`BD`, will be equal to :math:`4 - 1 = 3`;
-and hence its root :math:`BD = \sqrt{3}`. Which was to be demonstrated, and could not be done without the straightedge. This proposition is the :ref:`12th of Book XIII of Euclid <euclid:xiii.12>`.
+.. picture:: 0041.g1.svg
+   :alt: Calibrated 5-layer vector diagram of Book I § 2 (Fig. 2): Construction of √3 by hexagon stepping
+
+To demonstrate nevertheless that the interval is :math:`BD = \sqrt{3}`, straight lines will be needed, which are drawn with the straightedge. Let :g:`BE <0041.g1:/ B E />` be the diameter of the circle :math:`BCD`, and let straight lines :g:`BD <0041.g1:/ B D />`, :g:`DE <0041.g1:/ D E />` be drawn. Triangle :math:`BDE` will be right-angled at :g:`D <0041.g1:D>` (:just:`[Eucl. III.31] <euclid:iii.31>`).
+Therefore the square on :g:`BE <0041.g1:/ B E />` will be equal to the sum of the two squares on the straight lines :g:`BD <0041.g1:/ B D />` and :g:`DE <0041.g1:/ D E />` (:just:`[Eucl. I.47] <euclid:i.47>`); and hence the square on :g:`BD <0041.g1:/ B D />` will be equal to the difference of the squares on :g:`BE <0041.g1:/ B E />` and :g:`DE <0041.g1:/ D E />`. But since the interval :math:`BC = CD = AB`,
+we shall also have :math:`DE = AB` (:just:`[Eucl. IV.15] <euclid:iv.15>`), or :math:`DE = 1`. Also :math:`BE = 2`. Therefore :math:`(BD)^2`, that is, the square on :g:`BD <0041.g1:/ B D />`, will be equal to :math:`4 - 1 = 3`;
+and hence its root :math:`BD = \sqrt{3}`. Which was to be demonstrated, and could not be done without the straightedge. This proposition is the :just:`[12th of Book XIII of Euclid] <euclid:xiii.12>`.
 
 **3.** From the definition of this *Geometry of the Compass* (§ 1) it is clear that all Problems belong to it which can be solved with the compass alone, even though by it alone they cannot be demonstrated; as is the preceding Problem (§ 2).
 

@@ -5,7 +5,7 @@
 :language: it
 :status: transcribed
 
-al diametro :math:`BE`, e però tangente al cerchio (:ref:`16, lib. III <euclid:iii.16>`). Lo stesso si dimostra delle altre :math:`TFV, VER, RfS`. Avendo poi il triangolo :math:`BFT` i lati eguali rispettivamente ai lati del triangolo :math:`BFA`; sarà l'angolo :math:`BTF = BAF` (:ref:`8, lib. I <euclid:i.8>`); quindi retto (§ 27). Lo stesso si dimostra degli altri angoli :math:`V, R, S`. Dunque ecc.
+al diametro :math:`BE`, e però tangente al cerchio (:just:`[16, lib. III] <euclid:iii.16>`). Lo stesso si dimostra delle altre :math:`TFV, VER, RfS`. Avendo poi il triangolo :math:`BFT` i lati eguali rispettivamente ai lati del triangolo :math:`BFA`; sarà l'angolo :math:`BTF = BAF` (:just:`[8, lib. I] <euclid:i.8>`); quindi retto (§ 27). Lo stesso si dimostra degli altri angoli :math:`V, R, S`. Dunque ecc.
 
 **133.** Ad un dato cerchio circoscrivere un pentagono regolare.
 
@@ -19,7 +19,9 @@ al diametro :math:`BE`, e però tangente al cerchio (:ref:`16, lib. III <euclid:
 
 Per dimostrazione di questo Problema servirà la dimostrazione del seguente.
 
-**134.** *Prob.* Dati i vertici d'un poligono regolare iscritto al cerchio (fig. 62); trovare i vertici d'un simile poligono regolare circoscritto.
+.. enunciation::
+
+   **134.** *Prob.* Dati i vertici d'un poligono regolare iscritto al cerchio (fig. 62); trovare i vertici d'un simile poligono regolare circoscritto.
 
 .. picture:: 0098.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0098, 0098.g2)
@@ -27,4 +29,4 @@ Per dimostrazione di questo Problema servirà la dimostrazione del seguente.
 .. picture:: 0098.g2.png
    :alt: Figura archivistica (Palermo 1901, Folio 0098, 0098.g2)
 
-*Sol.* Sieno i punti :math:`B, C, D, E`, ecc. vertici del poligono iscritto al cerchio. Con uno di essi :math:`C` preso per centro, e colla distanza di due d'essi :math:`CB` presa per raggio si descriva la semicirconferenza :math:`BDP` (§ 64). Coi centri :math:`B` e :math:`C`, e col raggio :math:`BD` si segnino due archi, che si taglino in :math:`V`. (Nel caso del pentagono (fig. 61) il punto :math:`V` coincide col punto :math:`E`). Con questo stesso raggio :math:`BD`, e col centro :math:`V` si tagli la circonferenza :math:`BDP` in :math:`p`. Col raggio :math:`Pp`, e coi centri :math:`B, C, D, E`, ecc. vertici dell'inscritto si descri-
+*Sol.* Sieno i punti :math:`B, C, D, E`, ecc. vertici del poligono iscritto al cerchio. Con uno di essi :g:`C <0098.g2:C>` preso per centro, e colla distanza di due d'essi :g:`CB <0098.g2:/ B C />` presa per raggio si descriva la semicirconferenza :math:`BDP` (§ 64). Coi centri :g:`B <0098.g2:B>` e :g:`C <0098.g2:C>`, e col raggio :math:`BD` si segnino due archi, che si taglino in :math:`V`. (Nel caso del pentagono (fig. 61) il punto :math:`V` coincide col punto :g:`E <0098.g2:E>`). Con questo stesso raggio :math:`BD`, e col centro :math:`V` si tagli la circonferenza :math:`BDP` in :g:`p <0098.g2:p>`. Col raggio :math:`Pp`, e coi centri :math:`B, C, D, E`, ecc. vertici dell'inscritto si descri-

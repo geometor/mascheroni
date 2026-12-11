@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="geometor-svg euclid-graphic" viewBox="-13.32015 -10.77823 28.11245 21.08433" data-initial-viewbox="-13.32015 -10.77823 28.11245 21.08433" data-coord-space="math" data-graphic-id="M.V.93">
+  <defs>
+    <marker id="marker" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.66767" markerHeight="0.66767" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1">
+      <circle cx="3" cy="3" r="3" fill="var(--geom-polygon-stroke, #36c9)" />
+    </marker>
+    <marker id="marker-section-dim" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.66767" markerHeight="0.66767" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1">
+      <circle cx="3" cy="3" r="3" fill="rgba(51, 102, 204, 0.25)" />
+    </marker>
+    <marker id="marker-section" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.66767" markerHeight="0.66767" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1">
+      <circle cx="3" cy="3" r="3" fill="var(--geom-section-active, #36c9)" />
+    </marker>
+    <marker id="marker-gold-dim" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.66767" markerHeight="0.66767" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1">
+      <circle cx="3" cy="3" r="3" fill="rgba(255, 215, 0, 0.25)" />
+    </marker>
+    <marker id="marker-gold" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.66767" markerHeight="0.66767" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1">
+      <circle cx="3" cy="3" r="3" fill="var(--geom-golden, gold)" />
+    </marker>
+    <marker id="marker-gold-light" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.66767" markerHeight="0.66767" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1">
+      <circle cx="3" cy="3" r="3" fill="#cc6" />
+    </marker>
+    <marker id="marker-segment" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.66767" markerHeight="0.66767" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1">
+      <circle cx="3" cy="3" r="3" fill="var(--geom-segment, #90ee90)" />
+    </marker>
+    <marker id="marker-select" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.66767" markerHeight="0.66767" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1">
+      <circle cx="3" cy="3" r="3" fill="var(--geom-select, #0ff)" />
+    </marker>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="0.49197" markerHeight="0.49197" markerUnits="userSpaceOnUse" orient="auto" data-geom-tick-marker="1">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="0.49197" markerHeight="0.49197" markerUnits="userSpaceOnUse" orient="auto" data-geom-tick-marker="1">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark" />
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="0.49197" markerHeight="0.49197" markerUnits="userSpaceOnUse" orient="auto" data-geom-tick-marker="1">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark" />
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <path data-id="/ A P /" data-ref="/ A P /" data-type="segment" data-step-index="17" class="segment" data-category="graphics" d="M 5 0 L 4 -2 L 3 -4" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)" id="el-seg-A_P" />
+    <path data-id="/ B E /" data-ref="/ B E /" data-type="segment" data-step-index="18" class="segment" data-category="graphics" d="M 8 0 L 6.4 -3.2 L 4.8 -6.4" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)" id="el-seg-B_E" />
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <circle data-highlight-for="O" cx="0" cy="0" r="0.33384" class="highlight-point" style="display: none;" />
+    <circle data-highlight-for="A" cx="5" cy="0" r="0.33384" class="highlight-point" style="display: none;" />
+    <circle data-highlight-for="B" cx="8" cy="0" r="0.33384" class="highlight-point" style="display: none;" />
+    <circle data-highlight-for="P" cx="3" cy="-4" r="0.33384" class="highlight-point" style="display: none;" />
+    <polyline data-highlight-for="( O A )" class="highlight-segment" points="0,0 5,0" marker-start="url(#marker-select)" marker-end="url(#marker-select)" style="display: none;" />
+    <polyline data-highlight-for="( O B )" class="highlight-segment" points="0,0 8,0" marker-start="url(#marker-select)" marker-end="url(#marker-select)" style="display: none;" />
+    <polyline data-highlight-for="( P A )" class="highlight-segment" points="3,-4 5,0" marker-start="url(#marker-select)" marker-end="url(#marker-select)" style="display: none;" />
+    <polyline data-highlight-for="( A P )" class="highlight-segment" points="5,0 3,-4" marker-start="url(#marker-select)" marker-end="url(#marker-select)" style="display: none;" />
+    <circle data-highlight-for="C" cx="0.5359" cy="-0.26795" r="0.33384" class="highlight-point" style="display: none;" />
+    <polyline data-highlight-for="[ C A ]" class="highlight-segment" points="0.5359,-0.26795 5,0" marker-start="url(#marker-select)" marker-end="url(#marker-select)" style="display: none;" />
+    <polyline data-highlight-for="( A B )" class="highlight-segment" points="5,0 8,0" marker-start="url(#marker-select)" marker-end="url(#marker-select)" style="display: none;" />
+    <circle data-highlight-for="D" cx="7.99461" cy="0.17975" r="0.33384" class="highlight-point" style="display: none;" />
+    <polyline data-highlight-for="[ C P ]" class="highlight-segment" points="0.5359,-0.26795 3,-4" marker-start="url(#marker-select)" marker-end="url(#marker-select)" style="display: none;" />
+    <polyline data-highlight-for="( C D )" class="highlight-segment" points="0.5359,-0.26795 7.99461,0.17975" marker-start="url(#marker-select)" marker-end="url(#marker-select)" style="display: none;" />
+    <circle data-highlight-for="F" cx="4.65297" cy="-6.50354" r="0.33384" class="highlight-point" style="display: none;" />
+    <polyline data-highlight-for="( P E )" class="highlight-segment" points="3,-4 4.65297,-6.50354" marker-start="url(#marker-select)" marker-end="url(#marker-select)" style="display: none;" />
+    <circle data-highlight-for="E" cx="4.8" cy="-6.4" r="0.33384" class="highlight-point" style="display: none;" />
+  </g>
+  <g data-layer="elements" id="elements">
+    <circle data-id="( O A )" data-ref="( O A )" data-type="circle" data-step-index="4" class="circle" data-category="elements" cx="0" cy="0" r="5" fill="none" id="el-circ-O_A" />
+    <circle data-id="( O B )" data-ref="( O B )" data-type="circle" data-step-index="5" class="circle" data-category="elements" cx="0" cy="0" r="8" fill="none" id="el-circ-O_B" />
+    <circle data-id="( P A )" data-ref="( P A )" data-type="circle" data-step-index="6" class="circle guide" data-category="elements" cx="3" cy="-4" r="4.47214" fill="none" id="el-circ-P_A" />
+    <circle data-id="( A P )" data-ref="( A P )" data-type="circle" data-step-index="7" class="circle guide" data-category="elements" cx="5" cy="0" r="4.47214" fill="none" id="el-circ-A_P" />
+    <line data-id="[ C A ]" data-ref="[ C A ]" data-type="line" data-step-index="9" class="line guide" data-category="elements" data-line-p0="0.5359,-0.26795" data-line-dir="0.9982,0.05992" x1="-30.18762" y1="-2.11207" x2="31.65976" y2="1.6002" id="el-pt-C_A" />
+    <circle data-id="( A B )" data-ref="( A B )" data-type="circle" data-step-index="10" class="circle guide" data-category="elements" cx="5" cy="0" r="3" fill="none" id="el-circ-A_B" />
+    <line data-id="[ C P ]" data-ref="[ C P ]" data-type="line" data-step-index="12" class="line guide" data-category="elements" data-line-p0="0.5359,-0.26795" data-line-dir="0.55099,-0.83451" x1="-14.79827" y1="22.9567" x2="15.82797" y2="-23.42884" id="el-pt-C_P" />
+    <circle data-id="( C D )" data-ref="( C D )" data-type="circle" data-step-index="13" class="circle guide" data-category="elements" cx="0.5359" cy="-0.26795" r="7.47214" fill="none" id="el-circ-C_D" />
+    <circle data-id="( P E )" data-ref="( P E )" data-type="circle" data-step-index="15" class="circle" data-category="elements" cx="3" cy="-4" r="3" fill="none" id="el-circ-P_E" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle data-id="O" data-ref="O" data-type="point" data-step-index="0" class="point given" data-category="points" cx="0" cy="0" r="0.1757" data-latex-x="0" data-latex-y="0" id="el-pt-O" />
+    <circle data-id="A" data-ref="A" data-type="point" data-step-index="1" class="point given" data-category="points" cx="5" cy="0" r="0.1757" data-latex-x="5" data-latex-y="0" id="el-pt-A" />
+    <circle data-id="B" data-ref="B" data-type="point" data-step-index="2" class="point given" data-category="points" cx="8" cy="0" r="0.1757" data-latex-x="8" data-latex-y="0" id="el-pt-B" />
+    <circle data-id="P" data-ref="P" data-type="point" data-step-index="3" class="point given" data-category="points" cx="3" cy="-4" r="0.1757" data-latex-x="3" data-latex-y="4" id="el-pt-P" />
+    <circle data-id="C" data-ref="C" data-type="point" data-step-index="8" class="point guide" data-category="points" cx="0.5359" cy="-0.26795" r="0.1757" data-latex-x="4 - 2 \sqrt{3}" data-latex-y="2 - \sqrt{3}" id="el-pt-C" />
+    <circle data-id="D" data-ref="D" data-type="point" data-step-index="11" class="point guide" data-category="points" cx="7.99461" cy="0.17975" r="0.1757" data-latex-x="\frac{3 \sqrt{5}}{10} + \frac{3 \sqrt{15}}{5} + 5" data-latex-y="- \frac{3 \sqrt{5}}{5} + \frac{3 \sqrt{15}}{10}" id="el-pt-D" />
+    <circle data-id="F" data-ref="F" data-type="point" data-step-index="14" class="point guide" data-category="points" cx="4.65297" cy="-6.50354" r="0.1757" data-latex-x="- 2 \sqrt{3} + 4 - \frac{- \left(-1 + 2 \sqrt{3}\right) \sqrt{- \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)^{2} + \left(\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}\right) \left(\left(- \sqrt{3} - \frac{3 \sqrt{15}}{10} + \frac{3 \sqrt{5}}{5} + 2\right)^{2} + \left(- 2 \sqrt{3} - \frac{3 \sqrt{15}}{5} - 1 - \frac{3 \sqrt{5}}{10}\right)^{2}\right)} + \left(-2 - \sqrt{3}\right) \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)}{\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}}" data-latex-y="- \sqrt{3} + 2 - \frac{\left(-2 - \sqrt{3}\right) \sqrt{- \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)^{2} + \left(\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}\right) \left(\left(- \sqrt{3} - \frac{3 \sqrt{15}}{10} + \frac{3 \sqrt{5}}{5} + 2\right)^{2} + \left(- 2 \sqrt{3} - \frac{3 \sqrt{15}}{5} - 1 - \frac{3 \sqrt{5}}{10}\right)^{2}\right)} + \left(-1 + 2 \sqrt{3}\right) \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)}{\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}}" id="el-pt-F" />
+    <circle data-id="E" data-ref="E" data-type="point" data-step-index="16" class="point target" data-category="points" cx="4.8" cy="-6.4" r="0.1757" data-latex-x="- \frac{3 \left(\frac{\left(-2 - \sqrt{3}\right) \sqrt{- \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)^{2} + \left(\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}\right) \left(\left(- \sqrt{3} - \frac{3 \sqrt{15}}{10} + \frac{3 \sqrt{5}}{5} + 2\right)^{2} + \left(- 2 \sqrt{3} - \frac{3 \sqrt{15}}{5} - 1 - \frac{3 \sqrt{5}}{10}\right)^{2}\right)} + \left(-1 + 2 \sqrt{3}\right) \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)}{\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}} + \sqrt{3} + 2\right)^{2}}{50} - \frac{3 \left(\frac{- \left(-1 + 2 \sqrt{3}\right) \sqrt{- \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)^{2} + \left(\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}\right) \left(\left(- \sqrt{3} - \frac{3 \sqrt{15}}{10} + \frac{3 \sqrt{5}}{5} + 2\right)^{2} + \left(- 2 \sqrt{3} - \frac{3 \sqrt{15}}{5} - 1 - \frac{3 \sqrt{5}}{10}\right)^{2}\right)} + \left(-2 - \sqrt{3}\right) \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)}{\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}} - 1 + 2 \sqrt{3}\right)^{2}}{50} + \frac{267}{50}" data-latex-y="- \frac{2 \left(\frac{\left(-2 - \sqrt{3}\right) \sqrt{- \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)^{2} + \left(\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}\right) \left(\left(- \sqrt{3} - \frac{3 \sqrt{15}}{10} + \frac{3 \sqrt{5}}{5} + 2\right)^{2} + \left(- 2 \sqrt{3} - \frac{3 \sqrt{15}}{5} - 1 - \frac{3 \sqrt{5}}{10}\right)^{2}\right)} + \left(-1 + 2 \sqrt{3}\right) \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)}{\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}} + \sqrt{3} + 2\right)^{2}}{25} - \frac{2 \left(\frac{- \left(-1 + 2 \sqrt{3}\right) \sqrt{- \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)^{2} + \left(\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}\right) \left(\left(- \sqrt{3} - \frac{3 \sqrt{15}}{10} + \frac{3 \sqrt{5}}{5} + 2\right)^{2} + \left(- 2 \sqrt{3} - \frac{3 \sqrt{15}}{5} - 1 - \frac{3 \sqrt{5}}{10}\right)^{2}\right)} + \left(-2 - \sqrt{3}\right) \left(- 5 \sqrt{3} + \left(-2 - \sqrt{3}\right) \left(4 - 2 \sqrt{3}\right) + \left(-1 + 2 \sqrt{3}\right) \left(2 - \sqrt{3}\right) + 10\right)}{\left(-1 + 2 \sqrt{3}\right)^{2} + \left(-2 - \sqrt{3}\right)^{2}} - 1 + 2 \sqrt{3}\right)^{2}}{25} + \frac{178}{25}" id="el-pt-E" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text data-point-id="O" data-ref="O" data-anchor-x="0" data-anchor-y="0" x="0.38655" y="0.63253" text-anchor="start" font-size="0.56225" class="point-label given-label" id="lbl-O">O</text>
+    <text data-point-id="A" data-ref="A" data-anchor-x="5" data-anchor-y="0" x="5.38655" y="-0.35141" text-anchor="start" font-size="0.56225" class="point-label given-label" id="lbl-A">A</text>
+    <text data-point-id="B" data-ref="B" data-anchor-x="8" data-anchor-y="0" x="8.38655" y="-0.35141" text-anchor="start" font-size="0.56225" class="point-label given-label" id="lbl-B">B</text>
+    <text data-point-id="P" data-ref="P" data-anchor-x="3" data-anchor-y="-4" x="3.38655" y="-4.35141" text-anchor="start" font-size="0.56225" class="point-label given-label" id="lbl-P">P</text>
+    <text data-point-id="C" data-ref="C" data-anchor-x="0.5359" data-anchor-y="-0.26795" x="0.92244" y="-0.61935" text-anchor="start" font-size="0.49197" class="point-label guide-label" id="lbl-C">C</text>
+    <text data-point-id="D" data-ref="D" data-anchor-x="7.99461" data-anchor-y="0.17975" x="8.45144" y="0.35545" text-anchor="start" font-size="0.49197" class="point-label guide-label" id="lbl-D">D</text>
+    <text data-point-id="F" data-ref="F" data-anchor-x="4.65297" data-anchor-y="-6.50354" x="4.26642" y="-6.85494" text-anchor="end" font-size="0.49197" class="point-label guide-label" id="lbl-F">F</text>
+    <text data-point-id="E" data-ref="E" data-anchor-x="4.8" data-anchor-y="-6.4" x="5.18655" y="-6.75141" text-anchor="start" font-size="0.56225" class="point-label target-label" id="lbl-E">E</text>
+  </g>
+</svg>

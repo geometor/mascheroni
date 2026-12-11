@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Dedica in endecasillabi al Generale Bonaparte
 :order: 4
 :folio: 0030
 :folios: 0030
@@ -14,8 +15,6 @@
 
 A Bonaparte l'italico
 =====================
-
-**A BONAPARTE L'ITALICO**
 
 | *Io pur ti vidi coll' invitta mano,*
 | *Che parte i regni, e a Vienna intimò pace,*

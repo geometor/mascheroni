@@ -1,0 +1,52 @@
+prop: MASCHERONI 1797 • Book V § 93 (Fig. 40)
+title: concentric fourth proportional by compass alone
+g_id: M.V.93
+folio: Folio 0073 • p. 48 • Fig. 40
+enunciation: To find a fourth proportional to three given distances using concentric circles.
+svg: sec_093_fourth_prop.svg
+next: M.VII.110 | Line-Circle Compass Intersection
+
+=== intro ===
+[bell:proposition]
+[style:brisk]
+
+[screen: INTRO]
+show: *
+active: ( O A ), ( O B ), / A P /, / B E /
+say_wide: Lorenzo Mascheroni, seventeen ninety-seven. Book Five, Section ninety-three. The iconic concentric-circles construction of a fourth proportional.
+say_short: Mascheroni's fourth proportional: scaling any chord effortlessly across two concentric circles.
+
+=== enunciation ===
+[style:brisk]
+
+[screen: GIVEN]
+show: O, A, B, P, ( O A ), ( O B ), / A P /
+active: ( O A ), ( O B ), / A P /
+symbolic: given: concentric circles ( O A ), ( O B ) with chord / A P /
+clause: radius(|OA|) = a | radius(|OB|) = b | chord(|AP|) = c
+just: M.V.93 • Problem | Three Given Distances a, b, c
+say: [sfx:circle] Draw two concentric circles around O with radii a and b, and mark chord A P equal to c on the first circle. <pause>
+
+=== construction ===
+[bell:construction]
+[style:brisk]
+
+[screen: CONSTRUCT]
+show: O, A, B, P, ( O A ), ( O B ), ( P E ), E, / A P /, / B E /
+active: ( P E ), E, / B E /
+symbolic: circle(P, |A B|) ∩ ( O B ) → E
+clause: |PE| = |AB| | chord(|BE|) = (b / a) · c
+just: M.V.93 & Eucl. I.8 • Congruent Side Triangles
+say: [sfx:circle] Swing distance A B from P to cut the second circle at E, producing chord B E in exact proportion b over a times c. <pause>
+
+=== demonstration ===
+[bell:insight]
+[style:brisk]
+
+[screen: PROVE | punchline: true]
+show: *
+active: / A P /, / B E /, B, E
+symbolic: ΔOAB ≅ ΔOPE → ∠AOE =? ∠BOE_ref → ΔOAP ~ ΔOBE
+clause: |OA| : |OB| :: |AP| : |BE|
+just: Eucl. VI.4 & VI.6 • Equiangular Isosceles Triangles
+say: [sfx:qed] Congruent triangles O A B and O P E preserve the central angle between A P and B E, forcing O A to O B as A P to B E. Q.E.F.

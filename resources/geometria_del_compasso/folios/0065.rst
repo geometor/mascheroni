@@ -12,9 +12,11 @@
 
 **DELL'ADDIZIONE E SOTTRAZIONE DELLE DISTANZE; DELLA SITUAZIONE DELLE PERPENDICOLARI E DELLE PARALLELE**
 
-**71.** L'aggiungere, o togliere una distanza da un'altra data, che è così semplice e facile a farsi col compasso e colla riga, tirando una retta indefinita pei due estremi della prima distanza, e sopra essa aggiungendo, o togliendo la seconda distanza col compasso (:ref:`3, lib. I <euclid:i.3>`) non è certo così pronta cosa, e spedita a farla col solo compasso; nè qui si propongono questi Problemi come di grande uso; ma solo perchè si vegga non poter esserci alcun Problema della Geometria Elementare, che non si possa anche sciogliere col compasso solo nel senso spiegato (§ I), il che si dimostrerà poi più rigorosamente a suo luogo, e perchè non manchi alcuno degli Elementi di questa nuova Geometria giusta la promessa (§ 7).
+**71.** L'aggiungere, o togliere una distanza da un'altra data, che è così semplice e facile a farsi col compasso e colla riga, tirando una retta indefinita pei due estremi della prima distanza, e sopra essa aggiungendo, o togliendo la seconda distanza col compasso (:just:`[3, lib. I] <euclid:i.3>`) non è certo così pronta cosa, e spedita a farla col solo compasso; nè qui si propongono questi Problemi come di grande uso; ma solo perchè si vegga non poter esserci alcun Problema della Geometria Elementare, che non si possa anche sciogliere col compasso solo nel senso spiegato (§ I), il che si dimostrerà poi più rigorosamente a suo luogo, e perchè non manchi alcuno degli Elementi di questa nuova Geometria giusta la promessa (§ 7).
 
-**72.** *Prob.* Dalla distanza :math:`AB` togliere una distanza eguale a :math:`CD` (fig. 24).
+.. enunciation::
+
+   **72.** *Prob.* Dalla distanza :math:`AB` togliere una distanza eguale a :g:`CD <0065.g1:/ C D />` (fig. 24).
 
 .. picture:: 0065.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0065, 0065.g1)
@@ -22,6 +24,6 @@
 .. picture:: 0065.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0065, 0065.g1)
 
-*Sol.* Col raggio :math:`CD`, e col centro :math:`B` (se la distanza si vuol togliere da quella parte) si descriva un cerchio :math:`FGEH`. Col centro :math:`A`, e con qualche raggio si descriva un arco, che tagli il cerchio in :math:`E` ed :math:`F`. Si divida in due l'arco :math:`EGF` (§ 60) in :math:`G`. sarà il punto :math:`G` sulla retta :math:`BA`, e sarà :math:`GA` il residuo.
+*Sol.* Col raggio :g:`CD <0065.g1:/ C D />`, e col centro :g:`B <0065.g1:B>` (se la distanza si vuol togliere da quella parte) si descriva un cerchio :math:`FGEH`. Col centro :g:`A <0065.g1:A>`, e con qualche raggio si descriva un arco, che tagli il cerchio in :g:`E <0065.g1:E>` ed :g:`F <0065.g1:F>`. Si divida in due l'arco :math:`EGF` (§ 60) in :g:`G <0065.g1:G>`. sarà il punto :g:`G <0065.g1:G>` sulla retta :math:`BA`, e sarà :math:`GA` il residuo.
 
 *Dim.* Avendo i due triangoli :math:`EBG, FBG` i lati eguali; sarà

@@ -12,8 +12,14 @@ Egualmente si avrà :math:`aE : aL :: ES : Ls`, cioè :math:`\sqrt{3} : 2 :: \fr
 
 Finalmente si avrà :math:`ah : aL :: hT : Lr` (§ 93), cioè :math:`\sqrt{5} : 2 :: \sqrt{\frac{5 - \sqrt{5}}{2}} : Lt`. Quindi :math:`Lt = 2\sqrt{\frac{5 - \sqrt{5}}{10}}`. Ora il rapporto del raggio della sfera al lato dell'icosaedro contenuto è :math:`\frac{1}{2}\sqrt{\frac{5 + \sqrt{5}}{2}} :` (§ 182) :math:`:: 1 : 2\sqrt{\frac{5 - \sqrt{5}}{10}}`. Dunque ecc.
 
-**185. Prob.** Dato un punto :math:`B` (Fig. 95) nella circonferenza di un cerchio dato; trovare altri due punti :math:`L` ed :math:`M`, tali che il triangolo :math:`BLM` sia equilatero, e tocchi il cerchio col lato :math:`LM` alla metà di esso lato in :math:`E`.
+**185. Prob.** Dato un punto :g:`B <0137.g1:B>` (Fig. 95) nella circonferenza di un cerchio dato; trovare altri due punti :g:`L <0137.g1:L>` ed :g:`M <0137.g1:M>`, tali che il triangolo :math:`BLM` sia equilatero, e tocchi il cerchio col lato :g:`LM <0137.g1:/ L M />` alla metà di esso lato in :g:`E <0137.g1:E>`.
 
-*Sol.* Si faccia al raggio del cerchio dato :math:`AB = BC = CD = DE = Ed` nella circonferenza di esso. Quindi si faccia a :math:`BD = Ba = Ea`. Col centro :math:`a`, e col raggio :math:`aA` si descriva un arco, che passi per :math:`\alpha`. Col centro :math:`E`, e col raggio :math:`EA` si descriva un arco, che lo tagli in :math:`\alpha`. Collo stesso raggio :math:`\alpha E`, e col centro :math:`\alpha` si tagli la circonferenza in :math:`P`. Ora col raggio :math:`EP`, e col centro :math:`E` si descriva un arco, che passi per :math:`L` ed :math:`M`. Col raggio :math:`aP`, e coi centri :math:`D` e :math:`d` si segnino due archi, che taglino il precedente in :math:`L` ed :math:`M`. Saranno :math:`L` ed :math:`M` i due punti cercati.
+.. picture:: 0137.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0137, 0137.g1)
+
+.. picture:: 0137.g1.png
+   :alt: Figura archivistica (Palermo 1901, 0137, 0137.g1)
+
+*Sol.* Si faccia al raggio del cerchio dato :math:`AB = BC = CD = DE = Ed` nella circonferenza di esso. Quindi si faccia a :math:`BD = Ba = Ea`. Col centro :math:`a`, e col raggio :math:`aA` si descriva un arco, che passi per :math:`\alpha`. Col centro :g:`E <0137.g1:E>`, e col raggio :math:`EA` si descriva un arco, che lo tagli in :math:`\alpha`. Collo stesso raggio :math:`\alpha E`, e col centro :math:`\alpha` si tagli la circonferenza in :math:`P`. Ora col raggio :math:`EP`, e col centro :g:`E <0137.g1:E>` si descriva un arco, che passi per :g:`L <0137.g1:L>` ed :g:`M <0137.g1:M>`. Col raggio :math:`aP`, e coi centri :g:`D <0137.g1:D>` e :g:`d <0137.g1:d>` si segnino due archi, che taglino il precedente in :g:`L <0137.g1:L>` ed :g:`M <0137.g1:M>`. Saranno :g:`L <0137.g1:L>` ed :g:`M <0137.g1:M>` i due punti cercati.
 
 *Dim.* Confrontando i punti :math:`a, A, E, \alpha, P` di questa figura 95 coi

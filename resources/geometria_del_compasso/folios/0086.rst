@@ -8,7 +8,7 @@
 :kind: body
 :status: ok
 
-Se il cerchio :math:`EFG` descritto col raggio :math:`AB` (fig. 47) e col centro :math:`V` non tagliasse il cerchio :math:`BCD`; la :math:`LM` non taglierebbe questo stesso cerchio.
+Se il cerchio :math:`EFG` descritto col raggio :math:`AB` (fig. 47) e col centro :g:`V <0086.g1:V>` non tagliasse il cerchio :math:`BCD`; la :g:`LM <0086.g1:/ L M />` non taglierebbe questo stesso cerchio.
 
 .. picture:: 0086.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0086, 0086.g1)
@@ -16,11 +16,13 @@ Se il cerchio :math:`EFG` descritto col raggio :math:`AB` (fig. 47) e col centro
 .. picture:: 0086.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0086, 0086.g1)
 
-Poichè se si concepisca la retta :math:`VA`, che tagli i cerchj in :math:`C` ed :math:`F`; divisa per metà la :math:`CF` in :math:`m`; sarà :math:`Vm = mA`. Dunque la :math:`LM` taglierà perpendicolarmente la :math:`VA` in :math:`m` (§ 14) fuori del cerchio :math:`BCD`. Se si piglia un qualunque altro punto :math:`P` nella retta :math:`LM`; nel triangolo rettangolo :math:`Pm` si avrà il lato :math:`PA` maggiore di :math:`mA`, perchè opposto ad un angolo maggiore (:ref:`32 <euclid:i.32>` e :ref:`18, lib. I <euclid:i.18>`). Sarà dunque molto più fuori del circolo il punto :math:`P` del punto :math:`m`. Dunque in nessun punto la retta :math:`LM` taglierà il circolo :math:`BCD`.
+Poichè se si concepisca la retta :g:`VA <0086.g1:/ V A />`, che tagli i cerchj in :math:`C` ed :g:`F <0086.g1:F>`; divisa per metà la :math:`CF` in :g:`m <0086.g1:m>`; sarà :math:`Vm = mA`. Dunque la :g:`LM <0086.g1:/ L M />` taglierà perpendicolarmente la :g:`VA <0086.g1:/ V A />` in :g:`m <0086.g1:m>` (§ 14) fuori del cerchio :math:`BCD`. Se si piglia un qualunque altro punto :g:`P <0086.g1:P>` nella retta :g:`LM <0086.g1:/ L M />`; nel triangolo rettangolo :math:`Pm` si avrà il lato :g:`PA <0086.g1:/ P A />` maggiore di :math:`mA`, perchè opposto ad un angolo maggiore (:just:`[32] <euclid:i.32>` e :just:`[18, lib. I] <euclid:i.18>`). Sarà dunque molto più fuori del circolo il punto :g:`P <0086.g1:P>` del punto :g:`m <0086.g1:m>`. Dunque in nessun punto la retta :g:`LM <0086.g1:/ L M />` taglierà il circolo :math:`BCD`.
 
 .. unit-break:: 07-book-07/02-sec-111-diametral
 
-**111.** *Prob.* Dato un arco :math:`BCD` descritto col centro :math:`A` (fig. 48); trovare i due punti, dove taglia la circonferenza la retta, che passa per :math:`A` e per un altro punto dato :math:`L`.
+.. enunciation::
+
+   **111.** *Prob.* Dato un arco :math:`BCD` descritto col centro :g:`A <0086.g2:A>` (fig. 48); trovare i due punti, dove taglia la circonferenza la retta, che passa per :g:`A <0086.g2:A>` e per un altro punto dato :g:`L <0086.g2:L>`.
 
 .. picture:: 0086.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0086, 0086.g2)
@@ -28,12 +30,14 @@ Poichè se si concepisca la retta :math:`VA`, che tagli i cerchj in :math:`C` ed
 .. picture:: 0086.g2.png
    :alt: Figura archivistica (Palermo 1901, Folio 0086, 0086.g2)
 
-*Sol.* Col centro :math:`L`, e con un raggio arbitrario :math:`LP` si descriva un arco, che tagli l'arco :math:`BCD` in :math:`P` e :math:`Q`. Si divida l'arco :math:`PQ` per metà im :math:`m` (§ 60). Si determini la semicirconferenza :math:`mDn` (§ 64).. Saranno :math:`m` ed :math:`n` i due punti cercati.
+*Sol.* Col centro :g:`L <0086.g2:L>`, e con un raggio arbitrario :math:`LP` si descriva un arco, che tagli l'arco :math:`BCD` in :g:`P <0086.g2:P>` e :g:`Q <0086.g2:Q>`. Si divida l'arco :g:`PQ <0086.g2:/ P Q />` per metà im :g:`m <0086.g2:m>` (§ 60). Si determini la semicirconferenza :math:`mDn` (§ 64).. Saranno :g:`m <0086.g2:m>` ed :g:`n <0086.g2:n>` i due punti cercati.
 
-*Dim.* Essendo nella stessa distanza dai due punti :math:`P` e :math:`Q` i tre punti :math:`A, m` ed :math:`L`, saranno nella stessa retta (§ 13). Ma nella retta :math:`mA` si trova anche il punto :math:`n` estremo del diametro :math:`mn` (:ref:`15, lib. IV <euclid:iv.15>`), Dunque ecc.
+*Dim.* Essendo nella stessa distanza dai due punti :g:`P <0086.g2:P>` e :g:`Q <0086.g2:Q>` i tre punti :math:`A, m` ed :g:`L <0086.g2:L>`, saranno nella stessa retta (§ 13). Ma nella retta :math:`mA` si trova anche il punto :g:`n <0086.g2:n>` estremo del diametro :math:`mn` (:just:`[15, lib. IV] <euclid:iv.15>`), Dunque ecc.
 
 .. unit-break:: 07-book-07/03-sec-112-line-line
 
-**112.** *Prob.* Dati due punti :math:`A, B` d'una retta (fig. 49 e 50), e due punti :math:`C, D` d'un'altra; trovare il punto :math:`S` dove si tagliano.
+.. enunciation::
+
+   **112.** *Prob.* Dati due punti :math:`A, B` d'una retta (fig. 49 e 50), e due punti :math:`C, D` d'un'altra; trovare il punto :math:`S` dove si tagliano.
 
 *Sol.* Coi due punti d'una delle due rette, per esempio coi

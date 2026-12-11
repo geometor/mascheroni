@@ -4,19 +4,19 @@
   "sources": [
     {
       "id": "mascheroni-1797-compasso",
-      "title": "La Geometria del Compasso (Pavia, 1797)",
-      "author": "Lorenzo Mascheroni",
-      "year": "1797",
-      "era": "Google Books",
+      "title": "La Geometria del Compasso (Pavia, 1797; Palermo Centenary Reprint, 1901)",
+      "author": "Lorenzo Mascheroni (ed. Gaetano Fazzari)",
+      "year": "1901",
+      "era": "Harvard / Google Books",
       "languages": [
         "Italian"
       ],
       "site_url": "https://books.google.com/books?q=La+Geometria+del+Compasso+Mascheroni+1797",
-      "local_path": "resources/pdfs/mascheroni_1797_geometria_del_compasso.pdf",
+      "local_path": "resources/geometria_del_compasso/pdfs/mascheroni_1797_geometria_del_compasso.pdf",
       "pages": 181,
-      "publisher": "Eredi di Pietro Galeazzi, Pavia",
-      "rights": "Public Domain (1797)",
-      "excerpt": "1797 Pavia editio princeps, 181 pp., Google Books PDF."
+      "publisher": "Prem. Casa Ed. «Era Nova», Palermo (after Eredi di Pietro Galeazzi, Pavia, 1797)",
+      "rights": "Public Domain (1797 / 1901)",
+      "excerpt": "1901 Palermo Centenary Edition (ed. Gaetano Fazzari) of Mascheroni's 1797 Pavia treatise, 181 scans (Harvard Library copy; physical lacuna at pp. 28–31 spanning §§ 53 Sol.–65, Figs. 13–14)."
     }
   ]
 }

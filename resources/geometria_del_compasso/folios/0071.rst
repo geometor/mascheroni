@@ -16,7 +16,7 @@ se ciò è; saranno parallele; se no; convergeranno dalla parte della minore.
 .. picture:: 0071.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0071, 0071.g1)
 
-*Dim.* Le :math:`DE, CF` sono perpendicolari alla :math:`AB`, e sono tagliate per metà da essa in due punti :math:`M` ed :math:`N` (§ 14). Dunque sono duple rispettivamente delle distanze :math:`DM, CN` dei punti :math:`D` e :math:`C` dalla retta :math:`AB`. Se dunque saranno eguali, le distanze saranno eguali, e quindi le :math:`AB, DC` parallele; altrimenti convergeranno.
+*Dim.* Le :math:`DE, CF` sono perpendicolari alla :g:`AB <0071.g1:/ A B />`, e sono tagliate per metà da essa in due punti :g:`M <0071.g1:M>` ed :g:`N <0071.g1:N>` (§ 14). Dunque sono duple rispettivamente delle distanze :math:`DM, CN` dei punti :g:`D <0071.g1:D>` e :g:`C <0071.g1:C>` dalla retta :g:`AB <0071.g1:/ A B />`. Se dunque saranno eguali, le distanze saranno eguali, e quindi le :math:`AB, DC` parallele; altrimenti convergeranno.
 
 .. unit-break:: 05-book-05/01-sec-86-third-prop
 
@@ -24,7 +24,9 @@ se ciò è; saranno parallele; se no; convergeranno dalla parte della minore.
 
 **DELLE DISTANZE PROPORZIONALI**
 
-**86.** *Prob.* Trovare una terza proporzionale alle due distanze :math:`Qp, MN` (fig. 35), delle quali la prima :math:`Qp` è maggiore della seconda :math:`MN`.
+.. enunciation::
+
+   **86.** *Prob.* Trovare una terza proporzionale alle due distanze :math:`Qp, MN` (fig. 35), delle quali la prima :g:`Qp <0071.g2:/ Q p />` è maggiore della seconda :g:`MN <0071.g2:/ M N />`.
 
 .. picture:: 0071.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0071, 0071.g2)
@@ -32,10 +34,10 @@ se ciò è; saranno parallele; se no; convergeranno dalla parte della minore.
 .. picture:: 0071.g2.png
    :alt: Figura archivistica (Palermo 1901, Folio 0071, 0071.g2)
 
-*Sol.* Col centro :math:`Q`, e col raggio :math:`Qp` si descriva un arco indefinito :math:`ApB`. Col centro :math:`p`, e col raggio :math:`MN` si descriva la semicirconferenza :math:`BAS`. Sarà :math:`AS` la terza proporzionale.
+*Sol.* Col centro :g:`Q <0071.g2:Q>`, e col raggio :g:`Qp <0071.g2:/ Q p />` si descriva un arco indefinito :math:`ApB`. Col centro :g:`p <0071.g2:p>`, e col raggio :g:`MN <0071.g2:/ M N />` si descriva la semicirconferenza :math:`BAS`. Sarà :math:`AS` la terza proporzionale.
 
-*Dim.* Pel Lemma del § 22 sarà :math:`AS \cdot pQ = (Ap)^2`. Dunque :math:`AS \cdot pQ = (MN)^2`. Quindi (:ref:`17, lib. VI <euclid:vi.17>`) :math:`pQ : MN :: MN : AS`.
+*Dim.* Pel Lemma del § 22 sarà :math:`AS \cdot pQ = (Ap)^2`. Dunque :math:`AS \cdot pQ = (MN)^2`. Quindi (:just:`[17, lib. VI] <euclid:vi.17>`) :math:`pQ : MN :: MN : AS`.
 
 **87.** Trovare una terza proporzionale alle due distanze :math:`Qp, MN` (fig. 36), delle quali la prima è minore della seconda, ma però maggiore della metà di quella.
 
-*Avv.* Ci accorgeremo, che la :math:`Qp` sia maggiore della metà della :math:`MN`, se i due circoli descritti coi centri :math:`Q` e :math:`p`, che sono gli estremi della prima distanza, e coi raggi :math:`Qp` ed :math:`MN`, che sono le due distanze date, si taglino tra loro come nella figura.
+*Avv.* Ci accorgeremo, che la :g:`Qp <0071.g2:/ Q p />` sia maggiore della metà della :g:`MN <0071.g2:/ M N />`, se i due circoli descritti coi centri :g:`Q <0071.g2:Q>` e :g:`p <0071.g2:p>`, che sono gli estremi della prima distanza, e coi raggi :g:`Qp <0071.g2:/ Q p />` ed :g:`MN <0071.g2:/ M N />`, che sono le due distanze date, si taglino tra loro come nella figura.

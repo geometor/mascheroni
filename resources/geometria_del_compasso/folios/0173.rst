@@ -12,9 +12,11 @@ essere corda di :math:`23^\circ\,54'\,\frac{976}{2846}`. Sarà dunque l'arco :ma
 
 **275.** Tutte queste approssimazioni nella rettificazione, quadratura e cubatura della circonferenza, del cerchio e della sfera, e nei Problemi inversi, non lasciando errori di una millesima di raggio, si stimano essere sufficienti per la pratica. Chi ne volesse di più avanzate, non avrà a far altro, che trovare col calcolo di quale arco in gradi e minuti sia corda quella quantità lineare, che cerca; quindi ricavare questa corda dal cerchio dopo d'averlo diviso in quei gradi e minuti, che occorrono, adoperando i metodi dimostrati qui sopra (§§ 236 e 244).
 
-**276.** *Prob.* Duplicare il cubo per approssimazione.
+.. enunciation::
 
-*Sol. I.* Sia (fig. 107) :math:`AB` il lato del cubo, che si vuol duplicare. Col centro :math:`A`, e col raggio :math:`AB` descritta la circonferenza :math:`BQMNCFPDEdc`, e fatto in essa ad :math:`AB = BC = CD = DE`; quindi a :math:`BD = Ba = Ea`; quindi ad :math:`Aa = BF`; quindi ad :math:`FA = FN`; sarà :math:`aN` prossimamente il lato del cubo doppio.
+   **276.** *Prob.* Duplicare il cubo per approssimazione.
+
+*Sol. I.* Sia (fig. 107) :math:`AB` il lato del cubo, che si vuol duplicare. Col centro :g:`A <0173.g1:A>`, e col raggio :math:`AB` descritta la circonferenza :math:`BQMNCFPDEdc`, e fatto in essa ad :math:`AB = BC = CD = DE`; quindi a :math:`BD = Ba = Ea`; quindi ad :math:`Aa = BF`; quindi ad :math:`FA = FN`; sarà :math:`aN` prossimamente il lato del cubo doppio.
 
 .. picture:: 0173.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0173, 0173.g1)

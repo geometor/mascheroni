@@ -245,6 +245,7 @@ def compile_unit_italian(
 ) -> str:
     """Compile a leaf's Italian ``it.rst`` purely from vetted folios and ``structure_map.json``."""
     heading = str(leaf_spec.get("title_it") or leaf_spec.get("title") or rel_unit)
+    subtitle_it = str(leaf_spec.get("subtitle_it") or "")
     order_raw = leaf_spec.get("order")
     order_val = (
         int(order_raw)
@@ -257,6 +258,7 @@ def compile_unit_italian(
         folios,
         edition_slug="",
         heading=heading,
+        subtitle=subtitle_it,
         canonical_id=canonical_id,
         order=order_val,
         track_type="it",

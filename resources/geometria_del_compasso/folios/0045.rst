@@ -10,7 +10,9 @@
 
 termini eguali :math:`(AQ)^2`, :math:`(pQ)^2`, e aggiungendo d'ambe le parti :math:`pP \cdot pQ`; risulterà :math:`pP \cdot pQ = (Ap)^2`.
 
-**20.** *Lemma.* Stanti le stesse cose (§ 13), se sia retto l'angolo :math:`RpQ`; sia poi l'angolo :math:`RpS = RpA`; e :math:`pS = pR = pA`; sarà :math:`AS` parallela ed eguale alla :math:`Pp`: e sarà :math:`(AQ)^2 = (RQ)^2 - AS \cdot pQ`.
+.. enunciation::
+
+   **20.** *Lemma.* Stanti le stesse cose (§ 13), se sia retto l'angolo :math:`RpQ`; sia poi l'angolo :math:`RpS = RpA`; e :math:`pS = pR = pA`; sarà :math:`AS` parallela ed eguale alla :math:`Pp`: e sarà :math:`(AQ)^2 = (RQ)^2 - AS \cdot pQ`.
 
 .. picture:: 0045.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0045, 0045.g1)
@@ -18,16 +20,20 @@ termini eguali :math:`(AQ)^2`, :math:`(pQ)^2`, e aggiungendo d'ambe le parti :ma
 .. picture:: 0045.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0045, 0045.g1)
 
-*Dim.* Poichè se dai due angoli retti :math:`RpQ`, :math:`Rpq` (fig. 4) si sottraggono i due eguali :math:`RpA`, :math:`RpS`; rimarranno eguali gli angoli :math:`ApP`, :math:`Spq`. Ma :math:`ApP = APp` (:ref:`5, lib. I <euclid:i.5>`). Dunque :math:`Spq = APq`. Dunque :math:`AP`, :math:`Sp` sono parallele (:ref:`29, lib. 1 <euclid:i.29>`). Ma sono anche eguali per costruzione. Dunque le due :math:`AS`, :math:`Pp` sono eguali e parallele (:ref:`33, lib. I <euclid:i.33>`).
+*Dim.* Poichè se dai due angoli retti :math:`RpQ`, :math:`Rpq` (fig. 4) si sottraggono i due eguali :math:`RpA`, :math:`RpS`; rimarranno eguali gli angoli :math:`ApP`, :math:`Spq`. Ma :math:`ApP = APp` (:just:`[5, lib. I] <euclid:i.5>`). Dunque :math:`Spq = APq`. Dunque :g:`AP <0045.g1:/ A P />`, :g:`Sp <0045.g1:/ S p />` sono parallele (:just:`[29, lib. 1] <euclid:i.29>`). Ma sono anche eguali per costruzione. Dunque le due :g:`AS <0045.g1:/ A S />`, :math:`Pp` sono eguali e parallele (:just:`[33, lib. I] <euclid:i.33>`).
 
-Si ha poi :math:`(RQ)^2 = (Rp)^2 + (pQ)^2` (:ref:`47, lib. I <euclid:i.47>`) :math:`= (Ap)^2 + (pQ)^2`. E pel Lemma § 17, :math:`(AQ)^2 = (Ap)^2 + (pQ)^2 - pP \cdot pQ`. Dunque :math:`(AQ)^2 = (RQ)^2 - pP \cdot pQ`, ossia :math:`= (RQ)^2 - AS \cdot pQ`.
+Si ha poi :math:`(RQ)^2 = (Rp)^2 + (pQ)^2` (:just:`[47, lib. I] <euclid:i.47>`) :math:`= (Ap)^2 + (pQ)^2`. E pel Lemma § 17, :math:`(AQ)^2 = (Ap)^2 + (pQ)^2 - pP \cdot pQ`. Dunque :math:`(AQ)^2 = (RQ)^2 - pP \cdot pQ`, ossia :math:`= (RQ)^2 - AS \cdot pQ`.
 
-**21.** *Lemma.* Stanti le stesse cose (§§ 13 e 20) sarà :math:`(SQ)^2 = (RQ)^2 + AS \cdot pQ` (fig. 4).
+.. enunciation::
 
-*Dim.* Poichè se si faccia :math:`ST = Sp`; :math:`pT = pP` (§ 1); nei due triangoli :math:`SpT`, :math:`APp` si troveranno tra loro eguali gli angoli :math:`SpT`, :math:`APp` (:ref:`8, lib. I <euclid:i.8>`); e però :math:`PpT` retta (:ref:`27, lib. I <euclid:i.27>`). Sarà poi :math:`(SQ)^2 = (pS)^2 + (pQ)^2 + pQ \cdot pT` (§ 16). Ma è :math:`(pS)^2 + (pQ)^2 = (pR)^2 + (pQ)^2 = (RQ)^2`; ed è :math:`pT = pP = AS`. Dunque :math:`(SQ)^2 = (RQ)^2 + AS \cdot pQ`.
+   **21.** *Lemma.* Stanti le stesse cose (§§ 13 e 20) sarà :math:`(SQ)^2 = (RQ)^2 + AS \cdot pQ` (fig. 4).
+
+*Dim.* Poichè se si faccia :eq:`ST = Sp <0045.g1:/ S T / = 0045.g1:/ S p />`; :math:`pT = pP` (§ 1); nei due triangoli :math:`SpT`, :math:`APp` si troveranno tra loro eguali gli angoli :math:`SpT`, :math:`APp` (:just:`[8, lib. I] <euclid:i.8>`); e però :math:`PpT` retta (:just:`[27, lib. I] <euclid:i.27>`). Sarà poi :math:`(SQ)^2 = (pS)^2 + (pQ)^2 + pQ \cdot pT` (§ 16). Ma è :math:`(pS)^2 + (pQ)^2 = (pR)^2 + (pQ)^2 = (RQ)^2`; ed è :math:`pT = pP = AS`. Dunque :math:`(SQ)^2 = (RQ)^2 + AS \cdot pQ`.
 
 Dai due Lemmi precedenti segue per Corollario essere :math:`(AQ)^2 + (SQ)^2 = 2(RQ)^2`.
 
-**22.** *Lemma.* Se sarà :math:`AQ = pQ = BQ` (fig. 4); e :math:`Ap = pB = pS`, essendo :math:`pS` sulla continuazione della :math:`Bp`; sarà :math:`AS \cdot pQ = (Ap)^2`.
+.. enunciation::
 
-*Dim.* Avendo i triangoli isosceli :math:`AQp`, :math:`BQp` i lati eguali tra loro; sarà l'angolo :math:`QpA = QpB` (:ref:`8, lib. I <euclid:i.8>`). Sarà poi l'angolo :math:`ApB`, che è la somma dei due, eguale anche alla somma de' due angoli :math:`SAp`, :math:`ASp` (:ref:`32, lib. I <euclid:i.32>`), i quali essendo eguali
+   **22.** *Lemma.* Se sarà :math:`AQ = pQ = BQ` (fig. 4); e :math:`Ap = pB = pS`, essendo :g:`pS <0045.g1:/ S p />` sulla continuazione della :g:`Bp <0045.g1:/ B p />`; sarà :math:`AS \cdot pQ = (Ap)^2`.
+
+*Dim.* Avendo i triangoli isosceli :math:`AQp`, :math:`BQp` i lati eguali tra loro; sarà l'angolo :math:`QpA = QpB` (:just:`[8, lib. I] <euclid:i.8>`). Sarà poi l'angolo :math:`ApB`, che è la somma dei due, eguale anche alla somma de' due angoli :math:`SAp`, :math:`ASp` (:just:`[32, lib. I] <euclid:i.32>`), i quali essendo eguali

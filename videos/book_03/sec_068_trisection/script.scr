@@ -1,0 +1,68 @@
+prop: MASCHERONI 1797 • Book III § 68 (Fig. 20)
+title: segment trisection without straightedge
+g_id: M.III.68
+folio: Folio 0061 • p. 36 • Fig. 20
+enunciation: To divide a given distance AB into three equal parts by compasses alone.
+svg: sec_068_trisection.svg
+next: M.IV.80 | Compass Parallel Line
+
+=== intro ===
+[bell:proposition]
+[style:brisk]
+
+[screen: INTRO]
+show: *
+active: / A T /, / T t /, / t B /, T, t
+say_wide: Lorenzo Mascheroni, seventeen ninety-seven. Book Three, Section sixty-eight. Dividing a segment into three equal parts without a straightedge.
+say_short: Mascheroni seventeen ninety-seven: exact trisection of a segment using compasses alone.
+
+=== enunciation ===
+[style:brisk]
+
+[screen: GIVEN]
+show: A, B, / A B /
+active: / A B /, A, B
+symbolic: given: endpoints A, B of segment / A B /
+clause: given(A, B) | length(|AB|) = 1
+just: M.III.68 • Problem | Given Endpoints A and B
+say: [sfx:segment] Given two endpoints A and B defining a unit distance without drawing the connecting line. <pause>
+
+=== construction ===
+[bell:construction]
+[style:brisk]
+
+[screen: CONSTRUCT]
+show: A, B, / A B /, E, H, ( A B ), ( B A )
+active: E, H, ( A B ), ( B A )
+symbolic: double(/ A B /) → E, H | |E H| = 3 · |A B|
+clause: circle(A, B) → E | circle(B, A) → H
+just: M.III.64 • Hexagon Stepping | Collinear Doubling on Both Sides
+say: [sfx:circle] Double the distance symmetrically on both sides to E and H by pure hexagon stepping, spanning three units overall. <pause>
+
+[screen: CONSTRUCT]
+show: A, B, / A B /, E, H, ( E H ), ( H E ), ( H A ), ( E B )
+active: ( E H ), ( H E ), Q, q, P, p
+symbolic: {Q, q} = ( H E ) ∩ ( E B ) | {P, p} = ( E H ) ∩ ( H A )
+clause: circle(E, B) ∩ circle(H, E) → Q, q | circle(H, A) ∩ circle(E, H) → P, p
+just: M.III.68 • Symmetrical Arcs | Radii 2 and 3
+say: [sfx:circle] Swing arcs of radius three and radius two from outer centers E and H to locate Q, q, P, and p. <pause>
+
+[screen: INTERSECT]
+show: A, B, / A B /, E, H, ( Q H ), ( q H ), ( P E ), ( p E ), T, t
+active: T, t, / A T /, / T t /, / t B /
+symbolic: ( Q E ) ∩ ( q E ) → T | ( P H ) ∩ ( p H ) → t
+clause: circle(Q, E) ∩ circle(q, E) → T | circle(P, H) ∩ circle(p, H) → t
+just: M.III.68 • Final Intersection | |AT| = |Tt| = |tB| = 1/3
+say: [sfx:intersect] Using the same radius two from Q and q, and from P and p, intersect at T and t to trisect segment A B cleanly. <pause>
+
+=== demonstration ===
+[bell:insight]
+[style:brisk]
+
+[screen: PROVE | punchline: true]
+show: *
+active: / A T /, / T t /, / t B /, T, t
+symbolic: (QE)² = ET · EH → 4 = ET · 3 → ET = 4/3 → AT = 1/3
+clause: triangle(E Q T) ~ triangle(E Q H) | |AT| = |Tt| = |tB| = |AB| / 3
+just: Eucl. VI.17 & M.I.13 • Mean Proportional Identity
+say: [sfx:qed] By similar isosceles triangles, Q E squared equals E T times E H, yielding E T equals four thirds and A T equals one third of A B. Q.E.F.

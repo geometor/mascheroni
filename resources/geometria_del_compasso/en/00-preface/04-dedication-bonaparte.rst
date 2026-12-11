@@ -1,13 +1,14 @@
 :order: 4
 :layout: book
 :title: To Bonaparte the Italic
+:subtitle: Hendecasyllabic Verse Dedication to General Bonaparte
 :nav_title: To Bonaparte the Italic
 :breadcrumb_title: To Bonaparte the Italic
 :folio: 0030
 :folios: 0030
 :page: 1
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Mascheroni's Italian hendecasyllabic verse dedication A Bonaparte l'italico (p. 1), dedicating La Geometria del Compasso to General Napoleon Bonaparte during the 1797 Italian campaign.
+:excerpt: I saw you, with unconquered hand and attentive gaze, divide with me the curved sweep of the faithful compass and open the secret ciphers of arduous problems.
 
 .. _mascheroni-00-preface-04-dedication-bonaparte-en:
 .. _mascheroni-dedica-en:
@@ -15,6 +16,8 @@
 =======================
 To Bonaparte the Italic
 =======================
+
+.. rubric:: *A Bonaparte l'Italico (Pavia, 1797)*
 
 **TO BONAPARTE THE ITALIC**
 

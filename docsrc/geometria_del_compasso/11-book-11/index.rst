@@ -4,10 +4,11 @@
 :nav_title: Book XI: Miscellaneous Problems
 :breadcrumb_title: Book XI: Miscellaneous Problems
 :title: Book XI: Miscellaneous Problems
+:subtitle: Trigonometric Proofs, Ovals, Platonic Solids & Tilings
 :folios: 0111
 :folio: 0111
 :page: 86
-:excerpt: Mascheroni's virtuoso gallery of advanced compass problems (§§ 151–192): synthetic trigonometric identities, inscribed squares and octagons, four-center architectural ovals, the Kepler triangle, all five Platonic solid circumradii, and symmetric tilings.
+:excerpt: I apply compass geometry to trigonometric identities, inscribed squares and octagons, four-center ovals, Platonic solid radii, and symmetric circle tilings.
 :card_image: 04-sec-180-kepler-platonic/0132.g1.svg
 :media_style: vector
 

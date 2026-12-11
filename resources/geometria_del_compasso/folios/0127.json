@@ -1,0 +1,19 @@
+{
+  "folio": "0127",
+  "page": "102",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0127.g1.png",
+      "svg_file": "0127.g1.svg",
+      "type": "diagram",
+      "size": [
+        795,
+        632
+      ],
+      "unit": "11-book-11/03-sec-170-ovals-tangents",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

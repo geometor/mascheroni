@@ -28,6 +28,6 @@ avrà diviso l'arco :math:`NG` in cinque parti eguali. Nello stesso modo si potr
    &= (XB)^2 - (XA)^2 = (AB)^2
    \end{aligned}
 
-ossia :math:`Fb \cdot Ab = (FA)^2`; quindi la :math:`Fb` sarà divisa in :math:`A` in estrema e media ragione (:ref:`30, lib. VI <euclid:vi.30>`).
+ossia :math:`Fb \cdot Ab = (FA)^2`; quindi la :math:`Fb` sarà divisa in :math:`A` in estrema e media ragione (:just:`[30, lib. VI] <euclid:vi.30>`).
 
 **46.** Sarà quindi :math:`Fb \cdot Ab = (FA + Ab) \cdot Ab = (fA)^2 = (fA + Ab) \cdot Ab = fA \cdot Ab + (Ab)^2 = fA \cdot (fA - fb) + (Ab)^2 = (fA)^2 - fA \cdot fb + (Ab)^2`. Avendosi dunque :math:`(fA)^2 = (fA)^2 - fA \cdot fb + (Ab)^2`, tolto :math:`(fA)^2`, e aggiunto :math:`fA \cdot fb`; si avrà :math:`fA \cdot fb = (Ab)^2`. Quindi anche la :math:`Af` sarà divisa in :math:`b` in estrema e media ragione.

@@ -1,19 +1,22 @@
 :order: 2
 :layout: book
 :title: §§ 215–235
+:subtitle: The Twelve Logarithmic Graduation Equations
 :nav_title: §§ 215–235
 :breadcrumb_title: §§ 215–235
 :folio: 0152
 :folios: 0152, 0153, 0154, 0155, 0156, 0157, 0158
 :page: 127
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Assembles Mascheroni's complete system of twelve logarithm-ready chord equations (§§ 215–235) governing both sexagesimal and centesimal circular instrument graduation.
+:excerpt: I assemble twelve exact compass-chord equations suited to logarithmic computation for graduating both astronomical and decimal circles.
 
 .. _mascheroni-12-book-12-02-sec-215-twelve-equations-en:
 
 ==========
 §§ 215–235
 ==========
+
+.. rubric:: *Libro Duodecimo · Le dodici equazioni (§§ 215–235)*
 
 **215.** More limited are equations (5) and (6). For in (5) one cannot employ arcs :math:`B'` whose chord is less than :math:`bf`, nor greater than :math:`bF`; likewise in (6) all arcs :math:`E'` of chord less than :math:`eF` and greater than :math:`ef` are excluded.
 
@@ -158,7 +161,9 @@ For we shall have to employ no other points taken outside the circumference than
 and that the positive numbering begins from :math:`B` toward :math:`F`, and a like negative numbering goes from :math:`B` toward :math:`f`, and let the points :math:`Z` and :math:`Z'` be arbitrary points, which have for the present no other condition than that they lie between :math:`B` and :math:`F` on the circumference; and likewise the points :math:`z` and :math:`z'` between :math:`B` and :math:`f`.
 This we do to avoid too many figures, which would be needed if one were replicated for every problem. Moreover, the minuteness of the divisions would scarcely allow them to be seen even in figures much larger than Fig. 12.
 
-**233. Problem.** To find the arc of an ancient degree, that is, of :math:`1^\circ`, without the error of half a second (Fig. 12).
+.. enunciation::
+
+   **233. Problem.** To find the arc of an ancient degree, that is, of :math:`1^\circ`, without the error of half a second (Fig. 12).
 
 *Sol. I.* Let the arc :math:`Bz = -55^\circ 30'` (§ 232). Take on the compass the distance :math:`bz`, and with center at :math:`e` mark an arc cutting the circumference at a point :math:`Z`. The arc :math:`BZ` will be :math:`52^\circ 59' \frac{1739}{1751}`, that is, of :math:`53^\circ`, lacking only twenty-five third-minutes. Then we have in the divisions from :math:`B` toward :math:`F` made by Problem § 42 the arc of :math:`54^\circ = \frac{18}{120}`. Thus we shall also have the arc :math:`54^\circ - 53^\circ = 1^\circ` with the desired approximation.
 

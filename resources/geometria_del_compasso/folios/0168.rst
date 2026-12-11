@@ -12,7 +12,9 @@ dodici equazioni soprammentovate. Ciò si potrebbe fare, qualora l'uso richiedes
 
 .. unit-break:: 12-book-12/04-sec-267-rectification-squaring
 
-**267.** *Prob.* In un cerchio (fig. 101) di dato raggio :math:`AB` trovare una corda :math:`Bb` eguale prossimamente ad un quarto della circonferenza.
+.. enunciation::
+
+   **267.** *Prob.* In un cerchio (fig. 101) di dato raggio :math:`AB` trovare una corda :math:`Bb` eguale prossimamente ad un quarto della circonferenza.
 
 *Sol.* Si faccia nella circonferenza ad :math:`AB = BC = CD = DE`. Quindi a :math:`BD = Ba = Ea`. Col centro :math:`C`, e col raggio :math:`Ca` si segni un arco, che tagli la circonferenza in :math:`b`. Sarà la :math:`Bb` la corda cercata.
 
@@ -26,6 +28,8 @@ dodici equazioni soprammentovate. Ciò si potrebbe fare, qualora l'uso richiedes
 
 **268.** Secondo la proporzione di Archimede posto il raggio :math:`= 1`; si trova il quarto della circonferenza :math:`= \frac{11}{7} = 1{,}5714`. Dunque la costruzione di questo Problema (§ 267) dà un'approssimazione maggiore. Essendo questa costruzione semplicissima, sarà da usarsi in pratica a preferenza di altre, che potremmo aggiungere, che darebbero bensì una maggiore approssimazione teorica, ma sarebbero più complicate, e però più soggette ad errore.
 
-**269.** *Prob.* In un cerchio (fig. 102) di dato raggio :math:`AB` trovare l'arco eguale prossimamente allo stesso raggio.
+.. enunciation::
+
+   **269.** *Prob.* In un cerchio (fig. 102) di dato raggio :math:`AB` trovare l'arco eguale prossimamente allo stesso raggio.
 
 *Sol.* Si faccia nella circonferenza :math:`BLCMFDOEd` ad :math:`AB = BC`

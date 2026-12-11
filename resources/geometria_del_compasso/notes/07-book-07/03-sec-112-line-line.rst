@@ -27,6 +27,14 @@ Folios ``0086``–``0088`` correspond to printed pages ``61``–``63`` (:cite:`f
 Paired Visual Assets
 --------------------
 
-* ``0087.g1.svg`` — Calibrated 5-layer vector diagram of Book VII § 112 & Adler (1890): compass-only circular inversion OP·OP' = R² (5C₁ + 3C₃)
+* ``0087.g1.svg`` — Calibrated 5-layer vector diagram of Book VII § 112 (Fig. 49): Mascheroni's intersection of two virtual lines via reflection and fourth proportional
+* ``0087.g2.svg`` — Calibrated 5-layer vector diagram of Book VII § 112 (Fig. 50): companion same-side case of line–line intersection
 * ``0087.g1.png`` — Archival Fig. 49 (folio 0087, p. 62): Mascheroni's intersection of two virtual lines via reflection and fourth proportional
 * ``0087.g2.png`` — Archival Fig. 50 (folio 0087, p. 62): Companion case of line–line intersection
+
+Adler (1890) Circular Inversion Study
+-------------------------------------
+
+.. picture:: /_static/figures/fig_mascheroni_inversion.svg
+   :alt: August Adler (1890) compass-only circular inversion OP·OP' = R² (5C₁ + 3C₃)
+   :caption: Modern unification of Book VII via August Adler's (1890) compass-only circular inversion :math:`OP \cdot OP' = R^2` in :math:`5C_1 + 3C_3`.

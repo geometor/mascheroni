@@ -16,13 +16,15 @@
 .. picture:: 0069.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0069, 0069.g1)
 
-*Soluz.* Trovato un punto :math:`D` della parallela, che passa per :math:`C` col metodo del Problema precedente (§ 80), sulla direzione di questa :math:`CD` si ponga la :math:`MN` sottraendola ad essa, se è minore (§ 72), o aggiungendola dall'altra parte (§ 73), o collocandola sopra essa da :math:`C` verso :math:`D`, se è maggiore (§ 74), secondochè richiederanno le condizioni del Problema.
+*Soluz.* Trovato un punto :g:`D <0069.g1:D>` della parallela, che passa per :g:`C <0069.g1:C>` col metodo del Problema precedente (§ 80), sulla direzione di questa :g:`CD <0069.g1:/ C D />` si ponga la :g:`MN <0069.g1:/ M N />` sottraendola ad essa, se è minore (§ 72), o aggiungendola dall'altra parte (§ 73), o collocandola sopra essa da :g:`C <0069.g1:C>` verso :g:`D <0069.g1:D>`, se è maggiore (§ 74), secondochè richiederanno le condizioni del Problema.
 
 Questa Soluzione non ha bisogno di dimostrazione.
 
 .. unit-break:: 04-book-04/05-sec-82-tests
 
-**82.** *Prob.* Esaminare se i tre punti :math:`A, B, C` sono in linea retta (fig. 31).
+.. enunciation::
+
+   **82.** *Prob.* Esaminare se i tre punti :math:`A, B, C` sono in linea retta (fig. 31).
 
 .. picture:: 0069.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0069, 0069.g2)
@@ -30,6 +32,6 @@ Questa Soluzione non ha bisogno di dimostrazione.
 .. picture:: 0069.g2.png
    :alt: Figura archivistica (Palermo 1901, Folio 0069, 0069.g2)
 
-*Sol.* Coi centri :math:`A` e :math:`C`, e con un raggio arbitrario, per esempio :math:`AC`, si segnino due archi, che si taglino in :math:`D` ed :math:`E`. Si osservi, se sia :math:`DB = ED`. Se ciò è; i tre punti :math:`A, B, C` sono in linea retta. Altrimenti no.
+*Sol.* Coi centri :g:`A <0069.g2:A>` e :g:`C <0069.g2:C>`, e con un raggio arbitrario, per esempio :g:`AC <0069.g2:/ A C />`, si segnino due archi, che si taglino in :g:`D <0069.g2:D>` ed :g:`E <0069.g2:E>`. Si osservi, se sia :math:`DB = ED`. Se ciò è; i tre punti :math:`A, B, C` sono in linea retta. Altrimenti no.
 
-*Dim.* Se è anche :math:`DB = EB`, sarà l'angolo :math:`DAB = EAB = \frac{1}{2} DAE` (:ref:`8, lib. I <euclid:i.8>`), a cagione dei lati eguali tra loro ne' due triangoli :math:`DAB, EAB`. Ma nei triangoli :math:`DAC, EAC` per la stessa cagione sono eguali gli angoli :math:`DAC, EAC`, e però eguali ciascuno alla metà dell'angolo :math:`DAE`. Dunque sarà :math:`DAB = DAC`; e quindi i tre punti :math:`A, B, C` in linea retta. Se poi :math:`DB` sia maggiore o minore di :math:`EB`; anche l'angolo :math:`DAB` sarà maggiore o minore dell'angolo :math:`EAB` (:ref:`25, lib. I <euclid:i.25>`), e quindi non potrà essere eguale all'angolo :math:`DAC`, non potendo essere eguale
+*Dim.* Se è anche :math:`DB = EB`, sarà l'angolo :math:`DAB = EAB = \frac{1}{2} DAE` (:just:`[8, lib. I] <euclid:i.8>`), a cagione dei lati eguali tra loro ne' due triangoli :math:`DAB, EAB`. Ma nei triangoli :math:`DAC, EAC` per la stessa cagione sono eguali gli angoli :math:`DAC, EAC`, e però eguali ciascuno alla metà dell'angolo :math:`DAE`. Dunque sarà :math:`DAB = DAC`; e quindi i tre punti :math:`A, B, C` in linea retta. Se poi :math:`DB` sia maggiore o minore di :math:`EB`; anche l'angolo :math:`DAB` sarà maggiore o minore dell'angolo :math:`EAB` (:just:`[25, lib. I] <euclid:i.25>`), e quindi non potrà essere eguale all'angolo :math:`DAC`, non potendo essere eguale

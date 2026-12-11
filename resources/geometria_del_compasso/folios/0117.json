@@ -1,0 +1,19 @@
+{
+  "folio": "0117",
+  "page": "92",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0117.g1.png",
+      "svg_file": "0117.g1.svg",
+      "type": "diagram",
+      "size": [
+        616,
+        630
+      ],
+      "unit": "11-book-11/02-sec-161-inscribed-polygons",
+      "publish_png": false,
+      "invert_png": true
+    }
+  ]
+}

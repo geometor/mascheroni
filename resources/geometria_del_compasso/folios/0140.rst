@@ -10,12 +10,24 @@ dunque lo saranno anche gli interni, e si avranno i cinque quadrati, che si vole
 
 **187. Prob.** Dati (fig. 97) i cinque punti :math:`A, B, C, D, E` estremi di un pentagono regolare; trovare i cinque punti :math:`a, b, c, d, e`, nei quali si taglierebbero le diagonali di esso pentagono.
 
+.. picture:: 0140.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0140, 0140.g1)
+
+.. picture:: 0140.g1.png
+   :alt: Figura archivistica (Palermo 1901, 0140, 0140.g1)
+
 *Sol.* Col lato del pentagono :math:`AB` preso per raggio, e coi centri :math:`A, B, C, D, E` si segnino degli archi, che si taglino in :math:`a, b, c, d, e`. Sarà fatto.
 
-*Dim.* Se si suppongano condotte le diagonali, e segnati i lati del pentagono :math:`ABCDE`, si avrà l'angolo :math:`BAC = BDA` (:ref:`29, lib. III <euclid:iii.29>`) :math:`= CAD`. Quindi :math:`Ab = bD` (:ref:`6, lib. I <euclid:i.6>`). Si avrà poi :math:`BbA = bDA + bAD` (:ref:`32, lib. I <euclid:i.32>`) :math:`= BAb + bAD = BAD = ABD` (:ref:`5, lib. I <euclid:i.5>`). Quindi il triangolo :math:`ABb` sarà isoscele (:ref:`6, lib. I <euclid:i.6>`), cioè sarà :math:`AB = Ab = bD`. Dunque ecc.
+*Dim.* Se si suppongano condotte le diagonali, e segnati i lati del pentagono :math:`ABCDE`, si avrà l'angolo :math:`BAC = BDA` (:just:`[29, lib. III] <euclid:iii.29>`) :math:`= CAD`. Quindi :math:`Ab = bD` (:just:`[6, lib. I] <euclid:i.6>`). Si avrà poi :math:`BbA = bDA + bAD` (:just:`[32, lib. I] <euclid:i.32>`) :math:`= BAb + bAD = BAD = ABD` (:just:`[5, lib. I] <euclid:i.5>`). Quindi il triangolo :math:`ABb` sarà isoscele (:just:`[6, lib. I] <euclid:i.6>`), cioè sarà :math:`AB = Ab = bD`. Dunque ecc.
 
 Questa figura è il pentalfa, ossia l'igia di Pitagora.
 
 **188. Prob.** In un cerchio (fig. 98) di raggio dato :math:`AB` inscrivere sei pentagoni regolari.
+
+.. picture:: 0140.g2.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0140, 0140.g2)
+
+.. picture:: 0140.g2.png
+   :alt: Figura archivistica (Palermo 1901, 0140, 0140.g2)
 
 *Sol.* Si faccia nella circonferenza ad :math:`AB = BC = CD = DE = Ed`. Quindi a :math:`BD = Ba = Ea`. Quindi ad :math:`Aa = BF = Db = db`. Si

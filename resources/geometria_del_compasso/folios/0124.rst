@@ -8,19 +8,23 @@
 :kind: body
 :status: ok
 
-zionale :math:`= 7 - 4\sqrt{3}`. Pra se dal raggio :math:`Ar = 1` si sottragga il diametro :math:`qr` del cerchio descritto col centro :math:`R`, cioè se si sottragga :math:`2np = 4\sqrt{3} - 6`; si avrà appunto :math:`7 - 4\sqrt{3}`. Dunque un cerchio descritto col centro :math:`A`, e con quella terza proporzionale toccherà questo cerchio inscritto nel punto :math:`q` (:ref:`12, lib. III <euclid:iii.12>`), e toccherà ancora gli altri due cerchj.
+zionale :math:`= 7 - 4\sqrt{3}`. Pra se dal raggio :math:`Ar = 1` si sottragga il diametro :math:`qr` del cerchio descritto col centro :math:`R`, cioè se si sottragga :math:`2np = 4\sqrt{3} - 6`; si avrà appunto :math:`7 - 4\sqrt{3}`. Dunque un cerchio descritto col centro :math:`A`, e con quella terza proporzionale toccherà questo cerchio inscritto nel punto :math:`q` (:just:`[12, lib. III] <euclid:iii.12>`), e toccherà ancora gli altri due cerchj.
 
-**169.** *Prob.* In un cerchio di raggio dato :math:`AB` (fig. 84) inscrivere quattro cerchj, che siano tangenti di esso e tra loro.
+.. enunciation::
+
+   **169.** *Prob.* In un cerchio di raggio dato :math:`AB` (fig. 84) inscrivere quattro cerchj, che siano tangenti di esso e tra loro.
 
 *Sol.* Si faccia nella circonferenza del dato cerchio ad :math:`AB = BC = CD = DE`. Quindi a :math:`BD = Ba = Ea`; quindi ad :math:`Aa = BF = Bf`; quindi ad :math:`AB = FN = FO`; quindi a :math:`BD = NP = OP`. Col centro :math:`A`, e col raggio :math:`aP` si descriva il cerchio :math:`QRST`. Preso un punto arbitrario :math:`Q` sulla sua circonferenza, si faccia in essa a :math:`BQ = FR = ES = fT`. Coi centri :math:`Q`, :math:`R`, :math:`S`, :math:`T`, e col raggio :math:`aF` si descrivano quattro cerchj. Essi saranno i cercati.
 
 *Dim.* Essendo :math:`BF = FE = Ef = fB` (§ 27); sarà ancora :math:`QR = RS = ST = TQ` (§ 93). Sarà dunque retto l'angolo :math:`TAQ`. Dunque :math:`(TQ)^2 = (AT)^2 + (AQ)^2 = 2(AT)^2`. Preso poi :math:`AB = 1`; sarà anche :math:`FP = 1` (§ 166); quindi :math:`AP = 2`. Sarà pure :math:`Aa = \sqrt{2}` (§ 27); quindi :math:`aP = 2 - \sqrt{2}`; :math:`aF = \sqrt{2} - 1`. Quindi :math:`2(AT)^2 = 2(aP)^2 = (TQ)^2 = 2(2 - \sqrt{2})^2`, e :math:`TQ = (2 - \sqrt{2})\sqrt{2} = 2\sqrt{2} - 2 = 2(\sqrt{2} - 1) = 2aF`.
 
-Dunque la distanza dei due centri :math:`T` e :math:`Q` è eguale alla somma dei raggi dei due cerchj descritti con questi centri. Quindi essi si toccano alla metà della :math:`TQ` in :math:`p`. Lo stesso si proverà di due altri qualunque. Sia poi :math:`r` il punto, dove la :math:`AR` continuata taglia il cerchio descritto col centro :math:`R`; sarà :math:`Ar = AR + Rr = aP + aF = PF = 1 = AB`. Dunque il punto :math:`r` sarà nella circonferenza del cerchio dato. Quindi la :math:`Ar` passando pei due centri :math:`A` ed :math:`R` sarà perpendicolare alla tangente d'entrambi al punto :math:`r`; quindi essi si toccheranno tra loro (:ref:`13 <euclid:iii.13>` e :ref:`16, lib. III <euclid:iii.16>`). Lo stesso si dimostra degli altri.
+Dunque la distanza dei due centri :math:`T` e :math:`Q` è eguale alla somma dei raggi dei due cerchj descritti con questi centri. Quindi essi si toccano alla metà della :math:`TQ` in :math:`p`. Lo stesso si proverà di due altri qualunque. Sia poi :math:`r` il punto, dove la :math:`AR` continuata taglia il cerchio descritto col centro :math:`R`; sarà :math:`Ar = AR + Rr = aP + aF = PF = 1 = AB`. Dunque il punto :math:`r` sarà nella circonferenza del cerchio dato. Quindi la :math:`Ar` passando pei due centri :math:`A` ed :math:`R` sarà perpendicolare alla tangente d'entrambi al punto :math:`r`; quindi essi si toccheranno tra loro (:just:`[13] <euclid:iii.13>` e :just:`[16, lib. III] <euclid:iii.16>`). Lo stesso si dimostra degli altri.
 
 .. unit-break:: 11-book-11/03-sec-170-ovals-tangents
 
-**170.** *Prob.* Col centro :math:`A` (fig. 84) descrivere un cerchio, che tocchi i quattro ultimamente inscritti (§ 169) in un cerchio dato.
+.. enunciation::
+
+   **170.** *Prob.* Col centro :math:`A` (fig. 84) descrivere un cerchio, che tocchi i quattro ultimamente inscritti (§ 169) in un cerchio dato.
 
 *Sol.* Si trovi una terza proporzionale alle due rette :math:`FP`, :math:`Fa` (§ 86). Con essa presa per raggio, e col centro :math:`A` si descriva un cerchio. Esso sarà il cercato.
 

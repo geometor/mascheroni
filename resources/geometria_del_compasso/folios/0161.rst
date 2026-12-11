@@ -12,7 +12,9 @@ Sottraendo ora quest'arco dall'arco di :math:`15'` mancante meno di :math:`1'''`
 
 Si potrebbero anche combinare questi, o altri archi cavati dalle dodici equazioni superiori, in guisa che si venisse a commettere minore errore, e noi impiegheremmo in questo alquanti Problemi, se per una parte questa divisione del cerchio in :math:`360^\circ` non dovesse antiquarsi, e se per l'altra credessimo, che gli artefici, che ancora la volessero usare, trovassero opportune per la pratica tali ricerche. Non vogliamo però ommettere i seguenti Problemi, supponendo adesso, che si sia diviso il cerchio intero in gradi antichi e minuti, che per semplicità supporremo esatti.
 
-**245.** *Prob.* Trovare l'arco di :math:`20''`, ossia un terzo di minuto, crescente di :math:`1'''` appena.
+.. enunciation::
+
+   **245.** *Prob.* Trovare l'arco di :math:`20''`, ossia un terzo di minuto, crescente di :math:`1'''` appena.
 
 *Sol. I.* Pel § 202 si trova l'arco di :math:`40''` crescente meno di un minuto terzo. Quindi anche l'arco di :math:`20''` complemento al :math:`1'` mancante meno di un minuto terzo.
 

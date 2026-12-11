@@ -5,7 +5,7 @@
 :language: it
 :status: transcribed
 
-*Dim.* Il triangolo :math:`BDd` è equilatero iscritto al cerchio (§§ 29 e 131). Ai lati di questo hanno eguali i lati i triangoli :math:`DLB, NDd, dBM`; dunque saranno eguali i loro angoli (:ref:`8, lib. I <euclid:i.8>`). Perciò i tre angoli :math:`NDd, dDB, BDL` saranno eguali ai tre angoli del triangolo iscritto, cioè a due retti (:ref:`32, lib. I <euclid:i.32>`). Quindi la :math:`NDL` sarà retta (:ref:`14, lib. I <euclid:i.14>`). Lo stesso si dimostrerà delle altre due :math:`LBM, NdM`. Saranno poi ciascuna di esse dupla del lato :math:`BD`, dunque eguali tra loro. Dunque il triangolo :math:`LMN` è equilatero. Essendo poi gli angoli :math:`NDd, DLB` eguali, sarà la :math:`Dd` parallela alla :math:`LB` (:ref:`29, lib. I <euclid:i.29>`), ossia alla :math:`LM`. Ora i punti :math:`N, A, B` sono in una retta perpendicolare alla :math:`Dd` (§§ 13 e 14). Dunque la :math:`AB` è perpendicolare anche alla :math:`LM` (:ref:`27, lib. I <euclid:i.27>`). Dunque la :math:`LM` è tangente del cerchio (:ref:`16, lib. III <euclid:iii.16>`). Lo stesso si dimostrerà delle due :math:`NL, NM`. Dunque il triangolo :math:`NLM` è equilatero circoscritto al cerchio (:ref:`def. 2ª, lib. IV <euclid:iv.def.2>`).
+*Dim.* Il triangolo :math:`BDd` è equilatero iscritto al cerchio (§§ 29 e 131). Ai lati di questo hanno eguali i lati i triangoli :math:`DLB, NDd, dBM`; dunque saranno eguali i loro angoli (:just:`[8, lib. I] <euclid:i.8>`). Perciò i tre angoli :math:`NDd, dDB, BDL` saranno eguali ai tre angoli del triangolo iscritto, cioè a due retti (:just:`[32, lib. I] <euclid:i.32>`). Quindi la :math:`NDL` sarà retta (:just:`[14, lib. I] <euclid:i.14>`). Lo stesso si dimostrerà delle altre due :math:`LBM, NdM`. Saranno poi ciascuna di esse dupla del lato :math:`BD`, dunque eguali tra loro. Dunque il triangolo :math:`LMN` è equilatero. Essendo poi gli angoli :math:`NDd, DLB` eguali, sarà la :math:`Dd` parallela alla :math:`LB` (:just:`[29, lib. I] <euclid:i.29>`), ossia alla :math:`LM`. Ora i punti :math:`N, A, B` sono in una retta perpendicolare alla :math:`Dd` (§§ 13 e 14). Dunque la :math:`AB` è perpendicolare anche alla :math:`LM` (:just:`[27, lib. I] <euclid:i.27>`). Dunque la :math:`LM` è tangente del cerchio (:just:`[16, lib. III] <euclid:iii.16>`). Lo stesso si dimostrerà delle due :math:`NL, NM`. Dunque il triangolo :math:`NLM` è equilatero circoscritto al cerchio (:just:`[def. 2ª, lib. IV] <euclid:iv.def.2>`).
 
 .. picture:: 0097.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0097, 0097.g1)
@@ -13,7 +13,9 @@
 .. picture:: 0097.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0097, 0097.g1)
 
-**132.** *Prob.* Ad un dato cerchio (fig. 60) circoscrivere un quadrato.
+.. enunciation::
+
+   **132.** *Prob.* Ad un dato cerchio (fig. 60) circoscrivere un quadrato.
 
 *Sol.* Si divida la sua circonferenza in quattro parti eguali nei punti :math:`B, F, E, f` (§ 27). Con questi punti presi per centri, e col raggio :math:`AB` si segnino degli archi, che si taglino in :math:`R, S, T, V`. Saranno questi ultimi quattro punti i vertici del quadrato circoscritto al cerchio.
 
@@ -23,4 +25,4 @@
 .. picture:: 0097.g2.png
    :alt: Figura archivistica (Palermo 1901, Folio 0097, 0097.g2)
 
-*Dim.* L'angolo :math:`TBA` è retto (§ 100). Nella stessa guisa si dimostra essere retto l'angolo :math:`SBA`. Dunque :math:`TBS` è una retta (:ref:`14, lib. I <euclid:i.14>`) perpendicolare
+*Dim.* L'angolo :math:`TBA` è retto (§ 100). Nella stessa guisa si dimostra essere retto l'angolo :math:`SBA`. Dunque :math:`TBS` è una retta (:just:`[14, lib. I] <euclid:i.14>`) perpendicolare

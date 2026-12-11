@@ -1,13 +1,14 @@
 :order: 2
 :layout: book
 :title: §§ 6–14
+:subtitle: Compass Notation & Symmetry Lemmas
 :nav_title: §§ 6–14
 :breadcrumb_title: §§ 6–14
 :folio: 0041
 :folios: 0041, 0042, 0043, 0044
 :page: 13
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Introduces Mascheroni's compact compass notation (§§ 6–10) and proves the two structural workhorses of the treatise: equidistant-locus collinearity (§ 13) and perpendicular bisection by symmetric point pairs (§ 14).
+:excerpt: I introduce concise compass notation and prove that equidistant points lie on one straight line (§ 13) and bisect one another orthogonally (§ 14).
 
 .. _mascheroni-01-book-01-02-sec-06-notation-en:
 .. _mascheroni-libro-1-sec-2-en:
@@ -15,6 +16,8 @@
 =======
 §§ 6–14
 =======
+
+.. rubric:: *Libro Primo · Notazione e lemmi di simmetria (§§ 6–14)*
 
 **6.** Thus then we shall reach the end of this treatise, so that no element may be lacking whereby, with the compass alone, all those points of any Problem whatsoever may be determined which until now were wont to be determined with the circle and straightedge.
 
@@ -38,18 +41,20 @@ we shall say only: *let* :math:`AB = BC = CD`, *etc.* *be made*. For it is clear
 **12.** Sometimes in demonstrations we shall name certain straight lines that will not be in the figure, naming the two endpoints to which they ought to be drawn;
 as if in the figure of § 11 I should name the straight line :math:`AB`, or :math:`CD`. This we shall do when there will be no danger of obscurity, in order to keep the figure clear and let the construction made with the circle alone appear better.
 
-**13.** *Lemma.* If with the two centers :math:`A` and :math:`B`, and with radii :math:`AP` and :math:`AQ`, arcs are described which cut each other at :math:`P` and :math:`p`; :math:`Q` and :math:`q`; the points :math:`Q, P, p, q` will lie on the same straight line (fig. 3).
+.. enunciation::
+
+   **13.** *Lemma.* If with the two centers :g:`A <0043.g1:A>` and :g:`B <0043.g1:B>`, and with radii :g:`AP <0043.g1:/ A P />` and :g:`AQ <0043.g1:/ A Q />`, arcs are described which cut each other at :g:`P <0043.g1:P>` and :g:`p <0043.g1:p>`; :g:`Q <0043.g1:Q>` and :g:`q <0043.g1:q>`; the points :math:`Q, P, p, q` will lie on the same straight line (fig. 3).
 
 .. picture:: 0043.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book I § 6 (Fig. 3): Symmetric Loci on Perpendicular Bisector
 
-*Dem.* Since by construction all the sides of the triangles :math:`APp`, :math:`BPp` are respectively equal to one another, angle :math:`APp` will be equal to angle :math:`BPp` (:ref:`I.8 <euclid:i.8>`). By the same reasoning :math:`APQ = BPQ` is proved. Therefore the sum of the two angles :math:`APp`, :math:`APQ` is equal to the sum of the two :math:`BPp`, :math:`BPQ`.
-But the sum of these four angles is equal to four right angles (:ref:`I.13, Coroll. <euclid:i.13>`). Therefore each of the two equal sums equals two right angles. Hence :math:`QPp` is a straight line (:ref:`I.14 <euclid:i.14>`). In the same manner :math:`Ppq` is proved to be a straight line. Therefore the points :math:`Q, P, p, q` lie on the same straight line.
+*Dem.* Since by construction all the sides of the triangles :math:`APp`, :math:`BPp` are respectively equal to one another, angle :math:`APp` will be equal to angle :math:`BPp` (:just:`[I.8] <euclid:i.8>`). By the same reasoning :math:`APQ = BPQ` is proved. Therefore the sum of the two angles :math:`APp`, :math:`APQ` is equal to the sum of the two :math:`BPp`, :math:`BPQ`.
+But the sum of these four angles is equal to four right angles (:just:`[I.13, Coroll.] <euclid:i.13>`). Therefore each of the two equal sums equals two right angles. Hence :math:`QPp` is a straight line (:just:`[I.14] <euclid:i.14>`). In the same manner :math:`Ppq` is proved to be a straight line. Therefore the points :math:`Q, P, p, q` lie on the same straight line.
 
-**14.** The same things remaining as in § 13, the straight lines :math:`AB`, :math:`Pp`, and likewise :math:`AB`, :math:`Qq` will bisect each other equally at :math:`M` at right angles, and :math:`QP`, :math:`qp` will be equal.
+**14.** The same things remaining as in § 13, the straight lines :g:`AB <0043.g1:/ A B />`, :math:`Pp`, and likewise :g:`AB <0043.g1:/ A B />`, :g:`Qq <0043.g1:/ Q q />` will bisect each other equally at :g:`M <0043.g1:M>` at right angles, and :math:`QP`, :math:`qp` will be equal.
 
-*Dem.* Since by the equality of the sides of the two triangles :math:`APB`, :math:`ApB` we have angle :math:`PAB = pAB` (:ref:`I.8 <euclid:i.8>`). But we also have :math:`APp = ApP` (:ref:`I.5 <euclid:i.5>`). Therefore also :math:`AMP = AMp` (:ref:`I.32, Cor. <euclid:i.32>`). Therefore both are right angles (:ref:`I.13 <euclid:i.13>`).
-And :math:`Pp` will be bisected at :math:`M` by the demonstration of :ref:`Prop. 10, Book I <euclid:i.10>`. In the same manner it will be shown that :math:`Qq` and :math:`AB` are bisected at :math:`M`. Then from the equals :math:`QM` and :math:`qM` taking away the equals :math:`PM`, :math:`pM`, the remainders :math:`QP`, :math:`qp` will be equal.
+*Dem.* Since by the equality of the sides of the two triangles :math:`APB`, :math:`ApB` we have angle :math:`PAB = pAB` (:just:`[I.8] <euclid:i.8>`). But we also have :math:`APp = ApP` (:just:`[I.5] <euclid:i.5>`). Therefore also :math:`AMP = AMp` (:just:`[I.32, Cor.] <euclid:i.32>`). Therefore both are right angles (:just:`[I.13] <euclid:i.13>`).
+And :math:`Pp` will be bisected at :g:`M <0043.g1:M>` by the demonstration of :just:`[Prop. 10, Book I] <euclid:i.10>`. In the same manner it will be shown that :g:`Qq <0043.g1:/ Q q />` and :g:`AB <0043.g1:/ A B />` are bisected at :g:`M <0043.g1:M>`. Then from the equals :math:`QM` and :math:`qM` taking away the equals :g:`PM <0043.g1:/ P M />`, :g:`pM <0043.g1:/ M p />`, the remainders :math:`QP`, :math:`qp` will be equal.
 
 .. toctree::
    :hidden:

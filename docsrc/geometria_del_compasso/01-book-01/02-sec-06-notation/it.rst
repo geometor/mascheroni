@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Notazione compatta al compasso e lemmi di simmetria
 :order: 2
 :folio: 0041
 :folios: 0041, 0042, 0043, 0044
@@ -29,13 +30,15 @@
 
 **12.** Alle volte nelle dimostrazioni nomineremo alcune linee rette, che non saranno nella figura, nominando i due punti estremi, ai quali dovrebbero esser condotte; come se nella figura del § 11, nominassi la retta :math:`AB`, ovvero :math:`CD`. Ciò faremo quando non vi sarà pericolo d'oscurità, per conservar nitida la figura, e lasciare apparire meglio la costruzione fatta col solo cerchio.
 
-**13.** *Lemma.* Se co' due centri :math:`A`, e :math:`B`, e co' raggi :math:`AP` ed :math:`AQ` si descrivano degli archi, che si taglino in :math:`P` e :math:`p`; :math:`Q` e :math:`q`; i punti :math:`Q`, :math:`P`, :math:`p`, :math:`q` saranno nella stessa retta (fig. 3).
+.. enunciation::
+
+   **13.** *Lemma.* Se co' due centri :g:`A <0043.g1:A>`, e :g:`B <0043.g1:B>`, e co' raggi :g:`AP <0043.g1:/ A P />` ed :g:`AQ <0043.g1:/ A Q />` si descrivano degli archi, che si taglino in :g:`P <0043.g1:P>` e :g:`p <0043.g1:p>`; :g:`Q <0043.g1:Q>` e :g:`q <0043.g1:q>`; i punti :g:`Q <0043.g1:Q>`, :g:`P <0043.g1:P>`, :g:`p <0043.g1:p>`, :g:`q <0043.g1:q>` saranno nella stessa retta (fig. 3).
 
 .. picture:: 0043.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0043, 0043.g1)
 
-*Dim.* Essendo per costruzione eguali rispettivamente tra loro tutti i lati de' triangoli :math:`APp`, :math:`BPp`; l'angolo :math:`APp` sarà eguale all'angolo :math:`BPp` (:ref:`8, lib. I <euclid:i.8>`). Per la stessa si dimostra essere :math:`APQ = BPQ`. Dunque la somma de' due :math:`APp`, :math:`APQ` è eguale alla somma de' due :math:`BPp`, :math:`BPQ`. Ma la somma di questi quattro angoli è eguale a quattro retti (:ref:`13, lib. I, Coroll. <euclid:i.13>`). Dunque ciascuna delle somme di due eguali equivale a due retti. Dunque la :math:`QPp` è retta (:ref:`14, lib. I <euclid:i.14>`). Nella stessa maniera si dimostra, che è retta la :math:`Ppq`. Dunque i punti :math:`Q`, :math:`P`, :math:`p`, :math:`q` sono nella stessa retta.
+*Dim.* Essendo per costruzione eguali rispettivamente tra loro tutti i lati de' triangoli :math:`APp`, :math:`BPp`; l'angolo :math:`APp` sarà eguale all'angolo :math:`BPp` (:just:`[8, lib. I] <euclid:i.8>`). Per la stessa si dimostra essere :math:`APQ = BPQ`. Dunque la somma de' due :math:`APp`, :math:`APQ` è eguale alla somma de' due :math:`BPp`, :math:`BPQ`. Ma la somma di questi quattro angoli è eguale a quattro retti (:just:`[13, lib. I, Coroll.] <euclid:i.13>`). Dunque ciascuna delle somme di due eguali equivale a due retti. Dunque la :math:`QPp` è retta (:just:`[14, lib. I] <euclid:i.14>`). Nella stessa maniera si dimostra, che è retta la :math:`Ppq`. Dunque i punti :g:`Q <0043.g1:Q>`, :g:`P <0043.g1:P>`, :g:`p <0043.g1:p>`, :g:`q <0043.g1:q>` sono nella stessa retta.
 
-**14.** Stanti le stesse cose del § 13, le rette :math:`AB`, :math:`Pp`, così :math:`AB`, :math:`Qq` si bipartiranno egualmente in :math:`M` ad angoli retti, e le :math:`QP`, :math:`qp` saranno eguali.
+**14.** Stanti le stesse cose del § 13, le rette :g:`AB <0043.g1:/ A B />`, :math:`Pp`, così :g:`AB <0043.g1:/ A B />`, :math:`Qq` si bipartiranno egualmente in :math:`M` ad angoli retti, e le :math:`QP`, :math:`qp` saranno eguali.
 
-*Dim.* Poichè per l'eguaglianza de' lati de' due triangoli :math:`APB`, :math:`ApB` si ha l'angolo :math:`PAB = pAB` (:ref:`8, lib. I <euclid:i.8>`). Ma è ancora :math:`APp = ApP` (:ref:`5, lib. I <euclid:i.5>`). Dunque anche :math:`AMP = AMp` (:ref:`Cor. Prop. 32, lib. I <euclid:i.32>`). Dunque entrambi retti (:ref:`13, lib. I <euclid:i.13>`). E sarà :math:`Pp` bipartita in :math:`M` per la dimostrazione della :ref:`Prop. 10, lib. I <euclid:i.10>`. Nella stessa maniera si dimostrerà, che si bipartono in :math:`M` la :math:`Qq` e la :math:`AB`. Dalle eguali poi :math:`QM`, e :math:`qM` togliendo le eguali :math:`PM`, :math:`pM`; i residui :math:`QP`, :math:`qp` saranno eguali.
+*Dim.* Poichè per l'eguaglianza de' lati de' due triangoli :math:`APB`, :math:`ApB` si ha l'angolo :math:`PAB = pAB` (:just:`[8, lib. I] <euclid:i.8>`). Ma è ancora :math:`APp = ApP` (:just:`[5, lib. I] <euclid:i.5>`). Dunque anche :math:`AMP = AMp` (:just:`[Cor. Prop. 32, lib. I] <euclid:i.32>`). Dunque entrambi retti (:just:`[13, lib. I] <euclid:i.13>`). E sarà :math:`Pp` bipartita in :math:`M` per la dimostrazione della :just:`[Prop. 10, lib. I] <euclid:i.10>`. Nella stessa maniera si dimostrerà, che si bipartono in :math:`M` la :math:`Qq` e la :math:`AB`. Dalle eguali poi :math:`QM`, e :math:`qM` togliendo le eguali :math:`PM`, :math:`pM`; i residui :math:`QP`, :math:`qp` saranno eguali.

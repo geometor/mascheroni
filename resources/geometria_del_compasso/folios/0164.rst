@@ -12,7 +12,9 @@
 
 **253.** Si potrebbe, se si volesse, colla bissezione degli archi (§ 60) dividere in seguito la circonferenza in archi di due gradi e mezzo ciascuno, ossia di :math:`0{,}025`, quindi proseguire la bissezione, ma con essa non si potrà avere, come è chiaro, un grado precisamente. Non resta dunque mezzo alla Geometria per ottenere l'arco d'un grado (§ 63), e solo è da cercarsi qualche costruzione, che lo dia almeno prossimamente.
 
-**254.** *Prob.* Trovare l'arco d'un nuovo grado, ossia di :math:`0{,}01` senza l'eccesso d'un sesto di minuto secondo della nuova divisione, ossia di tre minuti terzi della vecchia.
+.. enunciation::
+
+   **254.** *Prob.* Trovare l'arco d'un nuovo grado, ossia di :math:`0{,}01` senza l'eccesso d'un sesto di minuto secondo della nuova divisione, ossia di tre minuti terzi della vecchia.
 
 *Sol.* Si pigli sul compasso la corda di :math:`138^\circ` gradi della divisione vecchia, ossia di quarantasei centoventesime parti della circonferenza (§ 42), e fatto centro in :math:`a` si segni un arco, che tagli il quadrante :math:`Bf` in un punto :math:`z`. Sarà l'arco :math:`Bz` undici gradi della nuova divisione, dal quale sottraendo l'arco di :math:`9^\circ = 0{,}10` (§ 252), resterà un :math:`\text{arco} = 0{,}01` coll'eccesso piccolissimo indicato.
 

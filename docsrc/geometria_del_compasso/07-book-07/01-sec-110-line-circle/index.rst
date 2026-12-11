@@ -1,19 +1,22 @@
 :order: 1
 :layout: book
 :title: § 110
+:subtitle: Line–Circle Intersection (Non-Diametral)
 :nav_title: § 110
 :breadcrumb_title: § 110
 :folio: 0085
 :folios: 0085, 0086
 :page: 60
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: Finds the intersection points of a virtual straight line with a given circle when the line avoids the center (§ 110) in just three compass arcs by reflecting the circle's center across the line.
+:excerpt: Reflecting the circle's center across the two given points of a line and sweeping the given radius yields the exact intersection points of line and circle.
 
 .. _mascheroni-07-book-07-01-sec-110-line-circle-en:
 
 =====
 § 110
 =====
+
+.. rubric:: *Libro Settimo · Intersezione retta–cerchio (§ 110)*
 
 **BOOK SEVEN**
 
@@ -28,9 +31,9 @@
 .. picture:: 0085.g1.svg
    :alt: Calibrated 5-layer vector diagram of Book VII § 110 (Fig. 46): reflection C → c and intersection C(r) ∩ c(r) = {M, N}
 
-If the circle :math:`EFG` described with radius :math:`AB` (fig. 47) and center :math:`V` should not cut the circle :math:`BCD`, :math:`LM` would not cut this same circle.
-For if we conceive the straight line :math:`VA` cutting the circles at :math:`C` and :math:`F`, and :math:`CF` bisected at :math:`m`, we shall have :math:`Vm = mA`. Therefore :math:`LM` will cut :math:`VA` perpendicularly at :math:`m` (§ 14) outside the circle :math:`BCD`.
-If any other point :math:`P` is taken on the straight line :math:`LM`, in the right triangle :math:`PmA` the side :math:`PA` will be greater than :math:`mA`, because opposite to a greater angle (:ref:`I.32 <euclid:i.32>` and :ref:`18 <euclid:i.18>`). Therefore point :math:`P` will lie much further outside the circle than point :math:`m`. Hence at no point will the straight line :math:`LM` cut the circle :math:`BCD`.
+If the circle :math:`EFG` described with radius :math:`AB` (fig. 47) and center :g:`V <0086.g1:V>` should not cut the circle :math:`BCD`, :g:`LM <0086.g1:/ L M />` would not cut this same circle.
+For if we conceive the straight line :g:`VA <0086.g1:/ V A />` cutting the circles at :math:`C` and :g:`F <0086.g1:F>`, and :math:`CF` bisected at :g:`m <0086.g1:m>`, we shall have :math:`Vm = mA`. Therefore :g:`LM <0086.g1:/ L M />` will cut :g:`VA <0086.g1:/ V A />` perpendicularly at :g:`m <0086.g1:m>` (§ 14) outside the circle :math:`BCD`.
+If any other point :g:`P <0086.g1:P>` is taken on the straight line :g:`LM <0086.g1:/ L M />`, in the right triangle :math:`PmA` the side :g:`PA <0086.g1:/ P A />` will be greater than :math:`mA`, because opposite to a greater angle (:just:`[I.32] <euclid:i.32>` and :just:`[18] <euclid:i.18>`). Therefore point :g:`P <0086.g1:P>` will lie much further outside the circle than point :g:`m <0086.g1:m>`. Hence at no point will the straight line :g:`LM <0086.g1:/ L M />` cut the circle :math:`BCD`.
 
 .. picture:: 0086.g1.svg
    :alt: Calibrated 5-layer vector diagram of Mascheroni Book VII § 110 (Fig. 47): Line–Circle Intersection (Reflected Circle)

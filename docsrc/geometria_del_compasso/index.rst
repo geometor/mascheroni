@@ -5,6 +5,7 @@
 :nav_title: Geometry of the Compass
 :breadcrumb_title: Geometry of the Compass
 :title: The Geometry of the Compass
+:subtitle: All Euclidean Constructions Executed with the Compass Alone (1797 / 1901)
 :book_title: The Geometry of the Compass
 :book_subtitle: La Geometria del Compasso — Lorenzo Mascheroni (Pavia, 1797 / Palermo, 1901)
 :author: Lorenzo Mascheroni
@@ -15,7 +16,7 @@
 :page: title
 :kicker: Pavia 1797 / Palermo 1901 · 12 Books · 55 Leaves · §§ 1–280
 :description: Complete 12-book codex proving constructively across §§ 1–280 that every Euclidean construction can be executed with the compass alone, paired with Fazzari's 1901 chalkboard plates.
-:excerpt: Complete 12-Book Digital Scriptorium codex of Lorenzo Mascheroni's 1797 Pavia masterpiece proving constructively across §§ 1–280 that every Euclidean construction can be executed with the compass alone.
+:excerpt: By means of the compass alone, without the straightedge, I determine every point of Euclidean geometry—from equilateral intersections and golden sections to Napoleon's Problem.
 :card_image: geometria_del_compasso/05-book-05/02-sec-93-fourth-prop/0073.g1.svg
 :media_style: vector
 

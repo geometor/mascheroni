@@ -12,13 +12,17 @@ di un arco di :math:`1{,}3609` senza l'errore indicato. Sottraendo quest'arco da
 
 *Dim.* Se nell'equazione (1) si ponga :math:`A = -1^\circ\,30'`, risulta :math:`A' = 122^\circ\,28'\,\frac{2111}{2454} = 122^\circ\,28'\,51'\,36'' = 1{,}3609` (§ 251). Dunque ecc.
 
-**263.** *Prob.* Trovare l'arco di due nuovi minuti senza l'errore di un vecchio minuto terzo.
+.. enunciation::
+
+   **263.** *Prob.* Trovare l'arco di due nuovi minuti senza l'errore di un vecchio minuto terzo.
 
 *Sol.* Sia l'arco :math:`Bz = -48^\circ`. La distanza :math:`bz` sarà corda di un arco di :math:`0{,}4422` colla precisione indicata. Da quest'arco sottraendo l'arco di :math:`0{,}442` (§ 260), resterà l'arco di :math:`0{,}0002`.
 
 *Dim.* Se nell'equazione (2) si ponga :math:`B = -48^\circ`, risulta :math:`B' = 39^\circ\,47'\,\frac{1639}{1862} = 39^\circ\,47'\,52'\,48'' = 0{,}4422` (§ 251). Dunque ecc.
 
-**264.** *Prob.* Trovare l'arco di tre nuovi minuti senza l'errore di un nuovo minuto terzo.
+.. enunciation::
+
+   **264.** *Prob.* Trovare l'arco di tre nuovi minuti senza l'errore di un nuovo minuto terzo.
 
 *Sol.* Sia un arco :math:`Bz = -78^\circ`. Colla distanza :math:`ez` presa per raggio, e fatto centro in :math:`a` si segni un arco, che tagli il quadrante :math:`Bf` in un punto :math:`z'`. Sarà l'arco :math:`Bz' = -0{,}0187` senza l'errore indicato. Se si sottrae quest'arco dall'arco :math:`= -0{,}019` (§ 260), resterà l'arco :math:`= -0{,}0003`.
 

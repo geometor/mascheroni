@@ -18,9 +18,11 @@
 
 *Dim.* Se nell'equazione (4) s'introduce :math:`A' = 90^\circ`, del quale arco è corda la :math:`aL`; risulterà :math:`BL = A = 20^\circ\,42'\,\frac{786}{1721}`. Essendo poi :math:`OM = bF` corda della quinta parte della circonferenza (§ 40), cioè di :math:`72^\circ`, ed essendo l'arco :math:`FO = 60^\circ`; sarà l'arco :math:`FM = 12^\circ`. Quindi l'arco :math:`LM = BF - BL - FM = 57^\circ\,17'\,\frac{1035}{2721} = 57^\circ\,17'\,43''+`. Si ha poi l'arco eguale al raggio, come è noto :math:`= 57^\circ\,17'\,44''`. Dunque ecc.
 
-**270.** *Prob.* Trovare (fig. 103) il lato di un quadrato, che prossimamente sia eguale in area ad un cerchio di raggio dato :math:`AB`.
+.. enunciation::
 
-*Sol.* Si faccia nella circonferenza :math:`BPCQDRE` ad :math:`AB = BC = CD = DE`, e collo stesso raggio :math:`BA`, e coi centri :math:`B` ed :math:`E` si descrivano i due archi :math:`ALc`, :math:`AMd`. Coi centri :math:`C` e :math:`D`, e col raggio :math:`DB` si descrivano gli archi :math:`cNM`, :math:`dNL`. Si faccia ad :math:`AN = BP = PQ`; quindi ad :math:`LM = QR`. Sarà :math:`BR` il lato cercato.
+   **270.** *Prob.* Trovare (fig. 103) il lato di un quadrato, che prossimamente sia eguale in area ad un cerchio di raggio dato :math:`AB`.
+
+*Sol.* Si faccia nella circonferenza :math:`BPCQDRE` ad :math:`AB = BC = CD = DE`, e collo stesso raggio :math:`BA`, e coi centri :g:`B <0169.g1:B>` ed :g:`E <0169.g1:E>` si descrivano i due archi :math:`ALc`, :math:`AMd`. Coi centri :g:`C <0169.g1:C>` e :g:`D <0169.g1:D>`, e col raggio :math:`DB` si descrivano gli archi :math:`cNM`, :math:`dNL`. Si faccia ad :math:`AN = BP = PQ`; quindi ad :math:`LM = QR`. Sarà :math:`BR` il lato cercato.
 
 .. picture:: 0169.g2.svg
    :alt: Diagramma vettoriale calibrato (Folio 0169, 0169.g2)

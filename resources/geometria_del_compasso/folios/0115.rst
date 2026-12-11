@@ -24,7 +24,9 @@ Dalla prima di queste due equazioni si avrà :math:`c = 1 - \frac{1}{2}k^2`, ed 
 
 .. unit-break:: 11-book-11/02-sec-161-inscribed-polygons
 
-**161.** *Prob.* In un dato triangolo equilatero :math:`ABC` (fig. 79) inscrivere un quadrato :math:`becd` (§ 124).
+.. enunciation::
+
+   **161.** *Prob.* In un dato triangolo equilatero :math:`ABC` (fig. 79) inscrivere un quadrato :math:`becd` (§ 124).
 
 *Sol. I.* Se vorremo servirci dei lati dati del triangolo, col centro :math:`A` e col raggio :math:`AB` si descriva il semicerchio :math:`BCDE` (§ 64).
 
@@ -38,4 +40,4 @@ Col centro :math:`E`, col raggio :math:`EC` si descriva un arco, che tagli il da
 
 *Dim.* Posto per brevità :math:`AB = 1`, sarà :math:`Ee = EC = BD = \sqrt{3}` (§ 2); quindi :math:`Be = BE - Ee = 2 - \sqrt{3} = Ab`; quindi :math:`be = AB - 2Ab = 2\sqrt{3} - 3 = (2 - \sqrt{3})\sqrt{3} = ec`. Sarà dunque :math:`Be : ec :: (2 - \sqrt{3}) : (2 - \sqrt{3})\sqrt{3} :: 1 : \sqrt{3}`.
 
-Ma se si suppone che la :math:`AB` sia tagliata per metà in :math:`T` dalla perpendicolare :math:`CT`; sarà pure :math:`BT : TC :: \frac{1}{2} : \frac{1}{2}\sqrt{3}` (§ 104); cioè :math:`BT : TC :: 1 : \sqrt{3}`. Dunque la :math:`ec` è parallela alla :math:`TC` (:ref:`2, <euclid:vi.2>`
+Ma se si suppone che la :g:`AB <0115.g1:/ A B />` sia tagliata per metà in :g:`T <0115.g1:T>` dalla perpendicolare :math:`CT`; sarà pure :math:`BT : TC :: \frac{1}{2} : \frac{1}{2}\sqrt{3}` (§ 104); cioè :math:`BT : TC :: 1 : \sqrt{3}`. Dunque la :math:`ec` è parallela alla :math:`TC` (:just:`[2,] <euclid:vi.2>`

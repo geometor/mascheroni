@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Scopo dell'opera, precisione strumentale e quadranti astronomici
 :order: 5
 :folio: 0032
 :folios: 0032, 0033, 0034, 0035

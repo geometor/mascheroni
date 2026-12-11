@@ -10,9 +10,11 @@
 
 col centro :math:`E`, e col raggio :math:`EQ` si tagli la circonferenza in :math:`N`. Sarà il triangolo :math:`BNE` il cercato.
 
-*Dim.* Esso sarà rettangolo (:ref:`31, lib. III <euclid:iii.31>`). Posto poi :math:`AB = 1`, sarà :math:`EQ = EA + AQ = \frac{6}{5} = EN`. Ed avendosi :math:`(BE)^2 = (EN)^2 + (BN)^2` (:ref:`47, lib. I <euclid:i.47>`), cioè :math:`4 = \frac{36}{25} + (BN)^2`, sarà :math:`(BN)^2 = \frac{64}{25}`, quindi :math:`BN = \frac{8}{5}`, :math:`BE = \frac{10}{5}` in proporzione aritmetica.
+*Dim.* Esso sarà rettangolo (:just:`[31, lib. III] <euclid:iii.31>`). Posto poi :math:`AB = 1`, sarà :math:`EQ = EA + AQ = \frac{6}{5} = EN`. Ed avendosi :math:`(BE)^2 = (EN)^2 + (BN)^2` (:just:`[47, lib. I] <euclid:i.47>`), cioè :math:`4 = \frac{36}{25} + (BN)^2`, sarà :math:`(BN)^2 = \frac{64}{25}`, quindi :math:`BN = \frac{8}{5}`, :math:`BE = \frac{10}{5}` in proporzione aritmetica.
 
-**181.** *Prob.* Descrivere (fig. 91) un triangolo rettangolo, i di cui lati siano in proporzione geometrica.
+.. enunciation::
+
+   **181.** *Prob.* Descrivere (fig. 91) un triangolo rettangolo, i di cui lati siano in proporzione geometrica.
 
 *Sol.* Con un raggio :math:`AB`, centro :math:`A` si descriva un cerchio :math:`BDd`, e si faccia nella sua circonferenza ad :math:`AB = BC = CD = DE = Ed = dc`. Quindi si faccia a :math:`BD = Ba = Ea`, quindi ad :math:`Aa = D\beta = d\beta = Cb = cb`. Ora col raggio :math:`b\beta`, e col centro :math:`E` si tagli la circonferenza del cerchio in :math:`N`. Il triangolo :math:`BNE` sarà il cercato.
 
@@ -22,7 +24,7 @@ col centro :math:`E`, e col raggio :math:`EQ` si tagli la circonferenza in :math
 .. picture:: 0132.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0132, 0132.g1)
 
-*Dim.* La :math:`AB` resta divisa in :math:`\beta` in estrema e media ragione (§ 46). Quindi se si faccia :math:`AB = 1`; :math:`A\beta = x`, si avrà :math:`B\beta = 1 - x`; :math:`x^2 = 1 - x`; e quindi :math:`x = A\beta = \frac{1}{2}(\sqrt{5} - 1)`, donde risulta :math:`b\beta = 2A\beta = \sqrt{5} - 1 = EN`. Si ha poi :math:`(BE)^2 = (EN)^2 + (BN)^2` (:ref:`31, lib. III <euclid:iii.31>`; :ref:`47, lib. I <euclid:i.47>`), cioè :math:`4 = 6 - 2\sqrt{5} + (BN)^2`. Quindi :math:`(BN)^2 = 2(\sqrt{5} - 1) = BE \cdot NE`. Si ha dunque :math:`BE : BN :: BN : NE` (:ref:`17, lib. VI <euclid:vi.17>`). Dunque ecc.
+*Dim.* La :math:`AB` resta divisa in :g:`β <0132.g1:beta>` in estrema e media ragione (§ 46). Quindi se si faccia :math:`AB = 1`; :math:`A\beta = x`, si avrà :math:`B\beta = 1 - x`; :math:`x^2 = 1 - x`; e quindi :math:`x = A\beta = \frac{1}{2}(\sqrt{5} - 1)`, donde risulta :math:`b\beta = 2A\beta = \sqrt{5} - 1 = EN`. Si ha poi :math:`(BE)^2 = (EN)^2 + (BN)^2` (:just:`[31, lib. III] <euclid:iii.31>`; :just:`[47, lib. I] <euclid:i.47>`), cioè :math:`4 = 6 - 2\sqrt{5} + (BN)^2`. Quindi :math:`(BN)^2 = 2(\sqrt{5} - 1) = BE \cdot NE`. Si ha dunque :math:`BE : BN :: BN : NE` (:just:`[17, lib. VI] <euclid:vi.17>`). Dunque ecc.
 
 **182.** *Lemma.* Posti i lati dei cinque poliedri regolari :math:`= 1`, sarà il raggio d'una sfera, che contiene
 

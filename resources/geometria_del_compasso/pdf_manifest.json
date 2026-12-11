@@ -1,5 +1,6 @@
 {
   "edition": "geometria_del_compasso",
+  "witness": "Palermo 1901 Centenary Edition (ed. Gaetano Fazzari; Harvard Library scan; physical lacuna at printed pp. 28–31 spanning §§ 53 Sol.–65, Figs. 13–14)",
   "source_pdf": "resources/geometria_del_compasso/pdfs/mascheroni_1797_geometria_del_compasso.pdf",
   "total_pages": 181,
   "dpi": 300,

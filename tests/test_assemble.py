@@ -39,7 +39,7 @@ def _clone_edition_sources(src_edition: Path, dst_edition: Path) -> None:
 
 
 def test_mascheroni_auditable_folio_pipeline_dry_run() -> None:
-    """Verify 181 scans, 162 content folios, 85 crops, 15 containers, and 55 units pass check."""
+    """Verify 181 scans, 162 content folios, 107 crops, 15 containers, and 55 units pass check."""
     report = assemble_edition(REPO_ROOT, write=False)
     audit = report["audit"]
 
@@ -118,10 +118,10 @@ def test_source_first_clean_room_rebuild_and_idempotence(tmp_path: Path) -> None
     _clone_edition_sources(EDITION_DIR, tmp_repo / "resources" / EDITION_SLUG)
     (tmp_repo / "docsrc").mkdir(parents=True, exist_ok=True)
 
-    # Empty docsrc fails --check with all 337 expected files reported as diffs
+    # Empty docsrc fails --check with all 359 expected files reported as diffs
     pre_check = assemble_edition(tmp_repo, write=False)
     assert pre_check["ok"] is False
-    assert len(pre_check["diffs"]) == 337
+    assert len(pre_check["diffs"]) == 359
 
     # Full assembly builds the entire codex cleanly from scratch
     built = assemble_edition(tmp_repo, write=True)
@@ -144,7 +144,7 @@ def test_source_first_clean_room_rebuild_and_idempotence(tmp_path: Path) -> None
         p.relative_to(rebuilt_book).as_posix() for p in rebuilt_book.rglob("*") if p.is_file()
     )
     assert rebuilt_rel == expected_rel
-    assert len(rebuilt_rel) == 337
+    assert len(rebuilt_rel) == 359
 
     for rel in expected_rel:
         assert (rebuilt_book / rel).read_bytes() == (BOOK_DIR / rel).read_bytes(), (

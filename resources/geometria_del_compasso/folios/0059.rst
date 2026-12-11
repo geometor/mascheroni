@@ -8,18 +8,26 @@
 :kind: body
 :status: ok
 
-*Dim.* Il punto :math:`M` sarà sulla :math:`BE` (§ 13). Essendo poi simili i due triangoli isosceli :math:`PBM`, :math:`PBE` a cagione d'un angolo alla base comune in :math:`B` (:ref:`5 <euclid:i.5>` e :ref:`32, lib. I <euclid:i.32>`; :ref:`4, lib. VI <euclid:vi.4>`); sarà :math:`BE : BP :: BP : BM`; quindi (:ref:`17, lib. VI <euclid:vi.17>`) :math:`BE \cdot BM = (BP)^2 = (AB)^2`, ossia :math:`2AB \cdot BM = (AB)^2`; quindi dividendo per :math:`AB`, risulta :math:`2BM = AB`.
+*Dim.* Il punto :math:`M` sarà sulla :math:`BE` (§ 13). Essendo poi simili i due triangoli isosceli :math:`PBM`, :math:`PBE` a cagione d'un angolo alla base comune in :math:`B` (:just:`[5] <euclid:i.5>` e :just:`[32, lib. I] <euclid:i.32>`; :just:`[4, lib. VI] <euclid:vi.4>`); sarà :math:`BE : BP :: BP : BM`; quindi (:just:`[17, lib. VI] <euclid:vi.17>`) :math:`BE \cdot BM = (BP)^2 = (AB)^2`, ossia :math:`2AB \cdot BM = (AB)^2`; quindi dividendo per :math:`AB`, risulta :math:`2BM = AB`.
 
 .. unit-break:: 03-book-03/03-sec-67-binary
 
-**67.** *Prob.* Proseguire a suddividere in due parti eguali colla più semplice costruzione (fig. 18), la :math:`AM` in :math:`N`; la :math:`AN` in :math:`O`; ecc. all'infinito.
+.. enunciation::
 
-*Sol. I.* Essendo stata descritta la semicirconferenza :math:`BCDE` col raggio :math:`AB` (§ 64), e collo stesso raggio, e col centro :math:`B` l'arco indefinito :math:`P'CAp'`; coi centri :math:`E` e :math:`B`, e col raggio :math:`BE` i due archi :math:`R'Q'P'Bp'q'r'`, :math:`PQRErqp`; col centro :math:`E`, raggio :math:`EC` l'arco :math:`PCp`; se coi centri :math:`P'` e :math:`p'`, raggio :math:`AB` si descrivano due archi; essi si taglieranno in :math:`M` al mezzo della :math:`AB` (Sol. V, § 66). Se coi due centri :math:`P` e :math:`p`, raggio :math:`PE` si descrivano due archi; essi si taglieranno pure nel medesimo punto :math:`M` (Sol. III, § 66).
+   **67.** *Prob.* Proseguire a suddividere in due parti eguali colla più semplice costruzione (fig. 18), la :math:`AM` in :g:`N <0059.g1:N>`; la :math:`AN` in :g:`O <0059.g1:O>`; ecc. all'infinito.
 
-Ora si faccia ad :math:`AP' = BQ' = Bq' = q'N = Q'N` (§ 11). Sarà il punto :math:`N` alla metà della :math:`AM`.
+.. picture:: 0059.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0059, 0059.g1)
 
-Si faccia ad :math:`AQ' = BR' = Br' = r'O = R'O`. Sarà il punto :math:`O` alla metà della :math:`AN`.
+.. picture:: 0059.g1.png
+   :alt: Figura archivistica (Palermo 1901, 0059, 0059.g1)
+
+*Sol. I.* Essendo stata descritta la semicirconferenza :math:`BCDE` col raggio :math:`AB` (§ 64), e collo stesso raggio, e col centro :g:`B <0059.g1:B>` l'arco indefinito :math:`P'CAp'`; coi centri :g:`E <0059.g1:E>` e :g:`B <0059.g1:B>`, e col raggio :g:`BE <0059.g1:/ B E />` i due archi :math:`R'Q'P'Bp'q'r'`, :math:`PQRErqp`; col centro :g:`E <0059.g1:E>`, raggio :math:`EC` l'arco :math:`PCp`; se coi centri :math:`P'` e :math:`p'`, raggio :math:`AB` si descrivano due archi; essi si taglieranno in :g:`M <0059.g1:M>` al mezzo della :math:`AB` (Sol. V, § 66). Se coi due centri :g:`P <0059.g1:P>` e :g:`p <0059.g1:p>`, raggio :math:`PE` si descrivano due archi; essi si taglieranno pure nel medesimo punto :g:`M <0059.g1:M>` (Sol. III, § 66).
+
+Ora si faccia ad :math:`AP' = BQ' = Bq' = q'N = Q'N` (§ 11). Sarà il punto :g:`N <0059.g1:N>` alla metà della :math:`AM`.
+
+Si faccia ad :math:`AQ' = BR' = Br' = r'O = R'O`. Sarà il punto :g:`O <0059.g1:O>` alla metà della :math:`AN`.
 
 Seguitando collo stesso metodo, si dividerebbe :math:`AO` in due parti eguali ecc. all'infinito.
 
-*Dim.* S'immagini una retta :math:`P'A`, che divide in due la base :math:`BE` del triangolo :math:`P'BE` (§ 12). Sarà :math:`(BP')^2 + (P'E)^2 = 2(AB)^2 + 2(AP')^2` (§ 26). Quindi sostituiti i valori di :math:`BP' = AB` e di :math:`P'E = 2AB`, e sottratto :math:`2(AB)^2`; si avrà :math:`3(AB)^2 = 2(AP')^2`, e quindi dividendo per 2, risulterà :math:`(AP')^2 = (BQ')^2 = \frac{3}{2}(AB)^2`. Essendo poi :math:`N` nella retta :math:`BE` (§ 13); sarà il triangolo isoscele :math:`Q'BN` simile al triangolo isoscele :math:`Q'BE` a cagione dell'angolo comune in :math:`B` (:ref:`5 <euclid:i.5>` e :ref:`32, lib. I <euclid:i.32>`, e :ref:`4, lib. VI <euclid:vi.4>`). Quindi :math:`(BQ')^2 = BN \cdot BE` (:ref:`17, lib. VI <euclid:vi.17>`). Quindi paragonando tra loro i due valori di :math:`(BQ')^2`, si avrà :math:`\frac{3}{2}(AB)^2 = BN \cdot BE = 2BN \cdot AB`, e divi-
+*Dim.* S'immagini una retta :math:`P'A`, che divide in due la base :g:`BE <0059.g1:/ B E />` del triangolo :math:`P'BE` (§ 12). Sarà :math:`(BP')^2 + (P'E)^2 = 2(AB)^2 + 2(AP')^2` (§ 26). Quindi sostituiti i valori di :math:`BP' = AB` e di :math:`P'E = 2AB`, e sottratto :math:`2(AB)^2`; si avrà :math:`3(AB)^2 = 2(AP')^2`, e quindi dividendo per 2, risulterà :math:`(AP')^2 = (BQ')^2 = \frac{3}{2}(AB)^2`. Essendo poi :g:`N <0059.g1:N>` nella retta :g:`BE <0059.g1:/ B E />` (§ 13); sarà il triangolo isoscele :math:`Q'BN` simile al triangolo isoscele :math:`Q'BE` a cagione dell'angolo comune in :g:`B <0059.g1:B>` (:just:`[5] <euclid:i.5>` e :just:`[32, lib. I] <euclid:i.32>`, e :just:`[4, lib. VI] <euclid:vi.4>`). Quindi :math:`(BQ')^2 = BN \cdot BE` (:just:`[17, lib. VI] <euclid:vi.17>`). Quindi paragonando tra loro i due valori di :math:`(BQ')^2`, si avrà :math:`\frac{3}{2}(AB)^2 = BN \cdot BE = 2BN \cdot AB`, e divi-

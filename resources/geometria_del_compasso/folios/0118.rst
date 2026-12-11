@@ -8,14 +8,22 @@
 :kind: body
 :status: ok
 
-*Dim.* Essendo retto l'angolo :math:`QAB` (§ 83); sarà :math:`(BQ)^2 = (AB)^2 + (AQ)^2` (:ref:`47, lib. I <euclid:i.47>`), e preso per brevità :math:`AB = 1`; si avrà :math:`4 = 1 + (AQ)^2`; quindi :math:`AQ = \sqrt{3}`; :math:`FQ = AQ - AF = \sqrt{3} - 1 = FM = FN`. Quindi :math:`(FM)^2 = (FN)^2 = 4 - 2\sqrt{3}`, e però :math:`(MN)^2 = (FM)^2 + (FN)^2 = 8 - 4\sqrt{3}`. Essendo poi :math:`LM = LF - FM = 1 - (\sqrt{3} - 1) = 2 - \sqrt{3}`; sarà :math:`(LM)^2 = 7 - 4\sqrt{3}`. Quindi :math:`(BM)^2 = (BL)^2 + (LM)^2 = 8 - 4\sqrt{3} = (MN)^2`. Istessamente si dimostra essere :math:`(BN)^2 = (MN)^2`. Dunque :math:`BM = MN = BN`.
+*Dim.* Essendo retto l'angolo :math:`QAB` (§ 83); sarà :math:`(BQ)^2 = (AB)^2 + (AQ)^2` (:just:`[47, lib. I] <euclid:i.47>`), e preso per brevità :math:`AB = 1`; si avrà :math:`4 = 1 + (AQ)^2`; quindi :math:`AQ = \sqrt{3}`; :math:`FQ = AQ - AF = \sqrt{3} - 1 = FM = FN`. Quindi :math:`(FM)^2 = (FN)^2 = 4 - 2\sqrt{3}`, e però :math:`(MN)^2 = (FM)^2 + (FN)^2 = 8 - 4\sqrt{3}`. Essendo poi :math:`LM = LF - FM = 1 - (\sqrt{3} - 1) = 2 - \sqrt{3}`; sarà :math:`(LM)^2 = 7 - 4\sqrt{3}`. Quindi :math:`(BM)^2 = (BL)^2 + (LM)^2 = 8 - 4\sqrt{3} = (MN)^2`. Istessamente si dimostra essere :math:`(BN)^2 = (MN)^2`. Dunque :math:`BM = MN = BN`.
 
 *Sol. II.* Se non si suppongano dati, che i quattro estremi del quadrato :math:`A`, :math:`B`, :math:`L`, :math:`F`; trovato come nella Soluzione I il punto :math:`Q`, col centro :math:`F`, e col raggio :math:`FQ` si descriva la circonferenza :math:`QRSNM`, e fatto ad :math:`FQ = QR = RS = SN`, col centro :math:`B`, e col raggio :math:`BN` si tagli questa circonferenza nel punto :math:`M`. Saranno i punti :math:`B`, :math:`N`, :math:`M` gli estremi del triangolo cercato.
 
-*Dim.* L'arco :math:`QRSN` è la metà della circonferenza (:ref:`15, lib. 4 <euclid:iv.15>`). Dunque il punto :math:`N` è nella retta :math:`QFA`, ed è egualmente distante da :math:`F`, che nella Soluzione I; dunque è lo stesso. Il punto :math:`M` anche nella Soluzione I si trova nella sezione di due archi descritti coi centri :math:`F` ed :math:`B`, e coi raggi eguali ad :math:`FQ` ed a :math:`BN` come in questa; dunque è lo stesso. Dunque ecc.
+*Dim.* L'arco :math:`QRSN` è la metà della circonferenza (:just:`[15, lib. 4] <euclid:iv.15>`). Dunque il punto :math:`N` è nella retta :math:`QFA`, ed è egualmente distante da :math:`F`, che nella Soluzione I; dunque è lo stesso. Il punto :math:`M` anche nella Soluzione I si trova nella sezione di due archi descritti coi centri :math:`F` ed :math:`B`, e coi raggi eguali ad :math:`FQ` ed a :math:`BN` come in questa; dunque è lo stesso. Dunque ecc.
 
-**163.** *Prob.* In un triangolo equilatero, di cui sono dati i vertici (fig. 81) :math:`P`, :math:`Q`, :math:`R`, inscrivere un esagono regolare.
+.. enunciation::
 
-*Sol.* Si divida la distana :math:`QR` in tre parti eguali nei punti :math:`c` e :math:`d` (§ 68). Coi centri :math:`c` e :math:`d`, e col raggio :math:`cd` si segnino due archi, che si taglino in :math:`A`. Collo stesso raggio, e col centro :math:`A` si descriva un cerchio, e si faccia nella sua circonferenza a :math:`dc = cB = BC = CD = DE`. Saranno i punti :math:`B`, :math:`C`, :math:`D`, :math:`E`, :math:`d`, :math:`c` i vertici dell'esagono inscritto.
+   **163.** *Prob.* In un triangolo equilatero, di cui sono dati i vertici (fig. 81) :g:`P <0118.g1:P>`, :g:`Q <0118.g1:Q>`, :g:`R <0118.g1:R>`, inscrivere un esagono regolare.
 
-*Dim.* Il triangolo :math:`BcQ` ha i lati :math:`Bc`, :math:`Qc` eguali ai lati :math:`Ad`, :math:`cd` del triangolo :math:`Adc`, e l'angolo compreso eguale pel parallelismo delle due :math:`Bc`, :math:`Ad` (:ref:`27, lib. I <euclid:i.27>`). Dunque gli è eguale in tutto (:ref:`4, lib. I <euclid:i.4>`), e l'angolo :math:`cQB = dcA = cQP`. Dunque il punto :math:`B` è
+.. picture:: 0118.g1.svg
+   :alt: Diagramma vettoriale calibrato (Folio 0118, 0118.g1)
+
+.. picture:: 0118.g1.png
+   :alt: Figura archivistica (Palermo 1901, 0118, 0118.g1)
+
+*Sol.* Si divida la distana :math:`QR` in tre parti eguali nei punti :g:`c <0118.g1:c>` e :math:`d` (§ 68). Coi centri :g:`c <0118.g1:c>` e :math:`d`, e col raggio :math:`cd` si segnino due archi, che si taglino in :g:`A <0118.g1:A>`. Collo stesso raggio, e col centro :g:`A <0118.g1:A>` si descriva un cerchio, e si faccia nella sua circonferenza a :math:`dc = cB = BC = CD = DE`. Saranno i punti :g:`B <0118.g1:B>`, :g:`C <0118.g1:C>`, :g:`D <0118.g1:D>`, :g:`E <0118.g1:E>`, :math:`d`, :g:`c <0118.g1:c>` i vertici dell'esagono inscritto.
+
+*Dim.* Il triangolo :math:`BcQ` ha i lati :math:`Bc`, :math:`Qc` eguali ai lati :math:`Ad`, :math:`cd` del triangolo :math:`Adc`, e l'angolo compreso eguale pel parallelismo delle due :math:`Bc`, :math:`Ad` (:just:`[27, lib. I] <euclid:i.27>`). Dunque gli è eguale in tutto (:just:`[4, lib. I] <euclid:i.4>`), e l'angolo :math:`cQB = dcA = cQP`. Dunque il punto :g:`B <0118.g1:B>` è

@@ -1,13 +1,14 @@
 :order: 5
 :layout: book
 :title: Preface (I)
+:subtitle: Purpose, Instrumental Precision & Astronomical Quadrants
 :nav_title: Preface (I)
 :breadcrumb_title: Preface (I)
 :folio: 0032
 :folios: 0032, 0033, 0034, 0035
 :page: 3
 :tracks: English: index | Italian: it | Summary: summary | Notes: notes
-:excerpt: First part of Mascheroni's Preface (pp. 3–6), arguing that compass-only point determinations achieve greater instrumental accuracy than straightedge alignments in graduating astronomical circles.
+:excerpt: Since points found by the intersection of circular arcs achieve far greater precision than drawn straight lines, I dedicate this geometry of the compass to practical and astronomical accuracy.
 
 .. _mascheroni-00-preface-05-mascheroni-preface-i-en:
 .. _mascheroni-prefazione-orig-en:
@@ -15,6 +16,8 @@
 ===========
 Preface (I)
 ===========
+
+.. rubric:: *Prefazione · Parte I*
 
 The first thought that invited me to try the new paths of this *Geometry of the Compass* was this: while so many new things are discovered by advancing in mathematics, might one not perhaps find some still unknown place by turning back?
 Hitherto the simplest solutions of geometry have been judged to be those which employ nothing other than the compass and the straightedge; that is, what is the same, the straight line, which is the simplest among lines, and the circle, which is the simplest among curves.

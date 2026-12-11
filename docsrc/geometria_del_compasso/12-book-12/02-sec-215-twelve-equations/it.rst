@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Le dodici equazioni logaritmiche di graduazione
 :order: 2
 :folio: 0152
 :folios: 0152, 0153, 0154, 0155, 0156, 0157, 0158

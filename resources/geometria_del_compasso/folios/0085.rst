@@ -16,7 +16,7 @@ golo :math:`TLR` divisa per metà in :math:`A` dalla retta :math:`LA`; si avrà 
 
 **DELLA INTERSEZIONE DELLE RETTE COGLI ARCHI DI CERCHIO E TRA LORO**
 
-**110.** Dati due punti :math:`L` ed :math:`M` (fig. 46) d'una retta, e il centro :math:`A` col raggio :math:`AB` d'un arco :math:`BCD`: trovare i due punti :math:`P` e :math:`Q`, nei quali la :math:`LM` taglia il detto arco, se pure lo taglia.
+**110.** Dati due punti :math:`L` ed :math:`M` (fig. 46) d'una retta, e il centro :g:`A <0085.g1:A>` col raggio :math:`AB` d'un arco :math:`BCD`: trovare i due punti :g:`P <0085.g1:P>` e :g:`Q <0085.g1:Q>`, nei quali la :math:`LM` taglia il detto arco, se pure lo taglia.
 
 .. picture:: 0085.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0085, 0085.g1)
@@ -24,6 +24,6 @@ golo :math:`TLR` divisa per metà in :math:`A` dalla retta :math:`LA`; si avrà 
 .. picture:: 0085.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0085, 0085.g1)
 
-*Sol.* Coi due qunti :math:`L` ed :math:`M` dati nella retta presi per centri, e colle rispettive loro distanze :math:`MA, LA` dal dato centro presi per raggi si descrivano due archi, che si taglino in :math:`V`. Col centro :math:`V`, e col dato raggio :math:`AB` si descriva un arco indefinito :math:`EFG`. Se questo taglia l'arco dato in :math:`P` e :math:`Q`, questi due punti saranno i cercati. Se non lo tagliasse, nemmeno la retta :math:`LM` taglierebbe l'arco dato.
+*Sol.* Coi due qunti :math:`L` ed :math:`M` dati nella retta presi per centri, e colle rispettive loro distanze :math:`MA, LA` dal dato centro presi per raggi si descrivano due archi, che si taglino in :g:`V <0085.g1:V>`. Col centro :g:`V <0085.g1:V>`, e col dato raggio :math:`AB` si descriva un arco indefinito :math:`EFG`. Se questo taglia l'arco dato in :g:`P <0085.g1:P>` e :g:`Q <0085.g1:Q>`, questi due punti saranno i cercati. Se non lo tagliasse, nemmeno la retta :math:`LM` taglierebbe l'arco dato.
 
-*Dim.* Essendo eguali tra loro le quattro distanze :math:`AP, AQ, VP, VQ`, e le due tra loro, :math:`AM, VM`; i tre punti :math:`P, M, Q` saranno nella stessa retta (§ 13). Nella stessa guisa si dimostra, che sono nella stessa retta i tre punti :math:`Q, P, L`. Dunque la retta :math:`LM` passa per :math:`P` e :math:`Q`, quando questi punti d'intersezione vi siano.
+*Dim.* Essendo eguali tra loro le quattro distanze :math:`AP, AQ, VP, VQ`, e le due tra loro, :math:`AM, VM`; i tre punti :math:`P, M, Q` saranno nella stessa retta (§ 13). Nella stessa guisa si dimostra, che sono nella stessa retta i tre punti :math:`Q, P, L`. Dunque la retta :math:`LM` passa per :g:`P <0085.g1:P>` e :g:`Q <0085.g1:Q>`, quando questi punti d'intersezione vi siano.

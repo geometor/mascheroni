@@ -5,12 +5,13 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+import sympy as sp
+
 _SRC = Path(__file__).resolve().parents[1] / "src"
 if _SRC.is_dir() and str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 
-import sympy as sp
-from geometor.mascheroni import (
+from geometor.mascheroni import (  # noqa: E402
     OpCount,
     __version__,
     collinear_doubling,

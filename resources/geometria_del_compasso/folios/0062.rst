@@ -10,11 +10,13 @@
 
 :math:`Q`, :math:`q` si descrivano due archi, che si taglino in :math:`T`. Sarà la :math:`AB` divisa in tre parti ne' due punti :math:`T`, :math:`t`.
 
-*Dim.* I punti :math:`T`, :math:`t` saranno nella retta :math:`VE` (§ 13). Sarà poi il triangolo isoscele :math:`EQT` simile all'isoscele :math:`EQV`, avendo un angolo comune in :math:`E` (:ref:`5 <euclid:i.5>` e :ref:`32, lib. I <euclid:i.32>`, :ref:`4, lib. VI <euclid:vi.4>`). Dunque :math:`(QE)^2 = ET \cdot EV` (:ref:`17, lib. VI <euclid:vi.17>`). Sostituendo in questa equazione a :math:`QE`, :math:`2AB`, e ad :math:`EV`, :math:`3AB`, ne verrà :math:`\frac{4}{3} AB = ET`; e quindi :math:`AT = \frac{1}{3} AB`. Nella stessa maniera si dimostrerà, che anche :math:`Bt` è un terzo di :math:`AB`, e quindi anche :math:`Tt`.
+*Dim.* I punti :math:`T`, :math:`t` saranno nella retta :math:`VE` (§ 13). Sarà poi il triangolo isoscele :math:`EQT` simile all'isoscele :math:`EQV`, avendo un angolo comune in :math:`E` (:just:`[5] <euclid:i.5>` e :just:`[32, lib. I] <euclid:i.32>`, :just:`[4, lib. VI] <euclid:vi.4>`). Dunque :math:`(QE)^2 = ET \cdot EV` (:just:`[17, lib. VI] <euclid:vi.17>`). Sostituendo in questa equazione a :math:`QE`, :math:`2AB`, e ad :math:`EV`, :math:`3AB`, ne verrà :math:`\frac{4}{3} AB = ET`; e quindi :math:`AT = \frac{1}{3} AB`. Nella stessa maniera si dimostrerà, che anche :math:`Bt` è un terzo di :math:`AB`, e quindi anche :math:`Tt`.
 
 .. unit-break:: 03-book-03/05-sec-69-n-division
 
-**69.** *Prob.* Dividere una distanza :math:`AB` in un qualunque numero di parti eguali.
+.. enunciation::
+
+   **69.** *Prob.* Dividere una distanza :math:`AB` in un qualunque numero di parti eguali.
 
 *Sol.* Da un esempio, o due si rileverà meglio la regola generale (fig. 21).
 
@@ -24,6 +26,6 @@
 .. picture:: 0062.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0062, 0062.g1)
 
-*Es. I.* Sia la distanza :math:`AB` da dividersi in cinque parti eguali. Ad essa si aggiungano in linea retta le quattro distanze eguali alla medesima :math:`AE`, :math:`EF`, :math:`FG` :math:`GH` (§ 65), in maniera che resti quintuplicata in :math:`BH`, ossia moltiplicata per tante unità, in quante parti si vuole dividere la medesima. Cogli estremi :math:`B` ed :math:`H` come centri, e col raggio :math:`AB` della lunghezza della distanza, che si vuol dividere, si descrivano i due archi indefiniti :math:`AC`, :math:`GI`. Cogli stessi centri :math:`B` ed :math:`H`, e col raggio :math:`BH` si descrivano i due archi :math:`HI`, :math:`BC`. Col centro :math:`C`, e col primo raggio :math:`AB` si descriva un arco indefinito :math:`BQ`. Col raggio :math:`CI`, centro :math:`H`, si descriva un arco, che tagli l'arco :math:`BQ` in :math:`Q`. Sàrà la distanza :math:`BQ` sulla direzione della :math:`BA`, e sarà la quinta parte di essa.
+*Es. I.* Sia la distanza :math:`AB` da dividersi in cinque parti eguali. Ad essa si aggiungano in linea retta le quattro distanze eguali alla medesima :math:`AE`, :math:`EF`, :math:`FG` :math:`GH` (§ 65), in maniera che resti quintuplicata in :g:`BH <0062.g1:/ B H />`, ossia moltiplicata per tante unità, in quante parti si vuole dividere la medesima. Cogli estremi :g:`B <0062.g1:B>` ed :g:`H <0062.g1:H>` come centri, e col raggio :math:`AB` della lunghezza della distanza, che si vuol dividere, si descrivano i due archi indefiniti :math:`AC`, :math:`GI`. Cogli stessi centri :g:`B <0062.g1:B>` ed :g:`H <0062.g1:H>`, e col raggio :g:`BH <0062.g1:/ B H />` si descrivano i due archi :g:`HI <0062.g1:/ H I />`, :math:`BC`. Col centro :math:`C`, e col primo raggio :math:`AB` si descriva un arco indefinito :math:`BQ`. Col raggio :math:`CI`, centro :g:`H <0062.g1:H>`, si descriva un arco, che tagli l'arco :math:`BQ` in :g:`Q <0062.g1:Q>`. Sàrà la distanza :math:`BQ` sulla direzione della :math:`BA`, e sarà la quinta parte di essa.
 
 Se adesso alla :math:`BQ` si aggiunge l'eguale :math:`Qq` (§ 64), quindi le altre eguali :math:`qr`, :math:`rs`, si avranno determinate tutte le quinte parti della :math:`BA`.

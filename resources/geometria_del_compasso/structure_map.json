@@ -42,7 +42,9 @@
             "mascheroni-00-preface-01-portrait-title-it"
           ],
           "nav_title_it": "Ritratto e frontespizio",
-          "breadcrumb_title_it": "Ritratto e frontespizio"
+          "breadcrumb_title_it": "Ritratto e frontespizio",
+          "subtitle": "Frontispiece Portrait & 1901 Palermo Centenary Title Page",
+          "subtitle_it": "Ritratto in antiporta e frontespizio dell'edizione centenaria (1901)"
         },
         {
           "id": "02-fazzari-biography",
@@ -63,7 +65,9 @@
             "mascheroni-prefazione-fazzari-it"
           ],
           "nav_title_it": "Mascheroni e le sue opere (I)",
-          "breadcrumb_title_it": "Mascheroni e le sue opere (I)"
+          "breadcrumb_title_it": "Mascheroni e le sue opere (I)",
+          "subtitle": "Biographical Sketch & Catalog of Works (1750–1797)",
+          "subtitle_it": "Cenni biografici e catalogo delle opere (1750–1797)"
         },
         {
           "id": "03-fazzari-critical-note",
@@ -83,7 +87,9 @@
             "mascheroni-00-preface-03-fazzari-critical-note-it"
           ],
           "nav_title_it": "Mascheroni e le sue opere (II)",
-          "breadcrumb_title_it": "Mascheroni e le sue opere (II)"
+          "breadcrumb_title_it": "Mascheroni e le sue opere (II)",
+          "subtitle": "Geometrography, Reception, Legacy & Endnotes",
+          "subtitle_it": "Geometrografia, fortuna storica e note critiche"
         },
         {
           "id": "04-dedication-bonaparte",
@@ -104,7 +110,9 @@
             "mascheroni-dedica-it"
           ],
           "nav_title_it": "A Bonaparte l'italico",
-          "breadcrumb_title_it": "A Bonaparte l'italico"
+          "breadcrumb_title_it": "A Bonaparte l'italico",
+          "subtitle": "Hendecasyllabic Verse Dedication to General Bonaparte",
+          "subtitle_it": "Dedica in endecasillabi al Generale Bonaparte"
         },
         {
           "id": "05-mascheroni-preface-i",
@@ -125,7 +133,9 @@
             "mascheroni-prefazione-orig-it"
           ],
           "nav_title_it": "Prefazione (I)",
-          "breadcrumb_title_it": "Prefazione (I)"
+          "breadcrumb_title_it": "Prefazione (I)",
+          "subtitle": "Purpose, Instrumental Precision & Astronomical Quadrants",
+          "subtitle_it": "Scopo dell'opera, precisione strumentale e quadranti astronomici"
         },
         {
           "id": "06-mascheroni-preface-ii",
@@ -145,7 +155,9 @@
             "mascheroni-00-preface-06-mascheroni-preface-ii-it"
           ],
           "nav_title_it": "Prefazione (II)",
-          "breadcrumb_title_it": "Prefazione (II)"
+          "breadcrumb_title_it": "Prefazione (II)",
+          "subtitle": "Plan of the Twelve Books, Decimal Circle & Editorial Note",
+          "subtitle_it": "Disegno dei dodici Libri, circolo decimale e nota editoriale"
         }
       ]
     },
@@ -180,7 +192,9 @@
             "mascheroni-libro-1-sec-1-it"
           ],
           "nav_title_it": "§§ 1–5",
-          "breadcrumb_title_it": "§§ 1–5"
+          "breadcrumb_title_it": "§§ 1–5",
+          "subtitle": "Principles & Fundamental Compass Operations",
+          "subtitle_it": "Principi e operazioni fondamentali al compasso"
         },
         {
           "id": "02-sec-06-notation",
@@ -203,7 +217,9 @@
             "mascheroni-libro-1-sec-2-it"
           ],
           "nav_title_it": "§§ 6–14",
-          "breadcrumb_title_it": "§§ 6–14"
+          "breadcrumb_title_it": "§§ 6–14",
+          "subtitle": "Compass Notation & Symmetry Lemmas",
+          "subtitle_it": "Notazione compatta al compasso e lemmi di simmetria"
         },
         {
           "id": "03-sec-15-metric-lemmas",
@@ -226,7 +242,9 @@
             "mascheroni-01-book-01-03-sec-15-metric-lemmas-it"
           ],
           "nav_title_it": "§§ 15–22",
-          "breadcrumb_title_it": "§§ 15–22"
+          "breadcrumb_title_it": "§§ 15–22",
+          "subtitle": "Isosceles & Chord Metric Identities",
+          "subtitle_it": "Identità metriche sui triangoli isosceli e sulle corde"
         },
         {
           "id": "04-sec-23-parallelograms",
@@ -250,7 +268,9 @@
             "mascheroni-01-book-01-04-sec-23-parallelograms-it"
           ],
           "nav_title_it": "§§ 23–26",
-          "breadcrumb_title_it": "§§ 23–26"
+          "breadcrumb_title_it": "§§ 23–26",
+          "subtitle": "Parallelograms & Apollonius's Median Theorem",
+          "subtitle_it": "Parallelogrammi e teorema della mediana di Apollonio"
         }
       ]
     },
@@ -284,7 +304,9 @@
             "mascheroni-02-book-02-01-sec-27-quadrisection-it"
           ],
           "nav_title_it": "§§ 27–29",
-          "breadcrumb_title_it": "§§ 27–29"
+          "breadcrumb_title_it": "§§ 27–29",
+          "subtitle": "Quadrisection of the Circumference",
+          "subtitle_it": "Divisione della circonferenza in quattro parti eguali"
         },
         {
           "id": "02-sec-30-octants",
@@ -304,7 +326,9 @@
             "mascheroni-02-book-02-02-sec-30-octants-it"
           ],
           "nav_title_it": "§§ 30–35",
-          "breadcrumb_title_it": "§§ 30–35"
+          "breadcrumb_title_it": "§§ 30–35",
+          "subtitle": "Division into 8, 12, and 24 Equal Parts",
+          "subtitle_it": "Divisione della circonferenza in 8, 12 e 24 parti eguali"
         },
         {
           "id": "03-sec-36-chords-48",
@@ -327,7 +351,9 @@
             "mascheroni-02-book-02-03-sec-36-chords-48-it"
           ],
           "nav_title_it": "§§ 36–39",
-          "breadcrumb_title_it": "§§ 36–39"
+          "breadcrumb_title_it": "§§ 36–39",
+          "subtitle": "Chord Lemmas & 48-Part Division",
+          "subtitle_it": "Lemmi sulle corde e divisione in 48 parti eguali"
         },
         {
           "id": "04-sec-40-pentagon",
@@ -351,7 +377,9 @@
             "mascheroni-02-book-02-04-sec-40-pentagon-it"
           ],
           "nav_title_it": "§§ 40–44",
-          "breadcrumb_title_it": "§§ 40–44"
+          "breadcrumb_title_it": "§§ 40–44",
+          "subtitle": "Regular Pentagon, Decagon & 120-Part Circle",
+          "subtitle_it": "Pentagono regolare, decagono e divisione in 120 parti"
         },
         {
           "id": "05-sec-45-golden-arc",
@@ -371,7 +399,9 @@
             "mascheroni-02-book-02-05-sec-45-golden-arc-it"
           ],
           "nav_title_it": "§§ 45–63",
-          "breadcrumb_title_it": "§§ 45–63"
+          "breadcrumb_title_it": "§§ 45–63",
+          "subtitle": "Golden Ratio Proof, 240-Part Circle & Arc Bisection",
+          "subtitle_it": "Sezione aurea del raggio, 240 parti e bisezione dell'arco"
         }
       ]
     },
@@ -404,7 +434,9 @@
             "mascheroni-libro-3-sec-64-it"
           ],
           "nav_title_it": "§§ 64–65",
-          "breadcrumb_title_it": "§§ 64–65"
+          "breadcrumb_title_it": "§§ 64–65",
+          "subtitle": "Collinear Doubling & Integer Multiples",
+          "subtitle_it": "Raddoppiamento e moltiplicazione delle distanze in linea retta"
         },
         {
           "id": "02-sec-66-bisection",
@@ -429,7 +461,9 @@
             "mascheroni-libro-3-sec-66-it"
           ],
           "nav_title_it": "§ 66",
-          "breadcrumb_title_it": "§ 66"
+          "breadcrumb_title_it": "§ 66",
+          "subtitle": "Segment Bisection Without Straightedge",
+          "subtitle_it": "Bisezione d'una distanza al solo compasso"
         },
         {
           "id": "03-sec-67-binary",
@@ -452,7 +486,9 @@
             "mascheroni-libro-3-sec-67-it"
           ],
           "nav_title_it": "§ 67",
-          "breadcrumb_title_it": "§ 67"
+          "breadcrumb_title_it": "§ 67",
+          "subtitle": "Repeated Binary Subdivision",
+          "subtitle_it": "Suddivisione binaria successiva delle distanze"
         },
         {
           "id": "04-sec-68-trisection",
@@ -477,7 +513,9 @@
             "mascheroni-libro-3-sec-68-it"
           ],
           "nav_title_it": "§ 68",
-          "breadcrumb_title_it": "§ 68"
+          "breadcrumb_title_it": "§ 68",
+          "subtitle": "Exact Distance Trisection",
+          "subtitle_it": "Trisezione esatta d'una distanza al solo compasso"
         },
         {
           "id": "05-sec-69-n-division",
@@ -501,7 +539,9 @@
             "mascheroni-03-book-03-05-sec-69-n-division-it"
           ],
           "nav_title_it": "§§ 69–70",
-          "breadcrumb_title_it": "§§ 69–70"
+          "breadcrumb_title_it": "§§ 69–70",
+          "subtitle": "Division into Any Number of Equal Parts",
+          "subtitle_it": "Divisione d'una distanza in qualunque numero di parti eguali"
         }
       ]
     },
@@ -534,7 +574,9 @@
             "mascheroni-04-book-04-01-sec-71-add-sub-it"
           ],
           "nav_title_it": "§§ 71–75",
-          "breadcrumb_title_it": "§§ 71–75"
+          "breadcrumb_title_it": "§§ 71–75",
+          "subtitle": "Addition & Subtraction of Distances",
+          "subtitle_it": "Addizione e sottrazione delle distanze in linea retta"
         },
         {
           "id": "02-sec-76-perpendiculars",
@@ -558,7 +600,9 @@
             "mascheroni-libro-4-sec-76-it"
           ],
           "nav_title_it": "§§ 76–77",
-          "breadcrumb_title_it": "§§ 76–77"
+          "breadcrumb_title_it": "§§ 76–77",
+          "subtitle": "Erecting a Perpendicular at an Endpoint",
+          "subtitle_it": "Innalzare una perpendicolare all'estremità d'una retta"
         },
         {
           "id": "03-sec-78-drop-perp",
@@ -580,7 +624,9 @@
             "mascheroni-04-book-04-03-sec-78-drop-perp-it"
           ],
           "nav_title_it": "§§ 78–79",
-          "breadcrumb_title_it": "§§ 78–79"
+          "breadcrumb_title_it": "§§ 78–79",
+          "subtitle": "Dropping a Perpendicular & Orthogonal Reflection",
+          "subtitle_it": "Abbassare una perpendicolare e riflessione ortogonale"
         },
         {
           "id": "04-sec-80-parallels",
@@ -605,7 +651,9 @@
             "mascheroni-04-book-04-04-sec-80-parallels-it"
           ],
           "nav_title_it": "§§ 80–81",
-          "breadcrumb_title_it": "§§ 80–81"
+          "breadcrumb_title_it": "§§ 80–81",
+          "subtitle": "Parallels Through an External Point",
+          "subtitle_it": "Condurre una parallela per un punto dato"
         },
         {
           "id": "05-sec-82-tests",
@@ -630,7 +678,9 @@
             "mascheroni-04-book-04-05-sec-82-tests-it"
           ],
           "nav_title_it": "§§ 82–85",
-          "breadcrumb_title_it": "§§ 82–85"
+          "breadcrumb_title_it": "§§ 82–85",
+          "subtitle": "Collinearity, Right-Angle & Parallel Tests",
+          "subtitle_it": "Verifiche di collinearità, perpendicolarità e parallelismo"
         }
       ]
     },
@@ -665,7 +715,9 @@
             "mascheroni-05-book-05-01-sec-86-third-prop-it"
           ],
           "nav_title_it": "§§ 86–92",
-          "breadcrumb_title_it": "§§ 86–92"
+          "breadcrumb_title_it": "§§ 86–92",
+          "subtitle": "Third Proportional & Iterative Doubling",
+          "subtitle_it": "Terza proporzionale e raddoppiamento iterativo"
         },
         {
           "id": "02-sec-93-fourth-prop",
@@ -689,7 +741,9 @@
             "mascheroni-05-book-05-02-sec-93-fourth-prop-it"
           ],
           "nav_title_it": "§§ 93–95",
-          "breadcrumb_title_it": "§§ 93–95"
+          "breadcrumb_title_it": "§§ 93–95",
+          "subtitle": "Concentric Fourth Proportional",
+          "subtitle_it": "Quarta proporzionale per cerchi concentrici"
         },
         {
           "id": "03-sec-96-div-ratio",
@@ -711,7 +765,9 @@
             "mascheroni-05-book-05-03-sec-96-div-ratio-it"
           ],
           "nav_title_it": "§ 96",
-          "breadcrumb_title_it": "§ 96"
+          "breadcrumb_title_it": "§ 96",
+          "subtitle": "Dividing a Segment in a Given Ratio",
+          "subtitle_it": "Dividere una distanza in una ragione data"
         },
         {
           "id": "04-sec-97-golden-section",
@@ -735,7 +791,9 @@
             "mascheroni-05-book-05-04-sec-97-golden-section-it"
           ],
           "nav_title_it": "§§ 97–98",
-          "breadcrumb_title_it": "§§ 97–98"
+          "breadcrumb_title_it": "§§ 97–98",
+          "subtitle": "Golden Section by Compass Alone",
+          "subtitle_it": "Divisione in estrema e media ragione al solo compasso"
         },
         {
           "id": "05-sec-99-mean-prop",
@@ -757,7 +815,9 @@
             "mascheroni-05-book-05-05-sec-99-mean-prop-it"
           ],
           "nav_title_it": "§ 99",
-          "breadcrumb_title_it": "§ 99"
+          "breadcrumb_title_it": "§ 99",
+          "subtitle": "Mean Proportional by Compass Alone",
+          "subtitle_it": "Media proporzionale tra due distanze date"
         }
       ]
     },
@@ -792,7 +852,9 @@
             "mascheroni-06-book-06-01-sec-100-roots-1-10-it"
           ],
           "nav_title_it": "§§ 100–103",
-          "breadcrumb_title_it": "§§ 100–103"
+          "breadcrumb_title_it": "§§ 100–103",
+          "subtitle": "Square Roots √1 through √10 & √36",
+          "subtitle_it": "Radici quadrate da √1 a √10 e fino a √36"
         },
         {
           "id": "02-sec-104-half-roots",
@@ -814,7 +876,9 @@
             "mascheroni-06-book-06-02-sec-104-half-roots-it"
           ],
           "nav_title_it": "§§ 104–107",
-          "breadcrumb_title_it": "§§ 104–107"
+          "breadcrumb_title_it": "§§ 104–107",
+          "subtitle": "Half-Roots ½√1 through ½√25",
+          "subtitle_it": "Semiradici quadrate da ½√1 a ½√25"
         },
         {
           "id": "03-sec-108-precision-roots",
@@ -834,7 +898,9 @@
             "mascheroni-06-book-06-03-sec-108-precision-roots-it"
           ],
           "nav_title_it": "§§ 108–109",
-          "breadcrumb_title_it": "§§ 108–109"
+          "breadcrumb_title_it": "§§ 108–109",
+          "subtitle": "Acute-Angle Refinement & Alternative Root Scheme",
+          "subtitle_it": "Raffinamento degli angoli d'intersezione per le radici"
         }
       ]
     },
@@ -869,7 +935,9 @@
             "mascheroni-07-book-07-01-sec-110-line-circle-it"
           ],
           "nav_title_it": "§ 110",
-          "breadcrumb_title_it": "§ 110"
+          "breadcrumb_title_it": "§ 110",
+          "subtitle": "Line–Circle Intersection (Non-Diametral)",
+          "subtitle_it": "Intersezione di una retta con un arco di cerchio"
         },
         {
           "id": "02-sec-111-diametral",
@@ -891,7 +959,9 @@
             "mascheroni-07-book-07-02-sec-111-diametral-it"
           ],
           "nav_title_it": "§ 111",
-          "breadcrumb_title_it": "§ 111"
+          "breadcrumb_title_it": "§ 111",
+          "subtitle": "Line–Circle Intersection Through the Center",
+          "subtitle_it": "Intersezione di una retta passante pel centro"
         },
         {
           "id": "03-sec-112-line-line",
@@ -916,7 +986,9 @@
             "mascheroni-07-book-07-03-sec-112-line-line-it"
           ],
           "nav_title_it": "§ 112",
-          "breadcrumb_title_it": "§ 112"
+          "breadcrumb_title_it": "§ 112",
+          "subtitle": "Intersection of Two Virtual Lines",
+          "subtitle_it": "Intersezione di due rette date per due punti"
         }
       ]
     },
@@ -950,7 +1022,9 @@
             "mascheroni-08-book-08-01-sec-113-angle-copy-it"
           ],
           "nav_title_it": "§§ 113–117",
-          "breadcrumb_title_it": "§§ 113–117"
+          "breadcrumb_title_it": "§§ 113–117",
+          "subtitle": "Copying, Multiplying & Testing Angles",
+          "subtitle_it": "Trasportare, moltiplicare e verificare gli angoli"
         },
         {
           "id": "02-sec-118-trig-lines",
@@ -975,7 +1049,9 @@
             "mascheroni-08-book-08-02-sec-118-trig-lines-it"
           ],
           "nav_title_it": "§§ 118–123",
-          "breadcrumb_title_it": "§§ 118–123"
+          "breadcrumb_title_it": "§§ 118–123",
+          "subtitle": "Angle Bisection & Trigonometric Lines",
+          "subtitle_it": "Bisezione dell'angolo e linee trigonometriche"
         }
       ]
     },
@@ -1007,7 +1083,9 @@
             "mascheroni-09-book-09-01-sec-124-similar-it"
           ],
           "nav_title_it": "§§ 124–127",
-          "breadcrumb_title_it": "§§ 124–127"
+          "breadcrumb_title_it": "§§ 124–127",
+          "subtitle": "Similar Figures & Area Ratios",
+          "subtitle_it": "Figure simili in una data ragione d'area"
         },
         {
           "id": "02-sec-128-inscribed",
@@ -1032,7 +1110,9 @@
             "mascheroni-09-book-09-02-sec-128-inscribed-it"
           ],
           "nav_title_it": "§§ 128–134",
-          "breadcrumb_title_it": "§§ 128–134"
+          "breadcrumb_title_it": "§§ 128–134",
+          "subtitle": "Inscribed & Circumscribed Regular Polygons",
+          "subtitle_it": "Poligoni regolari inscritti e circoscritti al cerchio"
         },
         {
           "id": "03-sec-135-given-side",
@@ -1057,7 +1137,9 @@
             "mascheroni-09-book-09-03-sec-135-given-side-it"
           ],
           "nav_title_it": "§§ 135–142",
-          "breadcrumb_title_it": "§§ 135–142"
+          "breadcrumb_title_it": "§§ 135–142",
+          "subtitle": "Regular Polygons on a Given Side",
+          "subtitle_it": "Costruzione di poligoni regolari sopra un lato dato"
         }
       ]
     },
@@ -1091,7 +1173,9 @@
             "mascheroni-10-book-10-01-sec-143-napoleon-it"
           ],
           "nav_title_it": "§§ 143–145",
-          "breadcrumb_title_it": "§§ 143–145"
+          "breadcrumb_title_it": "§§ 143–145",
+          "subtitle": "Center of a Given Circle (Napoleon's Problem)",
+          "subtitle_it": "Trovare il centro d'un cerchio dato (Problema di Napoleone)"
         },
         {
           "id": "02-sec-146-polygon-centers",
@@ -1115,7 +1199,9 @@
             "mascheroni-10-book-10-02-sec-146-polygon-centers-it"
           ],
           "nav_title_it": "§§ 146–149",
-          "breadcrumb_title_it": "§§ 146–149"
+          "breadcrumb_title_it": "§§ 146–149",
+          "subtitle": "Inscribing & Circumscribing Circles to Polygons",
+          "subtitle_it": "Centri dei triangoli, quadrati e poligoni regolari"
         },
         {
           "id": "03-sec-150-three-points",
@@ -1139,7 +1225,9 @@
             "mascheroni-10-book-10-03-sec-150-three-points-it"
           ],
           "nav_title_it": "§ 150",
-          "breadcrumb_title_it": "§ 150"
+          "breadcrumb_title_it": "§ 150",
+          "subtitle": "Circumcenter Through Three Points",
+          "subtitle_it": "Centro del cerchio passante per tre punti dati"
         }
       ]
     },
@@ -1173,7 +1261,9 @@
             "mascheroni-11-book-11-01-sec-151-trigonometry-it"
           ],
           "nav_title_it": "§§ 151–160",
-          "breadcrumb_title_it": "§§ 151–160"
+          "breadcrumb_title_it": "§§ 151–160",
+          "subtitle": "Compass Proofs of Trigonometric Identities",
+          "subtitle_it": "Dimostrazioni sintetiche di formole trigonometriche"
         },
         {
           "id": "02-sec-161-inscribed-polygons",
@@ -1196,7 +1286,9 @@
             "mascheroni-11-book-11-02-sec-161-inscribed-polygons-it"
           ],
           "nav_title_it": "§§ 161–169",
-          "breadcrumb_title_it": "§§ 161–169"
+          "breadcrumb_title_it": "§§ 161–169",
+          "subtitle": "Inscribed Squares, Octagons & Tangent Circles",
+          "subtitle_it": "Quadrati e ottagoni inscritti e cerchi tangenti"
         },
         {
           "id": "03-sec-170-ovals-tangents",
@@ -1219,7 +1311,9 @@
             "mascheroni-11-book-11-03-sec-170-ovals-tangents-it"
           ],
           "nav_title_it": "§§ 170–179",
-          "breadcrumb_title_it": "§§ 170–179"
+          "breadcrumb_title_it": "§§ 170–179",
+          "subtitle": "Four-Center Ovals, Tangents & Architectural Arches",
+          "subtitle_it": "Ovali a quattro centri, tangenti ed archi architettonici"
         },
         {
           "id": "04-sec-180-kepler-platonic",
@@ -1244,7 +1338,9 @@
             "mascheroni-11-book-11-04-sec-180-kepler-platonic-it"
           ],
           "nav_title_it": "§§ 180–185",
-          "breadcrumb_title_it": "§§ 180–185"
+          "breadcrumb_title_it": "§§ 180–185",
+          "subtitle": "Kepler Triangle & Platonic Solid Circumradii",
+          "subtitle_it": "Triangolo di Keplero e raggi dei cinque corpi regolari"
         },
         {
           "id": "05-sec-186-tessellations",
@@ -1267,7 +1363,9 @@
             "mascheroni-11-book-11-05-sec-186-tessellations-it"
           ],
           "nav_title_it": "§§ 186–192",
-          "breadcrumb_title_it": "§§ 186–192"
+          "breadcrumb_title_it": "§§ 186–192",
+          "subtitle": "Five-Square Cross & Seven-Hexagon Flower",
+          "subtitle_it": "Croce di cinque quadrati e fiore di sette esagoni"
         }
       ]
     },
@@ -1297,7 +1395,9 @@
             "mascheroni-12-book-12-01-sec-193-approx-equations-it"
           ],
           "nav_title_it": "§§ 193–214",
-          "breadcrumb_title_it": "§§ 193–214"
+          "breadcrumb_title_it": "§§ 193–214",
+          "subtitle": "Fundamental Chord Equations & Sexagesimal Degrees",
+          "subtitle_it": "Equazioni fondamentali delle corde e gradi sessagesimali"
         },
         {
           "id": "02-sec-215-twelve-equations",
@@ -1317,7 +1417,9 @@
             "mascheroni-12-book-12-02-sec-215-twelve-equations-it"
           ],
           "nav_title_it": "§§ 215–235",
-          "breadcrumb_title_it": "§§ 215–235"
+          "breadcrumb_title_it": "§§ 215–235",
+          "subtitle": "The Twelve Logarithmic Graduation Equations",
+          "subtitle_it": "Le dodici equazioni logaritmiche di graduazione"
         },
         {
           "id": "03-sec-236-minutes-decimal",
@@ -1337,7 +1439,9 @@
             "mascheroni-12-book-12-03-sec-236-minutes-decimal-it"
           ],
           "nav_title_it": "§§ 236–266",
-          "breadcrumb_title_it": "§§ 236–266"
+          "breadcrumb_title_it": "§§ 236–266",
+          "subtitle": "Arc-Minutes & French 400-Grad Decimal Circle",
+          "subtitle_it": "Minuti primi e divisione decimale del circolo in 400 gradi"
         },
         {
           "id": "04-sec-267-rectification-squaring",
@@ -1364,7 +1468,9 @@
             "mascheroni-12-book-12-04-sec-267-rectification-squaring-it"
           ],
           "nav_title_it": "§§ 267–272",
-          "breadcrumb_title_it": "§§ 267–272"
+          "breadcrumb_title_it": "§§ 267–272",
+          "subtitle": "Circle Rectification, Radian Arc & Squaring",
+          "subtitle_it": "Rettificazione del quadrante, arco uguale al raggio e quadratura"
         },
         {
           "id": "05-sec-273-sphere-cube",
@@ -1389,7 +1495,9 @@
             "mascheroni-12-book-12-05-sec-273-sphere-cube-it"
           ],
           "nav_title_it": "§§ 273–280",
-          "breadcrumb_title_it": "§§ 273–280"
+          "breadcrumb_title_it": "§§ 273–280",
+          "subtitle": "Sphere Cubature & Cube Duplication",
+          "subtitle_it": "Cubatura della sfera e duplicazione del cubo (∛2–∛8)"
         }
       ]
     },
@@ -1419,7 +1527,9 @@
             "mascheroni-13-index-01-indice-it"
           ],
           "nav_title_it": "Indice",
-          "breadcrumb_title_it": "Indice"
+          "breadcrumb_title_it": "Indice",
+          "subtitle": "Original Table of Contents (Palermo, 1901)",
+          "subtitle_it": "Indice originale dei dodici Libri (Palermo, 1901)"
         }
       ]
     }
@@ -2487,9 +2597,10 @@
         "folios": "0013",
         "folio": "0013",
         "page": "frontispiece",
-        "excerpt": "Frontispiece portrait, 1901 Palermo centenary title page, Gaetano Fazzari's biographical and geometrographic preface, Mascheroni's poetic dedication to Bonaparte, and his preface introducing the twelve-book compass-only program.",
+        "excerpt": "I dedicate this work to Bonaparte the Italic and set forth why point determinations by the compass alone surpass straightedge alignments in precision.",
         "card_image": "01-portrait-title/0013.g1.png",
-        "media_style": "matted-plate"
+        "media_style": "matted-plate",
+        "subtitle": "Frontispiece Portrait, Centenary Biography & Verse Dedication"
       },
       "anchors": [
         "mascheroni-prefazione-en",
@@ -2517,9 +2628,10 @@
         "folios": "0040",
         "folio": "0040",
         "page": "11",
-        "excerpt": "Foundations of compass-only geometry (§§ 1–26): equilateral circle intersections, point-pair representation of lines, orthogonal symmetry lemmas, isosceles metric identities, and parallelogram and Apollonius median theorems.",
+        "excerpt": "I define the Geometry of the Compass, establish our compact arc notation, and prove the fundamental collinearity and isosceles metric lemmas.",
         "card_image": "01-sec-01-definitions/0040.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Definitions, Compass Notation & Metric Lemmas"
       },
       "anchors": [
         "mascheroni-libro-1-en",
@@ -2547,9 +2659,10 @@
         "folios": "0048",
         "folio": "0048",
         "page": "19",
-        "excerpt": "Exact compass-only division of the circumference and circular arcs (§§ 27–63): opening with circle quadrisection and advancing through the regular pentagon, decagon, Golden Ratio, and 240-part circle using only three compass apertures.",
+        "excerpt": "Using only the compass, I divide the circle into 4, 8, 12, 24, 48, 5, 10, 120, and 240 equal parts, and prove the golden section of the radius.",
         "card_image": "01-sec-27-quadrisection/0048.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Division of the Circumference into Equal Arcs"
       },
       "anchors": [
         "mascheroni-libro-2-en",
@@ -2576,9 +2689,10 @@
         "folios": "0057",
         "folio": "0057",
         "page": "32",
-        "excerpt": "Linear arithmetic along an un-drawn straight line (§§ 64–70): collinear doubling and integer multiples, five compass-only segment bisection solutions, binary subdivision, exact trisection, and general n-part division.",
+        "excerpt": "Along an un-drawn straight line given by two points, I construct integer multiples, five ways to bisect a distance, trisection, and division into any n parts.",
         "card_image": "02-sec-66-bisection/0058.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Collinear Multiples, Bisection & n-Part Division"
       },
       "anchors": [
         "mascheroni-libro-3-en",
@@ -2606,9 +2720,10 @@
         "folios": "0065",
         "folio": "0065",
         "page": "40",
-        "excerpt": "Affine and orthogonal constructions by compass alone (§§ 71–85): collinear addition and subtraction of distances, erecting and dropping perpendiculars, two-circle parallels, and pure compass tests for collinearity, orthogonality, and parallelism.",
+        "excerpt": "Without ever tracing a line, I add and subtract distances collinearly, erect and drop perpendiculars, draw parallels, and test collinearity and orthogonality.",
         "card_image": "04-sec-80-parallels/0068.g3.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Addition, Subtraction, Perpendiculars & Parallels"
       },
       "anchors": [
         "mascheroni-libro-4-en",
@@ -2635,9 +2750,10 @@
         "folios": "0071",
         "folio": "0071",
         "page": "46",
-        "excerpt": "Compass-only ratio and proportion calculus (§§ 86–99): third proportionals across all magnitude regimes, the celebrated four-circle concentric fourth proportional, proportional segment division, Golden Section, and mean proportional.",
+        "excerpt": "I construct third and fourth proportionals via concentric circles, divide segments in any ratio, and divide a distance in extreme and mean ratio.",
         "card_image": "02-sec-93-fourth-prop/0073.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Third, Fourth & Mean Proportionals and the Golden Section"
       },
       "anchors": [
         "mascheroni-libro-5-en",
@@ -2664,9 +2780,10 @@
         "folios": "0076",
         "folio": "0076",
         "page": "51",
-        "excerpt": "Unified compass-only radical lattices (§§ 100–109): generating square roots 1 through 10 in one compact figure, extending to square root 36, constructing all 25 half-roots, and refining acute arc intersection angles.",
+        "excerpt": "From a single unit radius, I generate the square roots from 1 through 10 and up to √36, along with all twenty-five half-roots in one compass figure.",
         "card_image": "01-sec-100-roots-1-10/0076.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Square Roots √1–√36 & Half-Root Lattices"
       },
       "anchors": [
         "mascheroni-libro-6-en",
@@ -2693,9 +2810,10 @@
         "folios": "0085",
         "folio": "0085",
         "page": "60",
-        "excerpt": "The theoretical climax of La Geometria del Compasso (§§ 110–112): intersecting a virtual straight line with a circle and intersecting two virtual lines by compass alone, completing the constructive proof of the Mohr–Mascheroni theorem.",
+        "excerpt": "I determine where any straight line given by two points meets a circle or another straight line, proving that the compass alone suffices for all Euclidean problems.",
         "card_image": "03-sec-112-line-line/0087.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Line–Circle & Line–Line Intersections"
       },
       "anchors": [
         "mascheroni-libro-7-en",
@@ -2722,9 +2840,10 @@
         "folios": "0088",
         "folio": "0088",
         "page": "63",
-        "excerpt": "Angular transfer, multiplication, bisection, and trigonometric line constructions by compass alone (§§ 113–123): copying and scaling angles from three points and converting bidirectionally between arcs and sine, cosine, tangent, and secant.",
+        "excerpt": "I copy, multiply, and bisect angles given only by three points, and construct sine, cosine, tangent, and secant lines directly from circular arcs.",
         "card_image": "02-sec-118-trig-lines/0090.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Angles & Trigonometric Lines"
       },
       "anchors": [
         "mascheroni-libro-8-en",
@@ -2751,9 +2870,10 @@
         "folios": "0093",
         "folio": "0093",
         "page": "68",
-        "excerpt": "Compass-only similarity, area scaling, and regular polygon synthesis (§§ 124–142): scaling arbitrary polygons in prescribed area ratios, inscribing and circumscribing regular polygons, and constructing regular polygons on a given side.",
+        "excerpt": "I scale polygons in any prescribed area ratio, inscribe and circumscribe regular polygons, and erect regular polygons upon a given side by compass alone.",
         "card_image": "02-sec-128-inscribed/0097.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Similar Figures & Regular Polygons"
       },
       "anchors": [
         "mascheroni-libro-9-en",
@@ -2780,9 +2900,10 @@
         "folios": "0107",
         "folio": "0107",
         "page": "82",
-        "excerpt": "Determining centers of circles, arcs, polygons, and three-point circumcircles without a straightedge (§§ 143–150): opening with Napoleon's Problem and closing with the general circumcenter and Mascheroni–Steiner duality.",
+        "excerpt": "Given a circle, an arc, a regular polygon, or three non-collinear points, I locate the center entirely by intersecting circular arcs.",
         "card_image": "01-sec-143-napoleon/0107.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Centers of Circles, Arcs & Regular Polygons"
       },
       "anchors": [
         "mascheroni-libro-10-en",
@@ -2809,9 +2930,10 @@
         "folios": "0111",
         "folio": "0111",
         "page": "86",
-        "excerpt": "Mascheroni's virtuoso gallery of advanced compass problems (§§ 151–192): synthetic trigonometric identities, inscribed squares and octagons, four-center architectural ovals, the Kepler triangle, all five Platonic solid circumradii, and symmetric tilings.",
+        "excerpt": "I apply compass geometry to trigonometric identities, inscribed squares and octagons, four-center ovals, Platonic solid radii, and symmetric circle tilings.",
         "card_image": "04-sec-180-kepler-platonic/0132.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Trigonometric Proofs, Ovals, Platonic Solids & Tilings"
       },
       "anchors": [
         "mascheroni-libro-11-en",
@@ -2838,9 +2960,10 @@
         "folios": "0145",
         "folio": "0145",
         "page": "120",
-        "excerpt": "Applied precision geometry by compass alone (§§ 193–280): twelve chord equations for sexagesimal and 400-grad decimal circle graduation, plus ultra-accurate circle rectification, squaring, sphere cubature, and Delian cube duplication.",
+        "excerpt": "I reduce astronomical degree and arc-minute graduation—both sexagesimal and 400-grad decimal—along with circle squaring and cube duplication to compass arcs.",
         "card_image": "05-sec-273-sphere-cube/0172.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Logarithmic Chord Equations & Geometric Approximations"
       },
       "anchors": [
         "mascheroni-libro-12-en",
@@ -2867,9 +2990,10 @@
         "folios": "0177",
         "folio": "0177",
         "page": "152",
-        "excerpt": "Original archival Indice (folio 0177, p. 152) and closing endpapers of Gaetano Fazzari's 1901 Palermo centenary edition, summarizing all twelve canonical books of Lorenzo Mascheroni's La Geometria del Compasso.",
+        "excerpt": "Complete table of contents indexing the twelve books of La Geometria del Compasso from the 1901 Palermo centenary edition.",
         "card_image": "geometria_del_compasso/11-book-11/05-sec-186-tessellations/0143.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "Original Table of Contents (Palermo, 1901)"
       },
       "anchors": [
         "mascheroni-indice-en",
@@ -2904,9 +3028,10 @@
         "page": "title",
         "kicker": "Pavia 1797 / Palermo 1901 · 12 Books · 55 Leaves · §§ 1–280",
         "description": "Complete 12-book codex proving constructively across §§ 1–280 that every Euclidean construction can be executed with the compass alone, paired with Fazzari's 1901 chalkboard plates.",
-        "excerpt": "Complete 12-Book Digital Scriptorium codex of Lorenzo Mascheroni's 1797 Pavia masterpiece proving constructively across §§ 1–280 that every Euclidean construction can be executed with the compass alone.",
+        "excerpt": "By means of the compass alone, without the straightedge, I determine every point of Euclidean geometry—from equilateral intersections and golden sections to Napoleon's Problem.",
         "card_image": "geometria_del_compasso/05-book-05/02-sec-93-fourth-prop/0073.g1.svg",
-        "media_style": "vector"
+        "media_style": "vector",
+        "subtitle": "All Euclidean Constructions Executed with the Compass Alone (1797 / 1901)"
       },
       "anchors": [
         "geometria_del_compasso-index"

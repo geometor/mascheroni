@@ -1,5 +1,6 @@
 :type: it
 :layout: book
+:subtitle: Cenni biografici e catalogo delle opere (1750–1797)
 :order: 2
 :folio: 0016
 :folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022

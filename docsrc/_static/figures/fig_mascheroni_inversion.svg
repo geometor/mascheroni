@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 420" width="580" height="420" class="euclid-graphic" data-graphic-id="mascheroni.inversion" data-folio="0087" data-graphic="g1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 420" width="580" height="420" class="geometor-svg euclid-graphic" data-graphic-id="mascheroni.inversion" data-folio="0087" data-graphic="g1" data-coord-space="pixel">
   <title>Mascheroni Book VII § 112 &amp; Adler (1890): Circular Inversion by Compass Alone</title>
   <style>
     :root {
@@ -31,9 +31,8 @@
     .geom-poly { fill: var(--geom-accent); fill-opacity: 0.08; stroke: var(--geom-fg); stroke-width: 1.9; stroke-linejoin: round; }
     .geom-point { fill: var(--geom-point-fill); stroke: var(--geom-fg); stroke-width: 2; }
     .geom-point-hl { fill: var(--geom-assert); stroke: var(--geom-fg); stroke-width: 1.8; }
-    .geom-label { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 16px; fill: var(--geom-fg); user-select: none; }
-    .geom-label-hl { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: bold; font-size: 17px; fill: var(--geom-assert); user-select: none; }
-    .geom-caption { font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; fill: var(--geom-muted); }
+    .geom-label { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 16px; fill: var(--geom-fg); user-select: none; }
+    .geom-label-hl { font-family: "Fira Sans Condensed", "Fira Sans", sans-serif; font-weight: 700; font-style: normal; font-size: 17px; fill: var(--geom-assert); user-select: none; }
   </style>
   <defs>
     <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
@@ -46,7 +45,13 @@
       <path d="M -4 -5 L -4 5 M 0 -5 L 0 5 M 4 -5 L 4 5" stroke="currentColor" stroke-width="1.4" fill="none" />
     </marker>
   </defs>
-  <g id="elements">
+  <g id="graphics" data-layer="graphics">
+    <circle class="geom-arc-solid" cx="250.0" cy="210.0" r="95.0" data-ref="( O R )" />
+  </g>
+  <g id="highlights" style="pointer-events: none;" data-layer="highlights">
+    <path class="geom-seg-hl" d="M 250.0 210.0 L 273.75 210.0 L 297.5 210.0" data-ref="/ O P' /" />
+  </g>
+  <g id="elements" data-layer="elements">
     <path class="geom-arc" d="M 298.8 82.87 A 190.0 190.0 0 0 0 298.8 337.13" data-ref="( P O )" />
     <path class="geom-arc-hl" d="M 241.26 207.29 A 95.0 95.0 0 0 0 340.93 185.19" data-ref="( T1 O )" />
     <path class="geom-arc-hl" d="M 340.93 234.81 A 95.0 95.0 0 0 0 241.26 212.71" data-ref="( T2 O )" />
@@ -54,25 +59,18 @@
     <path class="geom-seg-guide" d="M 250.0 210.0 L 261.88 164.01 L 273.75 118.02" data-ref="/ O T1 /" />
     <path class="geom-seg-guide" d="M 440.0 210.0 L 356.88 164.01 L 273.75 118.02" data-ref="/ P T1 /" />
   </g>
-  <g id="graphics">
-    <circle class="geom-arc-solid" cx="250.0" cy="210.0" r="95.0" data-ref="( O R )" />
-  </g>
-  <g id="highlights" style="pointer-events: none;">
-    <path class="geom-seg-hl" d="M 250.0 210.0 L 273.75 210.0 L 297.5 210.0" data-ref="/ O P' /" />
-  </g>
-  <g id="points">
+  <g id="points" data-layer="points">
     <circle class="geom-point" cx="250.0" cy="210.0" r="3.8" data-ref="O" />
     <circle class="geom-point" cx="440.0" cy="210.0" r="3.8" data-ref="P" />
     <circle class="geom-point" cx="273.75" cy="118.02" r="3.8" data-ref="T1" />
     <circle class="geom-point" cx="273.75" cy="301.98" r="3.8" data-ref="T2" />
     <circle class="geom-point-hl" cx="297.5" cy="210.0" r="4.6" data-ref="P'" />
   </g>
-  <g id="labels">
+  <g id="labels" data-layer="labels">
     <text class="geom-label" x="230.0" y="226.0" data-ref="O">O</text>
     <text class="geom-label" x="450.0" y="216.0" data-ref="P">P</text>
     <text class="geom-label" x="281.8" y="108.0" data-ref="T1">T₁</text>
     <text class="geom-label" x="281.8" y="320.0" data-ref="T2">T₂</text>
     <text class="geom-label-hl" x="303.5" y="198.0" data-ref="P'">P'</text>
-    <text class="geom-caption" x="16" y="404">Book VII § 112 / Adler (1890): OP · OP' = R² via P(PO) ∩ O(R) = {T₁, T₂}, T₁(R) ∩ T₂(R) = P' (5C₁ + 3C₃)</text>
   </g>
 </svg>

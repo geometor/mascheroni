@@ -15,18 +15,24 @@ in qualche punto :math:`C` della circonferenza si descriva un arco, che la tagli
 .. picture:: 0092.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0092, 0092.g1)
 
-**121.** *Prob.* Dato il coseno :math:`ma` (fig. 57) d'un arco di un raggio dato :math:`AB`, trovare quest'arco.
+.. enunciation::
 
-*Sol.* Descritto il cerchio :math:`CcK` col raggio :math:`AB` si trovi una dupla della :math:`ma` (§ 64). Fatto centro in qualche punto :math:`c` della circonferenza con questa dupla presa per raggio si tagli la circonferenza in :math:`K`. Si determini la semicirconferenza :math:`KcC` (§ 64). Si divida per metà l'arco :math:`Cc` in :math:`B` (§ 60). Sarà :math:`BC` l'arco cercato.
+   **121.** *Prob.* Dato il coseno :math:`ma` (fig. 57) d'un arco di un raggio dato :g:`AB <0092.g1:/ A B />`, trovare quest'arco.
 
-*Dim.* Sia guidata l'altra corda :math:`Cc`. Essa sarà divisa per metà in :math:`M` ad angoli retti dal raggio :math:`AB` (§ 14). Ma anche l'angolo :math:`CcK` è retto (:ref:`31, lib. III <euclid:iii.31>`), essendo nel semicerchio :math:`CcK`. Dunque i due triangoli :math:`CMA, CcK`, che hanno un angolo comune in :math:`C` e l'altro retto, sono equiangoli tra loro (:ref:`32, lib. I <euclid:i.32>`), e si ha (:ref:`4, lib. VI <euclid:vi.4>`) :math:`CM : Cc :: MA : cK`. Ma :math:`CM` è la metà di :math:`Cc`. Dunque :math:`MA = \frac{1}{2} cK = ma`. È poi :math:`MA` il coseno dell'arco :math:`BC`. Dunque ecc.
+*Sol.* Descritto il cerchio :math:`CcK` col raggio :g:`AB <0092.g1:/ A B />` si trovi una dupla della :math:`ma` (§ 64). Fatto centro in qualche punto :g:`c <0092.g1:c>` della circonferenza con questa dupla presa per raggio si tagli la circonferenza in :g:`K <0092.g1:K>`. Si determini la semicirconferenza :math:`KcC` (§ 64). Si divida per metà l'arco :g:`Cc <0092.g1:/ C c />` in :g:`B <0092.g1:B>` (§ 60). Sarà :math:`BC` l'arco cercato.
 
-**122.** *Prob.* Data la tangente :math:`sb` di un arco di raggio dato :math:`AB` (fig. 55), trovare quest'arco.
+*Dim.* Sia guidata l'altra corda :g:`Cc <0092.g1:/ C c />`. Essa sarà divisa per metà in :g:`M <0092.g1:M>` ad angoli retti dal raggio :g:`AB <0092.g1:/ A B />` (§ 14). Ma anche l'angolo :math:`CcK` è retto (:just:`[31, lib. III] <euclid:iii.31>`), essendo nel semicerchio :math:`CcK`. Dunque i due triangoli :math:`CMA, CcK`, che hanno un angolo comune in :g:`C <0092.g1:C>` e l'altro retto, sono equiangoli tra loro (:just:`[32, lib. I] <euclid:i.32>`), e si ha (:just:`[4, lib. VI] <euclid:vi.4>`) :math:`CM : Cc :: MA : cK`. Ma :math:`CM` è la metà di :g:`Cc <0092.g1:/ C c />`. Dunque :math:`MA = \frac{1}{2} cK = ma`. È poi :math:`MA` il coseno dell'arco :math:`BC`. Dunque ecc.
 
-*Sol.* Descritto col raggio :math:`AB` il cerchio :math:`BC\delta`; alla :math:`AB` si ponga in :math:`B` perpendicolare la :math:`BS = bs` (§ 76). Si trovi il punto :math:`C`, dove la :math:`SA` taglia la circonferenza (§ 111). Sarà :math:`BC` l'arco cercato.
+.. enunciation::
+
+   **122.** *Prob.* Data la tangente :math:`sb` di un arco di raggio dato :g:`AB <0092.g1:/ A B />` (fig. 55), trovare quest'arco.
+
+*Sol.* Descritto col raggio :g:`AB <0092.g1:/ A B />` il cerchio :math:`BC\delta`; alla :g:`AB <0092.g1:/ A B />` si ponga in :g:`B <0092.g1:B>` perpendicolare la :math:`BS = bs` (§ 76). Si trovi il punto :g:`C <0092.g1:C>`, dove la :math:`SA` taglia la circonferenza (§ 111). Sarà :math:`BC` l'arco cercato.
 
 Questa Soluzione non ha bisogno di dimostrazione.
 
-**123.** *Prob.* Data la secante :math:`sa` di un arco di raggio dato :math:`AB` (fig. 55), trovare quest'arco.
+.. enunciation::
 
-*Sol.* Descritta col raggio :math:`AB` la circonferenza :math:`BC\delta`, e posta sulla :math:`AB` l'eguale :math:`BV` (§ 64), coi centri :math:`A` e :math:`V`, e col raggio :math:`sa` si descrivano due archi, che si taglino in :math:`S`. Si trovi il punto :math:`C`, dove la :math:`SA` taglia la circonferenza (§ 111). Sarà :math:`BC` l'arco cercato.
+   **123.** *Prob.* Data la secante :math:`sa` di un arco di raggio dato :g:`AB <0092.g1:/ A B />` (fig. 55), trovare quest'arco.
+
+*Sol.* Descritta col raggio :g:`AB <0092.g1:/ A B />` la circonferenza :math:`BC\delta`, e posta sulla :g:`AB <0092.g1:/ A B />` l'eguale :math:`BV` (§ 64), coi centri :g:`A <0092.g1:A>` e :math:`V`, e col raggio :math:`sa` si descrivano due archi, che si taglino in :math:`S`. Si trovi il punto :g:`C <0092.g1:C>`, dove la :math:`SA` taglia la circonferenza (§ 111). Sarà :math:`BC` l'arco cercato.

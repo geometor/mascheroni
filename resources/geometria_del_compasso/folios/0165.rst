@@ -22,7 +22,9 @@ Abbiamo dunque l'arco :math:`Bz = A = 9^\circ\,57'` col solo eccesso di :math:`\
 
 **256.** In vigore di questo Problema si supporrà ora divisa la circonferenza nei 400 gradi della nuova divisione.
 
-**257.** *Prob.* Trovare l'arco di un nuovo mezzo grado senza l'eccesso di sette minuti terzi della divisione vecchia, ossia di un terzo di minuto secondo della nuova.
+.. enunciation::
+
+   **257.** *Prob.* Trovare l'arco di un nuovo mezzo grado senza l'eccesso di sette minuti terzi della divisione vecchia, ossia di un terzo di minuto secondo della nuova.
 
 *Sol.* Si prenda sul compasso la distanza del punto :math:`b` dal punto :math:`K`, e con questo raggio :math:`bK` fatto centro in :math:`e` si segni un arco, che tagli la circonferenza in un punto :math:`z`. Sarà l'arco :math:`Bz = -4^\circ\,21'` coll'eccesso minore di :math:`7'''`. Si sottragga da esso un arco di :math:`3^\circ = Np` (§ 43). Si avrà di residuo :math:`1^\circ\,21'`, cioè un grado e mezzo della nuova divisione, colla corda del quale presa per raggio, e facendo centro in tutti i punti dei gradi (§ 256) si potranno dividere per metà tutti gli stessi gradi.
 

@@ -251,9 +251,9 @@ def test_zero_orphaned_plates_and_clean_directives() -> None:
     pngs = list(CODEX_DIR.rglob("*.png"))
     svgs = list(CODEX_DIR.rglob("*.svg"))
     assert [p.name for p in pngs] == ["0013.g1.png"]
-    assert len(svgs) == 85
+    assert len(svgs) == 107
     res_crops = list(FOLIOS_DIR.glob("[0-9][0-9][0-9][0-9].g*.png"))
-    assert len(res_crops) == 85
+    assert len(res_crops) == 107
 
     with Image.open(pngs[0]) as im:
         assert im.mode == "RGBA"
@@ -281,13 +281,20 @@ def test_svg_diagrams_valid() -> None:
     assert len(leaf_svgs) >= 16
 
     ns = "{http://www.w3.org/2000/svg}"
-    expected_layers = ["elements", "graphics", "highlights", "points", "labels"]
+    expected_layers = ["graphics", "highlights", "elements", "points", "labels"]
 
     for svg in static_svgs + leaf_svgs:
         content = svg.read_text(encoding="utf-8")
         root = ET.fromstring(content)
-        assert "euclid-graphic" in root.attrib.get("class", ""), f"Missing class in {svg}"
+        cls_tokens = root.attrib.get("class", "").split()
+        assert "geometor-svg" in cls_tokens, f"Missing geometor-svg class in {svg}"
+        assert "euclid-graphic" in cls_tokens, f"Missing euclid-graphic class in {svg}"
+        assert root.attrib.get("data-coord-space") in ("pixel", "math"), (
+            f"Missing data-coord-space in {svg}"
+        )
         assert "--geom-fg" in content, f"Missing theme variable --geom-fg in {svg}"
+        assert "font-style: italic" not in content, f"Italic label CSS in {svg}"
+        assert "geom-caption" not in content, f"Embedded .geom-caption in {svg}"
         for tick_id in ("geom-tick-1", "geom-tick-2", "geom-tick-3"):
             assert f'id="{tick_id}"' in content, f"Missing marker {tick_id} in {svg}"
 
@@ -296,6 +303,12 @@ def test_svg_diagrams_valid() -> None:
             for child in root
             if child.tag in ("g", f"{ns}g") and child.attrib.get("id")
         ]
+        g_layers = [
+            child.attrib.get("data-layer")
+            for child in root
+            if child.tag in ("g", f"{ns}g") and child.attrib.get("data-layer")
+        ]
         assert g_ids == expected_layers, f"Layer order mismatch in {svg}: {g_ids}"
+        assert g_layers == expected_layers, f"data-layer mismatch in {svg}: {g_layers}"
         lines = [el for el in root.iter() if el.tag in ("line", f"{ns}line")]
         assert not lines, f"Raw <line> found in {svg}; use 3-vertex midpoint <path>"

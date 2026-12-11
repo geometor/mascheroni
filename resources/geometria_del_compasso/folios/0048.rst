@@ -12,7 +12,9 @@
 
 **DELLA DIVISIONE DELLA CIRCONFERENZA E DEGLI ARCHI DEL CERCHIO.**
 
-**27.** *Prob.* Dividere la circonferenza del cerchio :math:`BDd` in quattro parti eguali (fig. 9).
+.. enunciation::
+
+   **27.** *Prob.* Dividere la circonferenza del cerchio :math:`BDd` in quattro parti eguali (fig. 9).
 
 .. picture:: 0048.g1.svg
    :alt: Diagramma vettoriale calibrato (Folio 0048, 0048.g1)

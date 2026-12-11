@@ -9,7 +9,9 @@ il cerchio, ci saranno molte maniere di dividerlo per metà (§ 66). Pel quadrat
 
 .. unit-break:: 10-book-10/03-sec-150-three-points
 
-**150.** *Prob.* Trovare il centro :math:`S` d'un cerchio (fig. 75), che passi per tre punti dati :math:`PQR`.
+.. enunciation::
+
+   **150.** *Prob.* Trovare il centro :math:`S` d'un cerchio (fig. 75), che passi per tre punti dati :math:`PQR`.
 
 *Sol.* Fatto centro in :math:`P` e :math:`Q`, con un raggio arbitrario si segnino due archi, che si taglino in :math:`A` e :math:`B`. Fatto centro in :math:`Q` ed :math:`R`, si segnino pure con un raggio arbitrario due archi, che si taglino in :math:`C` e :math:`D`. Si trovi il punto :math:`S`, dove le due :math:`AB, CD` si tagliano (§ 112). Sarà :math:`S` il centro cercato.
 
@@ -19,7 +21,7 @@ il cerchio, ci saranno molte maniere di dividerlo per metà (§ 66). Pel quadrat
 .. picture:: 0111.g1.png
    :alt: Figura archivistica (Palermo 1901, Folio 0111, 0111.g1)
 
-*Dim.* Vedi la :ref:`25, lib. III <euclid:iii.25>`.
+*Dim.* Vedi la :just:`[25, lib. III] <euclid:iii.25>`.
 
 .. unit-break:: 11-book-11/01-sec-151-trigonometry
 
@@ -27,7 +29,9 @@ il cerchio, ci saranno molte maniere di dividerlo per metà (§ 66). Pel quadrat
 
 **PROBLEMI VARJ**
 
-**151.** *Prob.* Data una scala :math:`LS`, trovare l'area del campo triangolare :math:`ABD`, e del campo quadrilatero :math:`ABCD` (fig. 76).
+.. enunciation::
+
+   **151.** *Prob.* Data una scala :math:`LS`, trovare l'area del campo triangolare :math:`ABD`, e del campo quadrilatero :math:`ABCD` (fig. 76).
 
 *Sol.* Si faccia a :math:`AB = Ba`; a :math:`DA = Da` (§ 11). Si portino sulla scala :math:`LS` le distanze :math:`Aa` e :math:`BD` prese sul compasso, e si trovi essere per esempio :math:`Aa = 7`, :math:`BD = 8`. Si moltiplichino tra loro questi due numeri, e si pigli il quarto del prodotto :math:`= 14`. Questo numero esprimerà l'area del triangolo :math:`ABD`.
 

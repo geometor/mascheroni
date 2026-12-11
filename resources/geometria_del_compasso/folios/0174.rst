@@ -12,7 +12,9 @@
 
 *Dim.* Essendo per la dimostrazione della Soluzione I, l'arco :math:`cM = 78^\circ\,2'\,\frac{2358}{2846} = MP`; sarà l'arco :math:`cMP = 146^\circ\,5'\,\frac{1870}{2846}`. Sottratto poi l'arco :math:`FQ = 72^\circ` (§ 40) dall'arco :math:`FBc = 150^\circ` (§§ 27, 29); resterà l'arco :math:`cQ = 78^\circ`, il quale sottratto dall'arco :math:`cMP` lascierà l'arco :math:`QP = 78^\circ\,5'\,\frac{1870}{2846}`; la corda del quale si trova essere :math:`= 1{,}2599190`. Non si commetterà dunque, se non un difetto di :math:`0{,}0000019`, cioè di due millionesime di raggio appena.
 
-**277.** *Prob.* Triplicare, quadruplicare ecc. il cubo fino alla ottuplicazione (fig. 108).
+.. enunciation::
+
+   **277.** *Prob.* Triplicare, quadruplicare ecc. il cubo fino alla ottuplicazione (fig. 108).
 
 *Sol.* Sia :math:`AB` il lato del cubo dato. Col raggio :math:`AB`, e col centro :math:`A` si descriva la circonferenza :math:`B\omega G\mu C\varepsilon\nu FLDOEdc`. Si faccia in essa ad :math:`AB = BC = CD = DE = Ed = dc`. Collo stesso raggio :math:`AB`, e coi centri :math:`B`, :math:`c`, :math:`d`, :math:`E`, :math:`D` si descrivano gli archi :math:`A\pi c`, :math:`Aqd`, :math:`c\beta A\delta E`, :math:`Apd`, :math:`A\tau E`. Col raggio :math:`BD`, centro :math:`B` si descriva l'arco :math:`d\tau\delta Da`; collo stesso raggio, e col centro :math:`E` si tagli quest'arco in :math:`a`. Collo stesso raggio, e coi centri :math:`C` e :math:`D` si descrivano gli archi :math:`cpqE`, :math:`B\beta\pi d`. Si faccia ad :math:`Aa = BF`; quindi ad :math:`AB = FO = aG = GL`; quindi ad :math:`EL = a\omega`; quindi a :math:`\pi\tau = B\varepsilon`; quindi a :math:`p\delta = B\mu`; a :math:`q\tau = \mu\nu`. Si avrà
 
